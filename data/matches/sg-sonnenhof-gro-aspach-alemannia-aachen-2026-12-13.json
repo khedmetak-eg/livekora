@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "sg-sonnenhof-gro-aspach-alemannia-aachen-2026-12-13",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "home": {
+  "name": "SG Sonnenhof Großaspach",
+  "name_ar": "زوننهوف غروساسباخ",
+  "slug": "sg-sonnenhof-gro-aspach",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/"
+ },
+ "away": {
+  "name": "Alemannia Aachen",
+  "name_ar": "ألمانيا آخن",
+  "slug": "alemannia-aachen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "14:30",
+ "kickoff_display": "2:30 م",
+ "kickoff_local": "13:30",
+ "kickoff_local_display": "1:30 م",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 1
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/sg-sonnenhof-gro-aspach-alemannia-aachen-2026-12-13/"
+}

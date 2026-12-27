@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "dsc-arminia-bielefeld",
+ "name": "DSC Arminia Bielefeld",
+ "name_ar": "أرمينيا بيليفيلد",
+ "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "standing": {
+  "rank": 10,
+  "points": 21,
+  "played": 16,
+  "won": 5,
+  "drawn": 6,
+  "lost": 5,
+  "goals_for": 22,
+  "goals_against": 21,
+  "goal_diff": 1,
+  "form": [
+   "L",
+   "D",
+   "D",
+   "D",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "VfL Wolfsburg",
+    "name_ar": "فولفسبورغ",
+    "slug": "vfl-wolfsburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-11",
+   "opponent": {
+    "name": "1. FC Kaiserslautern",
+    "name_ar": "كايزرسلاوترن",
+    "slug": "1-fc-kaiserslautern",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-04",
+   "opponent": {
+    "name": "Dynamo Dresden",
+    "name_ar": "دينامو دريسدن",
+    "slug": "dynamo-dresden",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dynamo-dresden/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "SpVgg Greuther Fürth",
+    "name_ar": "غرويتر فورت",
+    "slug": "spvgg-greuther-furth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-20",
+   "opponent": {
+    "name": "1. FC Magdeburg",
+    "name_ar": "ماغديبورغ",
+    "slug": "1-fc-magdeburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Holstein Kiel",
+    "name_ar": "هولشتاين كيل",
+    "slug": "holstein-kiel",
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  }
+ ],
+ "next": [
+  {
+   "slug": "dsc-arminia-bielefeld-hannover-96-2027-01-15",
+   "date": "2027-01-15",
+   "kickoff": "19:30",
+   "kickoff_display": "7:30 م",
+   "home": {
+    "name": "DSC Arminia Bielefeld",
+    "name_ar": "أرمينيا بيليفيلد",
+    "slug": "dsc-arminia-bielefeld",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/"
+   },
+   "away": {
+    "name": "Hannover 96",
+    "name_ar": "هانوفر 96",
+    "slug": "hannover-96",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/dsc-arminia-bielefeld-hannover-96-2027-01-15/"
+  },
+  {
+   "slug": "dsc-arminia-bielefeld-karlsruher-sc-2027-01-24",
+   "date": "2027-01-24",
+   "kickoff": "14:30",
+   "kickoff_display": "2:30 م",
+   "home": {
+    "name": "DSC Arminia Bielefeld",
+    "name_ar": "أرمينيا بيليفيلد",
+    "slug": "dsc-arminia-bielefeld",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/"
+   },
+   "away": {
+    "name": "Karlsruher SC",
+    "name_ar": "كارلسروه",
+    "slug": "karlsruher-sc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/karlsruher-sc/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/dsc-arminia-bielefeld-karlsruher-sc-2027-01-24/"
+  },
+  {
+   "slug": "energie-cottbus-dsc-arminia-bielefeld-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "14:00",
+   "kickoff_display": "2:00 م",
+   "home": {
+    "name": "Energie Cottbus",
+    "name_ar": "إنرجي كوتبوس",
+    "slug": "energie-cottbus",
+    "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/"
+   },
+   "away": {
+    "name": "DSC Arminia Bielefeld",
+    "name_ar": "أرمينيا بيليفيلد",
+    "slug": "dsc-arminia-bielefeld",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/energie-cottbus-dsc-arminia-bielefeld-2027-01-30/"
+  },
+  {
+   "slug": "dsc-arminia-bielefeld-1-fc-nurnberg-2027-02-06",
+   "date": "2027-02-06",
+   "kickoff": "21:30",
+   "kickoff_display": "9:30 م",
+   "home": {
+    "name": "DSC Arminia Bielefeld",
+    "name_ar": "أرمينيا بيليفيلد",
+    "slug": "dsc-arminia-bielefeld",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/"
+   },
+   "away": {
+    "name": "1. FC Nürnberg",
+    "name_ar": "نورنبرغ",
+    "slug": "1-fc-nurnberg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/dsc-arminia-bielefeld-1-fc-nurnberg-2027-02-06/"
+  },
+  {
+   "slug": "fc-st-pauli-dsc-arminia-bielefeld-2027-02-13",
+   "date": "2027-02-13",
+   "kickoff": "21:30",
+   "kickoff_display": "9:30 م",
+   "home": {
+    "name": "FC St. Pauli",
+    "name_ar": "سانت باولي",
+    "slug": "fc-st-pauli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+   },
+   "away": {
+    "name": "DSC Arminia Bielefeld",
+    "name_ar": "أرمينيا بيليفيلد",
+    "slug": "dsc-arminia-bielefeld",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/fc-st-pauli-dsc-arminia-bielefeld-2027-02-13/"
+  }
+ ]
+}

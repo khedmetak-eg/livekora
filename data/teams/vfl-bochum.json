@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "vfl-bochum",
+ "name": "VfL Bochum",
+ "name_ar": "بوخوم",
+ "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "standing": {
+  "rank": 6,
+  "points": 23,
+  "played": 16,
+  "won": 7,
+  "drawn": 2,
+  "lost": 7,
+  "goals_for": 22,
+  "goals_against": 21,
+  "goal_diff": 1,
+  "form": [
+   "L",
+   "W",
+   "W",
+   "W",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "1. FC Magdeburg",
+    "name_ar": "ماغديبورغ",
+    "slug": "1-fc-magdeburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "1. FC Heidenheim 1846",
+    "name_ar": "هايدنهايم",
+    "slug": "1-fc-heidenheim-1846",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 2,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "1. FC Nürnberg",
+    "name_ar": "نورنبرغ",
+    "slug": "1-fc-nurnberg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": {
+    "name": "SV Darmstadt 98",
+    "name_ar": "دارمشتات 98",
+    "slug": "sv-darmstadt-98",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "FC St. Pauli",
+    "name_ar": "سانت باولي",
+    "slug": "fc-st-pauli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Karlsruher SC",
+    "name_ar": "كارلسروه",
+    "slug": "karlsruher-sc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/karlsruher-sc/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 2,
+   "result": "W"
+  }
+ ],
+ "next": [
+  {
+   "slug": "holstein-kiel-vfl-bochum-2027-01-16",
+   "date": "2027-01-16",
+   "kickoff": "14:00",
+   "kickoff_display": "2:00 م",
+   "home": {
+    "name": "Holstein Kiel",
+    "name_ar": "هولشتاين كيل",
+    "slug": "holstein-kiel",
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+   },
+   "away": {
+    "name": "VfL Bochum",
+    "name_ar": "بوخوم",
+    "slug": "vfl-bochum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/holstein-kiel-vfl-bochum-2027-01-16/"
+  },
+  {
+   "slug": "hertha-bsc-vfl-bochum-2027-01-23",
+   "date": "2027-01-23",
+   "kickoff": "14:00",
+   "kickoff_display": "2:00 م",
+   "home": {
+    "name": "Hertha BSC",
+    "name_ar": "هيرتا برلين",
+    "slug": "hertha-bsc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/"
+   },
+   "away": {
+    "name": "VfL Bochum",
+    "name_ar": "بوخوم",
+    "slug": "vfl-bochum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/hertha-bsc-vfl-bochum-2027-01-23/"
+  },
+  {
+   "slug": "vfl-bochum-eintracht-braunschweig-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "14:00",
+   "kickoff_display": "2:00 م",
+   "home": {
+    "name": "VfL Bochum",
+    "name_ar": "بوخوم",
+    "slug": "vfl-bochum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+   },
+   "away": {
+    "name": "Eintracht Braunschweig",
+    "name_ar": "أينتراخت براونشفايغ",
+    "slug": "eintracht-braunschweig",
+    "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/vfl-bochum-eintracht-braunschweig-2027-01-30/"
+  },
+  {
+   "slug": "vfl-osnabruck-vfl-bochum-2027-02-07",
+   "date": "2027-02-07",
+   "kickoff": "14:30",
+   "kickoff_display": "2:30 م",
+   "home": {
+    "name": "VfL Osnabrück",
+    "name_ar": "أوسنابروك",
+    "slug": "vfl-osnabruck",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/"
+   },
+   "away": {
+    "name": "VfL Bochum",
+    "name_ar": "بوخوم",
+    "slug": "vfl-bochum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/vfl-osnabruck-vfl-bochum-2027-02-07/"
+  },
+  {
+   "slug": "vfl-bochum-dynamo-dresden-2027-02-14",
+   "date": "2027-02-14",
+   "kickoff": "14:30",
+   "kickoff_display": "2:30 م",
+   "home": {
+    "name": "VfL Bochum",
+    "name_ar": "بوخوم",
+    "slug": "vfl-bochum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+   },
+   "away": {
+    "name": "Dynamo Dresden",
+    "name_ar": "دينامو دريسدن",
+    "slug": "dynamo-dresden",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dynamo-dresden/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/vfl-bochum-dynamo-dresden-2027-02-14/"
+  }
+ ]
+}

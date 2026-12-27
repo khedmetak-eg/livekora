@@ -1,0 +1,444 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig",
+  "url": "https://khedmetak-eg.github.io/livekora/league/turkey-super-lig/"
+ },
+ "table": [
+  {
+   "rank": 1,
+   "team": {
+    "name": "Galatasaray",
+    "name_ar": "غلطة سراي",
+    "slug": "galatasaray",
+    "url": "https://khedmetak-eg.github.io/livekora/team/galatasaray/"
+   },
+   "played": 16,
+   "won": 12,
+   "drawn": 3,
+   "lost": 1,
+   "goals_for": 38,
+   "goals_against": 20,
+   "goal_diff": 18,
+   "points": 39,
+   "form": [
+    "W",
+    "D",
+    "W",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 2,
+   "team": {
+    "name": "Besiktas",
+    "name_ar": "بشكتاش",
+    "slug": "besiktas",
+    "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/"
+   },
+   "played": 16,
+   "won": 11,
+   "drawn": 2,
+   "lost": 3,
+   "goals_for": 40,
+   "goals_against": 18,
+   "goal_diff": 22,
+   "points": 35,
+   "form": [
+    "W",
+    "D",
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 3,
+   "team": {
+    "name": "Trabzonspor",
+    "name_ar": "طرابزون سبور",
+    "slug": "trabzonspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/"
+   },
+   "played": 16,
+   "won": 11,
+   "drawn": 1,
+   "lost": 4,
+   "goals_for": 32,
+   "goals_against": 12,
+   "goal_diff": 20,
+   "points": 34,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 4,
+   "team": {
+    "name": "Amedspor",
+    "name_ar": "أمد سبور",
+    "slug": "amedspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/amedspor/"
+   },
+   "played": 16,
+   "won": 10,
+   "drawn": 3,
+   "lost": 3,
+   "goals_for": 38,
+   "goals_against": 19,
+   "goal_diff": 19,
+   "points": 33,
+   "form": [
+    "L",
+    "W",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 5,
+   "team": {
+    "name": "Kocaelispor",
+    "name_ar": "كوجالي سبور",
+    "slug": "kocaelispor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/"
+   },
+   "played": 16,
+   "won": 9,
+   "drawn": 3,
+   "lost": 4,
+   "goals_for": 21,
+   "goals_against": 14,
+   "goal_diff": 7,
+   "points": 30,
+   "form": [
+    "D",
+    "W",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 6,
+   "team": {
+    "name": "Fenerbahce",
+    "name_ar": "فنربخشة",
+    "slug": "fenerbahce",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/"
+   },
+   "played": 16,
+   "won": 8,
+   "drawn": 4,
+   "lost": 4,
+   "goals_for": 39,
+   "goals_against": 15,
+   "goal_diff": 24,
+   "points": 28,
+   "form": [
+    "D",
+    "W",
+    "D",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 7,
+   "team": {
+    "name": "Kasimpasa",
+    "name_ar": "قاسم باشا",
+    "slug": "kasimpasa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/kasimpasa/"
+   },
+   "played": 16,
+   "won": 7,
+   "drawn": 7,
+   "lost": 2,
+   "goals_for": 23,
+   "goals_against": 16,
+   "goal_diff": 7,
+   "points": 28,
+   "form": [
+    "W",
+    "L",
+    "D",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 8,
+   "team": {
+    "name": "Buyuksehyr",
+    "name_ar": "باشاك شهير",
+    "slug": "buyuksehyr",
+    "url": "https://khedmetak-eg.github.io/livekora/team/buyuksehyr/"
+   },
+   "played": 16,
+   "won": 7,
+   "drawn": 4,
+   "lost": 5,
+   "goals_for": 31,
+   "goals_against": 25,
+   "goal_diff": 6,
+   "points": 25,
+   "form": [
+    "W",
+    "W",
+    "D",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 9,
+   "team": {
+    "name": "Rizespor",
+    "name_ar": "ريزا سبور",
+    "slug": "rizespor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/"
+   },
+   "played": 16,
+   "won": 7,
+   "drawn": 2,
+   "lost": 7,
+   "goals_for": 22,
+   "goals_against": 24,
+   "goal_diff": -2,
+   "points": 23,
+   "form": [
+    "W",
+    "W",
+    "L",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 10,
+   "team": {
+    "name": "Goztep",
+    "name_ar": "غوزتبه",
+    "slug": "goztep",
+    "url": "https://khedmetak-eg.github.io/livekora/team/goztep/"
+   },
+   "played": 16,
+   "won": 6,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 27,
+   "goals_against": 25,
+   "goal_diff": 2,
+   "points": 22,
+   "form": [
+    "W",
+    "L",
+    "D",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 11,
+   "team": {
+    "name": "Genclerbirligi",
+    "name_ar": "غنجر بيرليغي",
+    "slug": "genclerbirligi",
+    "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/"
+   },
+   "played": 16,
+   "won": 5,
+   "drawn": 3,
+   "lost": 8,
+   "goals_for": 17,
+   "goals_against": 27,
+   "goal_diff": -10,
+   "points": 18,
+   "form": [
+    "W",
+    "L",
+    "D",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 12,
+   "team": {
+    "name": "Konyaspor",
+    "name_ar": "قونية سبور",
+    "slug": "konyaspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/konyaspor/"
+   },
+   "played": 16,
+   "won": 5,
+   "drawn": 2,
+   "lost": 9,
+   "goals_for": 14,
+   "goals_against": 22,
+   "goal_diff": -8,
+   "points": 17,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 13,
+   "team": {
+    "name": "Corum",
+    "name_ar": "تشوروم سبور",
+    "slug": "corum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/corum/"
+   },
+   "played": 16,
+   "won": 5,
+   "drawn": 1,
+   "lost": 10,
+   "goals_for": 24,
+   "goals_against": 35,
+   "goal_diff": -11,
+   "points": 16,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 14,
+   "team": {
+    "name": "Erzurumspor",
+    "name_ar": "أرضروم سبور",
+    "slug": "erzurumspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/erzurumspor/"
+   },
+   "played": 16,
+   "won": 4,
+   "drawn": 4,
+   "lost": 8,
+   "goals_for": 13,
+   "goals_against": 25,
+   "goal_diff": -12,
+   "points": 16,
+   "form": [
+    "L",
+    "L",
+    "D",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 15,
+   "team": {
+    "name": "Alanyaspor",
+    "name_ar": "ألانيا سبور",
+    "slug": "alanyaspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alanyaspor/"
+   },
+   "played": 16,
+   "won": 3,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 14,
+   "goals_against": 26,
+   "goal_diff": -12,
+   "points": 14,
+   "form": [
+    "L",
+    "L",
+    "D",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 16,
+   "team": {
+    "name": "Samsunspor",
+    "name_ar": "سامسون سبور",
+    "slug": "samsunspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/"
+   },
+   "played": 16,
+   "won": 4,
+   "drawn": 2,
+   "lost": 10,
+   "goals_for": 20,
+   "goals_against": 37,
+   "goal_diff": -17,
+   "points": 14,
+   "form": [
+    "L",
+    "W",
+    "L",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 17,
+   "team": {
+    "name": "Gaziantep",
+    "name_ar": "غازي عنتاب",
+    "slug": "gaziantep",
+    "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/"
+   },
+   "played": 16,
+   "won": 2,
+   "drawn": 3,
+   "lost": 11,
+   "goals_for": 12,
+   "goals_against": 28,
+   "goal_diff": -16,
+   "points": 9,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 18,
+   "team": {
+    "name": "Eyupspor",
+    "name_ar": "إيوب سبور",
+    "slug": "eyupspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/"
+   },
+   "played": 16,
+   "won": 1,
+   "drawn": 1,
+   "lost": 14,
+   "goals_for": 4,
+   "goals_against": 41,
+   "goal_diff": -37,
+   "points": 4,
+   "form": [
+    "L",
+    "L",
+    "D",
+    "L",
+    "L"
+   ]
+  }
+ ]
+}

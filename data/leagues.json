@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:45:10.729Z",
+ "generated_at": "2026-12-27T11:48:24.714Z",
  "season": "2026/27",
  "leagues": [
   {
@@ -73,6 +73,33 @@
    "country": "إنجلترا",
    "teams": 24,
    "url": "https://khedmetak-eg.github.io/livekora/league/england-championship/"
+  },
+  {
+   "id": "T1",
+   "name_ar": "الدوري التركي",
+   "name_en": "Süper Lig",
+   "slug": "turkey-super-lig",
+   "country": "تركيا",
+   "teams": 18,
+   "url": "https://khedmetak-eg.github.io/livekora/league/turkey-super-lig/"
+  },
+  {
+   "id": "BL2",
+   "name_ar": "دوري الدرجة الثانية الألماني",
+   "name_en": "2. Bundesliga",
+   "slug": "germany-bundesliga-2",
+   "country": "ألمانيا",
+   "teams": 18,
+   "url": "https://khedmetak-eg.github.io/livekora/league/germany-bundesliga-2/"
+  },
+  {
+   "id": "BL3",
+   "name_ar": "دوري الدرجة الثالثة الألماني",
+   "name_en": "3. Liga",
+   "slug": "germany-3-liga",
+   "country": "ألمانيا",
+   "teams": 20,
+   "url": "https://khedmetak-eg.github.io/livekora/league/germany-3-liga/"
   }
  ]
 }

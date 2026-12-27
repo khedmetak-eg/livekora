@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "goztep-konyaspor-2026-12-13",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Goztep",
+  "name_ar": "غوزتبه",
+  "slug": "goztep",
+  "url": "https://khedmetak-eg.github.io/livekora/team/goztep/"
+ },
+ "away": {
+  "name": "Konyaspor",
+  "name_ar": "قونية سبور",
+  "slug": "konyaspor",
+  "url": "https://khedmetak-eg.github.io/livekora/team/konyaspor/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "12:00",
+ "kickoff_display": "12:00 م",
+ "kickoff_local": "13:00",
+ "kickoff_local_display": "1:00 م",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 16,
+   "away": 9
+  },
+  "on_target": {
+   "home": 4,
+   "away": 2
+  },
+  "corners": {
+   "home": 3,
+   "away": 1
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/goztep-konyaspor-2026-12-13/"
+}

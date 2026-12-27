@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "galatasaray-alanyaspor-2026-12-19",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Galatasaray",
+  "name_ar": "غلطة سراي",
+  "slug": "galatasaray",
+  "url": "https://khedmetak-eg.github.io/livekora/team/galatasaray/"
+ },
+ "away": {
+  "name": "Alanyaspor",
+  "name_ar": "ألانيا سبور",
+  "slug": "alanyaspor",
+  "url": "https://khedmetak-eg.github.io/livekora/team/alanyaspor/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "15:00",
+ "kickoff_display": "3:00 م",
+ "kickoff_local": "16:00",
+ "kickoff_local_display": "4:00 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 17,
+   "away": 10
+  },
+  "on_target": {
+   "home": 5,
+   "away": 4
+  },
+  "corners": {
+   "home": 8,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/galatasaray-alanyaspor-2026-12-19/"
+}

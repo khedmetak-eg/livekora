@@ -1,0 +1,444 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2",
+  "url": "https://khedmetak-eg.github.io/livekora/league/germany-bundesliga-2/"
+ },
+ "table": [
+  {
+   "rank": 1,
+   "team": {
+    "name": "Hertha BSC",
+    "name_ar": "هيرتا برلين",
+    "slug": "hertha-bsc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/"
+   },
+   "played": 16,
+   "won": 13,
+   "drawn": 3,
+   "lost": 0,
+   "goals_for": 41,
+   "goals_against": 14,
+   "goal_diff": 27,
+   "points": 42,
+   "form": [
+    "W",
+    "W",
+    "D",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 2,
+   "team": {
+    "name": "1. FC Magdeburg",
+    "name_ar": "ماغديبورغ",
+    "slug": "1-fc-magdeburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/"
+   },
+   "played": 16,
+   "won": 10,
+   "drawn": 3,
+   "lost": 3,
+   "goals_for": 36,
+   "goals_against": 19,
+   "goal_diff": 17,
+   "points": 33,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 3,
+   "team": {
+    "name": "VfL Wolfsburg",
+    "name_ar": "فولفسبورغ",
+    "slug": "vfl-wolfsburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/"
+   },
+   "played": 16,
+   "won": 7,
+   "drawn": 6,
+   "lost": 3,
+   "goals_for": 33,
+   "goals_against": 21,
+   "goal_diff": 12,
+   "points": 27,
+   "form": [
+    "W",
+    "D",
+    "L",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 4,
+   "team": {
+    "name": "1. FC Nürnberg",
+    "name_ar": "نورنبرغ",
+    "slug": "1-fc-nurnberg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/"
+   },
+   "played": 16,
+   "won": 7,
+   "drawn": 5,
+   "lost": 4,
+   "goals_for": 32,
+   "goals_against": 24,
+   "goal_diff": 8,
+   "points": 26,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "rank": 5,
+   "team": {
+    "name": "1. FC Kaiserslautern",
+    "name_ar": "كايزرسلاوترن",
+    "slug": "1-fc-kaiserslautern",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/"
+   },
+   "played": 16,
+   "won": 7,
+   "drawn": 5,
+   "lost": 4,
+   "goals_for": 18,
+   "goals_against": 19,
+   "goal_diff": -1,
+   "points": 26,
+   "form": [
+    "D",
+    "L",
+    "W",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 6,
+   "team": {
+    "name": "VfL Bochum",
+    "name_ar": "بوخوم",
+    "slug": "vfl-bochum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+   },
+   "played": 16,
+   "won": 7,
+   "drawn": 2,
+   "lost": 7,
+   "goals_for": 22,
+   "goals_against": 21,
+   "goal_diff": 1,
+   "points": 23,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 7,
+   "team": {
+    "name": "Dynamo Dresden",
+    "name_ar": "دينامو دريسدن",
+    "slug": "dynamo-dresden",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dynamo-dresden/"
+   },
+   "played": 16,
+   "won": 6,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 26,
+   "goals_against": 26,
+   "goal_diff": 0,
+   "points": 22,
+   "form": [
+    "D",
+    "W",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 8,
+   "team": {
+    "name": "1. FC Heidenheim 1846",
+    "name_ar": "هايدنهايم",
+    "slug": "1-fc-heidenheim-1846",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/"
+   },
+   "played": 16,
+   "won": 6,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 29,
+   "goals_against": 32,
+   "goal_diff": -3,
+   "points": 22,
+   "form": [
+    "L",
+    "W",
+    "L",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 9,
+   "team": {
+    "name": "Hannover 96",
+    "name_ar": "هانوفر 96",
+    "slug": "hannover-96",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+   },
+   "played": 16,
+   "won": 6,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 21,
+   "goals_against": 27,
+   "goal_diff": -6,
+   "points": 22,
+   "form": [
+    "W",
+    "W",
+    "D",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 10,
+   "team": {
+    "name": "DSC Arminia Bielefeld",
+    "name_ar": "أرمينيا بيليفيلد",
+    "slug": "dsc-arminia-bielefeld",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/"
+   },
+   "played": 16,
+   "won": 5,
+   "drawn": 6,
+   "lost": 5,
+   "goals_for": 22,
+   "goals_against": 21,
+   "goal_diff": 1,
+   "points": 21,
+   "form": [
+    "L",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "rank": 11,
+   "team": {
+    "name": "FC St. Pauli",
+    "name_ar": "سانت باولي",
+    "slug": "fc-st-pauli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+   },
+   "played": 16,
+   "won": 4,
+   "drawn": 7,
+   "lost": 5,
+   "goals_for": 19,
+   "goals_against": 23,
+   "goal_diff": -4,
+   "points": 19,
+   "form": [
+    "W",
+    "L",
+    "W",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 12,
+   "team": {
+    "name": "SV Darmstadt 98",
+    "name_ar": "دارمشتات 98",
+    "slug": "sv-darmstadt-98",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+   },
+   "played": 16,
+   "won": 5,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 16,
+   "goals_against": 25,
+   "goal_diff": -9,
+   "points": 19,
+   "form": [
+    "W",
+    "L",
+    "W",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 13,
+   "team": {
+    "name": "Eintracht Braunschweig",
+    "name_ar": "أينتراخت براونشفايغ",
+    "slug": "eintracht-braunschweig",
+    "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/"
+   },
+   "played": 16,
+   "won": 5,
+   "drawn": 3,
+   "lost": 8,
+   "goals_for": 25,
+   "goals_against": 26,
+   "goal_diff": -1,
+   "points": 18,
+   "form": [
+    "W",
+    "D",
+    "L",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 14,
+   "team": {
+    "name": "Holstein Kiel",
+    "name_ar": "هولشتاين كيل",
+    "slug": "holstein-kiel",
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+   },
+   "played": 16,
+   "won": 4,
+   "drawn": 5,
+   "lost": 7,
+   "goals_for": 19,
+   "goals_against": 18,
+   "goal_diff": 1,
+   "points": 17,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 15,
+   "team": {
+    "name": "Energie Cottbus",
+    "name_ar": "إنرجي كوتبوس",
+    "slug": "energie-cottbus",
+    "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/"
+   },
+   "played": 16,
+   "won": 4,
+   "drawn": 5,
+   "lost": 7,
+   "goals_for": 22,
+   "goals_against": 30,
+   "goal_diff": -8,
+   "points": 17,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 16,
+   "team": {
+    "name": "VfL Osnabrück",
+    "name_ar": "أوسنابروك",
+    "slug": "vfl-osnabruck",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/"
+   },
+   "played": 16,
+   "won": 3,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 17,
+   "goals_against": 23,
+   "goal_diff": -6,
+   "points": 14,
+   "form": [
+    "D",
+    "L",
+    "L",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "rank": 17,
+   "team": {
+    "name": "SpVgg Greuther Fürth",
+    "name_ar": "غرويتر فورت",
+    "slug": "spvgg-greuther-furth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/"
+   },
+   "played": 16,
+   "won": 3,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 16,
+   "goals_against": 28,
+   "goal_diff": -12,
+   "points": 13,
+   "form": [
+    "L",
+    "D",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 18,
+   "team": {
+    "name": "Karlsruher SC",
+    "name_ar": "كارلسروه",
+    "slug": "karlsruher-sc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/karlsruher-sc/"
+   },
+   "played": 16,
+   "won": 3,
+   "drawn": 3,
+   "lost": 10,
+   "goals_for": 20,
+   "goals_against": 37,
+   "goal_diff": -17,
+   "points": 12,
+   "form": [
+    "D",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  }
+ ]
+}

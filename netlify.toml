@@ -53,6 +53,24 @@
   force = true
 
 [[redirects]]
+  from = "/api/T1.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/T1.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/BL2.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/BL2.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/BL3.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/BL3.csv"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/api/fixtures.csv"
   to = "https://www.football-data.co.uk/fixtures.csv"
   status = 200

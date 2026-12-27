@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "vfb-stuttgart-ii-1-fc-saarbrucken-2026-12-20",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "home": {
+  "name": "VfB Stuttgart II",
+  "name_ar": "شتوتغارت 2",
+  "slug": "vfb-stuttgart-ii",
+  "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+ },
+ "away": {
+  "name": "1. FC Saarbrücken",
+  "name_ar": "ساربروكن",
+  "slug": "1-fc-saarbrucken",
+  "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "14:30",
+ "kickoff_display": "2:30 م",
+ "kickoff_local": "13:30",
+ "kickoff_local_display": "1:30 م",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 2
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/vfb-stuttgart-ii-1-fc-saarbrucken-2026-12-20/"
+}

@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "rot-weiss-essen",
+ "name": "Rot-Weiss Essen",
+ "name_ar": "روت فايس إيسن",
+ "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "standing": {
+  "rank": 3,
+  "points": 39,
+  "played": 18,
+  "won": 12,
+  "drawn": 3,
+  "lost": 3,
+  "goals_for": 30,
+  "goals_against": 16,
+  "goal_diff": 14,
+  "form": [
+   "W",
+   "W",
+   "W",
+   "W",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Fortuna Düsseldorf",
+    "name_ar": "فورتونا دوسلدورف",
+    "slug": "fortuna-dusseldorf",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "MSV Duisburg",
+    "name_ar": "دويسبورغ",
+    "slug": "msv-duisburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "SV Meppen",
+    "name_ar": "ميبين",
+    "slug": "sv-meppen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "TSG 1899 Hoffenheim II",
+    "name_ar": "هوفنهايم 2",
+    "slug": "tsg-1899-hoffenheim-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "SC Verl",
+    "name_ar": "فيرل",
+    "slug": "sc-verl",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Alemannia Aachen",
+    "name_ar": "ألمانيا آخن",
+    "slug": "alemannia-aachen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": [
+  {
+   "slug": "rot-weiss-essen-vfb-stuttgart-ii-2027-01-16",
+   "date": "2027-01-16",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Rot-Weiss Essen",
+    "name_ar": "روت فايس إيسن",
+    "slug": "rot-weiss-essen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+   },
+   "away": {
+    "name": "VfB Stuttgart II",
+    "name_ar": "شتوتغارت 2",
+    "slug": "vfb-stuttgart-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/rot-weiss-essen-vfb-stuttgart-ii-2027-01-16/"
+  },
+  {
+   "slug": "rot-weiss-essen-1-fc-saarbrucken-2027-01-22",
+   "date": "2027-01-22",
+   "kickoff": "20:00",
+   "kickoff_display": "8:00 م",
+   "home": {
+    "name": "Rot-Weiss Essen",
+    "name_ar": "روت فايس إيسن",
+    "slug": "rot-weiss-essen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+   },
+   "away": {
+    "name": "1. FC Saarbrücken",
+    "name_ar": "ساربروكن",
+    "slug": "1-fc-saarbrucken",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/rot-weiss-essen-1-fc-saarbrucken-2027-01-22/"
+  },
+  {
+   "slug": "tsv-havelse-rot-weiss-essen-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "away": {
+    "name": "Rot-Weiss Essen",
+    "name_ar": "روت فايس إيسن",
+    "slug": "rot-weiss-essen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/tsv-havelse-rot-weiss-essen-2027-01-30/"
+  },
+  {
+   "slug": "rot-weiss-essen-sv-wehen-wiesbaden-2027-02-06",
+   "date": "2027-02-06",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Rot-Weiss Essen",
+    "name_ar": "روت فايس إيسن",
+    "slug": "rot-weiss-essen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+   },
+   "away": {
+    "name": "SV Wehen Wiesbaden",
+    "name_ar": "فيهن فيسبادن",
+    "slug": "sv-wehen-wiesbaden",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/rot-weiss-essen-sv-wehen-wiesbaden-2027-02-06/"
+  },
+  {
+   "slug": "viktoria-koln-rot-weiss-essen-2027-02-13",
+   "date": "2027-02-13",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Viktoria Köln",
+    "name_ar": "فيكتوريا كولن",
+    "slug": "viktoria-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+   },
+   "away": {
+    "name": "Rot-Weiss Essen",
+    "name_ar": "روت فايس إيسن",
+    "slug": "rot-weiss-essen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/viktoria-koln-rot-weiss-essen-2027-02-13/"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "fc-ingolstadt-04-fortuna-koln-2026-12-13",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "home": {
+  "name": "FC Ingolstadt 04",
+  "name_ar": "إنغولشتات",
+  "slug": "fc-ingolstadt-04",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/"
+ },
+ "away": {
+  "name": "Fortuna Köln",
+  "name_ar": "فورتونا كولن",
+  "slug": "fortuna-koln",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "17:30",
+ "kickoff_display": "5:30 م",
+ "kickoff_local": "16:30",
+ "kickoff_local_display": "4:30 م",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 0
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/fc-ingolstadt-04-fortuna-koln-2026-12-13/"
+}

@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "sc-verl-tsv-havelse-2026-12-20",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "home": {
+  "name": "SC Verl",
+  "name_ar": "فيرل",
+  "slug": "sc-verl",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+ },
+ "away": {
+  "name": "TSV Havelse",
+  "name_ar": "هافيلزه",
+  "slug": "tsv-havelse",
+  "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "17:30",
+ "kickoff_display": "5:30 م",
+ "kickoff_local": "16:30",
+ "kickoff_local_display": "4:30 م",
+ "status": "finished",
+ "score": {
+  "home": 4,
+  "away": 3
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/sc-verl-tsv-havelse-2026-12-20/"
+}

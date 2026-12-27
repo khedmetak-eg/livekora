@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "konyaspor-eyupspor-2026-12-19",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Konyaspor",
+  "name_ar": "قونية سبور",
+  "slug": "konyaspor",
+  "url": "https://khedmetak-eg.github.io/livekora/team/konyaspor/"
+ },
+ "away": {
+  "name": "Eyupspor",
+  "name_ar": "إيوب سبور",
+  "slug": "eyupspor",
+  "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "09:30",
+ "kickoff_display": "9:30 ص",
+ "kickoff_local": "10:30",
+ "kickoff_local_display": "10:30 ص",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 0
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 12,
+   "away": 5
+  },
+  "on_target": {
+   "home": 3,
+   "away": 2
+  },
+  "corners": {
+   "home": 4,
+   "away": 1
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/konyaspor-eyupspor-2026-12-19/"
+}

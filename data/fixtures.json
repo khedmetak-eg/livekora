@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:45:10.729Z",
+ "generated_at": "2026-12-27T11:48:24.714Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -12,6 +12,62 @@
   {
    "date": "2026-12-20",
    "matches": [
+    {
+     "slug": "genclerbirligi-corum-2026-12-20",
+     "league_slug": "turkey-super-lig",
+     "league_name": "الدوري التركي",
+     "home": {
+      "name": "Genclerbirligi",
+      "name_ar": "غنجر بيرليغي",
+      "slug": "genclerbirligi",
+      "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/"
+     },
+     "away": {
+      "name": "Corum",
+      "name_ar": "تشوروم سبور",
+      "slug": "corum",
+      "url": "https://khedmetak-eg.github.io/livekora/team/corum/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "09:30",
+     "kickoff_display": "9:30 ص",
+     "kickoff_local": "10:30",
+     "kickoff_local_display": "10:30 ص",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/genclerbirligi-corum-2026-12-20/"
+    },
+    {
+     "slug": "samsunspor-gaziantep-2026-12-20",
+     "league_slug": "turkey-super-lig",
+     "league_name": "الدوري التركي",
+     "home": {
+      "name": "Samsunspor",
+      "name_ar": "سامسون سبور",
+      "slug": "samsunspor",
+      "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/"
+     },
+     "away": {
+      "name": "Gaziantep",
+      "name_ar": "غازي عنتاب",
+      "slug": "gaziantep",
+      "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "12:00",
+     "kickoff_display": "12:00 م",
+     "kickoff_local": "13:00",
+     "kickoff_local_display": "1:00 م",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/samsunspor-gaziantep-2026-12-20/"
+    },
     {
      "slug": "nijmegen-den-haag-2026-12-20",
      "league_slug": "netherlands-eredivisie",
@@ -153,6 +209,118 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/feyenoord-twente-2026-12-20/"
     },
     {
+     "slug": "1-fc-heidenheim-1846-eintracht-braunschweig-2026-12-20",
+     "league_slug": "germany-bundesliga-2",
+     "league_name": "دوري الدرجة الثانية الألماني",
+     "home": {
+      "name": "1. FC Heidenheim 1846",
+      "name_ar": "هايدنهايم",
+      "slug": "1-fc-heidenheim-1846",
+      "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/"
+     },
+     "away": {
+      "name": "Eintracht Braunschweig",
+      "name_ar": "أينتراخت براونشفايغ",
+      "slug": "eintracht-braunschweig",
+      "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "14:30",
+     "kickoff_display": "2:30 م",
+     "kickoff_local": "13:30",
+     "kickoff_local_display": "1:30 م",
+     "status": "finished",
+     "score": {
+      "home": 3,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/1-fc-heidenheim-1846-eintracht-braunschweig-2026-12-20/"
+    },
+    {
+     "slug": "hannover-96-1-fc-kaiserslautern-2026-12-20",
+     "league_slug": "germany-bundesliga-2",
+     "league_name": "دوري الدرجة الثانية الألماني",
+     "home": {
+      "name": "Hannover 96",
+      "name_ar": "هانوفر 96",
+      "slug": "hannover-96",
+      "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+     },
+     "away": {
+      "name": "1. FC Kaiserslautern",
+      "name_ar": "كايزرسلاوترن",
+      "slug": "1-fc-kaiserslautern",
+      "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "14:30",
+     "kickoff_display": "2:30 م",
+     "kickoff_local": "13:30",
+     "kickoff_local_display": "1:30 م",
+     "status": "finished",
+     "score": {
+      "home": 3,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/hannover-96-1-fc-kaiserslautern-2026-12-20/"
+    },
+    {
+     "slug": "sv-darmstadt-98-spvgg-greuther-furth-2026-12-20",
+     "league_slug": "germany-bundesliga-2",
+     "league_name": "دوري الدرجة الثانية الألماني",
+     "home": {
+      "name": "SV Darmstadt 98",
+      "name_ar": "دارمشتات 98",
+      "slug": "sv-darmstadt-98",
+      "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+     },
+     "away": {
+      "name": "SpVgg Greuther Fürth",
+      "name_ar": "غرويتر فورت",
+      "slug": "spvgg-greuther-furth",
+      "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "14:30",
+     "kickoff_display": "2:30 م",
+     "kickoff_local": "13:30",
+     "kickoff_local_display": "1:30 م",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 0
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/sv-darmstadt-98-spvgg-greuther-furth-2026-12-20/"
+    },
+    {
+     "slug": "vfb-stuttgart-ii-1-fc-saarbrucken-2026-12-20",
+     "league_slug": "germany-3-liga",
+     "league_name": "دوري الدرجة الثالثة الألماني",
+     "home": {
+      "name": "VfB Stuttgart II",
+      "name_ar": "شتوتغارت 2",
+      "slug": "vfb-stuttgart-ii",
+      "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+     },
+     "away": {
+      "name": "1. FC Saarbrücken",
+      "name_ar": "ساربروكن",
+      "slug": "1-fc-saarbrucken",
+      "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "14:30",
+     "kickoff_display": "2:30 م",
+     "kickoff_local": "13:30",
+     "kickoff_local_display": "1:30 م",
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/vfb-stuttgart-ii-1-fc-saarbrucken-2026-12-20/"
+    },
+    {
      "slug": "torino-cagliari-2026-12-20",
      "league_slug": "italy-serie-a",
      "league_name": "الدوري الإيطالي",
@@ -207,6 +375,34 @@
       "away": 2
      },
      "url": "https://khedmetak-eg.github.io/livekora/match/venezia-monza-2026-12-20/"
+    },
+    {
+     "slug": "besiktas-rizespor-2026-12-20",
+     "league_slug": "turkey-super-lig",
+     "league_name": "الدوري التركي",
+     "home": {
+      "name": "Besiktas",
+      "name_ar": "بشكتاش",
+      "slug": "besiktas",
+      "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/"
+     },
+     "away": {
+      "name": "Rizespor",
+      "name_ar": "ريزا سبور",
+      "slug": "rizespor",
+      "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "15:00",
+     "kickoff_display": "3:00 م",
+     "kickoff_local": "16:00",
+     "kickoff_local_display": "4:00 م",
+     "status": "finished",
+     "score": {
+      "home": 3,
+      "away": 0
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/besiktas-rizespor-2026-12-20/"
     },
     {
      "slug": "freiburg-stuttgart-2026-12-20",
@@ -433,6 +629,34 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/nacional-moreirense-2026-12-20/"
     },
     {
+     "slug": "sc-verl-tsv-havelse-2026-12-20",
+     "league_slug": "germany-3-liga",
+     "league_name": "دوري الدرجة الثالثة الألماني",
+     "home": {
+      "name": "SC Verl",
+      "name_ar": "فيرل",
+      "slug": "sc-verl",
+      "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+     },
+     "away": {
+      "name": "TSV Havelse",
+      "name_ar": "هافيلزه",
+      "slug": "tsv-havelse",
+      "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "17:30",
+     "kickoff_display": "5:30 م",
+     "kickoff_local": "16:30",
+     "kickoff_local_display": "4:30 م",
+     "status": "finished",
+     "score": {
+      "home": 4,
+      "away": 3
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/sc-verl-tsv-havelse-2026-12-20/"
+    },
+    {
      "slug": "genoa-udinese-2026-12-20",
      "league_slug": "italy-serie-a",
      "league_name": "الدوري الإيطالي",
@@ -629,6 +853,34 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/psv-eindhoven-zwolle-2026-12-20/"
     },
     {
+     "slug": "fortuna-dusseldorf-rot-weiss-essen-2026-12-20",
+     "league_slug": "germany-3-liga",
+     "league_name": "دوري الدرجة الثالثة الألماني",
+     "home": {
+      "name": "Fortuna Düsseldorf",
+      "name_ar": "فورتونا دوسلدورف",
+      "slug": "fortuna-dusseldorf",
+      "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+     },
+     "away": {
+      "name": "Rot-Weiss Essen",
+      "name_ar": "روت فايس إيسن",
+      "slug": "rot-weiss-essen",
+      "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "20:30",
+     "kickoff_display": "8:30 م",
+     "kickoff_local": "19:30",
+     "kickoff_local_display": "7:30 م",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/fortuna-dusseldorf-rot-weiss-essen-2026-12-20/"
+    },
+    {
      "slug": "atalanta-napoli-2026-12-20",
      "league_slug": "italy-serie-a",
      "league_name": "الدوري الإيطالي",
@@ -717,6 +969,34 @@
   {
    "date": "2026-12-21",
    "matches": [
+    {
+     "slug": "trabzonspor-kocaelispor-2026-12-21",
+     "league_slug": "turkey-super-lig",
+     "league_name": "الدوري التركي",
+     "home": {
+      "name": "Trabzonspor",
+      "name_ar": "طرابزون سبور",
+      "slug": "trabzonspor",
+      "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/"
+     },
+     "away": {
+      "name": "Kocaelispor",
+      "name_ar": "كوجالي سبور",
+      "slug": "kocaelispor",
+      "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/"
+     },
+     "date": "2026-12-21",
+     "kickoff": "16:00",
+     "kickoff_display": "4:00 م",
+     "kickoff_local": "17:00",
+     "kickoff_local_display": "5:00 م",
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/trabzonspor-kocaelispor-2026-12-21/"
+    },
     {
      "slug": "rio-ave-benfica-2026-12-21",
      "league_slug": "portugal-primeira-liga",

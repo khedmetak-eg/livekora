@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "viktoria-koln-sv-waldhof-mannheim-2026-12-18",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "home": {
+  "name": "Viktoria Köln",
+  "name_ar": "فيكتوريا كولن",
+  "slug": "viktoria-koln",
+  "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+ },
+ "away": {
+  "name": "SV Waldhof Mannheim",
+  "name_ar": "فالدوف مانهايم",
+  "slug": "sv-waldhof-mannheim",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+ },
+ "date": "2026-12-18",
+ "kickoff": "20:00",
+ "kickoff_display": "8:00 م",
+ "kickoff_local": "19:00",
+ "kickoff_local_display": "7:00 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 0
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/viktoria-koln-sv-waldhof-mannheim-2026-12-18/"
+}

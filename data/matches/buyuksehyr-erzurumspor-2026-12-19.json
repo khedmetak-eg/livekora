@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "buyuksehyr-erzurumspor-2026-12-19",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Buyuksehyr",
+  "name_ar": "باشاك شهير",
+  "slug": "buyuksehyr",
+  "url": "https://khedmetak-eg.github.io/livekora/team/buyuksehyr/"
+ },
+ "away": {
+  "name": "Erzurumspor",
+  "name_ar": "أرضروم سبور",
+  "slug": "erzurumspor",
+  "url": "https://khedmetak-eg.github.io/livekora/team/erzurumspor/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "12:00",
+ "kickoff_display": "12:00 م",
+ "kickoff_local": "13:00",
+ "kickoff_local_display": "1:00 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 10,
+   "away": 5
+  },
+  "on_target": {
+   "home": 4,
+   "away": 2
+  },
+  "corners": {
+   "home": 5,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/buyuksehyr-erzurumspor-2026-12-19/"
+}

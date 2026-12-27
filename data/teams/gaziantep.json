@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "gaziantep",
+ "name": "Gaziantep",
+ "name_ar": "غازي عنتاب",
+ "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "standing": {
+  "rank": 17,
+  "points": 9,
+  "played": 16,
+  "won": 2,
+  "drawn": 3,
+  "lost": 11,
+  "goals_for": 12,
+  "goals_against": 28,
+  "goal_diff": -16,
+  "form": [
+   "L",
+   "L",
+   "L",
+   "L",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Samsunspor",
+    "name_ar": "سامسون سبور",
+    "slug": "samsunspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-14",
+   "opponent": {
+    "name": "Besiktas",
+    "name_ar": "بشكتاش",
+    "slug": "besiktas",
+    "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Konyaspor",
+    "name_ar": "قونية سبور",
+    "slug": "konyaspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/konyaspor/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Amedspor",
+    "name_ar": "أمد سبور",
+    "slug": "amedspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/amedspor/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Genclerbirligi",
+    "name_ar": "غنجر بيرليغي",
+    "slug": "genclerbirligi",
+    "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-06",
+   "opponent": {
+    "name": "Kasimpasa",
+    "name_ar": "قاسم باشا",
+    "slug": "kasimpasa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/kasimpasa/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

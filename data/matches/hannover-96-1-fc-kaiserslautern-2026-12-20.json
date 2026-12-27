@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "hannover-96-1-fc-kaiserslautern-2026-12-20",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "home": {
+  "name": "Hannover 96",
+  "name_ar": "هانوفر 96",
+  "slug": "hannover-96",
+  "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+ },
+ "away": {
+  "name": "1. FC Kaiserslautern",
+  "name_ar": "كايزرسلاوترن",
+  "slug": "1-fc-kaiserslautern",
+  "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "14:30",
+ "kickoff_display": "2:30 م",
+ "kickoff_local": "13:30",
+ "kickoff_local_display": "1:30 م",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 1
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/hannover-96-1-fc-kaiserslautern-2026-12-20/"
+}

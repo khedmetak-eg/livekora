@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "amedspor",
+ "name": "Amedspor",
+ "name_ar": "أمد سبور",
+ "url": "https://khedmetak-eg.github.io/livekora/team/amedspor/",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "standing": {
+  "rank": 4,
+  "points": 33,
+  "played": 16,
+  "won": 10,
+  "drawn": 3,
+  "lost": 3,
+  "goals_for": 38,
+  "goals_against": 19,
+  "goal_diff": 19,
+  "form": [
+   "L",
+   "W",
+   "D",
+   "W",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-18",
+   "opponent": {
+    "name": "Goztep",
+    "name_ar": "غوزتبه",
+    "slug": "goztep",
+    "url": "https://khedmetak-eg.github.io/livekora/team/goztep/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-11",
+   "opponent": {
+    "name": "Corum",
+    "name_ar": "تشوروم سبور",
+    "slug": "corum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/corum/"
+   },
+   "home": false,
+   "goals_for": 4,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Alanyaspor",
+    "name_ar": "ألانيا سبور",
+    "slug": "alanyaspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alanyaspor/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Gaziantep",
+    "name_ar": "غازي عنتاب",
+    "slug": "gaziantep",
+    "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Rizespor",
+    "name_ar": "ريزا سبور",
+    "slug": "rizespor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Galatasaray",
+    "name_ar": "غلطة سراي",
+    "slug": "galatasaray",
+    "url": "https://khedmetak-eg.github.io/livekora/team/galatasaray/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 4,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

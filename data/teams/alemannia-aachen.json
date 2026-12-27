@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "alemannia-aachen",
+ "name": "Alemannia Aachen",
+ "name_ar": "ألمانيا آخن",
+ "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "standing": {
+  "rank": 4,
+  "points": 33,
+  "played": 18,
+  "won": 10,
+  "drawn": 3,
+  "lost": 5,
+  "goals_for": 32,
+  "goals_against": 23,
+  "goal_diff": 9,
+  "form": [
+   "W",
+   "W",
+   "W",
+   "W",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "MSV Duisburg",
+    "name_ar": "دويسبورغ",
+    "slug": "msv-duisburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 3,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "SG Sonnenhof Großaspach",
+    "name_ar": "زوننهوف غروساسباخ",
+    "slug": "sg-sonnenhof-gro-aspach",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "home": true,
+   "goals_for": 5,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "1. FC Saarbrücken",
+    "name_ar": "ساربروكن",
+    "slug": "1-fc-saarbrucken",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "SV Waldhof Mannheim",
+    "name_ar": "فالدوف مانهايم",
+    "slug": "sv-waldhof-mannheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Rot-Weiss Essen",
+    "name_ar": "روت فايس إيسن",
+    "slug": "rot-weiss-essen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  }
+ ],
+ "next": [
+  {
+   "slug": "alemannia-aachen-tsg-1899-hoffenheim-ii-2027-01-15",
+   "date": "2027-01-15",
+   "kickoff": "20:00",
+   "kickoff_display": "8:00 م",
+   "home": {
+    "name": "Alemannia Aachen",
+    "name_ar": "ألمانيا آخن",
+    "slug": "alemannia-aachen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+   },
+   "away": {
+    "name": "TSG 1899 Hoffenheim II",
+    "name_ar": "هوفنهايم 2",
+    "slug": "tsg-1899-hoffenheim-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/alemannia-aachen-tsg-1899-hoffenheim-ii-2027-01-15/"
+  },
+  {
+   "slug": "sc-verl-alemannia-aachen-2027-01-23",
+   "date": "2027-01-23",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "SC Verl",
+    "name_ar": "فيرل",
+    "slug": "sc-verl",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+   },
+   "away": {
+    "name": "Alemannia Aachen",
+    "name_ar": "ألمانيا آخن",
+    "slug": "alemannia-aachen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sc-verl-alemannia-aachen-2027-01-23/"
+  },
+  {
+   "slug": "alemannia-aachen-fortuna-koln-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Alemannia Aachen",
+    "name_ar": "ألمانيا آخن",
+    "slug": "alemannia-aachen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+   },
+   "away": {
+    "name": "Fortuna Köln",
+    "name_ar": "فورتونا كولن",
+    "slug": "fortuna-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/alemannia-aachen-fortuna-koln-2027-01-30/"
+  },
+  {
+   "slug": "sv-meppen-alemannia-aachen-2027-02-06",
+   "date": "2027-02-06",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "SV Meppen",
+    "name_ar": "ميبين",
+    "slug": "sv-meppen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/"
+   },
+   "away": {
+    "name": "Alemannia Aachen",
+    "name_ar": "ألمانيا آخن",
+    "slug": "alemannia-aachen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sv-meppen-alemannia-aachen-2027-02-06/"
+  },
+  {
+   "slug": "alemannia-aachen-fc-ingolstadt-04-2027-02-13",
+   "date": "2027-02-13",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Alemannia Aachen",
+    "name_ar": "ألمانيا آخن",
+    "slug": "alemannia-aachen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+   },
+   "away": {
+    "name": "FC Ingolstadt 04",
+    "name_ar": "إنغولشتات",
+    "slug": "fc-ingolstadt-04",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/alemannia-aachen-fc-ingolstadt-04-2027-02-13/"
+  }
+ ]
+}
