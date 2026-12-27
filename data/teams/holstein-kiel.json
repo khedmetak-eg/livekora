@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "holstein-kiel",
+ "name": "Holstein Kiel",
+ "name_ar": "هولشتاين كيل",
+ "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "standing": {
+  "rank": 14,
+  "points": 17,
+  "played": 16,
+  "won": 4,
+  "drawn": 5,
+  "lost": 7,
+  "goals_for": 19,
+  "goals_against": 18,
+  "goal_diff": 1,
+  "form": [
+   "L",
+   "W",
+   "W",
+   "W",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-18",
+   "opponent": {
+    "name": "Energie Cottbus",
+    "name_ar": "إنرجي كوتبوس",
+    "slug": "energie-cottbus",
+    "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Hannover 96",
+    "name_ar": "هانوفر 96",
+    "slug": "hannover-96",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Karlsruher SC",
+    "name_ar": "كارلسروه",
+    "slug": "karlsruher-sc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/karlsruher-sc/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "1. FC Kaiserslautern",
+    "name_ar": "كايزرسلاوترن",
+    "slug": "1-fc-kaiserslautern",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "VfL Wolfsburg",
+    "name_ar": "فولفسبورغ",
+    "slug": "vfl-wolfsburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "DSC Arminia Bielefeld",
+    "name_ar": "أرمينيا بيليفيلد",
+    "slug": "dsc-arminia-bielefeld",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  }
+ ],
+ "next": [
+  {
+   "slug": "holstein-kiel-vfl-bochum-2027-01-16",
+   "date": "2027-01-16",
+   "kickoff": "14:00",
+   "kickoff_display": "2:00 م",
+   "home": {
+    "name": "Holstein Kiel",
+    "name_ar": "هولشتاين كيل",
+    "slug": "holstein-kiel",
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+   },
+   "away": {
+    "name": "VfL Bochum",
+    "name_ar": "بوخوم",
+    "slug": "vfl-bochum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/holstein-kiel-vfl-bochum-2027-01-16/"
+  },
+  {
+   "slug": "holstein-kiel-sv-darmstadt-98-2027-01-24",
+   "date": "2027-01-24",
+   "kickoff": "14:30",
+   "kickoff_display": "2:30 م",
+   "home": {
+    "name": "Holstein Kiel",
+    "name_ar": "هولشتاين كيل",
+    "slug": "holstein-kiel",
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+   },
+   "away": {
+    "name": "SV Darmstadt 98",
+    "name_ar": "دارمشتات 98",
+    "slug": "sv-darmstadt-98",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/holstein-kiel-sv-darmstadt-98-2027-01-24/"
+  },
+  {
+   "slug": "fc-st-pauli-holstein-kiel-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "21:30",
+   "kickoff_display": "9:30 م",
+   "home": {
+    "name": "FC St. Pauli",
+    "name_ar": "سانت باولي",
+    "slug": "fc-st-pauli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+   },
+   "away": {
+    "name": "Holstein Kiel",
+    "name_ar": "هولشتاين كيل",
+    "slug": "holstein-kiel",
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/fc-st-pauli-holstein-kiel-2027-01-30/"
+  },
+  {
+   "slug": "holstein-kiel-1-fc-magdeburg-2027-02-05",
+   "date": "2027-02-05",
+   "kickoff": "19:30",
+   "kickoff_display": "7:30 م",
+   "home": {
+    "name": "Holstein Kiel",
+    "name_ar": "هولشتاين كيل",
+    "slug": "holstein-kiel",
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+   },
+   "away": {
+    "name": "1. FC Magdeburg",
+    "name_ar": "ماغديبورغ",
+    "slug": "1-fc-magdeburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/holstein-kiel-1-fc-magdeburg-2027-02-05/"
+  },
+  {
+   "slug": "1-fc-nurnberg-holstein-kiel-2027-02-13",
+   "date": "2027-02-13",
+   "kickoff": "14:00",
+   "kickoff_display": "2:00 م",
+   "home": {
+    "name": "1. FC Nürnberg",
+    "name_ar": "نورنبرغ",
+    "slug": "1-fc-nurnberg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/"
+   },
+   "away": {
+    "name": "Holstein Kiel",
+    "name_ar": "هولشتاين كيل",
+    "slug": "holstein-kiel",
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/1-fc-nurnberg-holstein-kiel-2027-02-13/"
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "tsv-havelse",
+ "name": "TSV Havelse",
+ "name_ar": "هافيلزه",
+ "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "standing": {
+  "rank": 20,
+  "points": 13,
+  "played": 18,
+  "won": 3,
+  "drawn": 4,
+  "lost": 11,
+  "goals_for": 23,
+  "goals_against": 46,
+  "goal_diff": -23,
+  "form": [
+   "L",
+   "L",
+   "L",
+   "W",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "SC Verl",
+    "name_ar": "فيرل",
+    "slug": "sc-verl",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "TSG 1899 Hoffenheim II",
+    "name_ar": "هوفنهايم 2",
+    "slug": "tsg-1899-hoffenheim-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Alemannia Aachen",
+    "name_ar": "ألمانيا آخن",
+    "slug": "alemannia-aachen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 5,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": {
+    "name": "Hansa Rostock",
+    "name_ar": "هانزا روستوك",
+    "slug": "hansa-rostock",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-20",
+   "opponent": {
+    "name": "Viktoria Köln",
+    "name_ar": "فيكتوريا كولن",
+    "slug": "viktoria-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 6,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "SV Wehen Wiesbaden",
+    "name_ar": "فيهن فيسبادن",
+    "slug": "sv-wehen-wiesbaden",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  }
+ ],
+ "next": [
+  {
+   "slug": "tsv-havelse-fortuna-dusseldorf-2027-01-17",
+   "date": "2027-01-17",
+   "kickoff": "17:30",
+   "kickoff_display": "5:30 م",
+   "home": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "away": {
+    "name": "Fortuna Düsseldorf",
+    "name_ar": "فورتونا دوسلدورف",
+    "slug": "fortuna-dusseldorf",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/tsv-havelse-fortuna-dusseldorf-2027-01-17/"
+  },
+  {
+   "slug": "vfb-stuttgart-ii-tsv-havelse-2027-01-23",
+   "date": "2027-01-23",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "VfB Stuttgart II",
+    "name_ar": "شتوتغارت 2",
+    "slug": "vfb-stuttgart-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+   },
+   "away": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/vfb-stuttgart-ii-tsv-havelse-2027-01-23/"
+  },
+  {
+   "slug": "tsv-havelse-rot-weiss-essen-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "away": {
+    "name": "Rot-Weiss Essen",
+    "name_ar": "روت فايس إيسن",
+    "slug": "rot-weiss-essen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/tsv-havelse-rot-weiss-essen-2027-01-30/"
+  },
+  {
+   "slug": "sv-waldhof-mannheim-tsv-havelse-2027-02-06",
+   "date": "2027-02-06",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "SV Waldhof Mannheim",
+    "name_ar": "فالدوف مانهايم",
+    "slug": "sv-waldhof-mannheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+   },
+   "away": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sv-waldhof-mannheim-tsv-havelse-2027-02-06/"
+  },
+  {
+   "slug": "tsv-havelse-preu-en-munster-2027-02-13",
+   "date": "2027-02-13",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "away": {
+    "name": "Preußen Münster",
+    "name_ar": "بروسيا مونستر",
+    "slug": "preu-en-munster",
+    "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/tsv-havelse-preu-en-munster-2027-02-13/"
+  }
+ ]
+}

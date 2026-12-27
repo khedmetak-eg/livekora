@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "erzurumspor",
+ "name": "Erzurumspor",
+ "name_ar": "أرضروم سبور",
+ "url": "https://khedmetak-eg.github.io/livekora/team/erzurumspor/",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "standing": {
+  "rank": 14,
+  "points": 16,
+  "played": 16,
+  "won": 4,
+  "drawn": 4,
+  "lost": 8,
+  "goals_for": 13,
+  "goals_against": 25,
+  "goal_diff": -12,
+  "form": [
+   "L",
+   "L",
+   "D",
+   "L",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Buyuksehyr",
+    "name_ar": "باشاك شهير",
+    "slug": "buyuksehyr",
+    "url": "https://khedmetak-eg.github.io/livekora/team/buyuksehyr/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Kasimpasa",
+    "name_ar": "قاسم باشا",
+    "slug": "kasimpasa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/kasimpasa/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Kocaelispor",
+    "name_ar": "كوجالي سبور",
+    "slug": "kocaelispor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Fenerbahce",
+    "name_ar": "فنربخشة",
+    "slug": "fenerbahce",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Goztep",
+    "name_ar": "غوزتبه",
+    "slug": "goztep",
+    "url": "https://khedmetak-eg.github.io/livekora/team/goztep/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Rizespor",
+    "name_ar": "ريزا سبور",
+    "slug": "rizespor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

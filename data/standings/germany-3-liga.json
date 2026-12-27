@@ -1,0 +1,492 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga",
+  "url": "https://khedmetak-eg.github.io/livekora/league/germany-3-liga/"
+ },
+ "table": [
+  {
+   "rank": 1,
+   "team": {
+    "name": "Viktoria Köln",
+    "name_ar": "فيكتوريا كولن",
+    "slug": "viktoria-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+   },
+   "played": 18,
+   "won": 14,
+   "drawn": 2,
+   "lost": 2,
+   "goals_for": 52,
+   "goals_against": 21,
+   "goal_diff": 31,
+   "points": 44,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 2,
+   "team": {
+    "name": "MSV Duisburg",
+    "name_ar": "دويسبورغ",
+    "slug": "msv-duisburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/"
+   },
+   "played": 18,
+   "won": 12,
+   "drawn": 3,
+   "lost": 3,
+   "goals_for": 44,
+   "goals_against": 25,
+   "goal_diff": 19,
+   "points": 39,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 3,
+   "team": {
+    "name": "Rot-Weiss Essen",
+    "name_ar": "روت فايس إيسن",
+    "slug": "rot-weiss-essen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+   },
+   "played": 18,
+   "won": 12,
+   "drawn": 3,
+   "lost": 3,
+   "goals_for": 30,
+   "goals_against": 16,
+   "goal_diff": 14,
+   "points": 39,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 4,
+   "team": {
+    "name": "Alemannia Aachen",
+    "name_ar": "ألمانيا آخن",
+    "slug": "alemannia-aachen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+   },
+   "played": 18,
+   "won": 10,
+   "drawn": 3,
+   "lost": 5,
+   "goals_for": 32,
+   "goals_against": 23,
+   "goal_diff": 9,
+   "points": 33,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 5,
+   "team": {
+    "name": "1. FC Saarbrücken",
+    "name_ar": "ساربروكن",
+    "slug": "1-fc-saarbrucken",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+   },
+   "played": 18,
+   "won": 9,
+   "drawn": 2,
+   "lost": 7,
+   "goals_for": 39,
+   "goals_against": 31,
+   "goal_diff": 8,
+   "points": 29,
+   "form": [
+    "W",
+    "L",
+    "L",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 6,
+   "team": {
+    "name": "TSG 1899 Hoffenheim II",
+    "name_ar": "هوفنهايم 2",
+    "slug": "tsg-1899-hoffenheim-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+   },
+   "played": 18,
+   "won": 9,
+   "drawn": 1,
+   "lost": 8,
+   "goals_for": 29,
+   "goals_against": 24,
+   "goal_diff": 5,
+   "points": 28,
+   "form": [
+    "W",
+    "L",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 7,
+   "team": {
+    "name": "FC Ingolstadt 04",
+    "name_ar": "إنغولشتات",
+    "slug": "fc-ingolstadt-04",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/"
+   },
+   "played": 18,
+   "won": 8,
+   "drawn": 4,
+   "lost": 6,
+   "goals_for": 25,
+   "goals_against": 27,
+   "goal_diff": -2,
+   "points": 28,
+   "form": [
+    "L",
+    "D",
+    "L",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 8,
+   "team": {
+    "name": "SV Wehen Wiesbaden",
+    "name_ar": "فيهن فيسبادن",
+    "slug": "sv-wehen-wiesbaden",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/"
+   },
+   "played": 18,
+   "won": 7,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 31,
+   "goals_against": 22,
+   "goal_diff": 9,
+   "points": 26,
+   "form": [
+    "L",
+    "D",
+    "D",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 9,
+   "team": {
+    "name": "Hansa Rostock",
+    "name_ar": "هانزا روستوك",
+    "slug": "hansa-rostock",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/"
+   },
+   "played": 18,
+   "won": 7,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 27,
+   "goals_against": 27,
+   "goal_diff": 0,
+   "points": 26,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 10,
+   "team": {
+    "name": "SV Waldhof Mannheim",
+    "name_ar": "فالدوف مانهايم",
+    "slug": "sv-waldhof-mannheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+   },
+   "played": 18,
+   "won": 7,
+   "drawn": 2,
+   "lost": 9,
+   "goals_for": 26,
+   "goals_against": 28,
+   "goal_diff": -2,
+   "points": 23,
+   "form": [
+    "L",
+    "D",
+    "L",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 11,
+   "team": {
+    "name": "Fortuna Düsseldorf",
+    "name_ar": "فورتونا دوسلدورف",
+    "slug": "fortuna-dusseldorf",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+   },
+   "played": 18,
+   "won": 6,
+   "drawn": 5,
+   "lost": 7,
+   "goals_for": 21,
+   "goals_against": 23,
+   "goal_diff": -2,
+   "points": 23,
+   "form": [
+    "W",
+    "L",
+    "D",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 12,
+   "team": {
+    "name": "Preußen Münster",
+    "name_ar": "بروسيا مونستر",
+    "slug": "preu-en-munster",
+    "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/"
+   },
+   "played": 18,
+   "won": 6,
+   "drawn": 5,
+   "lost": 7,
+   "goals_for": 25,
+   "goals_against": 31,
+   "goal_diff": -6,
+   "points": 23,
+   "form": [
+    "L",
+    "D",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 13,
+   "team": {
+    "name": "VfB Stuttgart II",
+    "name_ar": "شتوتغارت 2",
+    "slug": "vfb-stuttgart-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+   },
+   "played": 18,
+   "won": 6,
+   "drawn": 4,
+   "lost": 8,
+   "goals_for": 29,
+   "goals_against": 33,
+   "goal_diff": -4,
+   "points": 22,
+   "form": [
+    "W",
+    "D",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 14,
+   "team": {
+    "name": "SC Verl",
+    "name_ar": "فيرل",
+    "slug": "sc-verl",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+   },
+   "played": 18,
+   "won": 5,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 24,
+   "goals_against": 35,
+   "goal_diff": -11,
+   "points": 20,
+   "form": [
+    "L",
+    "D",
+    "W",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 15,
+   "team": {
+    "name": "SV Meppen",
+    "name_ar": "ميبين",
+    "slug": "sv-meppen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/"
+   },
+   "played": 18,
+   "won": 5,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 21,
+   "goals_against": 26,
+   "goal_diff": -5,
+   "points": 19,
+   "form": [
+    "L",
+    "D",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 16,
+   "team": {
+    "name": "Jahn Regensburg",
+    "name_ar": "يان ريغنسبورغ",
+    "slug": "jahn-regensburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/"
+   },
+   "played": 18,
+   "won": 4,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 28,
+   "goals_against": 30,
+   "goal_diff": -2,
+   "points": 18,
+   "form": [
+    "W",
+    "D",
+    "D",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 17,
+   "team": {
+    "name": "SG Sonnenhof Großaspach",
+    "name_ar": "زوننهوف غروساسباخ",
+    "slug": "sg-sonnenhof-gro-aspach",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/"
+   },
+   "played": 18,
+   "won": 5,
+   "drawn": 3,
+   "lost": 10,
+   "goals_for": 22,
+   "goals_against": 36,
+   "goal_diff": -14,
+   "points": 18,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 18,
+   "team": {
+    "name": "Würzburger Kickers",
+    "name_ar": "فورتسبورغر كيكرز",
+    "slug": "wurzburger-kickers",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/"
+   },
+   "played": 18,
+   "won": 5,
+   "drawn": 2,
+   "lost": 11,
+   "goals_for": 24,
+   "goals_against": 39,
+   "goal_diff": -15,
+   "points": 17,
+   "form": [
+    "L",
+    "W",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 19,
+   "team": {
+    "name": "Fortuna Köln",
+    "name_ar": "فورتونا كولن",
+    "slug": "fortuna-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/"
+   },
+   "played": 18,
+   "won": 4,
+   "drawn": 4,
+   "lost": 10,
+   "goals_for": 17,
+   "goals_against": 26,
+   "goal_diff": -9,
+   "points": 16,
+   "form": [
+    "W",
+    "L",
+    "L",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 20,
+   "team": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "played": 18,
+   "won": 3,
+   "drawn": 4,
+   "lost": 11,
+   "goals_for": 23,
+   "goals_against": 46,
+   "goal_diff": -23,
+   "points": 13,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "W",
+    "L"
+   ]
+  }
+ ]
+}

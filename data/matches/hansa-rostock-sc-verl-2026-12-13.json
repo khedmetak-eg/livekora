@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "hansa-rostock-sc-verl-2026-12-13",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "home": {
+  "name": "Hansa Rostock",
+  "name_ar": "هانزا روستوك",
+  "slug": "hansa-rostock",
+  "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/"
+ },
+ "away": {
+  "name": "SC Verl",
+  "name_ar": "فيرل",
+  "slug": "sc-verl",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "20:30",
+ "kickoff_display": "8:30 م",
+ "kickoff_local": "19:30",
+ "kickoff_local_display": "7:30 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/hansa-rostock-sc-verl-2026-12-13/"
+}

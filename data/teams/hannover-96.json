@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "hannover-96",
+ "name": "Hannover 96",
+ "name_ar": "هانوفر 96",
+ "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "standing": {
+  "rank": 9,
+  "points": 22,
+  "played": 16,
+  "won": 6,
+  "drawn": 4,
+  "lost": 6,
+  "goals_for": 21,
+  "goals_against": 27,
+  "goal_diff": -6,
+  "form": [
+   "W",
+   "W",
+   "D",
+   "L",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "1. FC Kaiserslautern",
+    "name_ar": "كايزرسلاوترن",
+    "slug": "1-fc-kaiserslautern",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Holstein Kiel",
+    "name_ar": "هولشتاين كيل",
+    "slug": "holstein-kiel",
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Hertha BSC",
+    "name_ar": "هيرتا برلين",
+    "slug": "hertha-bsc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 3,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "VfL Osnabrück",
+    "name_ar": "أوسنابروك",
+    "slug": "vfl-osnabruck",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "SpVgg Greuther Fürth",
+    "name_ar": "غرويتر فورت",
+    "slug": "spvgg-greuther-furth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "1. FC Heidenheim 1846",
+    "name_ar": "هايدنهايم",
+    "slug": "1-fc-heidenheim-1846",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  }
+ ],
+ "next": [
+  {
+   "slug": "dsc-arminia-bielefeld-hannover-96-2027-01-15",
+   "date": "2027-01-15",
+   "kickoff": "19:30",
+   "kickoff_display": "7:30 م",
+   "home": {
+    "name": "DSC Arminia Bielefeld",
+    "name_ar": "أرمينيا بيليفيلد",
+    "slug": "dsc-arminia-bielefeld",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/"
+   },
+   "away": {
+    "name": "Hannover 96",
+    "name_ar": "هانوفر 96",
+    "slug": "hannover-96",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/dsc-arminia-bielefeld-hannover-96-2027-01-15/"
+  },
+  {
+   "slug": "hannover-96-energie-cottbus-2027-01-23",
+   "date": "2027-01-23",
+   "kickoff": "14:00",
+   "kickoff_display": "2:00 م",
+   "home": {
+    "name": "Hannover 96",
+    "name_ar": "هانوفر 96",
+    "slug": "hannover-96",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+   },
+   "away": {
+    "name": "Energie Cottbus",
+    "name_ar": "إنرجي كوتبوس",
+    "slug": "energie-cottbus",
+    "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/hannover-96-energie-cottbus-2027-01-23/"
+  },
+  {
+   "slug": "vfl-wolfsburg-hannover-96-2027-01-31",
+   "date": "2027-01-31",
+   "kickoff": "14:30",
+   "kickoff_display": "2:30 م",
+   "home": {
+    "name": "VfL Wolfsburg",
+    "name_ar": "فولفسبورغ",
+    "slug": "vfl-wolfsburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/"
+   },
+   "away": {
+    "name": "Hannover 96",
+    "name_ar": "هانوفر 96",
+    "slug": "hannover-96",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/vfl-wolfsburg-hannover-96-2027-01-31/"
+  },
+  {
+   "slug": "hannover-96-sv-darmstadt-98-2027-02-05",
+   "date": "2027-02-05",
+   "kickoff": "19:30",
+   "kickoff_display": "7:30 م",
+   "home": {
+    "name": "Hannover 96",
+    "name_ar": "هانوفر 96",
+    "slug": "hannover-96",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+   },
+   "away": {
+    "name": "SV Darmstadt 98",
+    "name_ar": "دارمشتات 98",
+    "slug": "sv-darmstadt-98",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/hannover-96-sv-darmstadt-98-2027-02-05/"
+  },
+  {
+   "slug": "karlsruher-sc-hannover-96-2027-02-12",
+   "date": "2027-02-12",
+   "kickoff": "19:30",
+   "kickoff_display": "7:30 م",
+   "home": {
+    "name": "Karlsruher SC",
+    "name_ar": "كارلسروه",
+    "slug": "karlsruher-sc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/karlsruher-sc/"
+   },
+   "away": {
+    "name": "Hannover 96",
+    "name_ar": "هانوفر 96",
+    "slug": "hannover-96",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/karlsruher-sc-hannover-96-2027-02-12/"
+  }
+ ]
+}

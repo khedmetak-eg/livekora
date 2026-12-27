@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "sv-waldhof-mannheim",
+ "name": "SV Waldhof Mannheim",
+ "name_ar": "فالدوف مانهايم",
+ "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "standing": {
+  "rank": 10,
+  "points": 23,
+  "played": 18,
+  "won": 7,
+  "drawn": 2,
+  "lost": 9,
+  "goals_for": 26,
+  "goals_against": 28,
+  "goal_diff": -2,
+  "form": [
+   "L",
+   "D",
+   "L",
+   "W",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-18",
+   "opponent": {
+    "name": "Viktoria Köln",
+    "name_ar": "فيكتوريا كولن",
+    "slug": "viktoria-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Jahn Regensburg",
+    "name_ar": "يان ريغنسبورغ",
+    "slug": "jahn-regensburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-04",
+   "opponent": {
+    "name": "MSV Duisburg",
+    "name_ar": "دويسبورغ",
+    "slug": "msv-duisburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "VfB Stuttgart II",
+    "name_ar": "شتوتغارت 2",
+    "slug": "vfb-stuttgart-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Alemannia Aachen",
+    "name_ar": "ألمانيا آخن",
+    "slug": "alemannia-aachen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Fortuna Köln",
+    "name_ar": "فورتونا كولن",
+    "slug": "fortuna-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  }
+ ],
+ "next": [
+  {
+   "slug": "sv-waldhof-mannheim-sv-meppen-2027-01-16",
+   "date": "2027-01-16",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "SV Waldhof Mannheim",
+    "name_ar": "فالدوف مانهايم",
+    "slug": "sv-waldhof-mannheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+   },
+   "away": {
+    "name": "SV Meppen",
+    "name_ar": "ميبين",
+    "slug": "sv-meppen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sv-waldhof-mannheim-sv-meppen-2027-01-16/"
+  },
+  {
+   "slug": "fortuna-dusseldorf-sv-waldhof-mannheim-2027-01-23",
+   "date": "2027-01-23",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Fortuna Düsseldorf",
+    "name_ar": "فورتونا دوسلدورف",
+    "slug": "fortuna-dusseldorf",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+   },
+   "away": {
+    "name": "SV Waldhof Mannheim",
+    "name_ar": "فالدوف مانهايم",
+    "slug": "sv-waldhof-mannheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/fortuna-dusseldorf-sv-waldhof-mannheim-2027-01-23/"
+  },
+  {
+   "slug": "sv-waldhof-mannheim-hansa-rostock-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "SV Waldhof Mannheim",
+    "name_ar": "فالدوف مانهايم",
+    "slug": "sv-waldhof-mannheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+   },
+   "away": {
+    "name": "Hansa Rostock",
+    "name_ar": "هانزا روستوك",
+    "slug": "hansa-rostock",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sv-waldhof-mannheim-hansa-rostock-2027-01-30/"
+  },
+  {
+   "slug": "sv-waldhof-mannheim-tsv-havelse-2027-02-06",
+   "date": "2027-02-06",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "SV Waldhof Mannheim",
+    "name_ar": "فالدوف مانهايم",
+    "slug": "sv-waldhof-mannheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+   },
+   "away": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sv-waldhof-mannheim-tsv-havelse-2027-02-06/"
+  },
+  {
+   "slug": "sc-verl-sv-waldhof-mannheim-2027-02-13",
+   "date": "2027-02-13",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "SC Verl",
+    "name_ar": "فيرل",
+    "slug": "sc-verl",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+   },
+   "away": {
+    "name": "SV Waldhof Mannheim",
+    "name_ar": "فالدوف مانهايم",
+    "slug": "sv-waldhof-mannheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sc-verl-sv-waldhof-mannheim-2027-02-13/"
+  }
+ ]
+}

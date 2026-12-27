@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "vfl-wolfsburg-dsc-arminia-bielefeld-2026-12-19",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "home": {
+  "name": "VfL Wolfsburg",
+  "name_ar": "فولفسبورغ",
+  "slug": "vfl-wolfsburg",
+  "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/"
+ },
+ "away": {
+  "name": "DSC Arminia Bielefeld",
+  "name_ar": "أرمينيا بيليفيلد",
+  "slug": "dsc-arminia-bielefeld",
+  "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "14:00",
+ "kickoff_display": "2:00 م",
+ "kickoff_local": "13:00",
+ "kickoff_local_display": "1:00 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/vfl-wolfsburg-dsc-arminia-bielefeld-2026-12-19/"
+}

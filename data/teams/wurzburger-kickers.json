@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "wurzburger-kickers",
+ "name": "Würzburger Kickers",
+ "name_ar": "فورتسبورغر كيكرز",
+ "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "standing": {
+  "rank": 18,
+  "points": 17,
+  "played": 18,
+  "won": 5,
+  "drawn": 2,
+  "lost": 11,
+  "goals_for": 24,
+  "goals_against": 39,
+  "goal_diff": -15,
+  "form": [
+   "L",
+   "W",
+   "L",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "SG Sonnenhof Großaspach",
+    "name_ar": "زوننهوف غروساسباخ",
+    "slug": "sg-sonnenhof-gro-aspach",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "1. FC Saarbrücken",
+    "name_ar": "ساربروكن",
+    "slug": "1-fc-saarbrucken",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Viktoria Köln",
+    "name_ar": "فيكتوريا كولن",
+    "slug": "viktoria-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Fortuna Düsseldorf",
+    "name_ar": "فورتونا دوسلدورف",
+    "slug": "fortuna-dusseldorf",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 2,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Jahn Regensburg",
+    "name_ar": "يان ريغنسبورغ",
+    "slug": "jahn-regensburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "TSG 1899 Hoffenheim II",
+    "name_ar": "هوفنهايم 2",
+    "slug": "tsg-1899-hoffenheim-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  }
+ ],
+ "next": [
+  {
+   "slug": "preu-en-munster-wurzburger-kickers-2027-01-16",
+   "date": "2027-01-16",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Preußen Münster",
+    "name_ar": "بروسيا مونستر",
+    "slug": "preu-en-munster",
+    "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/"
+   },
+   "away": {
+    "name": "Würzburger Kickers",
+    "name_ar": "فورتسبورغر كيكرز",
+    "slug": "wurzburger-kickers",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/preu-en-munster-wurzburger-kickers-2027-01-16/"
+  },
+  {
+   "slug": "wurzburger-kickers-fc-ingolstadt-04-2027-01-24",
+   "date": "2027-01-24",
+   "kickoff": "20:30",
+   "kickoff_display": "8:30 م",
+   "home": {
+    "name": "Würzburger Kickers",
+    "name_ar": "فورتسبورغر كيكرز",
+    "slug": "wurzburger-kickers",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/"
+   },
+   "away": {
+    "name": "FC Ingolstadt 04",
+    "name_ar": "إنغولشتات",
+    "slug": "fc-ingolstadt-04",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/wurzburger-kickers-fc-ingolstadt-04-2027-01-24/"
+  },
+  {
+   "slug": "sv-wehen-wiesbaden-wurzburger-kickers-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "SV Wehen Wiesbaden",
+    "name_ar": "فيهن فيسبادن",
+    "slug": "sv-wehen-wiesbaden",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/"
+   },
+   "away": {
+    "name": "Würzburger Kickers",
+    "name_ar": "فورتسبورغر كيكرز",
+    "slug": "wurzburger-kickers",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sv-wehen-wiesbaden-wurzburger-kickers-2027-01-30/"
+  },
+  {
+   "slug": "wurzburger-kickers-msv-duisburg-2027-02-06",
+   "date": "2027-02-06",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Würzburger Kickers",
+    "name_ar": "فورتسبورغر كيكرز",
+    "slug": "wurzburger-kickers",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/"
+   },
+   "away": {
+    "name": "MSV Duisburg",
+    "name_ar": "دويسبورغ",
+    "slug": "msv-duisburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/wurzburger-kickers-msv-duisburg-2027-02-06/"
+  },
+  {
+   "slug": "vfb-stuttgart-ii-wurzburger-kickers-2027-02-13",
+   "date": "2027-02-13",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "VfB Stuttgart II",
+    "name_ar": "شتوتغارت 2",
+    "slug": "vfb-stuttgart-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+   },
+   "away": {
+    "name": "Würzburger Kickers",
+    "name_ar": "فورتسبورغر كيكرز",
+    "slug": "wurzburger-kickers",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/vfb-stuttgart-ii-wurzburger-kickers-2027-02-13/"
+  }
+ ]
+}

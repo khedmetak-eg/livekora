@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "trabzonspor",
+ "name": "Trabzonspor",
+ "name_ar": "طرابزون سبور",
+ "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "standing": {
+  "rank": 3,
+  "points": 34,
+  "played": 16,
+  "won": 11,
+  "drawn": 1,
+  "lost": 4,
+  "goals_for": 32,
+  "goals_against": 12,
+  "goal_diff": 20,
+  "form": [
+   "W",
+   "W",
+   "W",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-21",
+   "opponent": {
+    "name": "Kocaelispor",
+    "name_ar": "كوجالي سبور",
+    "slug": "kocaelispor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Fenerbahce",
+    "name_ar": "فنربخشة",
+    "slug": "fenerbahce",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Corum",
+    "name_ar": "تشوروم سبور",
+    "slug": "corum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/corum/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-30",
+   "opponent": {
+    "name": "Goztep",
+    "name_ar": "غوزتبه",
+    "slug": "goztep",
+    "url": "https://khedmetak-eg.github.io/livekora/team/goztep/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Eyupspor",
+    "name_ar": "إيوب سبور",
+    "slug": "eyupspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Alanyaspor",
+    "name_ar": "ألانيا سبور",
+    "slug": "alanyaspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alanyaspor/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

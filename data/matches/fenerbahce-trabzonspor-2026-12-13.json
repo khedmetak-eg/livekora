@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "fenerbahce-trabzonspor-2026-12-13",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Fenerbahce",
+  "name_ar": "فنربخشة",
+  "slug": "fenerbahce",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/"
+ },
+ "away": {
+  "name": "Trabzonspor",
+  "name_ar": "طرابزون سبور",
+  "slug": "trabzonspor",
+  "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "15:00",
+ "kickoff_display": "3:00 م",
+ "kickoff_local": "16:00",
+ "kickoff_local_display": "4:00 م",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 15,
+   "away": 12
+  },
+  "on_target": {
+   "home": 8,
+   "away": 3
+  },
+  "corners": {
+   "home": 3,
+   "away": 5
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/fenerbahce-trabzonspor-2026-12-13/"
+}

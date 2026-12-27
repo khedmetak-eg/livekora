@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "vfl-osnabruck-fc-st-pauli-2026-12-13",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "home": {
+  "name": "VfL Osnabrück",
+  "name_ar": "أوسنابروك",
+  "slug": "vfl-osnabruck",
+  "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/"
+ },
+ "away": {
+  "name": "FC St. Pauli",
+  "name_ar": "سانت باولي",
+  "slug": "fc-st-pauli",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "14:30",
+ "kickoff_display": "2:30 م",
+ "kickoff_local": "13:30",
+ "kickoff_local_display": "1:30 م",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 0
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/vfl-osnabruck-fc-st-pauli-2026-12-13/"
+}

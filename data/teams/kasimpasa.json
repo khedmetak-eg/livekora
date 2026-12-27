@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "kasimpasa",
+ "name": "Kasimpasa",
+ "name_ar": "قاسم باشا",
+ "url": "https://khedmetak-eg.github.io/livekora/team/kasimpasa/",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "standing": {
+  "rank": 7,
+  "points": 28,
+  "played": 16,
+  "won": 7,
+  "drawn": 7,
+  "lost": 2,
+  "goals_for": 23,
+  "goals_against": 16,
+  "goal_diff": 7,
+  "form": [
+   "W",
+   "L",
+   "D",
+   "W",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-18",
+   "opponent": {
+    "name": "Fenerbahce",
+    "name_ar": "فنربخشة",
+    "slug": "fenerbahce",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Erzurumspor",
+    "name_ar": "أرضروم سبور",
+    "slug": "erzurumspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/erzurumspor/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-07",
+   "opponent": {
+    "name": "Goztep",
+    "name_ar": "غوزتبه",
+    "slug": "goztep",
+    "url": "https://khedmetak-eg.github.io/livekora/team/goztep/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": {
+    "name": "Rizespor",
+    "name_ar": "ريزا سبور",
+    "slug": "rizespor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Alanyaspor",
+    "name_ar": "ألانيا سبور",
+    "slug": "alanyaspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alanyaspor/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-06",
+   "opponent": {
+    "name": "Gaziantep",
+    "name_ar": "غازي عنتاب",
+    "slug": "gaziantep",
+    "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

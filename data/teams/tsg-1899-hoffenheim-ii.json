@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "tsg-1899-hoffenheim-ii",
+ "name": "TSG 1899 Hoffenheim II",
+ "name_ar": "هوفنهايم 2",
+ "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "standing": {
+  "rank": 6,
+  "points": 28,
+  "played": 18,
+  "won": 9,
+  "drawn": 1,
+  "lost": 8,
+  "goals_for": 29,
+  "goals_against": 24,
+  "goal_diff": 5,
+  "form": [
+   "W",
+   "L",
+   "W",
+   "L",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "SV Wehen Wiesbaden",
+    "name_ar": "فيهن فيسبادن",
+    "slug": "sv-wehen-wiesbaden",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "1. FC Saarbrücken",
+    "name_ar": "ساربروكن",
+    "slug": "1-fc-saarbrucken",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Rot-Weiss Essen",
+    "name_ar": "روت فايس إيسن",
+    "slug": "rot-weiss-essen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Preußen Münster",
+    "name_ar": "بروسيا مونستر",
+    "slug": "preu-en-munster",
+    "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Würzburger Kickers",
+    "name_ar": "فورتسبورغر كيكرز",
+    "slug": "wurzburger-kickers",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": [
+  {
+   "slug": "alemannia-aachen-tsg-1899-hoffenheim-ii-2027-01-15",
+   "date": "2027-01-15",
+   "kickoff": "20:00",
+   "kickoff_display": "8:00 م",
+   "home": {
+    "name": "Alemannia Aachen",
+    "name_ar": "ألمانيا آخن",
+    "slug": "alemannia-aachen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+   },
+   "away": {
+    "name": "TSG 1899 Hoffenheim II",
+    "name_ar": "هوفنهايم 2",
+    "slug": "tsg-1899-hoffenheim-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/alemannia-aachen-tsg-1899-hoffenheim-ii-2027-01-15/"
+  },
+  {
+   "slug": "hansa-rostock-tsg-1899-hoffenheim-ii-2027-01-23",
+   "date": "2027-01-23",
+   "kickoff": "17:30",
+   "kickoff_display": "5:30 م",
+   "home": {
+    "name": "Hansa Rostock",
+    "name_ar": "هانزا روستوك",
+    "slug": "hansa-rostock",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/"
+   },
+   "away": {
+    "name": "TSG 1899 Hoffenheim II",
+    "name_ar": "هوفنهايم 2",
+    "slug": "tsg-1899-hoffenheim-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/hansa-rostock-tsg-1899-hoffenheim-ii-2027-01-23/"
+  },
+  {
+   "slug": "tsg-1899-hoffenheim-ii-fortuna-dusseldorf-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "TSG 1899 Hoffenheim II",
+    "name_ar": "هوفنهايم 2",
+    "slug": "tsg-1899-hoffenheim-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+   },
+   "away": {
+    "name": "Fortuna Düsseldorf",
+    "name_ar": "فورتونا دوسلدورف",
+    "slug": "fortuna-dusseldorf",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/tsg-1899-hoffenheim-ii-fortuna-dusseldorf-2027-01-30/"
+  },
+  {
+   "slug": "jahn-regensburg-tsg-1899-hoffenheim-ii-2027-02-06",
+   "date": "2027-02-06",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Jahn Regensburg",
+    "name_ar": "يان ريغنسبورغ",
+    "slug": "jahn-regensburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/"
+   },
+   "away": {
+    "name": "TSG 1899 Hoffenheim II",
+    "name_ar": "هوفنهايم 2",
+    "slug": "tsg-1899-hoffenheim-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/jahn-regensburg-tsg-1899-hoffenheim-ii-2027-02-06/"
+  },
+  {
+   "slug": "tsg-1899-hoffenheim-ii-sg-sonnenhof-gro-aspach-2027-02-13",
+   "date": "2027-02-13",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "TSG 1899 Hoffenheim II",
+    "name_ar": "هوفنهايم 2",
+    "slug": "tsg-1899-hoffenheim-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+   },
+   "away": {
+    "name": "SG Sonnenhof Großaspach",
+    "name_ar": "زوننهوف غروساسباخ",
+    "slug": "sg-sonnenhof-gro-aspach",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/tsg-1899-hoffenheim-ii-sg-sonnenhof-gro-aspach-2027-02-13/"
+  }
+ ]
+}

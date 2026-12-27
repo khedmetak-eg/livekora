@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "besiktas-rizespor-2026-12-20",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Besiktas",
+  "name_ar": "بشكتاش",
+  "slug": "besiktas",
+  "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/"
+ },
+ "away": {
+  "name": "Rizespor",
+  "name_ar": "ريزا سبور",
+  "slug": "rizespor",
+  "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "15:00",
+ "kickoff_display": "3:00 م",
+ "kickoff_local": "16:00",
+ "kickoff_local_display": "4:00 م",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 0
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 24,
+   "away": 8
+  },
+  "on_target": {
+   "home": 7,
+   "away": 1
+  },
+  "corners": {
+   "home": 9,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/besiktas-rizespor-2026-12-20/"
+}

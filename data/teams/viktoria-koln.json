@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "viktoria-koln",
+ "name": "Viktoria Köln",
+ "name_ar": "فيكتوريا كولن",
+ "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "standing": {
+  "rank": 1,
+  "points": 44,
+  "played": 18,
+  "won": 14,
+  "drawn": 2,
+  "lost": 2,
+  "goals_for": 52,
+  "goals_against": 21,
+  "goal_diff": 31,
+  "form": [
+   "W",
+   "W",
+   "W",
+   "W",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-18",
+   "opponent": {
+    "name": "SV Waldhof Mannheim",
+    "name_ar": "فالدوف مانهايم",
+    "slug": "sv-waldhof-mannheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-11",
+   "opponent": {
+    "name": "Fortuna Düsseldorf",
+    "name_ar": "فورتونا دوسلدورف",
+    "slug": "fortuna-dusseldorf",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Würzburger Kickers",
+    "name_ar": "فورتسبورغر كيكرز",
+    "slug": "wurzburger-kickers",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/"
+   },
+   "home": false,
+   "goals_for": 4,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Fortuna Köln",
+    "name_ar": "فورتونا كولن",
+    "slug": "fortuna-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-20",
+   "opponent": {
+    "name": "TSV Havelse",
+    "name_ar": "هافيلزه",
+    "slug": "tsv-havelse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+   },
+   "home": false,
+   "goals_for": 6,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-06",
+   "opponent": {
+    "name": "1. FC Saarbrücken",
+    "name_ar": "ساربروكن",
+    "slug": "1-fc-saarbrucken",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+   },
+   "home": true,
+   "goals_for": 5,
+   "goals_against": 3,
+   "result": "W"
+  }
+ ],
+ "next": [
+  {
+   "slug": "sv-wehen-wiesbaden-viktoria-koln-2027-01-17",
+   "date": "2027-01-17",
+   "kickoff": "20:30",
+   "kickoff_display": "8:30 م",
+   "home": {
+    "name": "SV Wehen Wiesbaden",
+    "name_ar": "فيهن فيسبادن",
+    "slug": "sv-wehen-wiesbaden",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/"
+   },
+   "away": {
+    "name": "Viktoria Köln",
+    "name_ar": "فيكتوريا كولن",
+    "slug": "viktoria-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sv-wehen-wiesbaden-viktoria-koln-2027-01-17/"
+  },
+  {
+   "slug": "jahn-regensburg-viktoria-koln-2027-01-23",
+   "date": "2027-01-23",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Jahn Regensburg",
+    "name_ar": "يان ريغنسبورغ",
+    "slug": "jahn-regensburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/"
+   },
+   "away": {
+    "name": "Viktoria Köln",
+    "name_ar": "فيكتوريا كولن",
+    "slug": "viktoria-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/jahn-regensburg-viktoria-koln-2027-01-23/"
+  },
+  {
+   "slug": "viktoria-koln-vfb-stuttgart-ii-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Viktoria Köln",
+    "name_ar": "فيكتوريا كولن",
+    "slug": "viktoria-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+   },
+   "away": {
+    "name": "VfB Stuttgart II",
+    "name_ar": "شتوتغارت 2",
+    "slug": "vfb-stuttgart-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/viktoria-koln-vfb-stuttgart-ii-2027-01-30/"
+  },
+  {
+   "slug": "preu-en-munster-viktoria-koln-2027-02-06",
+   "date": "2027-02-06",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Preußen Münster",
+    "name_ar": "بروسيا مونستر",
+    "slug": "preu-en-munster",
+    "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/"
+   },
+   "away": {
+    "name": "Viktoria Köln",
+    "name_ar": "فيكتوريا كولن",
+    "slug": "viktoria-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/preu-en-munster-viktoria-koln-2027-02-06/"
+  },
+  {
+   "slug": "viktoria-koln-rot-weiss-essen-2027-02-13",
+   "date": "2027-02-13",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Viktoria Köln",
+    "name_ar": "فيكتوريا كولن",
+    "slug": "viktoria-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+   },
+   "away": {
+    "name": "Rot-Weiss Essen",
+    "name_ar": "روت فايس إيسن",
+    "slug": "rot-weiss-essen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/viktoria-koln-rot-weiss-essen-2027-02-13/"
+  }
+ ]
+}

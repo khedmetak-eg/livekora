@@ -1,0 +1,208 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "fc-st-pauli",
+ "name": "FC St. Pauli",
+ "name_ar": "سانت باولي",
+ "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "standing": {
+  "rank": 11,
+  "points": 19,
+  "played": 16,
+  "won": 4,
+  "drawn": 7,
+  "lost": 5,
+  "goals_for": 19,
+  "goals_against": 23,
+  "goal_diff": -4,
+  "form": [
+   "W",
+   "L",
+   "W",
+   "D",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Hertha BSC",
+    "name_ar": "هيرتا برلين",
+    "slug": "hertha-bsc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "VfL Osnabrück",
+    "name_ar": "أوسنابروك",
+    "slug": "vfl-osnabruck",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "1. FC Heidenheim 1846",
+    "name_ar": "هايدنهايم",
+    "slug": "1-fc-heidenheim-1846",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Dynamo Dresden",
+    "name_ar": "دينامو دريسدن",
+    "slug": "dynamo-dresden",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dynamo-dresden/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "VfL Bochum",
+    "name_ar": "بوخوم",
+    "slug": "vfl-bochum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "1. FC Magdeburg",
+    "name_ar": "ماغديبورغ",
+    "slug": "1-fc-magdeburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 4,
+   "result": "L"
+  }
+ ],
+ "next": [
+  {
+   "slug": "eintracht-braunschweig-fc-st-pauli-2027-01-16",
+   "date": "2027-01-16",
+   "kickoff": "14:00",
+   "kickoff_display": "2:00 م",
+   "home": {
+    "name": "Eintracht Braunschweig",
+    "name_ar": "أينتراخت براونشفايغ",
+    "slug": "eintracht-braunschweig",
+    "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/"
+   },
+   "away": {
+    "name": "FC St. Pauli",
+    "name_ar": "سانت باولي",
+    "slug": "fc-st-pauli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/eintracht-braunschweig-fc-st-pauli-2027-01-16/"
+  },
+  {
+   "slug": "spvgg-greuther-furth-fc-st-pauli-2027-01-24",
+   "date": "2027-01-24",
+   "kickoff": "14:30",
+   "kickoff_display": "2:30 م",
+   "home": {
+    "name": "SpVgg Greuther Fürth",
+    "name_ar": "غرويتر فورت",
+    "slug": "spvgg-greuther-furth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/"
+   },
+   "away": {
+    "name": "FC St. Pauli",
+    "name_ar": "سانت باولي",
+    "slug": "fc-st-pauli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/spvgg-greuther-furth-fc-st-pauli-2027-01-24/"
+  },
+  {
+   "slug": "fc-st-pauli-holstein-kiel-2027-01-30",
+   "date": "2027-01-30",
+   "kickoff": "21:30",
+   "kickoff_display": "9:30 م",
+   "home": {
+    "name": "FC St. Pauli",
+    "name_ar": "سانت باولي",
+    "slug": "fc-st-pauli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+   },
+   "away": {
+    "name": "Holstein Kiel",
+    "name_ar": "هولشتاين كيل",
+    "slug": "holstein-kiel",
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/fc-st-pauli-holstein-kiel-2027-01-30/"
+  },
+  {
+   "slug": "1-fc-kaiserslautern-fc-st-pauli-2027-02-06",
+   "date": "2027-02-06",
+   "kickoff": "14:00",
+   "kickoff_display": "2:00 م",
+   "home": {
+    "name": "1. FC Kaiserslautern",
+    "name_ar": "كايزرسلاوترن",
+    "slug": "1-fc-kaiserslautern",
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/"
+   },
+   "away": {
+    "name": "FC St. Pauli",
+    "name_ar": "سانت باولي",
+    "slug": "fc-st-pauli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/1-fc-kaiserslautern-fc-st-pauli-2027-02-06/"
+  },
+  {
+   "slug": "fc-st-pauli-dsc-arminia-bielefeld-2027-02-13",
+   "date": "2027-02-13",
+   "kickoff": "21:30",
+   "kickoff_display": "9:30 م",
+   "home": {
+    "name": "FC St. Pauli",
+    "name_ar": "سانت باولي",
+    "slug": "fc-st-pauli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+   },
+   "away": {
+    "name": "DSC Arminia Bielefeld",
+    "name_ar": "أرمينيا بيليفيلد",
+    "slug": "dsc-arminia-bielefeld",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/fc-st-pauli-dsc-arminia-bielefeld-2027-02-13/"
+  }
+ ]
+}

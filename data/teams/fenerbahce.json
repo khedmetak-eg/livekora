@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "fenerbahce",
+ "name": "Fenerbahce",
+ "name_ar": "فنربخشة",
+ "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "standing": {
+  "rank": 6,
+  "points": 28,
+  "played": 16,
+  "won": 8,
+  "drawn": 4,
+  "lost": 4,
+  "goals_for": 39,
+  "goals_against": 15,
+  "goal_diff": 24,
+  "form": [
+   "D",
+   "W",
+   "D",
+   "W",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-18",
+   "opponent": {
+    "name": "Kasimpasa",
+    "name_ar": "قاسم باشا",
+    "slug": "kasimpasa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/kasimpasa/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Trabzonspor",
+    "name_ar": "طرابزون سبور",
+    "slug": "trabzonspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Buyuksehyr",
+    "name_ar": "باشاك شهير",
+    "slug": "buyuksehyr",
+    "url": "https://khedmetak-eg.github.io/livekora/team/buyuksehyr/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Erzurumspor",
+    "name_ar": "أرضروم سبور",
+    "slug": "erzurumspor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/erzurumspor/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Kocaelispor",
+    "name_ar": "كوجالي سبور",
+    "slug": "kocaelispor",
+    "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Corum",
+    "name_ar": "تشوروم سبور",
+    "slug": "corum",
+    "url": "https://khedmetak-eg.github.io/livekora/team/corum/"
+   },
+   "home": false,
+   "goals_for": 5,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

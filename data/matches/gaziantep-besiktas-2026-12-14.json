@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "gaziantep-besiktas-2026-12-14",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Gaziantep",
+  "name_ar": "غازي عنتاب",
+  "slug": "gaziantep",
+  "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/"
+ },
+ "away": {
+  "name": "Besiktas",
+  "name_ar": "بشكتاش",
+  "slug": "besiktas",
+  "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/"
+ },
+ "date": "2026-12-14",
+ "kickoff": "16:00",
+ "kickoff_display": "4:00 م",
+ "kickoff_local": "17:00",
+ "kickoff_local_display": "5:00 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 3
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 9,
+   "away": 20
+  },
+  "on_target": {
+   "home": 2,
+   "away": 8
+  },
+  "corners": {
+   "home": 1,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/gaziantep-besiktas-2026-12-14/"
+}

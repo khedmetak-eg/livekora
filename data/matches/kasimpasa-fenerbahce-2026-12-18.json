@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "kasimpasa-fenerbahce-2026-12-18",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Kasimpasa",
+  "name_ar": "قاسم باشا",
+  "slug": "kasimpasa",
+  "url": "https://khedmetak-eg.github.io/livekora/team/kasimpasa/"
+ },
+ "away": {
+  "name": "Fenerbahce",
+  "name_ar": "فنربخشة",
+  "slug": "fenerbahce",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/"
+ },
+ "date": "2026-12-18",
+ "kickoff": "16:00",
+ "kickoff_display": "4:00 م",
+ "kickoff_local": "17:00",
+ "kickoff_local_display": "5:00 م",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 0
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 9,
+   "away": 21
+  },
+  "on_target": {
+   "home": 3,
+   "away": 3
+  },
+  "corners": {
+   "home": 5,
+   "away": 12
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/kasimpasa-fenerbahce-2026-12-18/"
+}

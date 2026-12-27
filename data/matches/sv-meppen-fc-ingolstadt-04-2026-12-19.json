@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "sv-meppen-fc-ingolstadt-04-2026-12-19",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "home": {
+  "name": "SV Meppen",
+  "name_ar": "ميبين",
+  "slug": "sv-meppen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/"
+ },
+ "away": {
+  "name": "FC Ingolstadt 04",
+  "name_ar": "إنغولشتات",
+  "slug": "fc-ingolstadt-04",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "17:30",
+ "kickoff_display": "5:30 م",
+ "kickoff_local": "16:30",
+ "kickoff_local_display": "4:30 م",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 2
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/sv-meppen-fc-ingolstadt-04-2026-12-19/"
+}

@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "vfl-bochum-1-fc-heidenheim-1846-2026-12-13",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "home": {
+  "name": "VfL Bochum",
+  "name_ar": "بوخوم",
+  "slug": "vfl-bochum",
+  "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+ },
+ "away": {
+  "name": "1. FC Heidenheim 1846",
+  "name_ar": "هايدنهايم",
+  "slug": "1-fc-heidenheim-1846",
+  "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "14:30",
+ "kickoff_display": "2:30 م",
+ "kickoff_local": "13:30",
+ "kickoff_local_display": "1:30 م",
+ "status": "finished",
+ "score": {
+  "home": 4,
+  "away": 2
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/vfl-bochum-1-fc-heidenheim-1846-2026-12-13/"
+}

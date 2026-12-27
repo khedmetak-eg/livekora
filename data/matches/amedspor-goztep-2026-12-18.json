@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "amedspor-goztep-2026-12-18",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Amedspor",
+  "name_ar": "أمد سبور",
+  "slug": "amedspor",
+  "url": "https://khedmetak-eg.github.io/livekora/team/amedspor/"
+ },
+ "away": {
+  "name": "Goztep",
+  "name_ar": "غوزتبه",
+  "slug": "goztep",
+  "url": "https://khedmetak-eg.github.io/livekora/team/goztep/"
+ },
+ "date": "2026-12-18",
+ "kickoff": "16:00",
+ "kickoff_display": "4:00 م",
+ "kickoff_local": "17:00",
+ "kickoff_local_display": "5:00 م",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 0
+ },
+ "halftime": {
+  "home": 3,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 14,
+   "away": 13
+  },
+  "on_target": {
+   "home": 9,
+   "away": 5
+  },
+  "corners": {
+   "home": 5,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/amedspor-goztep-2026-12-18/"
+}

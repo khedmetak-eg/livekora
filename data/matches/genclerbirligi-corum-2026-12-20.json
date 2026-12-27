@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "genclerbirligi-corum-2026-12-20",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Genclerbirligi",
+  "name_ar": "غنجر بيرليغي",
+  "slug": "genclerbirligi",
+  "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/"
+ },
+ "away": {
+  "name": "Corum",
+  "name_ar": "تشوروم سبور",
+  "slug": "corum",
+  "url": "https://khedmetak-eg.github.io/livekora/team/corum/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "09:30",
+ "kickoff_display": "9:30 ص",
+ "kickoff_local": "10:30",
+ "kickoff_local_display": "10:30 ص",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 23,
+   "away": 11
+  },
+  "on_target": {
+   "home": 7,
+   "away": 4
+  },
+  "corners": {
+   "home": 5,
+   "away": 5
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/genclerbirligi-corum-2026-12-20/"
+}

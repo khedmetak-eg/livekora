@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "fortuna-dusseldorf-rot-weiss-essen-2026-12-20",
+ "league": {
+  "id": "BL3",
+  "name_ar": "دوري الدرجة الثالثة الألماني",
+  "slug": "germany-3-liga"
+ },
+ "home": {
+  "name": "Fortuna Düsseldorf",
+  "name_ar": "فورتونا دوسلدورف",
+  "slug": "fortuna-dusseldorf",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+ },
+ "away": {
+  "name": "Rot-Weiss Essen",
+  "name_ar": "روت فايس إيسن",
+  "slug": "rot-weiss-essen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "20:30",
+ "kickoff_display": "8:30 م",
+ "kickoff_local": "19:30",
+ "kickoff_local_display": "7:30 م",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/fortuna-dusseldorf-rot-weiss-essen-2026-12-20/"
+}

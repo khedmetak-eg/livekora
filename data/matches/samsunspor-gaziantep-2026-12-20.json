@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "samsunspor-gaziantep-2026-12-20",
+ "league": {
+  "id": "T1",
+  "name_ar": "الدوري التركي",
+  "slug": "turkey-super-lig"
+ },
+ "home": {
+  "name": "Samsunspor",
+  "name_ar": "سامسون سبور",
+  "slug": "samsunspor",
+  "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/"
+ },
+ "away": {
+  "name": "Gaziantep",
+  "name_ar": "غازي عنتاب",
+  "slug": "gaziantep",
+  "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "12:00",
+ "kickoff_display": "12:00 م",
+ "kickoff_local": "13:00",
+ "kickoff_local_display": "1:00 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 12,
+   "away": 8
+  },
+  "on_target": {
+   "home": 5,
+   "away": 2
+  },
+  "corners": {
+   "home": 6,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/samsunspor-gaziantep-2026-12-20/"
+}

@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "vfl-bochum-1-fc-magdeburg-2026-12-19",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "home": {
+  "name": "VfL Bochum",
+  "name_ar": "بوخوم",
+  "slug": "vfl-bochum",
+  "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+ },
+ "away": {
+  "name": "1. FC Magdeburg",
+  "name_ar": "ماغديبورغ",
+  "slug": "1-fc-magdeburg",
+  "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "21:30",
+ "kickoff_display": "9:30 م",
+ "kickoff_local": "20:30",
+ "kickoff_local_display": "8:30 م",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 3
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/vfl-bochum-1-fc-magdeburg-2026-12-19/"
+}

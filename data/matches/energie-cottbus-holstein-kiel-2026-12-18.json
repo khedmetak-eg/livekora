@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-27T11:48:24.714Z",
+ "season": "2026/27",
+ "slug": "energie-cottbus-holstein-kiel-2026-12-18",
+ "league": {
+  "id": "BL2",
+  "name_ar": "دوري الدرجة الثانية الألماني",
+  "slug": "germany-bundesliga-2"
+ },
+ "home": {
+  "name": "Energie Cottbus",
+  "name_ar": "إنرجي كوتبوس",
+  "slug": "energie-cottbus",
+  "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/"
+ },
+ "away": {
+  "name": "Holstein Kiel",
+  "name_ar": "هولشتاين كيل",
+  "slug": "holstein-kiel",
+  "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+ },
+ "date": "2026-12-18",
+ "kickoff": "19:30",
+ "kickoff_display": "7:30 م",
+ "kickoff_local": "18:30",
+ "kickoff_local_display": "6:30 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 0
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/energie-cottbus-holstein-kiel-2026-12-18/"
+}
