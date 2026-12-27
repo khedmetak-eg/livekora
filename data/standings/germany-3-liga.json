@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "league": {
   "id": "BL3",
@@ -14,7 +14,8 @@
     "name": "Viktoria Köln",
     "name_ar": "فيكتوريا كولن",
     "slug": "viktoria-koln",
-    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/",
+    "crest": null
    },
    "played": 18,
    "won": 14,
@@ -38,7 +39,8 @@
     "name": "MSV Duisburg",
     "name_ar": "دويسبورغ",
     "slug": "msv-duisburg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/",
+    "crest": null
    },
    "played": 18,
    "won": 12,
@@ -62,7 +64,8 @@
     "name": "Rot-Weiss Essen",
     "name_ar": "روت فايس إيسن",
     "slug": "rot-weiss-essen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/",
+    "crest": null
    },
    "played": 18,
    "won": 12,
@@ -86,7 +89,8 @@
     "name": "Alemannia Aachen",
     "name_ar": "ألمانيا آخن",
     "slug": "alemannia-aachen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/",
+    "crest": null
    },
    "played": 18,
    "won": 10,
@@ -110,7 +114,8 @@
     "name": "1. FC Saarbrücken",
     "name_ar": "ساربروكن",
     "slug": "1-fc-saarbrucken",
-    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/",
+    "crest": null
    },
    "played": 18,
    "won": 9,
@@ -134,7 +139,8 @@
     "name": "TSG 1899 Hoffenheim II",
     "name_ar": "هوفنهايم 2",
     "slug": "tsg-1899-hoffenheim-ii",
-    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/",
+    "crest": null
    },
    "played": 18,
    "won": 9,
@@ -158,7 +164,8 @@
     "name": "FC Ingolstadt 04",
     "name_ar": "إنغولشتات",
     "slug": "fc-ingolstadt-04",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
+    "crest": null
    },
    "played": 18,
    "won": 8,
@@ -182,7 +189,8 @@
     "name": "SV Wehen Wiesbaden",
     "name_ar": "فيهن فيسبادن",
     "slug": "sv-wehen-wiesbaden",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/",
+    "crest": null
    },
    "played": 18,
    "won": 7,
@@ -206,7 +214,8 @@
     "name": "Hansa Rostock",
     "name_ar": "هانزا روستوك",
     "slug": "hansa-rostock",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/",
+    "crest": null
    },
    "played": 18,
    "won": 7,
@@ -230,7 +239,8 @@
     "name": "SV Waldhof Mannheim",
     "name_ar": "فالدوف مانهايم",
     "slug": "sv-waldhof-mannheim",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
+    "crest": null
    },
    "played": 18,
    "won": 7,
@@ -254,7 +264,8 @@
     "name": "Fortuna Düsseldorf",
     "name_ar": "فورتونا دوسلدورف",
     "slug": "fortuna-dusseldorf",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/",
+    "crest": null
    },
    "played": 18,
    "won": 6,
@@ -278,7 +289,8 @@
     "name": "Preußen Münster",
     "name_ar": "بروسيا مونستر",
     "slug": "preu-en-munster",
-    "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/",
+    "crest": null
    },
    "played": 18,
    "won": 6,
@@ -302,7 +314,8 @@
     "name": "VfB Stuttgart II",
     "name_ar": "شتوتغارت 2",
     "slug": "vfb-stuttgart-ii",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
+    "crest": null
    },
    "played": 18,
    "won": 6,
@@ -326,7 +339,8 @@
     "name": "SC Verl",
     "name_ar": "فيرل",
     "slug": "sc-verl",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/",
+    "crest": null
    },
    "played": 18,
    "won": 5,
@@ -350,7 +364,8 @@
     "name": "SV Meppen",
     "name_ar": "ميبين",
     "slug": "sv-meppen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
+    "crest": null
    },
    "played": 18,
    "won": 5,
@@ -374,7 +389,8 @@
     "name": "Jahn Regensburg",
     "name_ar": "يان ريغنسبورغ",
     "slug": "jahn-regensburg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/",
+    "crest": null
    },
    "played": 18,
    "won": 4,
@@ -398,7 +414,8 @@
     "name": "SG Sonnenhof Großaspach",
     "name_ar": "زوننهوف غروساسباخ",
     "slug": "sg-sonnenhof-gro-aspach",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/",
+    "crest": null
    },
    "played": 18,
    "won": 5,
@@ -422,7 +439,8 @@
     "name": "Würzburger Kickers",
     "name_ar": "فورتسبورغر كيكرز",
     "slug": "wurzburger-kickers",
-    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/",
+    "crest": null
    },
    "played": 18,
    "won": 5,
@@ -446,7 +464,8 @@
     "name": "Fortuna Köln",
     "name_ar": "فورتونا كولن",
     "slug": "fortuna-koln",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/",
+    "crest": null
    },
    "played": 18,
    "won": 4,
@@ -470,7 +489,8 @@
     "name": "TSV Havelse",
     "name_ar": "هافيلزه",
     "slug": "tsv-havelse",
-    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/",
+    "crest": null
    },
    "played": 18,
    "won": 3,

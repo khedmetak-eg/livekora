@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "groningen-feyenoord-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Groningen",
   "name_ar": "خرونينغن",
   "slug": "groningen",
-  "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/groningen/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/groningen.png"
  },
  "away": {
   "name": "Feyenoord",
   "name_ar": "فينورد",
   "slug": "feyenoord",
-  "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/feyenoord.png"
  },
  "date": "2026-12-13",
  "kickoff": "14:30",

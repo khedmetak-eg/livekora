@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "ipswich",
  "name": "Ipswich",
  "name_ar": "إبسويتش تاون",
  "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png",
  "league": {
   "id": "E0",
   "name_ar": "الدوري الإنجليزي الممتاز",
@@ -35,7 +36,8 @@
     "name": "Brighton",
     "name_ar": "برايتون",
     "slug": "brighton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
    },
    "home": false,
    "goals_for": 0,
@@ -48,7 +50,8 @@
     "name": "Newcastle",
     "name_ar": "نيوكاسل يونايتد",
     "slug": "newcastle",
-    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/newcastle.png"
    },
    "home": true,
    "goals_for": 0,
@@ -61,7 +64,8 @@
     "name": "Leeds",
     "name_ar": "ليدز يونايتد",
     "slug": "leeds",
-    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
    },
    "home": false,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "Coventry",
     "name_ar": "كوفنتري سيتي",
     "slug": "coventry",
-    "url": "https://khedmetak-eg.github.io/livekora/team/coventry/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/coventry/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/coventry.png"
    },
    "home": false,
    "goals_for": 0,
@@ -87,7 +92,8 @@
     "name": "Aston Villa",
     "name_ar": "أستون فيلا",
     "slug": "aston-villa",
-    "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
    },
    "home": true,
    "goals_for": 2,
@@ -100,7 +106,8 @@
     "name": "Tottenham",
     "name_ar": "توتنهام",
     "slug": "tottenham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
    },
    "home": false,
    "goals_for": 0,

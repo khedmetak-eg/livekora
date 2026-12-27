@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "getafe-levante-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Getafe",
   "name_ar": "خيتافي",
   "slug": "getafe",
-  "url": "https://khedmetak-eg.github.io/livekora/team/getafe/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/getafe/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/getafe.png"
  },
  "away": {
   "name": "Levante",
   "name_ar": "ليفانتي",
   "slug": "levante",
-  "url": "https://khedmetak-eg.github.io/livekora/team/levante/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/levante/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/levante.png"
  },
  "date": "2026-12-20",
  "kickoff": "18:30",

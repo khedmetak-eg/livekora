@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "alverca-gil-vicente-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Alverca",
   "name_ar": "ألفيركا",
   "slug": "alverca",
-  "url": "https://khedmetak-eg.github.io/livekora/team/alverca/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/alverca/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alverca.png"
  },
  "away": {
   "name": "Gil Vicente",
   "name_ar": "جيل فيسنتي",
   "slug": "gil-vicente",
-  "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/gil-vicente.png"
  },
  "date": "2026-12-19",
  "kickoff": "20:00",

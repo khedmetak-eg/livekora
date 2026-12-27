@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "napoli",
  "name": "Napoli",
  "name_ar": "نابولي",
  "url": "https://khedmetak-eg.github.io/livekora/team/napoli/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/napoli.png",
  "league": {
   "id": "I1",
   "name_ar": "الدوري الإيطالي",
@@ -35,7 +36,8 @@
     "name": "Atalanta",
     "name_ar": "أتالانتا",
     "slug": "atalanta",
-    "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/atalanta.png"
    },
    "home": false,
    "goals_for": 2,
@@ -48,7 +50,8 @@
     "name": "Milan",
     "name_ar": "ميلان",
     "slug": "milan",
-    "url": "https://khedmetak-eg.github.io/livekora/team/milan/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
    },
    "home": true,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Lecce",
     "name_ar": "ليتشي",
     "slug": "lecce",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lecce/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lecce/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lecce.png"
    },
    "home": true,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "Sassuolo",
     "name_ar": "ساسولو",
     "slug": "sassuolo",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sassuolo/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sassuolo/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sassuolo.png"
    },
    "home": false,
    "goals_for": 0,
@@ -87,7 +92,8 @@
     "name": "Torino",
     "name_ar": "تورينو",
     "slug": "torino",
-    "url": "https://khedmetak-eg.github.io/livekora/team/torino/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/torino/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/torino.png"
    },
    "home": true,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Lazio",
     "name_ar": "لاتسيو",
     "slug": "lazio",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lazio/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lazio/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lazio.png"
    },
    "home": true,
    "goals_for": 1,

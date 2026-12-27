@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "league": {
   "id": "P1",
@@ -14,7 +14,8 @@
     "name": "Porto",
     "name_ar": "بورتو",
     "slug": "porto",
-    "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/porto.png"
    },
    "played": 15,
    "won": 14,
@@ -38,7 +39,8 @@
     "name": "Benfica",
     "name_ar": "بنفيكا",
     "slug": "benfica",
-    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/benfica.png"
    },
    "played": 15,
    "won": 13,
@@ -62,7 +64,8 @@
     "name": "Sp Lisbon",
     "name_ar": "سبورتينغ لشبونة",
     "slug": "sp-lisbon",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
    },
    "played": 15,
    "won": 10,
@@ -86,7 +89,8 @@
     "name": "Santa Clara",
     "name_ar": "سانتا كلارا",
     "slug": "santa-clara",
-    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
    },
    "played": 15,
    "won": 7,
@@ -110,7 +114,8 @@
     "name": "Sp Braga",
     "name_ar": "براغا",
     "slug": "sp-braga",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
    },
    "played": 15,
    "won": 7,
@@ -134,7 +139,8 @@
     "name": "Gil Vicente",
     "name_ar": "جيل فيسنتي",
     "slug": "gil-vicente",
-    "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/gil-vicente.png"
    },
    "played": 15,
    "won": 7,
@@ -158,7 +164,8 @@
     "name": "Arouca",
     "name_ar": "أروكا",
     "slug": "arouca",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arouca.png"
    },
    "played": 15,
    "won": 6,
@@ -182,7 +189,8 @@
     "name": "Academico Viseu",
     "name_ar": "أكاديميكو فيزيو",
     "slug": "academico-viseu",
-    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/academico-viseu.png"
    },
    "played": 15,
    "won": 6,
@@ -206,7 +214,8 @@
     "name": "Alverca",
     "name_ar": "ألفيركا",
     "slug": "alverca",
-    "url": "https://khedmetak-eg.github.io/livekora/team/alverca/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/alverca/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alverca.png"
    },
    "played": 15,
    "won": 5,
@@ -230,7 +239,8 @@
     "name": "Famalicao",
     "name_ar": "فاماليكاو",
     "slug": "famalicao",
-    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/famalicao.png"
    },
    "played": 15,
    "won": 4,
@@ -254,7 +264,8 @@
     "name": "Nacional",
     "name_ar": "ناسيونال",
     "slug": "nacional",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
    },
    "played": 15,
    "won": 5,
@@ -278,7 +289,8 @@
     "name": "Moreirense",
     "name_ar": "موريرينسي",
     "slug": "moreirense",
-    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/moreirense.png"
    },
    "played": 15,
    "won": 4,
@@ -302,7 +314,8 @@
     "name": "Guimaraes",
     "name_ar": "فيتوريا غيماريش",
     "slug": "guimaraes",
-    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/guimaraes.png"
    },
    "played": 15,
    "won": 3,
@@ -326,7 +339,8 @@
     "name": "Estrela",
     "name_ar": "إستريلا",
     "slug": "estrela",
-    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estrela.png"
    },
    "played": 15,
    "won": 3,
@@ -350,7 +364,8 @@
     "name": "Rio Ave",
     "name_ar": "ريو أفي",
     "slug": "rio-ave",
-    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rio-ave.png"
    },
    "played": 15,
    "won": 3,
@@ -374,7 +389,8 @@
     "name": "Casa Pia",
     "name_ar": "كازا بيا",
     "slug": "casa-pia",
-    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/casa-pia.png"
    },
    "played": 15,
    "won": 2,
@@ -398,7 +414,8 @@
     "name": "Maritimo",
     "name_ar": "ماريتيمو",
     "slug": "maritimo",
-    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
    },
    "played": 14,
    "won": 2,
@@ -422,7 +439,8 @@
     "name": "Estoril",
     "name_ar": "إستوريل",
     "slug": "estoril",
-    "url": "https://khedmetak-eg.github.io/livekora/team/estoril/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/estoril/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estoril.png"
    },
    "played": 14,
    "won": 1,

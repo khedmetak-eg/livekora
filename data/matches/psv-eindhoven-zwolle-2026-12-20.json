@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "psv-eindhoven-zwolle-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "PSV Eindhoven",
   "name_ar": "آيندهوفن",
   "slug": "psv-eindhoven",
-  "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/psv-eindhoven.png"
  },
  "away": {
   "name": "Zwolle",
   "name_ar": "زفوله",
   "slug": "zwolle",
-  "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/zwolle.png"
  },
  "date": "2026-12-20",
  "kickoff": "20:00",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "mainz-freiburg-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Mainz",
   "name_ar": "ماينز",
   "slug": "mainz",
-  "url": "https://khedmetak-eg.github.io/livekora/team/mainz/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/mainz/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/mainz.png"
  },
  "away": {
   "name": "Freiburg",
   "name_ar": "فرايبورغ",
   "slug": "freiburg",
-  "url": "https://khedmetak-eg.github.io/livekora/team/freiburg/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/freiburg/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/freiburg.png"
  },
  "date": "2026-12-13",
  "kickoff": "15:30",

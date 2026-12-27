@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "norwich",
  "name": "Norwich",
  "name_ar": "نورويتش سيتي",
  "url": "https://khedmetak-eg.github.io/livekora/team/norwich/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/norwich.png",
  "league": {
   "id": "E1",
   "name_ar": "دوري البطولة الإنجليزي",
@@ -35,7 +36,8 @@
     "name": "Wolves",
     "name_ar": "وولفرهامبتون",
     "slug": "wolves",
-    "url": "https://khedmetak-eg.github.io/livekora/team/wolves/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/wolves/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wolves.png"
    },
    "home": true,
    "goals_for": 3,
@@ -48,7 +50,8 @@
     "name": "Lincoln",
     "name_ar": "لينكولن",
     "slug": "lincoln",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lincoln.png"
    },
    "home": false,
    "goals_for": 2,
@@ -61,7 +64,8 @@
     "name": "Blackburn",
     "name_ar": "بلاكبيرن روفرز",
     "slug": "blackburn",
-    "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/blackburn.png"
    },
    "home": false,
    "goals_for": 2,
@@ -74,7 +78,8 @@
     "name": "Wrexham",
     "name_ar": "ريكسهام",
     "slug": "wrexham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wrexham.png"
    },
    "home": true,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Preston",
     "name_ar": "بريستون",
     "slug": "preston",
-    "url": "https://khedmetak-eg.github.io/livekora/team/preston/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/preston/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preston.png"
    },
    "home": false,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "QPR",
     "name_ar": "كوينز بارك رينجرز",
     "slug": "qpr",
-    "url": "https://khedmetak-eg.github.io/livekora/team/qpr/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/qpr/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
    },
    "home": true,
    "goals_for": 1,

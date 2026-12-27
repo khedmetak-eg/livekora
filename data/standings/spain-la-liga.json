@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "league": {
   "id": "SP1",
@@ -14,7 +14,8 @@
     "name": "Barcelona",
     "name_ar": "برشلونة",
     "slug": "barcelona",
-    "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/barcelona.png"
    },
    "played": 18,
    "won": 17,
@@ -38,7 +39,8 @@
     "name": "Real Madrid",
     "name_ar": "ريال مدريد",
     "slug": "real-madrid",
-    "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/real-madrid.png"
    },
    "played": 18,
    "won": 14,
@@ -62,7 +64,8 @@
     "name": "Ath Madrid",
     "name_ar": "أتلتيكو مدريد",
     "slug": "ath-madrid",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-madrid.png"
    },
    "played": 18,
    "won": 12,
@@ -86,7 +89,8 @@
     "name": "Betis",
     "name_ar": "ريال بيتيس",
     "slug": "betis",
-    "url": "https://khedmetak-eg.github.io/livekora/team/betis/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/betis/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/betis.png"
    },
    "played": 17,
    "won": 9,
@@ -110,7 +114,8 @@
     "name": "Sevilla",
     "name_ar": "إشبيلية",
     "slug": "sevilla",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sevilla.png"
    },
    "played": 17,
    "won": 8,
@@ -134,7 +139,8 @@
     "name": "Ath Bilbao",
     "name_ar": "أتلتيك بلباو",
     "slug": "ath-bilbao",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-bilbao.png"
    },
    "played": 17,
    "won": 7,
@@ -158,7 +164,8 @@
     "name": "Villarreal",
     "name_ar": "فياريال",
     "slug": "villarreal",
-    "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/villarreal.png"
    },
    "played": 17,
    "won": 8,
@@ -182,7 +189,8 @@
     "name": "Sociedad",
     "name_ar": "ريال سوسيداد",
     "slug": "sociedad",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sociedad.png"
    },
    "played": 18,
    "won": 8,
@@ -206,7 +214,8 @@
     "name": "Alaves",
     "name_ar": "ألافيس",
     "slug": "alaves",
-    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alaves.png"
    },
    "played": 17,
    "won": 6,
@@ -230,7 +239,8 @@
     "name": "Espanol",
     "name_ar": "إسبانيول",
     "slug": "espanol",
-    "url": "https://khedmetak-eg.github.io/livekora/team/espanol/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/espanol/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/espanol.png"
    },
    "played": 17,
    "won": 5,
@@ -254,7 +264,8 @@
     "name": "Vallecano",
     "name_ar": "رايو فاييكانو",
     "slug": "vallecano",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vallecano/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vallecano/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vallecano.png"
    },
    "played": 17,
    "won": 6,
@@ -278,7 +289,8 @@
     "name": "Santander",
     "name_ar": "راسينغ سانتاندير",
     "slug": "santander",
-    "url": "https://khedmetak-eg.github.io/livekora/team/santander/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/santander/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santander.png"
    },
    "played": 17,
    "won": 6,
@@ -302,7 +314,8 @@
     "name": "La Coruna",
     "name_ar": "ديبورتيفو لاكورونيا",
     "slug": "la-coruna",
-    "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/la-coruna.png"
    },
    "played": 17,
    "won": 4,
@@ -326,7 +339,8 @@
     "name": "Osasuna",
     "name_ar": "أوساسونا",
     "slug": "osasuna",
-    "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/osasuna.png"
    },
    "played": 17,
    "won": 5,
@@ -350,7 +364,8 @@
     "name": "Valencia",
     "name_ar": "فالنسيا",
     "slug": "valencia",
-    "url": "https://khedmetak-eg.github.io/livekora/team/valencia/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/valencia/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/valencia.png"
    },
    "played": 17,
    "won": 4,
@@ -374,7 +389,8 @@
     "name": "Getafe",
     "name_ar": "خيتافي",
     "slug": "getafe",
-    "url": "https://khedmetak-eg.github.io/livekora/team/getafe/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/getafe/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/getafe.png"
    },
    "played": 17,
    "won": 4,
@@ -398,7 +414,8 @@
     "name": "Celta",
     "name_ar": "سيلتا فيغو",
     "slug": "celta",
-    "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/celta/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/celta.png"
    },
    "played": 17,
    "won": 2,
@@ -422,7 +439,8 @@
     "name": "Levante",
     "name_ar": "ليفانتي",
     "slug": "levante",
-    "url": "https://khedmetak-eg.github.io/livekora/team/levante/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/levante/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/levante.png"
    },
    "played": 17,
    "won": 2,
@@ -446,7 +464,8 @@
     "name": "Elche",
     "name_ar": "إلتشي",
     "slug": "elche",
-    "url": "https://khedmetak-eg.github.io/livekora/team/elche/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/elche/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/elche.png"
    },
    "played": 17,
    "won": 2,
@@ -470,7 +489,8 @@
     "name": "Malaga",
     "name_ar": "مالقا",
     "slug": "malaga",
-    "url": "https://khedmetak-eg.github.io/livekora/team/malaga/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/malaga/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/malaga.png"
    },
    "played": 17,
    "won": 0,

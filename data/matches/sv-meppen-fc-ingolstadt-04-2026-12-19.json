@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "sv-meppen-fc-ingolstadt-04-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "SV Meppen",
   "name_ar": "ميبين",
   "slug": "sv-meppen",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
+  "crest": null
  },
  "away": {
   "name": "FC Ingolstadt 04",
   "name_ar": "إنغولشتات",
   "slug": "fc-ingolstadt-04",
-  "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
+  "crest": null
  },
  "date": "2026-12-19",
  "kickoff": "17:30",

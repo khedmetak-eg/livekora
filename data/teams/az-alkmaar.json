@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "az-alkmaar",
  "name": "AZ Alkmaar",
  "name_ar": "ألكمار",
  "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/az-alkmaar.png",
  "league": {
   "id": "N1",
   "name_ar": "الدوري الهولندي",
@@ -35,7 +36,8 @@
     "name": "Excelsior",
     "name_ar": "إكسلسيور",
     "slug": "excelsior",
-    "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/excelsior.png"
    },
    "home": false,
    "goals_for": 3,
@@ -48,7 +50,8 @@
     "name": "Nijmegen",
     "name_ar": "نيميغن",
     "slug": "nijmegen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nijmegen.png"
    },
    "home": true,
    "goals_for": 0,
@@ -61,7 +64,8 @@
     "name": "PSV Eindhoven",
     "name_ar": "آيندهوفن",
     "slug": "psv-eindhoven",
-    "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/psv-eindhoven.png"
    },
    "home": true,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "Zwolle",
     "name_ar": "زفوله",
     "slug": "zwolle",
-    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/zwolle.png"
    },
    "home": false,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Sparta Rotterdam",
     "name_ar": "سبارتا روتردام",
     "slug": "sparta-rotterdam",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sparta-rotterdam.png"
    },
    "home": false,
    "goals_for": 5,
@@ -100,7 +106,8 @@
     "name": "Groningen",
     "name_ar": "خرونينغن",
     "slug": "groningen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/groningen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/groningen.png"
    },
    "home": true,
    "goals_for": 4,

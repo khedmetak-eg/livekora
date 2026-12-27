@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "benfica-sp-braga-2026-12-14",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Benfica",
   "name_ar": "بنفيكا",
   "slug": "benfica",
-  "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/benfica/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/benfica.png"
  },
  "away": {
   "name": "Sp Braga",
   "name_ar": "براغا",
   "slug": "sp-braga",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
  },
  "date": "2026-12-14",
  "kickoff": "22:15",

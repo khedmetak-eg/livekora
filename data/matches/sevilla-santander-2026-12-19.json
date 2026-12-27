@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "sevilla-santander-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Sevilla",
   "name_ar": "إشبيلية",
   "slug": "sevilla",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sevilla.png"
  },
  "away": {
   "name": "Santander",
   "name_ar": "راسينغ سانتاندير",
   "slug": "santander",
-  "url": "https://khedmetak-eg.github.io/livekora/team/santander/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/santander/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santander.png"
  },
  "date": "2026-12-19",
  "kickoff": "14:00",

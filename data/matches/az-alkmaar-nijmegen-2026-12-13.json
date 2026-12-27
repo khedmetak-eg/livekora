@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "az-alkmaar-nijmegen-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "AZ Alkmaar",
   "name_ar": "ألكمار",
   "slug": "az-alkmaar",
-  "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/az-alkmaar.png"
  },
  "away": {
   "name": "Nijmegen",
   "name_ar": "نيميغن",
   "slug": "nijmegen",
-  "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nijmegen.png"
  },
  "date": "2026-12-13",
  "kickoff": "16:45",

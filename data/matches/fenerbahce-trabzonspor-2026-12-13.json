@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "fenerbahce-trabzonspor-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Fenerbahce",
   "name_ar": "فنربخشة",
   "slug": "fenerbahce",
-  "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/",
+  "crest": null
  },
  "away": {
   "name": "Trabzonspor",
   "name_ar": "طرابزون سبور",
   "slug": "trabzonspor",
-  "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/",
+  "crest": null
  },
  "date": "2026-12-13",
  "kickoff": "15:00",

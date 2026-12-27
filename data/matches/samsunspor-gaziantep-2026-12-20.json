@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "samsunspor-gaziantep-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Samsunspor",
   "name_ar": "سامسون سبور",
   "slug": "samsunspor",
-  "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/",
+  "crest": null
  },
  "away": {
   "name": "Gaziantep",
   "name_ar": "غازي عنتاب",
   "slug": "gaziantep",
-  "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/",
+  "crest": null
  },
  "date": "2026-12-20",
  "kickoff": "12:00",

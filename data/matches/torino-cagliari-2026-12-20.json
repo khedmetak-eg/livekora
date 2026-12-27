@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "torino-cagliari-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Torino",
   "name_ar": "تورينو",
   "slug": "torino",
-  "url": "https://khedmetak-eg.github.io/livekora/team/torino/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/torino/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/torino.png"
  },
  "away": {
   "name": "Cagliari",
   "name_ar": "كالياري",
   "slug": "cagliari",
-  "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cagliari.png"
  },
  "date": "2026-12-20",
  "kickoff": "15:00",

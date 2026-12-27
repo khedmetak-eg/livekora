@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "schalke-04-mgladbach-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Schalke 04",
   "name_ar": "شالكه",
   "slug": "schalke-04",
-  "url": "https://khedmetak-eg.github.io/livekora/team/schalke-04/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/schalke-04/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/schalke-04.png"
  },
  "away": {
   "name": "M'gladbach",
   "name_ar": "بوروسيا مونشنغلادباخ",
   "slug": "mgladbach",
-  "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/mgladbach.png"
  },
  "date": "2026-12-20",
  "kickoff": "19:30",

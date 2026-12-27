@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "nijmegen-den-haag-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Nijmegen",
   "name_ar": "نيميغن",
   "slug": "nijmegen",
-  "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nijmegen.png"
  },
  "away": {
   "name": "Den Haag",
   "name_ar": "دن هاخ",
   "slug": "den-haag",
-  "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/den-haag.png"
  },
  "date": "2026-12-20",
  "kickoff": "12:15",

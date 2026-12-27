@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "celta-ath-madrid-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Celta",
   "name_ar": "سيلتا فيغو",
   "slug": "celta",
-  "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/celta/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/celta.png"
  },
  "away": {
   "name": "Ath Madrid",
   "name_ar": "أتلتيكو مدريد",
   "slug": "ath-madrid",
-  "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-madrid.png"
  },
  "date": "2026-12-20",
  "kickoff": "16:15",

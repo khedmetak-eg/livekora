@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "como",
  "name": "Como",
  "name_ar": "كومو",
  "url": "https://khedmetak-eg.github.io/livekora/team/como/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/como.png",
  "league": {
   "id": "I1",
   "name_ar": "الدوري الإيطالي",
@@ -35,7 +36,8 @@
     "name": "Milan",
     "name_ar": "ميلان",
     "slug": "milan",
-    "url": "https://khedmetak-eg.github.io/livekora/team/milan/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
    },
    "home": false,
    "goals_for": 1,
@@ -48,7 +50,8 @@
     "name": "Bologna",
     "name_ar": "بولونيا",
     "slug": "bologna",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bologna/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/bologna/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bologna.png"
    },
    "home": true,
    "goals_for": 2,
@@ -61,7 +64,8 @@
     "name": "Monza",
     "name_ar": "مونزا",
     "slug": "monza",
-    "url": "https://khedmetak-eg.github.io/livekora/team/monza/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/monza/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monza.png"
    },
    "home": false,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "Juventus",
     "name_ar": "يوفنتوس",
     "slug": "juventus",
-    "url": "https://khedmetak-eg.github.io/livekora/team/juventus/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/juventus/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/juventus.png"
    },
    "home": true,
    "goals_for": 3,
@@ -87,7 +92,8 @@
     "name": "Cagliari",
     "name_ar": "كالياري",
     "slug": "cagliari",
-    "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cagliari.png"
    },
    "home": true,
    "goals_for": 2,
@@ -100,7 +106,8 @@
     "name": "Inter",
     "name_ar": "إنتر ميلان",
     "slug": "inter",
-    "url": "https://khedmetak-eg.github.io/livekora/team/inter/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/inter/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/inter.png"
    },
    "home": false,
    "goals_for": 0,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "millwall-charlton-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Millwall",
   "name_ar": "ميلوول",
   "slug": "millwall",
-  "url": "https://khedmetak-eg.github.io/livekora/team/millwall/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/millwall/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/millwall.png"
  },
  "away": {
   "name": "Charlton",
   "name_ar": "تشارلتون",
   "slug": "charlton",
-  "url": "https://khedmetak-eg.github.io/livekora/team/charlton/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/charlton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/charlton.png"
  },
  "date": "2026-12-19",
  "kickoff": "14:30",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "elversberg-hamburg-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Elversberg",
   "name_ar": "إلفرسبيرغ",
   "slug": "elversberg",
-  "url": "https://khedmetak-eg.github.io/livekora/team/elversberg/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/elversberg/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/elversberg.png"
  },
  "away": {
   "name": "Hamburg",
   "name_ar": "هامبورغ",
   "slug": "hamburg",
-  "url": "https://khedmetak-eg.github.io/livekora/team/hamburg/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/hamburg/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hamburg.png"
  },
  "date": "2026-12-19",
  "kickoff": "15:30",

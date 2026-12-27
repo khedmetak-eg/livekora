@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -20,13 +20,15 @@
       "name": "Genclerbirligi",
       "name_ar": "غنجر بيرليغي",
       "slug": "genclerbirligi",
-      "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/",
+      "crest": null
      },
      "away": {
       "name": "Corum",
       "name_ar": "تشوروم سبور",
       "slug": "corum",
-      "url": "https://khedmetak-eg.github.io/livekora/team/corum/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/corum/",
+      "crest": null
      },
      "date": "2026-12-20",
      "kickoff": "09:30",
@@ -48,13 +50,15 @@
       "name": "Samsunspor",
       "name_ar": "سامسون سبور",
       "slug": "samsunspor",
-      "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/",
+      "crest": null
      },
      "away": {
       "name": "Gaziantep",
       "name_ar": "غازي عنتاب",
       "slug": "gaziantep",
-      "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/",
+      "crest": null
      },
      "date": "2026-12-20",
      "kickoff": "12:00",
@@ -76,13 +80,15 @@
       "name": "Nijmegen",
       "name_ar": "نيميغن",
       "slug": "nijmegen",
-      "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nijmegen.png"
      },
      "away": {
       "name": "Den Haag",
       "name_ar": "دن هاخ",
       "slug": "den-haag",
-      "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/den-haag.png"
      },
      "date": "2026-12-20",
      "kickoff": "12:15",
@@ -104,13 +110,15 @@
       "name": "Fiorentina",
       "name_ar": "فيورنتينا",
       "slug": "fiorentina",
-      "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fiorentina.png"
      },
      "away": {
       "name": "Bologna",
       "name_ar": "بولونيا",
       "slug": "bologna",
-      "url": "https://khedmetak-eg.github.io/livekora/team/bologna/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/bologna/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bologna.png"
      },
      "date": "2026-12-20",
      "kickoff": "12:30",
@@ -132,13 +140,15 @@
       "name": "Vallecano",
       "name_ar": "رايو فاييكانو",
       "slug": "vallecano",
-      "url": "https://khedmetak-eg.github.io/livekora/team/vallecano/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/vallecano/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vallecano.png"
      },
      "away": {
       "name": "Malaga",
       "name_ar": "مالقا",
       "slug": "malaga",
-      "url": "https://khedmetak-eg.github.io/livekora/team/malaga/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/malaga/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/malaga.png"
      },
      "date": "2026-12-20",
      "kickoff": "14:00",
@@ -160,13 +170,15 @@
       "name": "Cambuur",
       "name_ar": "كامبور",
       "slug": "cambuur",
-      "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cambuur.png"
      },
      "away": {
       "name": "Groningen",
       "name_ar": "خرونينغن",
       "slug": "groningen",
-      "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/groningen/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/groningen.png"
      },
      "date": "2026-12-20",
      "kickoff": "14:30",
@@ -188,13 +200,15 @@
       "name": "Feyenoord",
       "name_ar": "فينورد",
       "slug": "feyenoord",
-      "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/feyenoord.png"
      },
      "away": {
       "name": "Twente",
       "name_ar": "تفينتي",
       "slug": "twente",
-      "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/twente/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/twente.png"
      },
      "date": "2026-12-20",
      "kickoff": "14:30",
@@ -216,13 +230,15 @@
       "name": "1. FC Heidenheim 1846",
       "name_ar": "هايدنهايم",
       "slug": "1-fc-heidenheim-1846",
-      "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/",
+      "crest": null
      },
      "away": {
       "name": "Eintracht Braunschweig",
       "name_ar": "أينتراخت براونشفايغ",
       "slug": "eintracht-braunschweig",
-      "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/",
+      "crest": null
      },
      "date": "2026-12-20",
      "kickoff": "14:30",
@@ -244,13 +260,15 @@
       "name": "Hannover 96",
       "name_ar": "هانوفر 96",
       "slug": "hannover-96",
-      "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/",
+      "crest": null
      },
      "away": {
       "name": "1. FC Kaiserslautern",
       "name_ar": "كايزرسلاوترن",
       "slug": "1-fc-kaiserslautern",
-      "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/",
+      "crest": null
      },
      "date": "2026-12-20",
      "kickoff": "14:30",
@@ -272,13 +290,15 @@
       "name": "SV Darmstadt 98",
       "name_ar": "دارمشتات 98",
       "slug": "sv-darmstadt-98",
-      "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/",
+      "crest": null
      },
      "away": {
       "name": "SpVgg Greuther Fürth",
       "name_ar": "غرويتر فورت",
       "slug": "spvgg-greuther-furth",
-      "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/",
+      "crest": null
      },
      "date": "2026-12-20",
      "kickoff": "14:30",
@@ -300,13 +320,15 @@
       "name": "VfB Stuttgart II",
       "name_ar": "شتوتغارت 2",
       "slug": "vfb-stuttgart-ii",
-      "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
+      "crest": null
      },
      "away": {
       "name": "1. FC Saarbrücken",
       "name_ar": "ساربروكن",
       "slug": "1-fc-saarbrucken",
-      "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/",
+      "crest": null
      },
      "date": "2026-12-20",
      "kickoff": "14:30",
@@ -328,13 +350,15 @@
       "name": "Torino",
       "name_ar": "تورينو",
       "slug": "torino",
-      "url": "https://khedmetak-eg.github.io/livekora/team/torino/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/torino/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/torino.png"
      },
      "away": {
       "name": "Cagliari",
       "name_ar": "كالياري",
       "slug": "cagliari",
-      "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cagliari.png"
      },
      "date": "2026-12-20",
      "kickoff": "15:00",
@@ -356,13 +380,15 @@
       "name": "Venezia",
       "name_ar": "فينيسيا",
       "slug": "venezia",
-      "url": "https://khedmetak-eg.github.io/livekora/team/venezia/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/venezia/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/venezia.png"
      },
      "away": {
       "name": "Monza",
       "name_ar": "مونزا",
       "slug": "monza",
-      "url": "https://khedmetak-eg.github.io/livekora/team/monza/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/monza/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monza.png"
      },
      "date": "2026-12-20",
      "kickoff": "15:00",
@@ -384,13 +410,15 @@
       "name": "Besiktas",
       "name_ar": "بشكتاش",
       "slug": "besiktas",
-      "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/",
+      "crest": null
      },
      "away": {
       "name": "Rizespor",
       "name_ar": "ريزا سبور",
       "slug": "rizespor",
-      "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/",
+      "crest": null
      },
      "date": "2026-12-20",
      "kickoff": "15:00",
@@ -412,13 +440,15 @@
       "name": "Freiburg",
       "name_ar": "فرايبورغ",
       "slug": "freiburg",
-      "url": "https://khedmetak-eg.github.io/livekora/team/freiburg/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/freiburg/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/freiburg.png"
      },
      "away": {
       "name": "Stuttgart",
       "name_ar": "شتوتغارت",
       "slug": "stuttgart",
-      "url": "https://khedmetak-eg.github.io/livekora/team/stuttgart/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/stuttgart/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/stuttgart.png"
      },
      "date": "2026-12-20",
      "kickoff": "15:30",
@@ -440,13 +470,15 @@
       "name": "Brighton",
       "name_ar": "برايتون",
       "slug": "brighton",
-      "url": "https://khedmetak-eg.github.io/livekora/team/brighton/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
      },
      "away": {
       "name": "Ipswich",
       "name_ar": "إبسويتش تاون",
       "slug": "ipswich",
-      "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
      },
      "date": "2026-12-20",
      "kickoff": "16:00",
@@ -468,13 +500,15 @@
       "name": "Nott'm Forest",
       "name_ar": "نوتنغهام فورست",
       "slug": "nottm-forest",
-      "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
      },
      "away": {
       "name": "Everton",
       "name_ar": "إيفرتون",
       "slug": "everton",
-      "url": "https://khedmetak-eg.github.io/livekora/team/everton/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
      },
      "date": "2026-12-20",
      "kickoff": "16:00",
@@ -496,13 +530,15 @@
       "name": "Sunderland",
       "name_ar": "سندرلاند",
       "slug": "sunderland",
-      "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
      },
      "away": {
       "name": "Crystal Palace",
       "name_ar": "كريستال بالاس",
       "slug": "crystal-palace",
-      "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
      },
      "date": "2026-12-20",
      "kickoff": "16:00",
@@ -524,13 +560,15 @@
       "name": "Celta",
       "name_ar": "سيلتا فيغو",
       "slug": "celta",
-      "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/celta/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/celta.png"
      },
      "away": {
       "name": "Ath Madrid",
       "name_ar": "أتلتيكو مدريد",
       "slug": "ath-madrid",
-      "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-madrid.png"
      },
      "date": "2026-12-20",
      "kickoff": "16:15",
@@ -552,13 +590,15 @@
       "name": "Go Ahead Eagles",
       "name_ar": "غو أهيد إيغلز",
       "slug": "go-ahead-eagles",
-      "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/go-ahead-eagles.png"
      },
      "away": {
       "name": "Ajax",
       "name_ar": "أياكس",
       "slug": "ajax",
-      "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/ajax/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ajax.png"
      },
      "date": "2026-12-20",
      "kickoff": "16:45",
@@ -580,13 +620,15 @@
       "name": "Union Berlin",
       "name_ar": "أونيون برلين",
       "slug": "union-berlin",
-      "url": "https://khedmetak-eg.github.io/livekora/team/union-berlin/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/union-berlin/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/union-berlin.png"
      },
      "away": {
       "name": "Hoffenheim",
       "name_ar": "هوفنهايم",
       "slug": "hoffenheim",
-      "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hoffenheim.png"
      },
      "date": "2026-12-20",
      "kickoff": "17:30",
@@ -608,13 +650,15 @@
       "name": "Nacional",
       "name_ar": "ناسيونال",
       "slug": "nacional",
-      "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
      },
      "away": {
       "name": "Moreirense",
       "name_ar": "موريرينسي",
       "slug": "moreirense",
-      "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/moreirense.png"
      },
      "date": "2026-12-20",
      "kickoff": "17:30",
@@ -636,13 +680,15 @@
       "name": "SC Verl",
       "name_ar": "فيرل",
       "slug": "sc-verl",
-      "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/",
+      "crest": null
      },
      "away": {
       "name": "TSV Havelse",
       "name_ar": "هافيلزه",
       "slug": "tsv-havelse",
-      "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/",
+      "crest": null
      },
      "date": "2026-12-20",
      "kickoff": "17:30",
@@ -664,13 +710,15 @@
       "name": "Genoa",
       "name_ar": "جنوى",
       "slug": "genoa",
-      "url": "https://khedmetak-eg.github.io/livekora/team/genoa/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/genoa/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genoa.png"
      },
      "away": {
       "name": "Udinese",
       "name_ar": "أودينيزي",
       "slug": "udinese",
-      "url": "https://khedmetak-eg.github.io/livekora/team/udinese/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/udinese/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/udinese.png"
      },
      "date": "2026-12-20",
      "kickoff": "18:00",
@@ -692,13 +740,15 @@
       "name": "Arsenal",
       "name_ar": "أرسنال",
       "slug": "arsenal",
-      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
      },
      "away": {
       "name": "Man United",
       "name_ar": "مانشستر يونايتد",
       "slug": "man-united",
-      "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
      },
      "date": "2026-12-20",
      "kickoff": "18:30",
@@ -720,13 +770,15 @@
       "name": "Alaves",
       "name_ar": "ألافيس",
       "slug": "alaves",
-      "url": "https://khedmetak-eg.github.io/livekora/team/alaves/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/alaves/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alaves.png"
      },
      "away": {
       "name": "Elche",
       "name_ar": "إلتشي",
       "slug": "elche",
-      "url": "https://khedmetak-eg.github.io/livekora/team/elche/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/elche/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/elche.png"
      },
      "date": "2026-12-20",
      "kickoff": "18:30",
@@ -748,13 +800,15 @@
       "name": "Getafe",
       "name_ar": "خيتافي",
       "slug": "getafe",
-      "url": "https://khedmetak-eg.github.io/livekora/team/getafe/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/getafe/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/getafe.png"
      },
      "away": {
       "name": "Levante",
       "name_ar": "ليفانتي",
       "slug": "levante",
-      "url": "https://khedmetak-eg.github.io/livekora/team/levante/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/levante/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/levante.png"
      },
      "date": "2026-12-20",
      "kickoff": "18:30",
@@ -776,13 +830,15 @@
       "name": "Schalke 04",
       "name_ar": "شالكه",
       "slug": "schalke-04",
-      "url": "https://khedmetak-eg.github.io/livekora/team/schalke-04/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/schalke-04/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/schalke-04.png"
      },
      "away": {
       "name": "M'gladbach",
       "name_ar": "بوروسيا مونشنغلادباخ",
       "slug": "mgladbach",
-      "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/mgladbach.png"
      },
      "date": "2026-12-20",
      "kickoff": "19:30",
@@ -804,13 +860,15 @@
       "name": "Estrela",
       "name_ar": "إستريلا",
       "slug": "estrela",
-      "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/estrela/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estrela.png"
      },
      "away": {
       "name": "Maritimo",
       "name_ar": "ماريتيمو",
       "slug": "maritimo",
-      "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
      },
      "date": "2026-12-20",
      "kickoff": "20:00",
@@ -832,13 +890,15 @@
       "name": "PSV Eindhoven",
       "name_ar": "آيندهوفن",
       "slug": "psv-eindhoven",
-      "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/psv-eindhoven.png"
      },
      "away": {
       "name": "Zwolle",
       "name_ar": "زفوله",
       "slug": "zwolle",
-      "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/zwolle.png"
      },
      "date": "2026-12-20",
      "kickoff": "20:00",
@@ -860,13 +920,15 @@
       "name": "Fortuna Düsseldorf",
       "name_ar": "فورتونا دوسلدورف",
       "slug": "fortuna-dusseldorf",
-      "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/",
+      "crest": null
      },
      "away": {
       "name": "Rot-Weiss Essen",
       "name_ar": "روت فايس إيسن",
       "slug": "rot-weiss-essen",
-      "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/",
+      "crest": null
      },
      "date": "2026-12-20",
      "kickoff": "20:30",
@@ -888,13 +950,15 @@
       "name": "Atalanta",
       "name_ar": "أتالانتا",
       "slug": "atalanta",
-      "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/atalanta.png"
      },
      "away": {
       "name": "Napoli",
       "name_ar": "نابولي",
       "slug": "napoli",
-      "url": "https://khedmetak-eg.github.io/livekora/team/napoli/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/napoli/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/napoli.png"
      },
      "date": "2026-12-20",
      "kickoff": "20:45",
@@ -916,13 +980,15 @@
       "name": "La Coruna",
       "name_ar": "ديبورتيفو لاكورونيا",
       "slug": "la-coruna",
-      "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/la-coruna.png"
      },
      "away": {
       "name": "Real Madrid",
       "name_ar": "ريال مدريد",
       "slug": "real-madrid",
-      "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/real-madrid.png"
      },
      "date": "2026-12-20",
      "kickoff": "21:00",
@@ -944,13 +1010,15 @@
       "name": "Santa Clara",
       "name_ar": "سانتا كلارا",
       "slug": "santa-clara",
-      "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
      },
      "away": {
       "name": "Guimaraes",
       "name_ar": "فيتوريا غيماريش",
       "slug": "guimaraes",
-      "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/guimaraes.png"
      },
      "date": "2026-12-20",
      "kickoff": "22:30",
@@ -977,13 +1045,15 @@
       "name": "Trabzonspor",
       "name_ar": "طرابزون سبور",
       "slug": "trabzonspor",
-      "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/",
+      "crest": null
      },
      "away": {
       "name": "Kocaelispor",
       "name_ar": "كوجالي سبور",
       "slug": "kocaelispor",
-      "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/",
+      "crest": null
      },
      "date": "2026-12-21",
      "kickoff": "16:00",
@@ -1005,13 +1075,15 @@
       "name": "Rio Ave",
       "name_ar": "ريو أفي",
       "slug": "rio-ave",
-      "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rio-ave.png"
      },
      "away": {
       "name": "Benfica",
       "name_ar": "بنفيكا",
       "slug": "benfica",
-      "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/benfica/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/benfica.png"
      },
      "date": "2026-12-21",
      "kickoff": "20:45",
@@ -1033,13 +1105,15 @@
       "name": "Ath Bilbao",
       "name_ar": "أتلتيك بلباو",
       "slug": "ath-bilbao",
-      "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-bilbao.png"
      },
      "away": {
       "name": "Betis",
       "name_ar": "ريال بيتيس",
       "slug": "betis",
-      "url": "https://khedmetak-eg.github.io/livekora/team/betis/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/betis/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/betis.png"
      },
      "date": "2026-12-21",
      "kickoff": "21:00",
@@ -1061,13 +1135,15 @@
       "name": "Chelsea",
       "name_ar": "تشيلسي",
       "slug": "chelsea",
-      "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
      },
      "away": {
       "name": "Aston Villa",
       "name_ar": "أستون فيلا",
       "slug": "aston-villa",
-      "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
      },
      "date": "2026-12-21",
      "kickoff": "22:00",
@@ -1089,13 +1165,15 @@
       "name": "Famalicao",
       "name_ar": "فاماليكاو",
       "slug": "famalicao",
-      "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/famalicao.png"
      },
      "away": {
       "name": "Porto",
       "name_ar": "بورتو",
       "slug": "porto",
-      "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/porto.png"
      },
      "date": "2026-12-21",
      "kickoff": "22:45",
@@ -1122,13 +1200,15 @@
       "name": "Sp Braga",
       "name_ar": "براغا",
       "slug": "sp-braga",
-      "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
      },
      "away": {
       "name": "Academico Viseu",
       "name_ar": "أكاديميكو فيزيو",
       "slug": "academico-viseu",
-      "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/academico-viseu.png"
      },
      "date": "2026-12-22",
      "kickoff": "20:45",
@@ -1150,13 +1230,15 @@
       "name": "Sp Lisbon",
       "name_ar": "سبورتينغ لشبونة",
       "slug": "sp-lisbon",
-      "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
      },
      "away": {
       "name": "Estoril",
       "name_ar": "إستوريل",
       "slug": "estoril",
-      "url": "https://khedmetak-eg.github.io/livekora/team/estoril/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/estoril/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estoril.png"
      },
      "date": "2026-12-22",
      "kickoff": "22:45",
@@ -1183,13 +1265,15 @@
       "name": "Coventry",
       "name_ar": "كوفنتري سيتي",
       "slug": "coventry",
-      "url": "https://khedmetak-eg.github.io/livekora/team/coventry/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/coventry/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/coventry.png"
      },
      "away": {
       "name": "Chelsea",
       "name_ar": "تشيلسي",
       "slug": "chelsea",
-      "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
      },
      "date": "2026-12-27",
      "kickoff": "16:00",
@@ -1208,13 +1292,15 @@
       "name": "Santa Clara",
       "name_ar": "سانتا كلارا",
       "slug": "santa-clara",
-      "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
      },
      "away": {
       "name": "Estrela",
       "name_ar": "إستريلا",
       "slug": "estrela",
-      "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/estrela/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estrela.png"
      },
      "date": "2026-12-27",
      "kickoff": "17:30",
@@ -1233,13 +1319,15 @@
       "name": "Man United",
       "name_ar": "مانشستر يونايتد",
       "slug": "man-united",
-      "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
      },
      "away": {
       "name": "Nott'm Forest",
       "name_ar": "نوتنغهام فورست",
       "slug": "nottm-forest",
-      "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
      },
      "date": "2026-12-27",
      "kickoff": "18:30",
@@ -1258,13 +1346,15 @@
       "name": "Crystal Palace",
       "name_ar": "كريستال بالاس",
       "slug": "crystal-palace",
-      "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
      },
      "away": {
       "name": "Arsenal",
       "name_ar": "أرسنال",
       "slug": "arsenal",
-      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
      },
      "date": "2026-12-27",
      "kickoff": "21:00",
@@ -1288,13 +1378,15 @@
       "name": "Maritimo",
       "name_ar": "ماريتيمو",
       "slug": "maritimo",
-      "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
      },
      "away": {
       "name": "Sp Braga",
       "name_ar": "براغا",
       "slug": "sp-braga",
-      "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
      },
      "date": "2026-12-28",
      "kickoff": "20:00",
@@ -1313,13 +1405,15 @@
       "name": "Gil Vicente",
       "name_ar": "جيل فيسنتي",
       "slug": "gil-vicente",
-      "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/gil-vicente.png"
      },
      "away": {
       "name": "Arouca",
       "name_ar": "أروكا",
       "slug": "arouca",
-      "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/arouca/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arouca.png"
      },
      "date": "2026-12-28",
      "kickoff": "20:45",
@@ -1338,13 +1432,15 @@
       "name": "Porto",
       "name_ar": "بورتو",
       "slug": "porto",
-      "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/porto.png"
      },
      "away": {
       "name": "Nacional",
       "name_ar": "ناسيونال",
       "slug": "nacional",
-      "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+      "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
      },
      "date": "2026-12-28",
      "kickoff": "22:45",

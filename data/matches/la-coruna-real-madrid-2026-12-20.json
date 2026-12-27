@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "la-coruna-real-madrid-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "La Coruna",
   "name_ar": "ديبورتيفو لاكورونيا",
   "slug": "la-coruna",
-  "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/la-coruna.png"
  },
  "away": {
   "name": "Real Madrid",
   "name_ar": "ريال مدريد",
   "slug": "real-madrid",
-  "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/real-madrid.png"
  },
  "date": "2026-12-20",
  "kickoff": "21:00",

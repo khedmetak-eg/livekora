@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "telstar-willem-ii-2026-12-18",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Telstar",
   "name_ar": "تيلستار",
   "slug": "telstar",
-  "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/telstar/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/telstar.png"
  },
  "away": {
   "name": "Willem II",
   "name_ar": "فيليم الثاني",
   "slug": "willem-ii",
-  "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/willem-ii.png"
  },
  "date": "2026-12-18",
  "kickoff": "20:00",

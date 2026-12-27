@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "santa-clara",
  "name": "Santa Clara",
  "name_ar": "سانتا كلارا",
  "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png",
  "league": {
   "id": "P1",
   "name_ar": "الدوري البرتغالي",
@@ -35,7 +36,8 @@
     "name": "Guimaraes",
     "name_ar": "فيتوريا غيماريش",
     "slug": "guimaraes",
-    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/guimaraes.png"
    },
    "home": true,
    "goals_for": 1,
@@ -48,7 +50,8 @@
     "name": "Estoril",
     "name_ar": "إستوريل",
     "slug": "estoril",
-    "url": "https://khedmetak-eg.github.io/livekora/team/estoril/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/estoril/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estoril.png"
    },
    "home": false,
    "goals_for": 0,
@@ -61,7 +64,8 @@
     "name": "Porto",
     "name_ar": "بورتو",
     "slug": "porto",
-    "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/porto.png"
    },
    "home": true,
    "goals_for": 2,
@@ -74,7 +78,8 @@
     "name": "Moreirense",
     "name_ar": "موريرينسي",
     "slug": "moreirense",
-    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/moreirense.png"
    },
    "home": false,
    "goals_for": 2,
@@ -87,7 +92,8 @@
     "name": "Gil Vicente",
     "name_ar": "جيل فيسنتي",
     "slug": "gil-vicente",
-    "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/gil-vicente.png"
    },
    "home": true,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Maritimo",
     "name_ar": "ماريتيمو",
     "slug": "maritimo",
-    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
    },
    "home": false,
    "goals_for": 2,
@@ -118,13 +125,15 @@
     "name": "Santa Clara",
     "name_ar": "سانتا كلارا",
     "slug": "santa-clara",
-    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
    },
    "away": {
     "name": "Estrela",
     "name_ar": "إستريلا",
     "slug": "estrela",
-    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estrela.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/santa-clara-estrela-2026-12-27/"
   }

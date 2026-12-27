@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "west-brom-sheffield-united-2026-12-18",
  "league": {
@@ -11,13 +11,15 @@
   "name": "West Brom",
   "name_ar": "وست بروميتش",
   "slug": "west-brom",
-  "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-brom.png"
  },
  "away": {
   "name": "Sheffield United",
   "name_ar": "شيفيلد يونايتد",
   "slug": "sheffield-united",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png"
  },
  "date": "2026-12-18",
  "kickoff": "22:00",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "la-coruna-ath-bilbao-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "La Coruna",
   "name_ar": "ديبورتيفو لاكورونيا",
   "slug": "la-coruna",
-  "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/la-coruna.png"
  },
  "away": {
   "name": "Ath Bilbao",
   "name_ar": "أتلتيك بلباو",
   "slug": "ath-bilbao",
-  "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-bilbao.png"
  },
  "date": "2026-12-13",
  "kickoff": "16:15",

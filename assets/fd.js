@@ -247,8 +247,8 @@
     try {
       var d = new Date(iso);
       if (isNaN(d.getTime())) return null;
-      return new Intl.DateTimeFormat('en-GB', {
-        timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit', hour12: false
+      return new Intl.DateTimeFormat('ar-EG-u-nu-latn', {
+        timeZone: 'Africa/Cairo', hour: 'numeric', minute: '2-digit', hour12: true
       }).format(d);
     } catch (e) { return null; }
   }
@@ -310,22 +310,48 @@
     try { stampNote(); } catch (e) { }
   }
 
+  var SB_URL = 'https://kcflbapeptqeqfbpttcd.supabase.co';
+  var SB_KEY = 'sb_publishable_BMoO80qwoOzTt18sOSxB3w_zaXuZ_yX';
+
+  function sbScores() {
+    return fetch(SB_URL + '/rest/v1/fd_scores?select=slug,status,minute,home,away,utc_date,updated_at', {
+      cache: 'no-store',
+      headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY }
+    }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  }
+
   function get(path) {
     return fetch(BASE + path, { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; });
   }
 
-  Promise.all([get('/data/fd.json'), get('/data/fd-matches.json')]).then(function (res) {
+  Promise.all([get('/data/fd.json'), get('/data/fd-matches.json'), sbScores()]).then(function (res) {
     var base = res[0] || {};
     var live = res[1] || {};
-    if (!base.teams && !live.matches) return;
+    var sb = res[2];
+    if (!base.teams && !live.matches && !sb) return;
+    var matches = live.matches || base.matches || {};
+    var updated = live.updated || base.updated || null;
+    // the database is refreshed every couple of minutes; the JSON is the fallback
+    if (sb && sb.length) {
+      var newest = null;
+      for (var i = 0; i < sb.length; i++) {
+        var r = sb[i];
+        if (!r || !r.slug) continue;
+        matches[r.slug] = {
+          status: r.status, minute: r.minute, home: r.home, away: r.away, utcDate: r.utc_date
+        };
+        if (r.updated_at && (!newest || r.updated_at > newest)) newest = r.updated_at;
+      }
+      if (newest) updated = newest;
+    }
     D = {
       teams: base.teams || {},
       names: base.names || {},
       leagues: base.leagues || {},
-      matches: live.matches || base.matches || {},
-      updated: live.updated || base.updated || null
+      matches: matches,
+      updated: updated
     };
     if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 1500 });
     else setTimeout(run, 60);

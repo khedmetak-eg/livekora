@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "vfl-osnabruck-fc-st-pauli-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "VfL Osnabrück",
   "name_ar": "أوسنابروك",
   "slug": "vfl-osnabruck",
-  "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/",
+  "crest": null
  },
  "away": {
   "name": "FC St. Pauli",
   "name_ar": "سانت باولي",
   "slug": "fc-st-pauli",
-  "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/",
+  "crest": null
  },
  "date": "2026-12-13",
  "kickoff": "14:30",

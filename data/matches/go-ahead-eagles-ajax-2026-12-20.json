@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "go-ahead-eagles-ajax-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Go Ahead Eagles",
   "name_ar": "غو أهيد إيغلز",
   "slug": "go-ahead-eagles",
-  "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/go-ahead-eagles.png"
  },
  "away": {
   "name": "Ajax",
   "name_ar": "أياكس",
   "slug": "ajax",
-  "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/ajax/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ajax.png"
  },
  "date": "2026-12-20",
  "kickoff": "16:45",

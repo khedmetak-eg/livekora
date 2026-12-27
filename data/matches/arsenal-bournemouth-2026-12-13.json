@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "arsenal-bournemouth-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Arsenal",
   "name_ar": "أرسنال",
   "slug": "arsenal",
-  "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
  },
  "away": {
   "name": "Bournemouth",
   "name_ar": "بورنموث",
   "slug": "bournemouth",
-  "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
  },
  "date": "2026-12-13",
  "kickoff": "16:00",

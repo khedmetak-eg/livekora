@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "for-sittard-sparta-rotterdam-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "For Sittard",
   "name_ar": "فورتونا سيتارد",
   "slug": "for-sittard",
-  "url": "https://khedmetak-eg.github.io/livekora/team/for-sittard/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/for-sittard/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/for-sittard.png"
  },
  "away": {
   "name": "Sparta Rotterdam",
   "name_ar": "سبارتا روتردام",
   "slug": "sparta-rotterdam",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sparta-rotterdam.png"
  },
  "date": "2026-12-19",
  "kickoff": "18:45",

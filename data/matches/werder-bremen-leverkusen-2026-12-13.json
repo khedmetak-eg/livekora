@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "werder-bremen-leverkusen-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Werder Bremen",
   "name_ar": "فيردر بريمن",
   "slug": "werder-bremen",
-  "url": "https://khedmetak-eg.github.io/livekora/team/werder-bremen/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/werder-bremen/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/werder-bremen.png"
  },
  "away": {
   "name": "Leverkusen",
   "name_ar": "باير ليفركوزن",
   "slug": "leverkusen",
-  "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leverkusen.png"
  },
  "date": "2026-12-13",
  "kickoff": "19:30",

@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "juventus",
  "name": "Juventus",
  "name_ar": "يوفنتوس",
  "url": "https://khedmetak-eg.github.io/livekora/team/juventus/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/juventus.png",
  "league": {
   "id": "I1",
   "name_ar": "الدوري الإيطالي",
@@ -35,7 +36,8 @@
     "name": "Roma",
     "name_ar": "روما",
     "slug": "roma",
-    "url": "https://khedmetak-eg.github.io/livekora/team/roma/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/roma/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/roma.png"
    },
    "home": false,
    "goals_for": 3,
@@ -48,7 +50,8 @@
     "name": "Monza",
     "name_ar": "مونزا",
     "slug": "monza",
-    "url": "https://khedmetak-eg.github.io/livekora/team/monza/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/monza/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monza.png"
    },
    "home": true,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Udinese",
     "name_ar": "أودينيزي",
     "slug": "udinese",
-    "url": "https://khedmetak-eg.github.io/livekora/team/udinese/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/udinese/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/udinese.png"
    },
    "home": true,
    "goals_for": 4,
@@ -74,7 +78,8 @@
     "name": "Como",
     "name_ar": "كومو",
     "slug": "como",
-    "url": "https://khedmetak-eg.github.io/livekora/team/como/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/como/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/como.png"
    },
    "home": false,
    "goals_for": 0,
@@ -87,7 +92,8 @@
     "name": "Venezia",
     "name_ar": "فينيسيا",
     "slug": "venezia",
-    "url": "https://khedmetak-eg.github.io/livekora/team/venezia/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/venezia/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/venezia.png"
    },
    "home": true,
    "goals_for": 4,
@@ -100,7 +106,8 @@
     "name": "Fiorentina",
     "name_ar": "فيورنتينا",
     "slug": "fiorentina",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fiorentina.png"
    },
    "home": false,
    "goals_for": 2,

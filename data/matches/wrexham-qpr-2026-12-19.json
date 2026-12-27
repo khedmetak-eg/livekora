@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "wrexham-qpr-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Wrexham",
   "name_ar": "ريكسهام",
   "slug": "wrexham",
-  "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wrexham.png"
  },
  "away": {
   "name": "QPR",
   "name_ar": "كوينز بارك رينجرز",
   "slug": "qpr",
-  "url": "https://khedmetak-eg.github.io/livekora/team/qpr/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/qpr/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
  },
  "date": "2026-12-19",
  "kickoff": "17:00",

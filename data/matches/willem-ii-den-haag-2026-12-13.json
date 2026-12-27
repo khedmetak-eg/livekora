@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "willem-ii-den-haag-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Willem II",
   "name_ar": "فيليم الثاني",
   "slug": "willem-ii",
-  "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/willem-ii.png"
  },
  "away": {
   "name": "Den Haag",
   "name_ar": "دن هاخ",
   "slug": "den-haag",
-  "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/den-haag.png"
  },
  "date": "2026-12-13",
  "kickoff": "14:30",

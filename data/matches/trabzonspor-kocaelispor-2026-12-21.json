@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "trabzonspor-kocaelispor-2026-12-21",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Trabzonspor",
   "name_ar": "طرابزون سبور",
   "slug": "trabzonspor",
-  "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/",
+  "crest": null
  },
  "away": {
   "name": "Kocaelispor",
   "name_ar": "كوجالي سبور",
   "slug": "kocaelispor",
-  "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/",
+  "crest": null
  },
  "date": "2026-12-21",
  "kickoff": "16:00",

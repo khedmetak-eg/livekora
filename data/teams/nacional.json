@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "nacional",
  "name": "Nacional",
  "name_ar": "ناسيونال",
  "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png",
  "league": {
   "id": "P1",
   "name_ar": "الدوري البرتغالي",
@@ -35,7 +36,8 @@
     "name": "Moreirense",
     "name_ar": "موريرينسي",
     "slug": "moreirense",
-    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/moreirense.png"
    },
    "home": true,
    "goals_for": 1,
@@ -48,7 +50,8 @@
     "name": "Casa Pia",
     "name_ar": "كازا بيا",
     "slug": "casa-pia",
-    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/casa-pia.png"
    },
    "home": false,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Benfica",
     "name_ar": "بنفيكا",
     "slug": "benfica",
-    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/benfica.png"
    },
    "home": true,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "Maritimo",
     "name_ar": "ماريتيمو",
     "slug": "maritimo",
-    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
    },
    "home": false,
    "goals_for": 2,
@@ -87,7 +92,8 @@
     "name": "Academico Viseu",
     "name_ar": "أكاديميكو فيزيو",
     "slug": "academico-viseu",
-    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/academico-viseu.png"
    },
    "home": true,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Arouca",
     "name_ar": "أروكا",
     "slug": "arouca",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arouca.png"
    },
    "home": false,
    "goals_for": 0,
@@ -118,13 +125,15 @@
     "name": "Porto",
     "name_ar": "بورتو",
     "slug": "porto",
-    "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/porto.png"
    },
    "away": {
     "name": "Nacional",
     "name_ar": "ناسيونال",
     "slug": "nacional",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/porto-nacional-2026-12-28/"
   }

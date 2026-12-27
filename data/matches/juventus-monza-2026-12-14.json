@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "juventus-monza-2026-12-14",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Juventus",
   "name_ar": "يوفنتوس",
   "slug": "juventus",
-  "url": "https://khedmetak-eg.github.io/livekora/team/juventus/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/juventus/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/juventus.png"
  },
  "away": {
   "name": "Monza",
   "name_ar": "مونزا",
   "slug": "monza",
-  "url": "https://khedmetak-eg.github.io/livekora/team/monza/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/monza/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monza.png"
  },
  "date": "2026-12-14",
  "kickoff": "20:45",

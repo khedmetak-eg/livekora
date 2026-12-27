@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "swansea-preston-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Swansea",
   "name_ar": "سوانزي سيتي",
   "slug": "swansea",
-  "url": "https://khedmetak-eg.github.io/livekora/team/swansea/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/swansea/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/swansea.png"
  },
  "away": {
   "name": "Preston",
   "name_ar": "بريستون",
   "slug": "preston",
-  "url": "https://khedmetak-eg.github.io/livekora/team/preston/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/preston/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preston.png"
  },
  "date": "2026-12-19",
  "kickoff": "14:30",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "energie-cottbus-holstein-kiel-2026-12-18",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Energie Cottbus",
   "name_ar": "إنرجي كوتبوس",
   "slug": "energie-cottbus",
-  "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/",
+  "crest": null
  },
  "away": {
   "name": "Holstein Kiel",
   "name_ar": "هولشتاين كيل",
   "slug": "holstein-kiel",
-  "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/",
+  "crest": null
  },
  "date": "2026-12-18",
  "kickoff": "19:30",

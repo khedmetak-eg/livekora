@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "sp-braga-academico-viseu-2026-12-22",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Sp Braga",
   "name_ar": "براغا",
   "slug": "sp-braga",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
  },
  "away": {
   "name": "Academico Viseu",
   "name_ar": "أكاديميكو فيزيو",
   "slug": "academico-viseu",
-  "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/academico-viseu.png"
  },
  "date": "2026-12-22",
  "kickoff": "20:45",

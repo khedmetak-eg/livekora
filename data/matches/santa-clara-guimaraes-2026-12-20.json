@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "santa-clara-guimaraes-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Santa Clara",
   "name_ar": "سانتا كلارا",
   "slug": "santa-clara",
-  "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
  },
  "away": {
   "name": "Guimaraes",
   "name_ar": "فيتوريا غيماريش",
   "slug": "guimaraes",
-  "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/guimaraes.png"
  },
  "date": "2026-12-20",
  "kickoff": "22:30",

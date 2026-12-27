@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "real-madrid-osasuna-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Real Madrid",
   "name_ar": "ريال مدريد",
   "slug": "real-madrid",
-  "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/real-madrid.png"
  },
  "away": {
   "name": "Osasuna",
   "name_ar": "أوساسونا",
   "slug": "osasuna",
-  "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/osasuna.png"
  },
  "date": "2026-12-13",
  "kickoff": "21:00",

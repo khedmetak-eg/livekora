@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "bayern-munich-werder-bremen-2026-12-18",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Bayern Munich",
   "name_ar": "بايرن ميونخ",
   "slug": "bayern-munich",
-  "url": "https://khedmetak-eg.github.io/livekora/team/bayern-munich/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/bayern-munich/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bayern-munich.png"
  },
  "away": {
   "name": "Werder Bremen",
   "name_ar": "فيردر بريمن",
   "slug": "werder-bremen",
-  "url": "https://khedmetak-eg.github.io/livekora/team/werder-bremen/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/werder-bremen/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/werder-bremen.png"
  },
  "date": "2026-12-18",
  "kickoff": "20:30",

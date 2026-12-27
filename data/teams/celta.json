@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "celta",
  "name": "Celta",
  "name_ar": "سيلتا فيغو",
  "url": "https://khedmetak-eg.github.io/livekora/team/celta/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/celta.png",
  "league": {
   "id": "SP1",
   "name_ar": "الدوري الإسباني",
@@ -35,7 +36,8 @@
     "name": "Ath Madrid",
     "name_ar": "أتلتيكو مدريد",
     "slug": "ath-madrid",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-madrid.png"
    },
    "home": true,
    "goals_for": 0,
@@ -48,7 +50,8 @@
     "name": "Espanol",
     "name_ar": "إسبانيول",
     "slug": "espanol",
-    "url": "https://khedmetak-eg.github.io/livekora/team/espanol/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/espanol/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/espanol.png"
    },
    "home": false,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Barcelona",
     "name_ar": "برشلونة",
     "slug": "barcelona",
-    "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/barcelona.png"
    },
    "home": false,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "Villarreal",
     "name_ar": "فياريال",
     "slug": "villarreal",
-    "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/villarreal.png"
    },
    "home": true,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Real Madrid",
     "name_ar": "ريال مدريد",
     "slug": "real-madrid",
-    "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/real-madrid.png"
    },
    "home": false,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Levante",
     "name_ar": "ليفانتي",
     "slug": "levante",
-    "url": "https://khedmetak-eg.github.io/livekora/team/levante/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/levante/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/levante.png"
    },
    "home": true,
    "goals_for": 0,

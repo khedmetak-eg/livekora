@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "maritimo",
  "name": "Maritimo",
  "name_ar": "ماريتيمو",
  "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png",
  "league": {
   "id": "P1",
   "name_ar": "الدوري البرتغالي",
@@ -35,7 +36,8 @@
     "name": "Estrela",
     "name_ar": "إستريلا",
     "slug": "estrela",
-    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estrela.png"
    },
    "home": false,
    "goals_for": 1,
@@ -48,7 +50,8 @@
     "name": "Rio Ave",
     "name_ar": "ريو أفي",
     "slug": "rio-ave",
-    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rio-ave.png"
    },
    "home": true,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Sp Lisbon",
     "name_ar": "سبورتينغ لشبونة",
     "slug": "sp-lisbon",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
    },
    "home": false,
    "goals_for": 2,
@@ -74,7 +78,8 @@
     "name": "Nacional",
     "name_ar": "ناسيونال",
     "slug": "nacional",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
    },
    "home": true,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Santa Clara",
     "name_ar": "سانتا كلارا",
     "slug": "santa-clara",
-    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
    },
    "home": true,
    "goals_for": 0,
@@ -100,7 +106,8 @@
     "name": "Guimaraes",
     "name_ar": "فيتوريا غيماريش",
     "slug": "guimaraes",
-    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/guimaraes.png"
    },
    "home": false,
    "goals_for": 0,
@@ -118,13 +125,15 @@
     "name": "Maritimo",
     "name_ar": "ماريتيمو",
     "slug": "maritimo",
-    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
    },
    "away": {
     "name": "Sp Braga",
     "name_ar": "براغا",
     "slug": "sp-braga",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/maritimo-sp-braga-2026-12-28/"
   }

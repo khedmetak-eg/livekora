@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "lyon-marseille-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Lyon",
   "name_ar": "ليون",
   "slug": "lyon",
-  "url": "https://khedmetak-eg.github.io/livekora/team/lyon/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/lyon/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lyon.png"
  },
  "away": {
   "name": "Marseille",
   "name_ar": "مارسيليا",
   "slug": "marseille",
-  "url": "https://khedmetak-eg.github.io/livekora/team/marseille/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/marseille/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/marseille.png"
  },
  "date": "2026-12-13",
  "kickoff": "20:45",

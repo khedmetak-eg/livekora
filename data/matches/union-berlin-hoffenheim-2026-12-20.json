@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "union-berlin-hoffenheim-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Union Berlin",
   "name_ar": "أونيون برلين",
   "slug": "union-berlin",
-  "url": "https://khedmetak-eg.github.io/livekora/team/union-berlin/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/union-berlin/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/union-berlin.png"
  },
  "away": {
   "name": "Hoffenheim",
   "name_ar": "هوفنهايم",
   "slug": "hoffenheim",
-  "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hoffenheim.png"
  },
  "date": "2026-12-20",
  "kickoff": "17:30",

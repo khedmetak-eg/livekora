@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "league": {
   "id": "D1",
@@ -14,7 +14,8 @@
     "name": "Leverkusen",
     "name_ar": "باير ليفركوزن",
     "slug": "leverkusen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leverkusen.png"
    },
    "played": 14,
    "won": 10,
@@ -38,7 +39,8 @@
     "name": "Freiburg",
     "name_ar": "فرايبورغ",
     "slug": "freiburg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/freiburg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/freiburg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/freiburg.png"
    },
    "played": 14,
    "won": 9,
@@ -62,7 +64,8 @@
     "name": "Dortmund",
     "name_ar": "بوروسيا دورتموند",
     "slug": "dortmund",
-    "url": "https://khedmetak-eg.github.io/livekora/team/dortmund/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/dortmund/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/dortmund.png"
    },
    "played": 14,
    "won": 9,
@@ -86,7 +89,8 @@
     "name": "Bayern Munich",
     "name_ar": "بايرن ميونخ",
     "slug": "bayern-munich",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bayern-munich/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/bayern-munich/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bayern-munich.png"
    },
    "played": 14,
    "won": 8,
@@ -110,7 +114,8 @@
     "name": "RB Leipzig",
     "name_ar": "لايبزيغ",
     "slug": "rb-leipzig",
-    "url": "https://khedmetak-eg.github.io/livekora/team/rb-leipzig/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/rb-leipzig/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rb-leipzig.png"
    },
    "played": 14,
    "won": 8,
@@ -134,7 +139,8 @@
     "name": "Augsburg",
     "name_ar": "أوغسبورغ",
     "slug": "augsburg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/augsburg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/augsburg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/augsburg.png"
    },
    "played": 14,
    "won": 6,
@@ -158,7 +164,8 @@
     "name": "Elversberg",
     "name_ar": "إلفرسبيرغ",
     "slug": "elversberg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/elversberg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/elversberg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/elversberg.png"
    },
    "played": 14,
    "won": 6,
@@ -182,7 +189,8 @@
     "name": "Ein Frankfurt",
     "name_ar": "أينتراخت فرانكفورت",
     "slug": "ein-frankfurt",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ein-frankfurt/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ein-frankfurt/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ein-frankfurt.png"
    },
    "played": 14,
    "won": 5,
@@ -206,7 +214,8 @@
     "name": "Hoffenheim",
     "name_ar": "هوفنهايم",
     "slug": "hoffenheim",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hoffenheim.png"
    },
    "played": 14,
    "won": 6,
@@ -230,7 +239,8 @@
     "name": "Werder Bremen",
     "name_ar": "فيردر بريمن",
     "slug": "werder-bremen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/werder-bremen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/werder-bremen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/werder-bremen.png"
    },
    "played": 14,
    "won": 5,
@@ -254,7 +264,8 @@
     "name": "FC Koln",
     "name_ar": "كولن",
     "slug": "fc-koln",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fc-koln/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-koln/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-koln.png"
    },
    "played": 14,
    "won": 4,
@@ -278,7 +289,8 @@
     "name": "Mainz",
     "name_ar": "ماينز",
     "slug": "mainz",
-    "url": "https://khedmetak-eg.github.io/livekora/team/mainz/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/mainz/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/mainz.png"
    },
    "played": 14,
    "won": 5,
@@ -302,7 +314,8 @@
     "name": "Stuttgart",
     "name_ar": "شتوتغارت",
     "slug": "stuttgart",
-    "url": "https://khedmetak-eg.github.io/livekora/team/stuttgart/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/stuttgart/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/stuttgart.png"
    },
    "played": 14,
    "won": 5,
@@ -326,7 +339,8 @@
     "name": "Hamburg",
     "name_ar": "هامبورغ",
     "slug": "hamburg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hamburg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hamburg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hamburg.png"
    },
    "played": 14,
    "won": 5,
@@ -350,7 +364,8 @@
     "name": "Paderborn",
     "name_ar": "بادربورن",
     "slug": "paderborn",
-    "url": "https://khedmetak-eg.github.io/livekora/team/paderborn/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/paderborn/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/paderborn.png"
    },
    "played": 14,
    "won": 3,
@@ -374,7 +389,8 @@
     "name": "Schalke 04",
     "name_ar": "شالكه",
     "slug": "schalke-04",
-    "url": "https://khedmetak-eg.github.io/livekora/team/schalke-04/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/schalke-04/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/schalke-04.png"
    },
    "played": 14,
    "won": 3,
@@ -398,7 +414,8 @@
     "name": "Union Berlin",
     "name_ar": "أونيون برلين",
     "slug": "union-berlin",
-    "url": "https://khedmetak-eg.github.io/livekora/team/union-berlin/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/union-berlin/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/union-berlin.png"
    },
    "played": 14,
    "won": 1,
@@ -422,7 +439,8 @@
     "name": "M'gladbach",
     "name_ar": "بوروسيا مونشنغلادباخ",
     "slug": "mgladbach",
-    "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/mgladbach.png"
    },
    "played": 14,
    "won": 1,

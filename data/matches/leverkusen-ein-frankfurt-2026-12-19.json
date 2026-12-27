@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "leverkusen-ein-frankfurt-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Leverkusen",
   "name_ar": "باير ليفركوزن",
   "slug": "leverkusen",
-  "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leverkusen.png"
  },
  "away": {
   "name": "Ein Frankfurt",
   "name_ar": "أينتراخت فرانكفورت",
   "slug": "ein-frankfurt",
-  "url": "https://khedmetak-eg.github.io/livekora/team/ein-frankfurt/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/ein-frankfurt/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ein-frankfurt.png"
  },
  "date": "2026-12-19",
  "kickoff": "15:30",

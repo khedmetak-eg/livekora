@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "utrecht",
  "name": "Utrecht",
  "name_ar": "أوترخت",
  "url": "https://khedmetak-eg.github.io/livekora/team/utrecht/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/utrecht.png",
  "league": {
   "id": "N1",
   "name_ar": "الدوري الهولندي",
@@ -35,7 +36,8 @@
     "name": "Heerenveen",
     "name_ar": "هيرينفين",
     "slug": "heerenveen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/heerenveen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/heerenveen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/heerenveen.png"
    },
    "home": true,
    "goals_for": 0,
@@ -48,7 +50,8 @@
     "name": "For Sittard",
     "name_ar": "فورتونا سيتارد",
     "slug": "for-sittard",
-    "url": "https://khedmetak-eg.github.io/livekora/team/for-sittard/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/for-sittard/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/for-sittard.png"
    },
    "home": true,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Ajax",
     "name_ar": "أياكس",
     "slug": "ajax",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ajax/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ajax.png"
    },
    "home": false,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "Den Haag",
     "name_ar": "دن هاخ",
     "slug": "den-haag",
-    "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/den-haag.png"
    },
    "home": false,
    "goals_for": 4,
@@ -87,7 +92,8 @@
     "name": "Cambuur",
     "name_ar": "كامبور",
     "slug": "cambuur",
-    "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cambuur.png"
    },
    "home": true,
    "goals_for": 2,
@@ -100,7 +106,8 @@
     "name": "Nijmegen",
     "name_ar": "نيميغن",
     "slug": "nijmegen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nijmegen.png"
    },
    "home": true,
    "goals_for": 2,

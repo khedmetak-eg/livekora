@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "brighton",
  "name": "Brighton",
  "name_ar": "برايتون",
  "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png",
  "league": {
   "id": "E0",
   "name_ar": "الدوري الإنجليزي الممتاز",
@@ -35,7 +36,8 @@
     "name": "Ipswich",
     "name_ar": "إبسويتش تاون",
     "slug": "ipswich",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
    },
    "home": true,
    "goals_for": 4,
@@ -48,7 +50,8 @@
     "name": "Everton",
     "name_ar": "إيفرتون",
     "slug": "everton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/everton/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
    },
    "home": true,
    "goals_for": 2,
@@ -61,7 +64,8 @@
     "name": "Nott'm Forest",
     "name_ar": "نوتنغهام فورست",
     "slug": "nottm-forest",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
    },
    "home": false,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "Bournemouth",
     "name_ar": "بورنموث",
     "slug": "bournemouth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
    },
    "home": false,
    "goals_for": 0,
@@ -87,7 +92,8 @@
     "name": "Newcastle",
     "name_ar": "نيوكاسل يونايتد",
     "slug": "newcastle",
-    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/newcastle.png"
    },
    "home": true,
    "goals_for": 0,
@@ -100,7 +106,8 @@
     "name": "Hull",
     "name_ar": "هال سيتي",
     "slug": "hull",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hull/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
    },
    "home": false,
    "goals_for": 0,

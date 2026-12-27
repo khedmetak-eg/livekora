@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "rio-ave-benfica-2026-12-21",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Rio Ave",
   "name_ar": "ريو أفي",
   "slug": "rio-ave",
-  "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rio-ave.png"
  },
  "away": {
   "name": "Benfica",
   "name_ar": "بنفيكا",
   "slug": "benfica",
-  "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/benfica/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/benfica.png"
  },
  "date": "2026-12-21",
  "kickoff": "20:45",

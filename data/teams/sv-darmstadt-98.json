@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "sv-darmstadt-98",
  "name": "SV Darmstadt 98",
  "name_ar": "دارمشتات 98",
  "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/",
+ "crest": null,
  "league": {
   "id": "BL2",
   "name_ar": "دوري الدرجة الثانية الألماني",
@@ -35,7 +36,8 @@
     "name": "SpVgg Greuther Fürth",
     "name_ar": "غرويتر فورت",
     "slug": "spvgg-greuther-furth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/",
+    "crest": null
    },
    "home": true,
    "goals_for": 2,
@@ -48,7 +50,8 @@
     "name": "Hertha BSC",
     "name_ar": "هيرتا برلين",
     "slug": "hertha-bsc",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/",
+    "crest": null
    },
    "home": false,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Eintracht Braunschweig",
     "name_ar": "أينتراخت براونشفايغ",
     "slug": "eintracht-braunschweig",
-    "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/",
+    "crest": null
    },
    "home": true,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "VfL Bochum",
     "name_ar": "بوخوم",
     "slug": "vfl-bochum",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/",
+    "crest": null
    },
    "home": false,
    "goals_for": 0,
@@ -87,7 +92,8 @@
     "name": "1. FC Heidenheim 1846",
     "name_ar": "هايدنهايم",
     "slug": "1-fc-heidenheim-1846",
-    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/",
+    "crest": null
    },
    "home": true,
    "goals_for": 3,
@@ -100,7 +106,8 @@
     "name": "1. FC Nürnberg",
     "name_ar": "نورنبرغ",
     "slug": "1-fc-nurnberg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/",
+    "crest": null
    },
    "home": false,
    "goals_for": 0,
@@ -118,13 +125,15 @@
     "name": "VfL Osnabrück",
     "name_ar": "أوسنابروك",
     "slug": "vfl-osnabruck",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/",
+    "crest": null
    },
    "away": {
     "name": "SV Darmstadt 98",
     "name_ar": "دارمشتات 98",
     "slug": "sv-darmstadt-98",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/vfl-osnabruck-sv-darmstadt-98-2027-01-17/"
   },
@@ -137,13 +146,15 @@
     "name": "Holstein Kiel",
     "name_ar": "هولشتاين كيل",
     "slug": "holstein-kiel",
-    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/",
+    "crest": null
    },
    "away": {
     "name": "SV Darmstadt 98",
     "name_ar": "دارمشتات 98",
     "slug": "sv-darmstadt-98",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/holstein-kiel-sv-darmstadt-98-2027-01-24/"
   },
@@ -156,13 +167,15 @@
     "name": "SV Darmstadt 98",
     "name_ar": "دارمشتات 98",
     "slug": "sv-darmstadt-98",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/",
+    "crest": null
    },
    "away": {
     "name": "Dynamo Dresden",
     "name_ar": "دينامو دريسدن",
     "slug": "dynamo-dresden",
-    "url": "https://khedmetak-eg.github.io/livekora/team/dynamo-dresden/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/dynamo-dresden/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sv-darmstadt-98-dynamo-dresden-2027-01-29/"
   },
@@ -175,13 +188,15 @@
     "name": "Hannover 96",
     "name_ar": "هانوفر 96",
     "slug": "hannover-96",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/",
+    "crest": null
    },
    "away": {
     "name": "SV Darmstadt 98",
     "name_ar": "دارمشتات 98",
     "slug": "sv-darmstadt-98",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/hannover-96-sv-darmstadt-98-2027-02-05/"
   },
@@ -194,13 +209,15 @@
     "name": "SV Darmstadt 98",
     "name_ar": "دارمشتات 98",
     "slug": "sv-darmstadt-98",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/",
+    "crest": null
    },
    "away": {
     "name": "1. FC Kaiserslautern",
     "name_ar": "كايزرسلاوترن",
     "slug": "1-fc-kaiserslautern",
-    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sv-darmstadt-98-1-fc-kaiserslautern-2027-02-14/"
   }

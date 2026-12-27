@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "southampton-blackburn-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Southampton",
   "name_ar": "ساوثهامبتون",
   "slug": "southampton",
-  "url": "https://khedmetak-eg.github.io/livekora/team/southampton/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/southampton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/southampton.png"
  },
  "away": {
   "name": "Blackburn",
   "name_ar": "بلاكبيرن روفرز",
   "slug": "blackburn",
-  "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/blackburn.png"
  },
  "date": "2026-12-19",
  "kickoff": "17:00",

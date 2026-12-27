@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "genclerbirligi",
  "name": "Genclerbirligi",
  "name_ar": "غنجر بيرليغي",
  "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/",
+ "crest": null,
  "league": {
   "id": "T1",
   "name_ar": "الدوري التركي",
@@ -35,7 +36,8 @@
     "name": "Corum",
     "name_ar": "تشوروم سبور",
     "slug": "corum",
-    "url": "https://khedmetak-eg.github.io/livekora/team/corum/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/corum/",
+    "crest": null
    },
    "home": true,
    "goals_for": 2,
@@ -48,7 +50,8 @@
     "name": "Kocaelispor",
     "name_ar": "كوجالي سبور",
     "slug": "kocaelispor",
-    "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/",
+    "crest": null
    },
    "home": false,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Eyupspor",
     "name_ar": "إيوب سبور",
     "slug": "eyupspor",
-    "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/",
+    "crest": null
    },
    "home": true,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "Samsunspor",
     "name_ar": "سامسون سبور",
     "slug": "samsunspor",
-    "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/",
+    "crest": null
    },
    "home": false,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Gaziantep",
     "name_ar": "غازي عنتاب",
     "slug": "gaziantep",
-    "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/",
+    "crest": null
    },
    "home": true,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Besiktas",
     "name_ar": "بشكتاش",
     "slug": "besiktas",
-    "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/",
+    "crest": null
    },
    "home": false,
    "goals_for": 0,

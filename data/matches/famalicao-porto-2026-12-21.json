@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "famalicao-porto-2026-12-21",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Famalicao",
   "name_ar": "فاماليكاو",
   "slug": "famalicao",
-  "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/famalicao.png"
  },
  "away": {
   "name": "Porto",
   "name_ar": "بورتو",
   "slug": "porto",
-  "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/porto.png"
  },
  "date": "2026-12-21",
  "kickoff": "22:45",

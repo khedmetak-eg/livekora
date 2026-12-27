@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "leeds-fulham-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Leeds",
   "name_ar": "ليدز يونايتد",
   "slug": "leeds",
-  "url": "https://khedmetak-eg.github.io/livekora/team/leeds/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
  },
  "away": {
   "name": "Fulham",
   "name_ar": "فولهام",
   "slug": "fulham",
-  "url": "https://khedmetak-eg.github.io/livekora/team/fulham/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
  },
  "date": "2026-12-19",
  "kickoff": "17:00",

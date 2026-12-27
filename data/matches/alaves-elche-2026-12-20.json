@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "alaves-elche-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Alaves",
   "name_ar": "ألافيس",
   "slug": "alaves",
-  "url": "https://khedmetak-eg.github.io/livekora/team/alaves/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/alaves/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alaves.png"
  },
  "away": {
   "name": "Elche",
   "name_ar": "إلتشي",
   "slug": "elche",
-  "url": "https://khedmetak-eg.github.io/livekora/team/elche/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/elche/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/elche.png"
  },
  "date": "2026-12-20",
  "kickoff": "18:30",

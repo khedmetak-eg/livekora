@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "liverpool",
  "name": "Liverpool",
  "name_ar": "ليفربول",
  "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png",
  "league": {
   "id": "E0",
   "name_ar": "الدوري الإنجليزي الممتاز",
@@ -35,7 +36,8 @@
     "name": "Tottenham",
     "name_ar": "توتنهام",
     "slug": "tottenham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
    },
    "home": true,
    "goals_for": 2,
@@ -48,7 +50,8 @@
     "name": "Leeds",
     "name_ar": "ليدز يونايتد",
     "slug": "leeds",
-    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
    },
    "home": true,
    "goals_for": 0,
@@ -61,7 +64,8 @@
     "name": "Chelsea",
     "name_ar": "تشيلسي",
     "slug": "chelsea",
-    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
    },
    "home": false,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "Sunderland",
     "name_ar": "سندرلاند",
     "slug": "sunderland",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
    },
    "home": true,
    "goals_for": 2,
@@ -87,7 +92,8 @@
     "name": "Everton",
     "name_ar": "إيفرتون",
     "slug": "everton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/everton/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
    },
    "home": false,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Man United",
     "name_ar": "مانشستر يونايتد",
     "slug": "man-united",
-    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
    },
    "home": true,
    "goals_for": 4,
