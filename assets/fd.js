@@ -234,8 +234,8 @@
     try {
       var d = new Date(iso);
       if (isNaN(d.getTime())) return null;
-      return new Intl.DateTimeFormat('en-GB', {
-        timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit', hour12: false
+      return new Intl.DateTimeFormat('ar-EG-u-nu-latn', {
+        timeZone: 'Africa/Cairo', hour: 'numeric', minute: '2-digit', hour12: true
       }).format(d);
     } catch (e) { return null; }
   }
