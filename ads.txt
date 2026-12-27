@@ -1,0 +1,3 @@
+# لايف كورة
+# بعد الموافقة على AdSense، ضع سطر الناشر هنا بالشكل التالي (مع استبدال pub-XXXX بمعرّفك):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

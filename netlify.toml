@@ -1,0 +1,64 @@
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/api/E0.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/SP1.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/SP1.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/I1.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/I1.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/D1.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/D1.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/F1.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/F1.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/P1.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/P1.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/N1.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/N1.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/E1.csv"
+  to = "https://www.football-data.co.uk/mmz4281/2627/E1.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/fixtures.csv"
+  to = "https://www.football-data.co.uk/fixtures.csv"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
