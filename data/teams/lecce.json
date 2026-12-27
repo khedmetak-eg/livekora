@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "lecce",
+ "name": "Lecce",
+ "name_ar": "ليتشي",
+ "url": "https://khedmetak-eg.github.io/livekora/team/lecce/",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "standing": {
+  "rank": 16,
+  "points": 13,
+  "played": 16,
+  "won": 4,
+  "drawn": 1,
+  "lost": 11,
+  "goals_for": 15,
+  "goals_against": 33,
+  "goal_diff": -18,
+  "form": [
+   "L",
+   "L",
+   "W",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-18",
+   "opponent": {
+    "name": "Inter",
+    "name_ar": "إنتر ميلان",
+    "slug": "inter",
+    "url": "https://khedmetak-eg.github.io/livekora/team/inter/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 5,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Sassuolo",
+    "name_ar": "ساسولو",
+    "slug": "sassuolo",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sassuolo/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Napoli",
+    "name_ar": "نابولي",
+    "slug": "napoli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/napoli/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-30",
+   "opponent": {
+    "name": "Atalanta",
+    "name_ar": "أتالانتا",
+    "slug": "atalanta",
+    "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Lazio",
+    "name_ar": "لاتسيو",
+    "slug": "lazio",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lazio/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Torino",
+    "name_ar": "تورينو",
+    "slug": "torino",
+    "url": "https://khedmetak-eg.github.io/livekora/team/torino/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

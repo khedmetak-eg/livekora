@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "estrela-maritimo-2026-12-20",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Estrela",
+  "name_ar": "إستريلا",
+  "slug": "estrela",
+  "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+ },
+ "away": {
+  "name": "Maritimo",
+  "name_ar": "ماريتيمو",
+  "slug": "maritimo",
+  "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "20:00",
+ "kickoff_local": "18:00",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 11,
+   "away": 13
+  },
+  "on_target": {
+   "home": 5,
+   "away": 5
+  },
+  "corners": {
+   "home": 6,
+   "away": 1
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/estrela-maritimo-2026-12-20/"
+}

@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "man-city",
+ "name": "Man City",
+ "name_ar": "مانشستر سيتي",
+ "url": "https://khedmetak-eg.github.io/livekora/team/man-city/",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "standing": {
+  "rank": 2,
+  "points": 31,
+  "played": 16,
+  "won": 9,
+  "drawn": 4,
+  "lost": 3,
+  "goals_for": 32,
+  "goals_against": 21,
+  "goal_diff": 11,
+  "form": [
+   "D",
+   "W",
+   "D",
+   "D",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Hull",
+    "name_ar": "هال سيتي",
+    "slug": "hull",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hull/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Chelsea",
+    "name_ar": "تشيلسي",
+    "slug": "chelsea",
+    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 3,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Brentford",
+    "name_ar": "برينتفورد",
+    "slug": "brentford",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": {
+    "name": "Leeds",
+    "name_ar": "ليدز يونايتد",
+    "slug": "leeds",
+    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Arsenal",
+    "name_ar": "أرسنال",
+    "slug": "arsenal",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Fulham",
+    "name_ar": "فولهام",
+    "slug": "fulham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fulham/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

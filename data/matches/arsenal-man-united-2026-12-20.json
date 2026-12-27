@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "arsenal-man-united-2026-12-20",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Arsenal",
+  "name_ar": "أرسنال",
+  "slug": "arsenal",
+  "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+ },
+ "away": {
+  "name": "Man United",
+  "name_ar": "مانشستر يونايتد",
+  "slug": "man-united",
+  "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "18:30",
+ "kickoff_local": "16:30",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 2
+ },
+ "halftime": {
+  "home": 2,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 11,
+   "away": 16
+  },
+  "on_target": {
+   "home": 6,
+   "away": 6
+  },
+  "corners": {
+   "home": 4,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-man-united-2026-12-20/"
+}

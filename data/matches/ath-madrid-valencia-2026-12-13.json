@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "ath-madrid-valencia-2026-12-13",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Ath Madrid",
+  "name_ar": "أتلتيكو مدريد",
+  "slug": "ath-madrid",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+ },
+ "away": {
+  "name": "Valencia",
+  "name_ar": "فالنسيا",
+  "slug": "valencia",
+  "url": "https://khedmetak-eg.github.io/livekora/team/valencia/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "14:00",
+ "kickoff_local": "13:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 2
+ },
+ "halftime": {
+  "home": 2,
+  "away": 2
+ },
+ "stats": {
+  "shots": {
+   "home": 12,
+   "away": 4
+  },
+  "on_target": {
+   "home": 2,
+   "away": 3
+  },
+  "corners": {
+   "home": 3,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/ath-madrid-valencia-2026-12-13/"
+}

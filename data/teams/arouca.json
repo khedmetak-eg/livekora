@@ -1,0 +1,131 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "arouca",
+ "name": "Arouca",
+ "name_ar": "أروكا",
+ "url": "https://khedmetak-eg.github.io/livekora/team/arouca/",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "standing": {
+  "rank": 7,
+  "points": 23,
+  "played": 15,
+  "won": 6,
+  "drawn": 5,
+  "lost": 4,
+  "goals_for": 17,
+  "goals_against": 13,
+  "goal_diff": 4,
+  "form": [
+   "L",
+   "D",
+   "L",
+   "D",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Casa Pia",
+    "name_ar": "كازا بيا",
+    "slug": "casa-pia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-11",
+   "opponent": {
+    "name": "Academico Viseu",
+    "name_ar": "أكاديميكو فيزيو",
+    "slug": "academico-viseu",
+    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Sp Braga",
+    "name_ar": "براغا",
+    "slug": "sp-braga",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Rio Ave",
+    "name_ar": "ريو أفي",
+    "slug": "rio-ave",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-06",
+   "opponent": {
+    "name": "Famalicao",
+    "name_ar": "فاماليكاو",
+    "slug": "famalicao",
+    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": {
+    "name": "Nacional",
+    "name_ar": "ناسيونال",
+    "slug": "nacional",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": [
+  {
+   "slug": "gil-vicente-arouca-2026-12-28",
+   "date": "2026-12-28",
+   "kickoff": "20:45",
+   "home": {
+    "name": "Gil Vicente",
+    "name_ar": "جيل فيسنتي",
+    "slug": "gil-vicente",
+    "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+   },
+   "away": {
+    "name": "Arouca",
+    "name_ar": "أروكا",
+    "slug": "arouca",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/gil-vicente-arouca-2026-12-28/"
+  }
+ ]
+}

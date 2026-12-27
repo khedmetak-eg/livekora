@@ -1,0 +1,31 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "maritimo-sp-braga-2026-12-28",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Maritimo",
+  "name_ar": "ماريتيمو",
+  "slug": "maritimo",
+  "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+ },
+ "away": {
+  "name": "Sp Braga",
+  "name_ar": "براغا",
+  "slug": "sp-braga",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+ },
+ "date": "2026-12-28",
+ "kickoff": "20:00",
+ "kickoff_local": "18:00",
+ "status": "scheduled",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/maritimo-sp-braga-2026-12-28/"
+}

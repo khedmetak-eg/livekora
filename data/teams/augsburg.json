@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "augsburg",
+ "name": "Augsburg",
+ "name_ar": "أوغسبورغ",
+ "url": "https://khedmetak-eg.github.io/livekora/team/augsburg/",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "standing": {
+  "rank": 6,
+  "points": 21,
+  "played": 14,
+  "won": 6,
+  "drawn": 3,
+  "lost": 5,
+  "goals_for": 34,
+  "goals_against": 27,
+  "goal_diff": 7,
+  "form": [
+   "W",
+   "W",
+   "W",
+   "L",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Paderborn",
+    "name_ar": "بادربورن",
+    "slug": "paderborn",
+    "url": "https://khedmetak-eg.github.io/livekora/team/paderborn/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 2,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Dortmund",
+    "name_ar": "بوروسيا دورتموند",
+    "slug": "dortmund",
+    "url": "https://khedmetak-eg.github.io/livekora/team/dortmund/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "FC Koln",
+    "name_ar": "كولن",
+    "slug": "fc-koln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-koln/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Hoffenheim",
+    "name_ar": "هوفنهايم",
+    "slug": "hoffenheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/"
+   },
+   "home": false,
+   "goals_for": 4,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Mainz",
+    "name_ar": "ماينز",
+    "slug": "mainz",
+    "url": "https://khedmetak-eg.github.io/livekora/team/mainz/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "RB Leipzig",
+    "name_ar": "لايبزيغ",
+    "slug": "rb-leipzig",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rb-leipzig/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 5,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

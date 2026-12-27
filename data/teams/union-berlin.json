@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "union-berlin",
+ "name": "Union Berlin",
+ "name_ar": "أونيون برلين",
+ "url": "https://khedmetak-eg.github.io/livekora/team/union-berlin/",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "standing": {
+  "rank": 17,
+  "points": 7,
+  "played": 14,
+  "won": 1,
+  "drawn": 4,
+  "lost": 9,
+  "goals_for": 12,
+  "goals_against": 37,
+  "goal_diff": -25,
+  "form": [
+   "L",
+   "L",
+   "L",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Hoffenheim",
+    "name_ar": "هوفنهايم",
+    "slug": "hoffenheim",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 5,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Stuttgart",
+    "name_ar": "شتوتغارت",
+    "slug": "stuttgart",
+    "url": "https://khedmetak-eg.github.io/livekora/team/stuttgart/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Hamburg",
+    "name_ar": "هامبورغ",
+    "slug": "hamburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hamburg/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Mainz",
+    "name_ar": "ماينز",
+    "slug": "mainz",
+    "url": "https://khedmetak-eg.github.io/livekora/team/mainz/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "RB Leipzig",
+    "name_ar": "لايبزيغ",
+    "slug": "rb-leipzig",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rb-leipzig/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 5,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Freiburg",
+    "name_ar": "فرايبورغ",
+    "slug": "freiburg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/freiburg/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "nacional-moreirense-2026-12-20",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Nacional",
+  "name_ar": "ناسيونال",
+  "slug": "nacional",
+  "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+ },
+ "away": {
+  "name": "Moreirense",
+  "name_ar": "موريرينسي",
+  "slug": "moreirense",
+  "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "17:30",
+ "kickoff_local": "15:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 19,
+   "away": 10
+  },
+  "on_target": {
+   "home": 3,
+   "away": 4
+  },
+  "corners": {
+   "home": 6,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/nacional-moreirense-2026-12-20/"
+}

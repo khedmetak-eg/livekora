@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "parma-fiorentina-2026-12-13",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Parma",
+  "name_ar": "بارما",
+  "slug": "parma",
+  "url": "https://khedmetak-eg.github.io/livekora/team/parma/"
+ },
+ "away": {
+  "name": "Fiorentina",
+  "name_ar": "فيورنتينا",
+  "slug": "fiorentina",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "18:00",
+ "kickoff_local": "17:00",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 0
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 13,
+   "away": 21
+  },
+  "on_target": {
+   "home": 2,
+   "away": 3
+  },
+  "corners": {
+   "home": 4,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/parma-fiorentina-2026-12-13/"
+}

@@ -1,0 +1,131 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "nottm-forest",
+ "name": "Nott'm Forest",
+ "name_ar": "نوتنغهام فورست",
+ "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "standing": {
+  "rank": 13,
+  "points": 18,
+  "played": 16,
+  "won": 4,
+  "drawn": 6,
+  "lost": 6,
+  "goals_for": 17,
+  "goals_against": 21,
+  "goal_diff": -4,
+  "form": [
+   "W",
+   "D",
+   "D",
+   "D",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Everton",
+    "name_ar": "إيفرتون",
+    "slug": "everton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/everton/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Sunderland",
+    "name_ar": "سندرلاند",
+    "slug": "sunderland",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Brighton",
+    "name_ar": "برايتون",
+    "slug": "brighton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": {
+    "name": "Hull",
+    "name_ar": "هال سيتي",
+    "slug": "hull",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hull/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": {
+    "name": "Chelsea",
+    "name_ar": "تشيلسي",
+    "slug": "chelsea",
+    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 2,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Bournemouth",
+    "name_ar": "بورنموث",
+    "slug": "bournemouth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  }
+ ],
+ "next": [
+  {
+   "slug": "man-united-nottm-forest-2026-12-27",
+   "date": "2026-12-27",
+   "kickoff": "18:30",
+   "home": {
+    "name": "Man United",
+    "name_ar": "مانشستر يونايتد",
+    "slug": "man-united",
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+   },
+   "away": {
+    "name": "Nott'm Forest",
+    "name_ar": "نوتنغهام فورست",
+    "slug": "nottm-forest",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/man-united-nottm-forest-2026-12-27/"
+  }
+ ]
+}

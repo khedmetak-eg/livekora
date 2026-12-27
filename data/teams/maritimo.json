@@ -1,0 +1,131 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "maritimo",
+ "name": "Maritimo",
+ "name_ar": "ماريتيمو",
+ "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "standing": {
+  "rank": 17,
+  "points": 9,
+  "played": 14,
+  "won": 2,
+  "drawn": 3,
+  "lost": 9,
+  "goals_for": 14,
+  "goals_against": 29,
+  "goal_diff": -15,
+  "form": [
+   "L",
+   "L",
+   "L",
+   "L",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Estrela",
+    "name_ar": "إستريلا",
+    "slug": "estrela",
+    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Rio Ave",
+    "name_ar": "ريو أفي",
+    "slug": "rio-ave",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-04",
+   "opponent": {
+    "name": "Sp Lisbon",
+    "name_ar": "سبورتينغ لشبونة",
+    "slug": "sp-lisbon",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": {
+    "name": "Nacional",
+    "name_ar": "ناسيونال",
+    "slug": "nacional",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": {
+    "name": "Santa Clara",
+    "name_ar": "سانتا كلارا",
+    "slug": "santa-clara",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-10-23",
+   "opponent": {
+    "name": "Guimaraes",
+    "name_ar": "فيتوريا غيماريش",
+    "slug": "guimaraes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 5,
+   "result": "L"
+  }
+ ],
+ "next": [
+  {
+   "slug": "maritimo-sp-braga-2026-12-28",
+   "date": "2026-12-28",
+   "kickoff": "20:00",
+   "home": {
+    "name": "Maritimo",
+    "name_ar": "ماريتيمو",
+    "slug": "maritimo",
+    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+   },
+   "away": {
+    "name": "Sp Braga",
+    "name_ar": "براغا",
+    "slug": "sp-braga",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/maritimo-sp-braga-2026-12-28/"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "cambuur-groningen-2026-12-20",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "home": {
+  "name": "Cambuur",
+  "name_ar": "كامبور",
+  "slug": "cambuur",
+  "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/"
+ },
+ "away": {
+  "name": "Groningen",
+  "name_ar": "خرونينغن",
+  "slug": "groningen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "14:30",
+ "kickoff_local": "13:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 2
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 8,
+   "away": 12
+  },
+  "on_target": {
+   "home": 3,
+   "away": 3
+  },
+  "corners": {
+   "home": 6,
+   "away": 7
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/cambuur-groningen-2026-12-20/"
+}

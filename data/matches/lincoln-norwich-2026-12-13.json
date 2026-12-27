@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "lincoln-norwich-2026-12-13",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Lincoln",
+  "name_ar": "لينكولن",
+  "slug": "lincoln",
+  "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/"
+ },
+ "away": {
+  "name": "Norwich",
+  "name_ar": "نورويتش سيتي",
+  "slug": "norwich",
+  "url": "https://khedmetak-eg.github.io/livekora/team/norwich/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "16:00",
+ "kickoff_local": "14:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 2
+ },
+ "halftime": {
+  "home": 2,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 11,
+   "away": 13
+  },
+  "on_target": {
+   "home": 3,
+   "away": 5
+  },
+  "corners": {
+   "home": 3,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/lincoln-norwich-2026-12-13/"
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "millwall-charlton-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Millwall",
+  "name_ar": "ميلوول",
+  "slug": "millwall",
+  "url": "https://khedmetak-eg.github.io/livekora/team/millwall/"
+ },
+ "away": {
+  "name": "Charlton",
+  "name_ar": "تشارلتون",
+  "slug": "charlton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/charlton/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "14:30",
+ "kickoff_local": "12:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 30,
+   "away": 4
+  },
+  "on_target": {
+   "home": 9,
+   "away": 2
+  },
+  "corners": {
+   "home": 14,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/millwall-charlton-2026-12-19/"
+}

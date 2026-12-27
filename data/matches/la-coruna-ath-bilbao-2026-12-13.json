@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "la-coruna-ath-bilbao-2026-12-13",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "La Coruna",
+  "name_ar": "ديبورتيفو لاكورونيا",
+  "slug": "la-coruna",
+  "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+ },
+ "away": {
+  "name": "Ath Bilbao",
+  "name_ar": "أتلتيك بلباو",
+  "slug": "ath-bilbao",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "16:15",
+ "kickoff_local": "15:15",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 4,
+   "away": 25
+  },
+  "on_target": {
+   "home": 1,
+   "away": 4
+  },
+  "corners": {
+   "home": 2,
+   "away": 8
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/la-coruna-ath-bilbao-2026-12-13/"
+}

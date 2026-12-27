@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "monza",
+ "name": "Monza",
+ "name_ar": "مونزا",
+ "url": "https://khedmetak-eg.github.io/livekora/team/monza/",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "standing": {
+  "rank": 12,
+  "points": 19,
+  "played": 16,
+  "won": 6,
+  "drawn": 1,
+  "lost": 9,
+  "goals_for": 26,
+  "goals_against": 31,
+  "goal_diff": -5,
+  "form": [
+   "W",
+   "L",
+   "W",
+   "W",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Venezia",
+    "name_ar": "فينيسيا",
+    "slug": "venezia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/venezia/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-14",
+   "opponent": {
+    "name": "Juventus",
+    "name_ar": "يوفنتوس",
+    "slug": "juventus",
+    "url": "https://khedmetak-eg.github.io/livekora/team/juventus/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Como",
+    "name_ar": "كومو",
+    "slug": "como",
+    "url": "https://khedmetak-eg.github.io/livekora/team/como/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Roma",
+    "name_ar": "روما",
+    "slug": "roma",
+    "url": "https://khedmetak-eg.github.io/livekora/team/roma/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-23",
+   "opponent": {
+    "name": "Fiorentina",
+    "name_ar": "فيورنتينا",
+    "slug": "fiorentina",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Atalanta",
+    "name_ar": "أتالانتا",
+    "slug": "atalanta",
+    "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

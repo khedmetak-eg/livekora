@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "bayern-munich-werder-bremen-2026-12-18",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "home": {
+  "name": "Bayern Munich",
+  "name_ar": "بايرن ميونخ",
+  "slug": "bayern-munich",
+  "url": "https://khedmetak-eg.github.io/livekora/team/bayern-munich/"
+ },
+ "away": {
+  "name": "Werder Bremen",
+  "name_ar": "فيردر بريمن",
+  "slug": "werder-bremen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/werder-bremen/"
+ },
+ "date": "2026-12-18",
+ "kickoff": "20:30",
+ "kickoff_local": "19:30",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 0
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 19,
+   "away": 7
+  },
+  "on_target": {
+   "home": 9,
+   "away": 4
+  },
+  "corners": {
+   "home": 8,
+   "away": 1
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/bayern-munich-werder-bremen-2026-12-18/"
+}

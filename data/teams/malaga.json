@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "malaga",
+ "name": "Malaga",
+ "name_ar": "مالقا",
+ "url": "https://khedmetak-eg.github.io/livekora/team/malaga/",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "standing": {
+  "rank": 20,
+  "points": 5,
+  "played": 17,
+  "won": 0,
+  "drawn": 5,
+  "lost": 12,
+  "goals_for": 15,
+  "goals_against": 43,
+  "goal_diff": -28,
+  "form": [
+   "L",
+   "L",
+   "L",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Vallecano",
+    "name_ar": "رايو فاييكانو",
+    "slug": "vallecano",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vallecano/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Barcelona",
+    "name_ar": "برشلونة",
+    "slug": "barcelona",
+    "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 6,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-07",
+   "opponent": {
+    "name": "Sevilla",
+    "name_ar": "إشبيلية",
+    "slug": "sevilla",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 6,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Ath Bilbao",
+    "name_ar": "أتلتيك بلباو",
+    "slug": "ath-bilbao",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Osasuna",
+    "name_ar": "أوساسونا",
+    "slug": "osasuna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Santander",
+    "name_ar": "راسينغ سانتاندير",
+    "slug": "santander",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santander/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

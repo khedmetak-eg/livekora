@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "ajax",
+ "name": "Ajax",
+ "name_ar": "أياكس",
+ "url": "https://khedmetak-eg.github.io/livekora/team/ajax/",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "standing": {
+  "rank": 2,
+  "points": 36,
+  "played": 17,
+  "won": 10,
+  "drawn": 6,
+  "lost": 1,
+  "goals_for": 42,
+  "goals_against": 17,
+  "goal_diff": 25,
+  "form": [
+   "W",
+   "D",
+   "W",
+   "W",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Go Ahead Eagles",
+    "name_ar": "غو أهيد إيغلز",
+    "slug": "go-ahead-eagles",
+    "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Cambuur",
+    "name_ar": "كامبور",
+    "slug": "cambuur",
+    "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Utrecht",
+    "name_ar": "أوترخت",
+    "slug": "utrecht",
+    "url": "https://khedmetak-eg.github.io/livekora/team/utrecht/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Feyenoord",
+    "name_ar": "فينورد",
+    "slug": "feyenoord",
+    "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Den Haag",
+    "name_ar": "دن هاخ",
+    "slug": "den-haag",
+    "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Twente",
+    "name_ar": "تفينتي",
+    "slug": "twente",
+    "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

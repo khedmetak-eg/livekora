@@ -1,0 +1,250 @@
+/* لايف كورة — طبقة بيانات football-data.org: الشعارات، النتايج، الهدافين */
+(function () {
+  'use strict';
+  var BASE = window.LK_BASE || '';
+  var path = location.pathname.replace(/\/+$/, '/');
+  if (BASE && path.indexOf(BASE + '/') === 0) path = path.slice(BASE.length);
+
+  var css =
+    '.crest{display:inline-block;flex:0 0 auto;width:26px;height:26px;object-fit:contain;vertical-align:middle}' +
+    '.crest-sm{width:20px;height:20px}' +
+    '.crest-xs{width:16px;height:16px}' +
+    '.crest-lg{width:44px;height:44px}' +
+    '.mh-team .crest-lg{width:52px;height:52px}' +
+    '.kickoff.is-score{font-weight:700;letter-spacing:.02em}' +
+    '.kickoff.is-live{color:#c62828}' +
+    '.scorers-list{display:flex;flex-direction:column;gap:2px}' +
+    '.scorers-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #eceee8}' +
+    '.scorers-row:last-child{border-bottom:0}' +
+    '.scorers-row .n{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+    '.scorers-row .g{font-weight:700;font-variant-numeric:tabular-nums}' +
+    '.scorers-row .r{color:#8a8f84;font-size:12px;min-width:18px;text-align:center}' +
+    '.fd-note{font-size:12px;color:#8a8f84;margin-top:8px}';
+  var st = document.createElement('style');
+  st.textContent = css;
+  document.head.appendChild(st);
+
+  function norm(s) {
+    return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+
+  var D = null;
+
+  function teamSlugFromHref(href) {
+    var m = /\/team\/([^\/"?#]+)/.exec(href || '');
+    return m ? m[1] : null;
+  }
+
+  function slugFromMatchHref(href) {
+    var m = /\/match\/([^\/"?#]+)/.exec(href || '');
+    return m ? m[1] : null;
+  }
+
+  function crest(slug) {
+    if (!D || !slug || !D.teams[slug]) return null;
+    var t = D.teams[slug];
+    return t.crest ? BASE + '/' + String(t.crest).replace(/^\/+/, '') : null;
+  }
+
+  // استبدال الحرف المختصر بشعار النادي، والحرف يفضل لو الصورة مش موجودة
+  function paintMono(el, slug) {
+    var src = crest(slug);
+    if (!src || el.getAttribute('data-crested') === '1') return;
+    var size = el.classList.contains('mono-lg') ? 'crest-lg'
+      : el.classList.contains('mono-sm') ? 'crest-sm'
+        : el.classList.contains('mono-xs') ? 'crest-xs' : '';
+    var letter = el.textContent;
+    var img = new Image();
+    img.alt = '';
+    img.className = 'crest ' + size;
+    img.decoding = 'async';
+    img.onerror = function () {
+      el.style.background = '';
+      el.style.border = '';
+      el.style.width = '';
+      el.style.height = '';
+      el.textContent = letter;
+      el.removeAttribute('data-crested');
+    };
+    img.onload = function () { el.setAttribute('data-crested', '1'); };
+    el.textContent = '';
+    el.appendChild(img);
+    el.style.background = 'transparent';
+    el.style.border = '0';
+    el.style.width = 'auto';
+    el.style.height = 'auto';
+    img.src = src;
+  }
+
+  function slugForMono(el) {
+    var a = el.closest ? el.closest('a[href*="/team/"]') : null;
+    if (a) return teamSlugFromHref(a.getAttribute('href'));
+    var row = el.closest ? el.closest('tr[data-team]') : null;
+    if (row && D && D.names) return D.names[norm(row.getAttribute('data-team'))] || null;
+    var link = el.closest ? el.closest('a.match[href*="/match/"]') : null;
+    if (link) {
+      var slug = slugFromMatchHref(link.getAttribute('href'));
+      var side = el.closest ? el.closest('.side') : null;
+      if (slug && side) {
+        var parts = slug.split('-');
+        var home = link.getAttribute('data-home');
+        var away = link.getAttribute('data-away');
+        var isHome = side.classList.contains('side-home');
+        var name = isHome ? home : away;
+        if (D && D.names && name) return D.names[norm(name)] || null;
+      }
+    }
+    var m = /^\/team\/([^\/]+)\//.exec(path) || /\/team\/([^\/]+)\//.exec(path);
+    if (m && el.closest && el.closest('.team-head')) return m[1];
+    return null;
+  }
+
+  function paintCrests() {
+    var monos = document.querySelectorAll('.mono');
+    for (var i = 0; i < monos.length; i++) {
+      var slug = slugForMono(monos[i]);
+      if (slug) paintMono(monos[i], slug);
+    }
+  }
+
+  function fmtScore(m) {
+    if (!m || m.home === null || m.away === null || m.home === undefined) return null;
+    return m.home + ' - ' + m.away;
+  }
+
+  var LIVE = { IN_PLAY: 1, PAUSED: 1, EXTRA_TIME: 1, PENALTY_SHOOTOUT: 1 };
+  var DONE = { FINISHED: 1, AWARDED: 1 };
+
+  function isStarted(m) {
+    return m && (LIVE[m.status] || DONE[m.status] || (m.home !== null && m.home !== undefined));
+  }
+
+  // 1) صفوف المباريات: تحديث النتيجة والوقت
+  function refreshRows() {
+    var rows = document.querySelectorAll('a.match[href*="/match/"]');
+    var changed = false;
+    for (var i = 0; i < rows.length; i++) {
+      var a = rows[i];
+      var slug = slugFromMatchHref(a.getAttribute('href'));
+      var m = slug && D.matches ? D.matches[slug] : null;
+      if (!m) continue;
+      var ko = a.querySelector('.kickoff');
+      var s = fmtScore(m);
+      if (!s || !ko) continue;
+      if (ko.textContent.trim() !== s) { ko.textContent = s; changed = true; }
+      ko.classList.add('is-score');
+      if (LIVE[m.status]) ko.classList.add('is-live');
+      var chip = a.querySelector('.chip-live');
+      if (LIVE[m.status] && !chip) {
+        var meta = a.querySelector('.match-meta');
+        if (meta) {
+          var c = document.createElement('span');
+          c.className = 'chip chip-live chip-live-now';
+          c.textContent = 'مباشر';
+          meta.appendChild(c);
+        }
+      }
+    }
+    return changed;
+  }
+
+  // 2) صفحة المباراة: النتيجة في الهيرو
+  function refreshHero() {
+    var num = document.querySelector('.mh-num');
+    if (!num) return false;
+    var slug = slugFromMatchHref(path);
+    var m = slug && D.matches ? D.matches[slug] : null;
+    if (!m) return false;
+    var s = fmtScore(m);
+    if (!s) return false;
+    var b = num.querySelectorAll('b');
+    if (b.length < 2) return false;
+    var changed = false;
+    if (b[0].textContent.trim() !== String(m.home)) { b[0].textContent = m.home; changed = true; }
+    if (b[1].textContent.trim() !== String(m.away)) { b[1].textContent = m.away; changed = true; }
+    var hero = document.querySelector('.match-hero');
+    if (LIVE[m.status] && hero && !hero.querySelector('.chip-live-now')) {
+      var chip = document.createElement('span');
+      chip.className = 'chip chip-live chip-live-now';
+      chip.textContent = m.minute ? 'مباشر · ' + m.minute + "'" : 'مباشر';
+      var meta = hero.querySelector('.mh-league');
+      if (meta) meta.appendChild(document.createTextNode(' · ')), meta.appendChild(chip);
+    }
+    return changed;
+  }
+
+  // 3) صفحة البث: نتيجة المباراة اللي بدأت
+  function refreshLiveRows() {
+    var rows = document.querySelectorAll('.live-row[data-match]');
+    for (var i = 0; i < rows.length; i++) {
+      var row = rows[i];
+      var m = D.matches ? D.matches[row.getAttribute('data-match')] : null;
+      if (!m || !isStarted(m)) continue;
+      var teams = row.querySelector('.lr-teams a');
+      var s = fmtScore(m);
+      if (!teams || !s) continue;
+      var badge = row.querySelector('.lr-score');
+      if (!badge) {
+        badge = document.createElement('span');
+        badge.className = 'lr-score';
+        badge.dir = 'ltr';
+        badge.style.fontWeight = '700';
+        badge.style.marginInlineStart = '8px';
+        teams.appendChild(badge);
+      }
+      badge.textContent = ' · ' + s;
+    }
+  }
+
+  // 4) صفحة الدوري: كارت الهدافين
+  function addScorers() {
+    var m = /^\/league\/([^\/]+)\//.exec(path);
+    if (!m) return;
+    var L = D.leagues ? D.leagues[m[1]] : null;
+    if (!L || !L.scorers || !L.scorers.length) return;
+    if (document.getElementById('fd-scorers')) return;
+    var table = document.querySelector('table.standings');
+    if (!table) return;
+    var host = table.closest('.section') || table.parentNode;
+    var sec = document.createElement('section');
+    sec.className = 'section';
+    sec.id = 'fd-scorers';
+    var html = '<div class="section-head"><h2>هدافو الدوري</h2></div><div class="card card-pad"><div class="scorers-list">';
+    L.scorers.slice(0, 6).forEach(function (s, i) {
+      var src = crest(s.slug);
+      html += '<div class="scorers-row"><span class="r">' + (i + 1) + '</span>'
+        + (src ? '<img class="crest crest-sm" src="' + src + '" alt="" loading="lazy">' : '')
+        + '<span class="n">' + esc(s.player) + '</span>'
+        + '<span class="muted small">' + esc(s.team) + '</span>'
+        + '<span class="g">' + s.goals + '</span></div>';
+    });
+    html += '</div><div class="fd-note">أرقام الهدافين من football-data.org</div></div>';
+    sec.innerHTML = html;
+    if (host && host.parentNode) host.parentNode.insertBefore(sec, host.nextSibling);
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c];
+    });
+  }
+
+  function run() {
+    try { paintCrests(); } catch (e) { }
+    try { refreshRows(); } catch (e) { }
+    try { refreshHero(); } catch (e) { }
+    try { refreshLiveRows(); } catch (e) { }
+    try { addScorers(); } catch (e) { }
+  }
+
+  var url = BASE + '/data/fd.json';
+  fetch(url, { cache: 'no-cache' }).then(function (r) {
+    if (!r.ok) throw new Error('fd');
+    return r.json();
+  }).then(function (d) {
+    D = d;
+    if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 1500 });
+    else setTimeout(run, 60);
+  }).catch(function () { });
+})();

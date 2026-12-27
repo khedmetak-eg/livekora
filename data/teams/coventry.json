@@ -1,0 +1,131 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "coventry",
+ "name": "Coventry",
+ "name_ar": "كوفنتري سيتي",
+ "url": "https://khedmetak-eg.github.io/livekora/team/coventry/",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "standing": {
+  "rank": 15,
+  "points": 16,
+  "played": 16,
+  "won": 5,
+  "drawn": 1,
+  "lost": 10,
+  "goals_for": 17,
+  "goals_against": 34,
+  "goal_diff": -17,
+  "form": [
+   "L",
+   "W",
+   "L",
+   "L",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Bournemouth",
+    "name_ar": "بورنموث",
+    "slug": "bournemouth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Aston Villa",
+    "name_ar": "أستون فيلا",
+    "slug": "aston-villa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 6,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Man United",
+    "name_ar": "مانشستر يونايتد",
+    "slug": "man-united",
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-01",
+   "opponent": {
+    "name": "Ipswich",
+    "name_ar": "إبسويتش تاون",
+    "slug": "ipswich",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Leeds",
+    "name_ar": "ليدز يونايتد",
+    "slug": "leeds",
+    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Crystal Palace",
+    "name_ar": "كريستال بالاس",
+    "slug": "crystal-palace",
+    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 2,
+   "result": "W"
+  }
+ ],
+ "next": [
+  {
+   "slug": "coventry-chelsea-2026-12-27",
+   "date": "2026-12-27",
+   "kickoff": "16:00",
+   "home": {
+    "name": "Coventry",
+    "name_ar": "كوفنتري سيتي",
+    "slug": "coventry",
+    "url": "https://khedmetak-eg.github.io/livekora/team/coventry/"
+   },
+   "away": {
+    "name": "Chelsea",
+    "name_ar": "تشيلسي",
+    "slug": "chelsea",
+    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/coventry-chelsea-2026-12-27/"
+  }
+ ]
+}

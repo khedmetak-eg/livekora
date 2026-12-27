@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "famalicao-porto-2026-12-21",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Famalicao",
+  "name_ar": "فاماليكاو",
+  "slug": "famalicao",
+  "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+ },
+ "away": {
+  "name": "Porto",
+  "name_ar": "بورتو",
+  "slug": "porto",
+  "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+ },
+ "date": "2026-12-21",
+ "kickoff": "22:45",
+ "kickoff_local": "20:45",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 4
+ },
+ "halftime": {
+  "home": 1,
+  "away": 3
+ },
+ "stats": {
+  "shots": {
+   "home": 7,
+   "away": 15
+  },
+  "on_target": {
+   "home": 4,
+   "away": 9
+  },
+  "corners": {
+   "home": 0,
+   "away": 12
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/famalicao-porto-2026-12-21/"
+}

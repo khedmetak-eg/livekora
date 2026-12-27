@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "groningen",
+ "name": "Groningen",
+ "name_ar": "خرونينغن",
+ "url": "https://khedmetak-eg.github.io/livekora/team/groningen/",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "standing": {
+  "rank": 9,
+  "points": 23,
+  "played": 17,
+  "won": 6,
+  "drawn": 5,
+  "lost": 6,
+  "goals_for": 40,
+  "goals_against": 39,
+  "goal_diff": 1,
+  "form": [
+   "L",
+   "D",
+   "D",
+   "W",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Cambuur",
+    "name_ar": "كامبور",
+    "slug": "cambuur",
+    "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Feyenoord",
+    "name_ar": "فينورد",
+    "slug": "feyenoord",
+    "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+   },
+   "home": true,
+   "goals_for": 6,
+   "goals_against": 5,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-04",
+   "opponent": {
+    "name": "Telstar",
+    "name_ar": "تيلستار",
+    "slug": "telstar",
+    "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": {
+    "name": "Willem II",
+    "name_ar": "فيليم الثاني",
+    "slug": "willem-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Heerenveen",
+    "name_ar": "هيرينفين",
+    "slug": "heerenveen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/heerenveen/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "AZ Alkmaar",
+    "name_ar": "ألكمار",
+    "slug": "az-alkmaar",
+    "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 4,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

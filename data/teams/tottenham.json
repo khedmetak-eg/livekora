@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "tottenham",
+ "name": "Tottenham",
+ "name_ar": "توتنهام",
+ "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "standing": {
+  "rank": 12,
+  "points": 20,
+  "played": 16,
+  "won": 5,
+  "drawn": 5,
+  "lost": 6,
+  "goals_for": 17,
+  "goals_against": 17,
+  "goal_diff": 0,
+  "form": [
+   "W",
+   "D",
+   "D",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Liverpool",
+    "name_ar": "ليفربول",
+    "slug": "liverpool",
+    "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-14",
+   "opponent": {
+    "name": "Hull",
+    "name_ar": "هال سيتي",
+    "slug": "hull",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hull/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Arsenal",
+    "name_ar": "أرسنال",
+    "slug": "arsenal",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-03",
+   "opponent": {
+    "name": "Fulham",
+    "name_ar": "فولهام",
+    "slug": "fulham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fulham/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Sunderland",
+    "name_ar": "سندرلاند",
+    "slug": "sunderland",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Ipswich",
+    "name_ar": "إبسويتش تاون",
+    "slug": "ipswich",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

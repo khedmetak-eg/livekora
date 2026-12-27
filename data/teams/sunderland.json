@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "sunderland",
+ "name": "Sunderland",
+ "name_ar": "سندرلاند",
+ "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "standing": {
+  "rank": 16,
+  "points": 14,
+  "played": 16,
+  "won": 3,
+  "drawn": 5,
+  "lost": 8,
+  "goals_for": 14,
+  "goals_against": 25,
+  "goal_diff": -11,
+  "form": [
+   "L",
+   "L",
+   "W",
+   "D",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Crystal Palace",
+    "name_ar": "كريستال بالاس",
+    "slug": "crystal-palace",
+    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Nott'm Forest",
+    "name_ar": "نوتنغهام فورست",
+    "slug": "nottm-forest",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Newcastle",
+    "name_ar": "نيوكاسل يونايتد",
+    "slug": "newcastle",
+    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": {
+    "name": "Liverpool",
+    "name_ar": "ليفربول",
+    "slug": "liverpool",
+    "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Tottenham",
+    "name_ar": "توتنهام",
+    "slug": "tottenham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Aston Villa",
+    "name_ar": "أستون فيلا",
+    "slug": "aston-villa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

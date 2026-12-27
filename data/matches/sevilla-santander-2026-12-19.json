@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "sevilla-santander-2026-12-19",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Sevilla",
+  "name_ar": "إشبيلية",
+  "slug": "sevilla",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/"
+ },
+ "away": {
+  "name": "Santander",
+  "name_ar": "راسينغ سانتاندير",
+  "slug": "santander",
+  "url": "https://khedmetak-eg.github.io/livekora/team/santander/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "14:00",
+ "kickoff_local": "13:00",
+ "status": "finished",
+ "score": {
+  "home": 4,
+  "away": 0
+ },
+ "halftime": {
+  "home": 2,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 23,
+   "away": 11
+  },
+  "on_target": {
+   "home": 10,
+   "away": 3
+  },
+  "corners": {
+   "home": 6,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/sevilla-santander-2026-12-19/"
+}

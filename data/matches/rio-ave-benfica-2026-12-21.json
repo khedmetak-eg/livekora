@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "rio-ave-benfica-2026-12-21",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Rio Ave",
+  "name_ar": "ريو أفي",
+  "slug": "rio-ave",
+  "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+ },
+ "away": {
+  "name": "Benfica",
+  "name_ar": "بنفيكا",
+  "slug": "benfica",
+  "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+ },
+ "date": "2026-12-21",
+ "kickoff": "20:45",
+ "kickoff_local": "18:45",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 5
+ },
+ "halftime": {
+  "home": 1,
+  "away": 2
+ },
+ "stats": {
+  "shots": {
+   "home": 8,
+   "away": 15
+  },
+  "on_target": {
+   "home": 3,
+   "away": 9
+  },
+  "corners": {
+   "home": 4,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/rio-ave-benfica-2026-12-21/"
+}

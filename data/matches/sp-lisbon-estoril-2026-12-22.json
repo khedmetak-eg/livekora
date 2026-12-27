@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "sp-lisbon-estoril-2026-12-22",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Sp Lisbon",
+  "name_ar": "سبورتينغ لشبونة",
+  "slug": "sp-lisbon",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/"
+ },
+ "away": {
+  "name": "Estoril",
+  "name_ar": "إستوريل",
+  "slug": "estoril",
+  "url": "https://khedmetak-eg.github.io/livekora/team/estoril/"
+ },
+ "date": "2026-12-22",
+ "kickoff": "22:45",
+ "kickoff_local": "20:45",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 1
+ },
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 19,
+   "away": 9
+  },
+  "on_target": {
+   "home": 7,
+   "away": 4
+  },
+  "corners": {
+   "home": 6,
+   "away": 5
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/sp-lisbon-estoril-2026-12-22/"
+}

@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "ath-bilbao",
+ "name": "Ath Bilbao",
+ "name_ar": "أتلتيك بلباو",
+ "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "standing": {
+  "rank": 6,
+  "points": 27,
+  "played": 17,
+  "won": 7,
+  "drawn": 6,
+  "lost": 4,
+  "goals_for": 28,
+  "goals_against": 18,
+  "goal_diff": 10,
+  "form": [
+   "L",
+   "W",
+   "D",
+   "D",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-21",
+   "opponent": {
+    "name": "Betis",
+    "name_ar": "ريال بيتيس",
+    "slug": "betis",
+    "url": "https://khedmetak-eg.github.io/livekora/team/betis/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "La Coruna",
+    "name_ar": "ديبورتيفو لاكورونيا",
+    "slug": "la-coruna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Real Madrid",
+    "name_ar": "ريال مدريد",
+    "slug": "real-madrid",
+    "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Malaga",
+    "name_ar": "مالقا",
+    "slug": "malaga",
+    "url": "https://khedmetak-eg.github.io/livekora/team/malaga/"
+   },
+   "home": false,
+   "goals_for": 4,
+   "goals_against": 3,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-20",
+   "opponent": {
+    "name": "Espanol",
+    "name_ar": "إسبانيول",
+    "slug": "espanol",
+    "url": "https://khedmetak-eg.github.io/livekora/team/espanol/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Osasuna",
+    "name_ar": "أوساسونا",
+    "slug": "osasuna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

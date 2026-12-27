@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "barcelona",
+ "name": "Barcelona",
+ "name_ar": "برشلونة",
+ "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "standing": {
+  "rank": 1,
+  "points": 51,
+  "played": 18,
+  "won": 17,
+  "drawn": 0,
+  "lost": 1,
+  "goals_for": 71,
+  "goals_against": 18,
+  "goal_diff": 53,
+  "form": [
+   "W",
+   "W",
+   "W",
+   "W",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Sociedad",
+    "name_ar": "ريال سوسيداد",
+    "slug": "sociedad",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Malaga",
+    "name_ar": "مالقا",
+    "slug": "malaga",
+    "url": "https://khedmetak-eg.github.io/livekora/team/malaga/"
+   },
+   "home": false,
+   "goals_for": 6,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Celta",
+    "name_ar": "سيلتا فيغو",
+    "slug": "celta",
+    "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-02",
+   "opponent": {
+    "name": "Ath Madrid",
+    "name_ar": "أتلتيكو مدريد",
+    "slug": "ath-madrid",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "La Coruna",
+    "name_ar": "ديبورتيفو لاكورونيا",
+    "slug": "la-coruna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+   },
+   "home": false,
+   "goals_for": 5,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Villarreal",
+    "name_ar": "فياريال",
+    "slug": "villarreal",
+    "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 2,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

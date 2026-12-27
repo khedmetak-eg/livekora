@@ -1,0 +1,492 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league",
+  "url": "https://khedmetak-eg.github.io/livekora/league/england-premier-league/"
+ },
+ "table": [
+  {
+   "rank": 1,
+   "team": {
+    "name": "Arsenal",
+    "name_ar": "أرسنال",
+    "slug": "arsenal",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+   },
+   "played": 16,
+   "won": 11,
+   "drawn": 4,
+   "lost": 1,
+   "goals_for": 28,
+   "goals_against": 14,
+   "goal_diff": 14,
+   "points": 37,
+   "form": [
+    "D",
+    "D",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 2,
+   "team": {
+    "name": "Man City",
+    "name_ar": "مانشستر سيتي",
+    "slug": "man-city",
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-city/"
+   },
+   "played": 16,
+   "won": 9,
+   "drawn": 4,
+   "lost": 3,
+   "goals_for": 32,
+   "goals_against": 21,
+   "goal_diff": 11,
+   "points": 31,
+   "form": [
+    "D",
+    "W",
+    "D",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 3,
+   "team": {
+    "name": "Brighton",
+    "name_ar": "برايتون",
+    "slug": "brighton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/"
+   },
+   "played": 16,
+   "won": 9,
+   "drawn": 3,
+   "lost": 4,
+   "goals_for": 32,
+   "goals_against": 11,
+   "goal_diff": 21,
+   "points": 30,
+   "form": [
+    "L",
+    "D",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 4,
+   "team": {
+    "name": "Liverpool",
+    "name_ar": "ليفربول",
+    "slug": "liverpool",
+    "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/"
+   },
+   "played": 16,
+   "won": 8,
+   "drawn": 5,
+   "lost": 3,
+   "goals_for": 23,
+   "goals_against": 16,
+   "goal_diff": 7,
+   "points": 29,
+   "form": [
+    "D",
+    "W",
+    "L",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 5,
+   "team": {
+    "name": "Leeds",
+    "name_ar": "ليدز يونايتد",
+    "slug": "leeds",
+    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/"
+   },
+   "played": 16,
+   "won": 7,
+   "drawn": 6,
+   "lost": 3,
+   "goals_for": 22,
+   "goals_against": 12,
+   "goal_diff": 10,
+   "points": 27,
+   "form": [
+    "W",
+    "L",
+    "W",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 6,
+   "team": {
+    "name": "Brentford",
+    "name_ar": "برينتفورد",
+    "slug": "brentford",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/"
+   },
+   "played": 16,
+   "won": 6,
+   "drawn": 7,
+   "lost": 3,
+   "goals_for": 29,
+   "goals_against": 17,
+   "goal_diff": 12,
+   "points": 25,
+   "form": [
+    "W",
+    "D",
+    "D",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 7,
+   "team": {
+    "name": "Aston Villa",
+    "name_ar": "أستون فيلا",
+    "slug": "aston-villa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/"
+   },
+   "played": 16,
+   "won": 6,
+   "drawn": 7,
+   "lost": 3,
+   "goals_for": 29,
+   "goals_against": 23,
+   "goal_diff": 6,
+   "points": 25,
+   "form": [
+    "D",
+    "W",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 8,
+   "team": {
+    "name": "Newcastle",
+    "name_ar": "نيوكاسل يونايتد",
+    "slug": "newcastle",
+    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/"
+   },
+   "played": 16,
+   "won": 7,
+   "drawn": 4,
+   "lost": 5,
+   "goals_for": 25,
+   "goals_against": 21,
+   "goal_diff": 4,
+   "points": 25,
+   "form": [
+    "W",
+    "W",
+    "L",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 9,
+   "team": {
+    "name": "Hull",
+    "name_ar": "هال سيتي",
+    "slug": "hull",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hull/"
+   },
+   "played": 16,
+   "won": 6,
+   "drawn": 6,
+   "lost": 4,
+   "goals_for": 22,
+   "goals_against": 16,
+   "goal_diff": 6,
+   "points": 24,
+   "form": [
+    "W",
+    "D",
+    "W",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 10,
+   "team": {
+    "name": "Chelsea",
+    "name_ar": "تشيلسي",
+    "slug": "chelsea",
+    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
+   },
+   "played": 16,
+   "won": 7,
+   "drawn": 2,
+   "lost": 7,
+   "goals_for": 30,
+   "goals_against": 29,
+   "goal_diff": 1,
+   "points": 23,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 11,
+   "team": {
+    "name": "Bournemouth",
+    "name_ar": "بورنموث",
+    "slug": "bournemouth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/"
+   },
+   "played": 16,
+   "won": 6,
+   "drawn": 5,
+   "lost": 5,
+   "goals_for": 22,
+   "goals_against": 22,
+   "goal_diff": 0,
+   "points": 23,
+   "form": [
+    "W",
+    "D",
+    "L",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 12,
+   "team": {
+    "name": "Tottenham",
+    "name_ar": "توتنهام",
+    "slug": "tottenham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/"
+   },
+   "played": 16,
+   "won": 5,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 17,
+   "goals_against": 17,
+   "goal_diff": 0,
+   "points": 20,
+   "form": [
+    "W",
+    "D",
+    "D",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 13,
+   "team": {
+    "name": "Nott'm Forest",
+    "name_ar": "نوتنغهام فورست",
+    "slug": "nottm-forest",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/"
+   },
+   "played": 16,
+   "won": 4,
+   "drawn": 6,
+   "lost": 6,
+   "goals_for": 17,
+   "goals_against": 21,
+   "goal_diff": -4,
+   "points": 18,
+   "form": [
+    "W",
+    "D",
+    "D",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 14,
+   "team": {
+    "name": "Everton",
+    "name_ar": "إيفرتون",
+    "slug": "everton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/everton/"
+   },
+   "played": 16,
+   "won": 4,
+   "drawn": 6,
+   "lost": 6,
+   "goals_for": 18,
+   "goals_against": 23,
+   "goal_diff": -5,
+   "points": 18,
+   "form": [
+    "D",
+    "L",
+    "D",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 15,
+   "team": {
+    "name": "Coventry",
+    "name_ar": "كوفنتري سيتي",
+    "slug": "coventry",
+    "url": "https://khedmetak-eg.github.io/livekora/team/coventry/"
+   },
+   "played": 16,
+   "won": 5,
+   "drawn": 1,
+   "lost": 10,
+   "goals_for": 17,
+   "goals_against": 34,
+   "goal_diff": -17,
+   "points": 16,
+   "form": [
+    "L",
+    "W",
+    "L",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 16,
+   "team": {
+    "name": "Sunderland",
+    "name_ar": "سندرلاند",
+    "slug": "sunderland",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/"
+   },
+   "played": 16,
+   "won": 3,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 14,
+   "goals_against": 25,
+   "goal_diff": -11,
+   "points": 14,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "rank": 17,
+   "team": {
+    "name": "Fulham",
+    "name_ar": "فولهام",
+    "slug": "fulham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fulham/"
+   },
+   "played": 16,
+   "won": 2,
+   "drawn": 7,
+   "lost": 7,
+   "goals_for": 15,
+   "goals_against": 23,
+   "goal_diff": -8,
+   "points": 13,
+   "form": [
+    "L",
+    "D",
+    "D",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 18,
+   "team": {
+    "name": "Crystal Palace",
+    "name_ar": "كريستال بالاس",
+    "slug": "crystal-palace",
+    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+   },
+   "played": 16,
+   "won": 3,
+   "drawn": 3,
+   "lost": 10,
+   "goals_for": 22,
+   "goals_against": 38,
+   "goal_diff": -16,
+   "points": 12,
+   "form": [
+    "L",
+    "L",
+    "D",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 19,
+   "team": {
+    "name": "Ipswich",
+    "name_ar": "إبسويتش تاون",
+    "slug": "ipswich",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/"
+   },
+   "played": 16,
+   "won": 3,
+   "drawn": 3,
+   "lost": 10,
+   "goals_for": 18,
+   "goals_against": 35,
+   "goal_diff": -17,
+   "points": 12,
+   "form": [
+    "D",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 20,
+   "team": {
+    "name": "Man United",
+    "name_ar": "مانشستر يونايتد",
+    "slug": "man-united",
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+   },
+   "played": 16,
+   "won": 2,
+   "drawn": 5,
+   "lost": 9,
+   "goals_for": 21,
+   "goals_against": 35,
+   "goal_diff": -14,
+   "points": 11,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "L",
+    "L"
+   ]
+  }
+ ]
+}

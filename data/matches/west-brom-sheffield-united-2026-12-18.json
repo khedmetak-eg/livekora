@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "west-brom-sheffield-united-2026-12-18",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "West Brom",
+  "name_ar": "وست بروميتش",
+  "slug": "west-brom",
+  "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/"
+ },
+ "away": {
+  "name": "Sheffield United",
+  "name_ar": "شيفيلد يونايتد",
+  "slug": "sheffield-united",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/"
+ },
+ "date": "2026-12-18",
+ "kickoff": "22:00",
+ "kickoff_local": "20:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 0
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 17,
+   "away": 3
+  },
+  "on_target": {
+   "home": 7,
+   "away": 0
+  },
+  "corners": {
+   "home": 7,
+   "away": 1
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/west-brom-sheffield-united-2026-12-18/"
+}

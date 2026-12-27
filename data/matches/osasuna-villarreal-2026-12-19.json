@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "osasuna-villarreal-2026-12-19",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Osasuna",
+  "name_ar": "أوساسونا",
+  "slug": "osasuna",
+  "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/"
+ },
+ "away": {
+  "name": "Villarreal",
+  "name_ar": "فياريال",
+  "slug": "villarreal",
+  "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "18:30",
+ "kickoff_local": "17:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 3
+ },
+ "halftime": {
+  "home": 1,
+  "away": 3
+ },
+ "stats": {
+  "shots": {
+   "home": 15,
+   "away": 15
+  },
+  "on_target": {
+   "home": 6,
+   "away": 6
+  },
+  "corners": {
+   "home": 3,
+   "away": 5
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/osasuna-villarreal-2026-12-19/"
+}

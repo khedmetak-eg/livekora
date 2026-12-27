@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "psv-eindhoven-telstar-2026-12-13",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "home": {
+  "name": "PSV Eindhoven",
+  "name_ar": "آيندهوفن",
+  "slug": "psv-eindhoven",
+  "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/"
+ },
+ "away": {
+  "name": "Telstar",
+  "name_ar": "تيلستار",
+  "slug": "telstar",
+  "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "12:15",
+ "kickoff_local": "11:15",
+ "status": "finished",
+ "score": {
+  "home": 4,
+  "away": 1
+ },
+ "halftime": {
+  "home": 2,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 22,
+   "away": 5
+  },
+  "on_target": {
+   "home": 12,
+   "away": 2
+  },
+  "corners": {
+   "home": 7,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/psv-eindhoven-telstar-2026-12-13/"
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "celta-ath-madrid-2026-12-20",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Celta",
+  "name_ar": "سيلتا فيغو",
+  "slug": "celta",
+  "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+ },
+ "away": {
+  "name": "Ath Madrid",
+  "name_ar": "أتلتيكو مدريد",
+  "slug": "ath-madrid",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "16:15",
+ "kickoff_local": "15:15",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 2
+ },
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 13,
+   "away": 17
+  },
+  "on_target": {
+   "home": 3,
+   "away": 6
+  },
+  "corners": {
+   "home": 6,
+   "away": 8
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/celta-ath-madrid-2026-12-20/"
+}

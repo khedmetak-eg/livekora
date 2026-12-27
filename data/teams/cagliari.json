@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "cagliari",
+ "name": "Cagliari",
+ "name_ar": "كالياري",
+ "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "standing": {
+  "rank": 13,
+  "points": 17,
+  "played": 16,
+  "won": 5,
+  "drawn": 2,
+  "lost": 9,
+  "goals_for": 11,
+  "goals_against": 22,
+  "goal_diff": -11,
+  "form": [
+   "L",
+   "L",
+   "L",
+   "D",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Torino",
+    "name_ar": "تورينو",
+    "slug": "torino",
+    "url": "https://khedmetak-eg.github.io/livekora/team/torino/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Venezia",
+    "name_ar": "فينيسيا",
+    "slug": "venezia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/venezia/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-07",
+   "opponent": {
+    "name": "Fiorentina",
+    "name_ar": "فيورنتينا",
+    "slug": "fiorentina",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-30",
+   "opponent": {
+    "name": "Milan",
+    "name_ar": "ميلان",
+    "slug": "milan",
+    "url": "https://khedmetak-eg.github.io/livekora/team/milan/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Como",
+    "name_ar": "كومو",
+    "slug": "como",
+    "url": "https://khedmetak-eg.github.io/livekora/team/como/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Frosinone",
+    "name_ar": "فروزينوني",
+    "slug": "frosinone",
+    "url": "https://khedmetak-eg.github.io/livekora/team/frosinone/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

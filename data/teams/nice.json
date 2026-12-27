@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "nice",
+ "name": "Nice",
+ "name_ar": "نيس",
+ "url": "https://khedmetak-eg.github.io/livekora/team/nice/",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "standing": {
+  "rank": 11,
+  "points": 20,
+  "played": 14,
+  "won": 6,
+  "drawn": 2,
+  "lost": 6,
+  "goals_for": 22,
+  "goals_against": 19,
+  "goal_diff": 3,
+  "form": [
+   "W",
+   "L",
+   "W",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Lens",
+    "name_ar": "لانس",
+    "slug": "lens",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lens/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Marseille",
+    "name_ar": "مارسيليا",
+    "slug": "marseille",
+    "url": "https://khedmetak-eg.github.io/livekora/team/marseille/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Troyes",
+    "name_ar": "تروا",
+    "slug": "troyes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/troyes/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Paris SG",
+    "name_ar": "باريس سان جيرمان",
+    "slug": "paris-sg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/paris-sg/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Angers",
+    "name_ar": "أنجيه",
+    "slug": "angers",
+    "url": "https://khedmetak-eg.github.io/livekora/team/angers/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-10-30",
+   "opponent": {
+    "name": "Rennes",
+    "name_ar": "رين",
+    "slug": "rennes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rennes/"
+   },
+   "home": true,
+   "goals_for": 5,
+   "goals_against": 2,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

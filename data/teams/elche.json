@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "elche",
+ "name": "Elche",
+ "name_ar": "إلتشي",
+ "url": "https://khedmetak-eg.github.io/livekora/team/elche/",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "standing": {
+  "rank": 19,
+  "points": 12,
+  "played": 17,
+  "won": 2,
+  "drawn": 6,
+  "lost": 9,
+  "goals_for": 17,
+  "goals_against": 28,
+  "goal_diff": -11,
+  "form": [
+   "D",
+   "L",
+   "L",
+   "D",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Alaves",
+    "name_ar": "ألافيس",
+    "slug": "alaves",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-11",
+   "opponent": {
+    "name": "Sevilla",
+    "name_ar": "إشبيلية",
+    "slug": "sevilla",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Osasuna",
+    "name_ar": "أوساسونا",
+    "slug": "osasuna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Ath Madrid",
+    "name_ar": "أتلتيكو مدريد",
+    "slug": "ath-madrid",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-23",
+   "opponent": {
+    "name": "Levante",
+    "name_ar": "ليفانتي",
+    "slug": "levante",
+    "url": "https://khedmetak-eg.github.io/livekora/team/levante/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Betis",
+    "name_ar": "ريال بيتيس",
+    "slug": "betis",
+    "url": "https://khedmetak-eg.github.io/livekora/team/betis/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

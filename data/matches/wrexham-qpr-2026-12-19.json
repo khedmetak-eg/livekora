@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "wrexham-qpr-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Wrexham",
+  "name_ar": "ريكسهام",
+  "slug": "wrexham",
+  "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/"
+ },
+ "away": {
+  "name": "QPR",
+  "name_ar": "كوينز بارك رينجرز",
+  "slug": "qpr",
+  "url": "https://khedmetak-eg.github.io/livekora/team/qpr/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "17:00",
+ "kickoff_local": "15:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 10,
+   "away": 15
+  },
+  "on_target": {
+   "home": 4,
+   "away": 1
+  },
+  "corners": {
+   "home": 3,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/wrexham-qpr-2026-12-19/"
+}

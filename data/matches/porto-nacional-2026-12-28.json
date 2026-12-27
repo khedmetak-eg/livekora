@@ -1,0 +1,31 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "porto-nacional-2026-12-28",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Porto",
+  "name_ar": "بورتو",
+  "slug": "porto",
+  "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+ },
+ "away": {
+  "name": "Nacional",
+  "name_ar": "ناسيونال",
+  "slug": "nacional",
+  "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+ },
+ "date": "2026-12-28",
+ "kickoff": "22:45",
+ "kickoff_local": "20:45",
+ "status": "scheduled",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/porto-nacional-2026-12-28/"
+}

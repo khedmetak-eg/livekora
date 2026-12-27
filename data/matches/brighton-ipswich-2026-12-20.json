@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "brighton-ipswich-2026-12-20",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Brighton",
+  "name_ar": "برايتون",
+  "slug": "brighton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/brighton/"
+ },
+ "away": {
+  "name": "Ipswich",
+  "name_ar": "إبسويتش تاون",
+  "slug": "ipswich",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "16:00",
+ "kickoff_local": "14:00",
+ "status": "finished",
+ "score": {
+  "home": 4,
+  "away": 0
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 26,
+   "away": 6
+  },
+  "on_target": {
+   "home": 9,
+   "away": 4
+  },
+  "corners": {
+   "home": 12,
+   "away": 1
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/brighton-ipswich-2026-12-20/"
+}

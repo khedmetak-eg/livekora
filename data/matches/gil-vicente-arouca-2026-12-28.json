@@ -1,0 +1,31 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "gil-vicente-arouca-2026-12-28",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Gil Vicente",
+  "name_ar": "جيل فيسنتي",
+  "slug": "gil-vicente",
+  "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+ },
+ "away": {
+  "name": "Arouca",
+  "name_ar": "أروكا",
+  "slug": "arouca",
+  "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+ },
+ "date": "2026-12-28",
+ "kickoff": "20:45",
+ "kickoff_local": "18:45",
+ "status": "scheduled",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/gil-vicente-arouca-2026-12-28/"
+}

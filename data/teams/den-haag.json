@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "den-haag",
+ "name": "Den Haag",
+ "name_ar": "دن هاخ",
+ "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "standing": {
+  "rank": 17,
+  "points": 10,
+  "played": 16,
+  "won": 2,
+  "drawn": 4,
+  "lost": 10,
+  "goals_for": 19,
+  "goals_against": 35,
+  "goal_diff": -16,
+  "form": [
+   "W",
+   "L",
+   "L",
+   "D",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Nijmegen",
+    "name_ar": "نيميغن",
+    "slug": "nijmegen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Willem II",
+    "name_ar": "فيليم الثاني",
+    "slug": "willem-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Utrecht",
+    "name_ar": "أوترخت",
+    "slug": "utrecht",
+    "url": "https://khedmetak-eg.github.io/livekora/team/utrecht/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Ajax",
+    "name_ar": "أياكس",
+    "slug": "ajax",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Sparta Rotterdam",
+    "name_ar": "سبارتا روتردام",
+    "slug": "sparta-rotterdam",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": {
+    "name": "Zwolle",
+    "name_ar": "زفوله",
+    "slug": "zwolle",
+    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

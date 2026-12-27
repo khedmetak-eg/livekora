@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "la-coruna-real-madrid-2026-12-20",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "La Coruna",
+  "name_ar": "ديبورتيفو لاكورونيا",
+  "slug": "la-coruna",
+  "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+ },
+ "away": {
+  "name": "Real Madrid",
+  "name_ar": "ريال مدريد",
+  "slug": "real-madrid",
+  "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "21:00",
+ "kickoff_local": "20:00",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 3
+ },
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 14,
+   "away": 14
+  },
+  "on_target": {
+   "home": 7,
+   "away": 6
+  },
+  "corners": {
+   "home": 4,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/la-coruna-real-madrid-2026-12-20/"
+}

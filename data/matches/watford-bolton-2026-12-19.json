@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "watford-bolton-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Watford",
+  "name_ar": "واتفورد",
+  "slug": "watford",
+  "url": "https://khedmetak-eg.github.io/livekora/team/watford/"
+ },
+ "away": {
+  "name": "Bolton",
+  "name_ar": "بولتون",
+  "slug": "bolton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/bolton/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "14:30",
+ "kickoff_local": "12:30",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 2
+ },
+ "halftime": {
+  "home": 3,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 12,
+   "away": 15
+  },
+  "on_target": {
+   "home": 7,
+   "away": 4
+  },
+  "corners": {
+   "home": 6,
+   "away": 10
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/watford-bolton-2026-12-19/"
+}

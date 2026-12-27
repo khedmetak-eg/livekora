@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "bristol-city-cardiff-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Bristol City",
+  "name_ar": "بريستول سيتي",
+  "slug": "bristol-city",
+  "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/"
+ },
+ "away": {
+  "name": "Cardiff",
+  "name_ar": "كارديف سيتي",
+  "slug": "cardiff",
+  "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "14:30",
+ "kickoff_local": "12:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 4
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 9,
+   "away": 15
+  },
+  "on_target": {
+   "home": 6,
+   "away": 9
+  },
+  "corners": {
+   "home": 3,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/bristol-city-cardiff-2026-12-19/"
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "norwich-wolves-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Norwich",
+  "name_ar": "نورويتش سيتي",
+  "slug": "norwich",
+  "url": "https://khedmetak-eg.github.io/livekora/team/norwich/"
+ },
+ "away": {
+  "name": "Wolves",
+  "name_ar": "وولفرهامبتون",
+  "slug": "wolves",
+  "url": "https://khedmetak-eg.github.io/livekora/team/wolves/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "17:00",
+ "kickoff_local": "15:00",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 7,
+   "away": 31
+  },
+  "on_target": {
+   "home": 4,
+   "away": 7
+  },
+  "corners": {
+   "home": 3,
+   "away": 9
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/norwich-wolves-2026-12-19/"
+}

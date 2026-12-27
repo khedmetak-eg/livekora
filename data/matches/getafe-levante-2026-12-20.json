@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "getafe-levante-2026-12-20",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Getafe",
+  "name_ar": "خيتافي",
+  "slug": "getafe",
+  "url": "https://khedmetak-eg.github.io/livekora/team/getafe/"
+ },
+ "away": {
+  "name": "Levante",
+  "name_ar": "ليفانتي",
+  "slug": "levante",
+  "url": "https://khedmetak-eg.github.io/livekora/team/levante/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "18:30",
+ "kickoff_local": "17:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 0
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 16,
+   "away": 5
+  },
+  "on_target": {
+   "home": 2,
+   "away": 2
+  },
+  "corners": {
+   "home": 4,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/getafe-levante-2026-12-20/"
+}

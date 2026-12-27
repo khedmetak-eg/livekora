@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "brest",
+ "name": "Brest",
+ "name_ar": "بريست",
+ "url": "https://khedmetak-eg.github.io/livekora/team/brest/",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "standing": {
+  "rank": 9,
+  "points": 21,
+  "played": 14,
+  "won": 6,
+  "drawn": 3,
+  "lost": 5,
+  "goals_for": 23,
+  "goals_against": 17,
+  "goal_diff": 6,
+  "form": [
+   "W",
+   "W",
+   "W",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Troyes",
+    "name_ar": "تروا",
+    "slug": "troyes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/troyes/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Rennes",
+    "name_ar": "رين",
+    "slug": "rennes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rennes/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": {
+    "name": "Paris FC",
+    "name_ar": "باريس إف سي",
+    "slug": "paris-fc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/paris-fc/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Strasbourg",
+    "name_ar": "ستراسبورغ",
+    "slug": "strasbourg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/strasbourg/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Lyon",
+    "name_ar": "ليون",
+    "slug": "lyon",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lyon/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-02",
+   "opponent": {
+    "name": "Lorient",
+    "name_ar": "لوريان",
+    "slug": "lorient",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lorient/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

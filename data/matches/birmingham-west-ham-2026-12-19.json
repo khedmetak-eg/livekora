@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "birmingham-west-ham-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Birmingham",
+  "name_ar": "برمنغهام",
+  "slug": "birmingham",
+  "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/"
+ },
+ "away": {
+  "name": "West Ham",
+  "name_ar": "وست هام",
+  "slug": "west-ham",
+  "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "14:30",
+ "kickoff_local": "12:30",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 2
+ },
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 15,
+   "away": 9
+  },
+  "on_target": {
+   "home": 2,
+   "away": 6
+  },
+  "corners": {
+   "home": 12,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/birmingham-west-ham-2026-12-19/"
+}

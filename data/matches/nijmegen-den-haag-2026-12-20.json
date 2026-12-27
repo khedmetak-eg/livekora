@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "nijmegen-den-haag-2026-12-20",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "home": {
+  "name": "Nijmegen",
+  "name_ar": "نيميغن",
+  "slug": "nijmegen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+ },
+ "away": {
+  "name": "Den Haag",
+  "name_ar": "دن هاخ",
+  "slug": "den-haag",
+  "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "12:15",
+ "kickoff_local": "11:15",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 0
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 21,
+   "away": 7
+  },
+  "on_target": {
+   "home": 7,
+   "away": 0
+  },
+  "corners": {
+   "home": 11,
+   "away": 1
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/nijmegen-den-haag-2026-12-20/"
+}

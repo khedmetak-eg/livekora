@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "genoa-udinese-2026-12-20",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Genoa",
+  "name_ar": "جنوى",
+  "slug": "genoa",
+  "url": "https://khedmetak-eg.github.io/livekora/team/genoa/"
+ },
+ "away": {
+  "name": "Udinese",
+  "name_ar": "أودينيزي",
+  "slug": "udinese",
+  "url": "https://khedmetak-eg.github.io/livekora/team/udinese/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "18:00",
+ "kickoff_local": "17:00",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 2
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 9,
+   "away": 13
+  },
+  "on_target": {
+   "home": 2,
+   "away": 8
+  },
+  "corners": {
+   "home": 3,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/genoa-udinese-2026-12-20/"
+}

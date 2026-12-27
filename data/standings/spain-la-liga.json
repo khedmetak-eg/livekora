@@ -1,0 +1,492 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga",
+  "url": "https://khedmetak-eg.github.io/livekora/league/spain-la-liga/"
+ },
+ "table": [
+  {
+   "rank": 1,
+   "team": {
+    "name": "Barcelona",
+    "name_ar": "برشلونة",
+    "slug": "barcelona",
+    "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/"
+   },
+   "played": 18,
+   "won": 17,
+   "drawn": 0,
+   "lost": 1,
+   "goals_for": 71,
+   "goals_against": 18,
+   "goal_diff": 53,
+   "points": 51,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 2,
+   "team": {
+    "name": "Real Madrid",
+    "name_ar": "ريال مدريد",
+    "slug": "real-madrid",
+    "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
+   },
+   "played": 18,
+   "won": 14,
+   "drawn": 1,
+   "lost": 3,
+   "goals_for": 47,
+   "goals_against": 14,
+   "goal_diff": 33,
+   "points": 43,
+   "form": [
+    "L",
+    "W",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 3,
+   "team": {
+    "name": "Ath Madrid",
+    "name_ar": "أتلتيكو مدريد",
+    "slug": "ath-madrid",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+   },
+   "played": 18,
+   "won": 12,
+   "drawn": 2,
+   "lost": 4,
+   "goals_for": 39,
+   "goals_against": 22,
+   "goal_diff": 17,
+   "points": 38,
+   "form": [
+    "W",
+    "L",
+    "L",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 4,
+   "team": {
+    "name": "Betis",
+    "name_ar": "ريال بيتيس",
+    "slug": "betis",
+    "url": "https://khedmetak-eg.github.io/livekora/team/betis/"
+   },
+   "played": 17,
+   "won": 9,
+   "drawn": 4,
+   "lost": 4,
+   "goals_for": 29,
+   "goals_against": 25,
+   "goal_diff": 4,
+   "points": 31,
+   "form": [
+    "D",
+    "L",
+    "W",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 5,
+   "team": {
+    "name": "Sevilla",
+    "name_ar": "إشبيلية",
+    "slug": "sevilla",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/"
+   },
+   "played": 17,
+   "won": 8,
+   "drawn": 5,
+   "lost": 4,
+   "goals_for": 32,
+   "goals_against": 23,
+   "goal_diff": 9,
+   "points": 29,
+   "form": [
+    "D",
+    "W",
+    "W",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 6,
+   "team": {
+    "name": "Ath Bilbao",
+    "name_ar": "أتلتيك بلباو",
+    "slug": "ath-bilbao",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/"
+   },
+   "played": 17,
+   "won": 7,
+   "drawn": 6,
+   "lost": 4,
+   "goals_for": 28,
+   "goals_against": 18,
+   "goal_diff": 10,
+   "points": 27,
+   "form": [
+    "L",
+    "W",
+    "D",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 7,
+   "team": {
+    "name": "Villarreal",
+    "name_ar": "فياريال",
+    "slug": "villarreal",
+    "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/"
+   },
+   "played": 17,
+   "won": 8,
+   "drawn": 3,
+   "lost": 6,
+   "goals_for": 29,
+   "goals_against": 21,
+   "goal_diff": 8,
+   "points": 27,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 8,
+   "team": {
+    "name": "Sociedad",
+    "name_ar": "ريال سوسيداد",
+    "slug": "sociedad",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/"
+   },
+   "played": 18,
+   "won": 8,
+   "drawn": 1,
+   "lost": 9,
+   "goals_for": 28,
+   "goals_against": 37,
+   "goal_diff": -9,
+   "points": 25,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 9,
+   "team": {
+    "name": "Alaves",
+    "name_ar": "ألافيس",
+    "slug": "alaves",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/"
+   },
+   "played": 17,
+   "won": 6,
+   "drawn": 6,
+   "lost": 5,
+   "goals_for": 27,
+   "goals_against": 24,
+   "goal_diff": 3,
+   "points": 24,
+   "form": [
+    "W",
+    "W",
+    "D",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 10,
+   "team": {
+    "name": "Espanol",
+    "name_ar": "إسبانيول",
+    "slug": "espanol",
+    "url": "https://khedmetak-eg.github.io/livekora/team/espanol/"
+   },
+   "played": 17,
+   "won": 5,
+   "drawn": 6,
+   "lost": 6,
+   "goals_for": 19,
+   "goals_against": 17,
+   "goal_diff": 2,
+   "points": 21,
+   "form": [
+    "W",
+    "D",
+    "D",
+    "D",
+    "W"
+   ]
+  },
+  {
+   "rank": 11,
+   "team": {
+    "name": "Vallecano",
+    "name_ar": "رايو فاييكانو",
+    "slug": "vallecano",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vallecano/"
+   },
+   "played": 17,
+   "won": 6,
+   "drawn": 3,
+   "lost": 8,
+   "goals_for": 21,
+   "goals_against": 32,
+   "goal_diff": -11,
+   "points": 21,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 12,
+   "team": {
+    "name": "Santander",
+    "name_ar": "راسينغ سانتاندير",
+    "slug": "santander",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santander/"
+   },
+   "played": 17,
+   "won": 6,
+   "drawn": 3,
+   "lost": 8,
+   "goals_for": 25,
+   "goals_against": 40,
+   "goal_diff": -15,
+   "points": 21,
+   "form": [
+    "W",
+    "W",
+    "L",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 13,
+   "team": {
+    "name": "La Coruna",
+    "name_ar": "ديبورتيفو لاكورونيا",
+    "slug": "la-coruna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+   },
+   "played": 17,
+   "won": 4,
+   "drawn": 7,
+   "lost": 6,
+   "goals_for": 20,
+   "goals_against": 27,
+   "goal_diff": -7,
+   "points": 19,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 14,
+   "team": {
+    "name": "Osasuna",
+    "name_ar": "أوساسونا",
+    "slug": "osasuna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/"
+   },
+   "played": 17,
+   "won": 5,
+   "drawn": 4,
+   "lost": 8,
+   "goals_for": 17,
+   "goals_against": 32,
+   "goal_diff": -15,
+   "points": 19,
+   "form": [
+    "W",
+    "D",
+    "W",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 15,
+   "team": {
+    "name": "Valencia",
+    "name_ar": "فالنسيا",
+    "slug": "valencia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/valencia/"
+   },
+   "played": 17,
+   "won": 4,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 15,
+   "goals_against": 25,
+   "goal_diff": -10,
+   "points": 17,
+   "form": [
+    "W",
+    "D",
+    "W",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 16,
+   "team": {
+    "name": "Getafe",
+    "name_ar": "خيتافي",
+    "slug": "getafe",
+    "url": "https://khedmetak-eg.github.io/livekora/team/getafe/"
+   },
+   "played": 17,
+   "won": 4,
+   "drawn": 4,
+   "lost": 9,
+   "goals_for": 9,
+   "goals_against": 26,
+   "goal_diff": -17,
+   "points": 16,
+   "form": [
+    "L",
+    "D",
+    "L",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 17,
+   "team": {
+    "name": "Celta",
+    "name_ar": "سيلتا فيغو",
+    "slug": "celta",
+    "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+   },
+   "played": 17,
+   "won": 2,
+   "drawn": 8,
+   "lost": 7,
+   "goals_for": 14,
+   "goals_against": 21,
+   "goal_diff": -7,
+   "points": 14,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 18,
+   "team": {
+    "name": "Levante",
+    "name_ar": "ليفانتي",
+    "slug": "levante",
+    "url": "https://khedmetak-eg.github.io/livekora/team/levante/"
+   },
+   "played": 17,
+   "won": 2,
+   "drawn": 7,
+   "lost": 8,
+   "goals_for": 22,
+   "goals_against": 31,
+   "goal_diff": -9,
+   "points": 13,
+   "form": [
+    "D",
+    "L",
+    "L",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 19,
+   "team": {
+    "name": "Elche",
+    "name_ar": "إلتشي",
+    "slug": "elche",
+    "url": "https://khedmetak-eg.github.io/livekora/team/elche/"
+   },
+   "played": 17,
+   "won": 2,
+   "drawn": 6,
+   "lost": 9,
+   "goals_for": 17,
+   "goals_against": 28,
+   "goal_diff": -11,
+   "points": 12,
+   "form": [
+    "D",
+    "L",
+    "L",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 20,
+   "team": {
+    "name": "Malaga",
+    "name_ar": "مالقا",
+    "slug": "malaga",
+    "url": "https://khedmetak-eg.github.io/livekora/team/malaga/"
+   },
+   "played": 17,
+   "won": 0,
+   "drawn": 5,
+   "lost": 12,
+   "goals_for": 15,
+   "goals_against": 43,
+   "goal_diff": -28,
+   "points": 5,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  }
+ ]
+}

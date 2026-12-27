@@ -1,0 +1,31 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "santa-clara-estrela-2026-12-27",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Santa Clara",
+  "name_ar": "سانتا كلارا",
+  "slug": "santa-clara",
+  "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+ },
+ "away": {
+  "name": "Estrela",
+  "name_ar": "إستريلا",
+  "slug": "estrela",
+  "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+ },
+ "date": "2026-12-27",
+ "kickoff": "17:30",
+ "kickoff_local": "15:30",
+ "status": "today",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/santa-clara-estrela-2026-12-27/"
+}

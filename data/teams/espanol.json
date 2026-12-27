@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "espanol",
+ "name": "Espanol",
+ "name_ar": "إسبانيول",
+ "url": "https://khedmetak-eg.github.io/livekora/team/espanol/",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "standing": {
+  "rank": 10,
+  "points": 21,
+  "played": 17,
+  "won": 5,
+  "drawn": 6,
+  "lost": 6,
+  "goals_for": 19,
+  "goals_against": 17,
+  "goal_diff": 2,
+  "form": [
+   "W",
+   "D",
+   "D",
+   "D",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Valencia",
+    "name_ar": "فالنسيا",
+    "slug": "valencia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/valencia/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-14",
+   "opponent": {
+    "name": "Celta",
+    "name_ar": "سيلتا فيغو",
+    "slug": "celta",
+    "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-04",
+   "opponent": {
+    "name": "Alaves",
+    "name_ar": "ألافيس",
+    "slug": "alaves",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-30",
+   "opponent": {
+    "name": "Getafe",
+    "name_ar": "خيتافي",
+    "slug": "getafe",
+    "url": "https://khedmetak-eg.github.io/livekora/team/getafe/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-20",
+   "opponent": {
+    "name": "Ath Bilbao",
+    "name_ar": "أتلتيك بلباو",
+    "slug": "ath-bilbao",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "La Coruna",
+    "name_ar": "ديبورتيفو لاكورونيا",
+    "slug": "la-coruna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

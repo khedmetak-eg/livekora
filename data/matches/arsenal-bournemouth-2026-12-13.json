@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "arsenal-bournemouth-2026-12-13",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Arsenal",
+  "name_ar": "أرسنال",
+  "slug": "arsenal",
+  "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+ },
+ "away": {
+  "name": "Bournemouth",
+  "name_ar": "بورنموث",
+  "slug": "bournemouth",
+  "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "16:00",
+ "kickoff_local": "14:00",
+ "status": "finished",
+ "score": {
+  "home": 4,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 13,
+   "away": 18
+  },
+  "on_target": {
+   "home": 8,
+   "away": 3
+  },
+  "corners": {
+   "home": 5,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-bournemouth-2026-12-13/"
+}

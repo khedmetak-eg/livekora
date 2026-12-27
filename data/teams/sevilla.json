@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "sevilla",
+ "name": "Sevilla",
+ "name_ar": "إشبيلية",
+ "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "standing": {
+  "rank": 5,
+  "points": 29,
+  "played": 17,
+  "won": 8,
+  "drawn": 5,
+  "lost": 4,
+  "goals_for": 32,
+  "goals_against": 23,
+  "goal_diff": 9,
+  "form": [
+   "D",
+   "W",
+   "W",
+   "D",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Santander",
+    "name_ar": "راسينغ سانتاندير",
+    "slug": "santander",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santander/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-11",
+   "opponent": {
+    "name": "Elche",
+    "name_ar": "إلتشي",
+    "slug": "elche",
+    "url": "https://khedmetak-eg.github.io/livekora/team/elche/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-07",
+   "opponent": {
+    "name": "Malaga",
+    "name_ar": "مالقا",
+    "slug": "malaga",
+    "url": "https://khedmetak-eg.github.io/livekora/team/malaga/"
+   },
+   "home": true,
+   "goals_for": 6,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Sociedad",
+    "name_ar": "ريال سوسيداد",
+    "slug": "sociedad",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/"
+   },
+   "home": false,
+   "goals_for": 4,
+   "goals_against": 2,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Betis",
+    "name_ar": "ريال بيتيس",
+    "slug": "betis",
+    "url": "https://khedmetak-eg.github.io/livekora/team/betis/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-06",
+   "opponent": {
+    "name": "Alaves",
+    "name_ar": "ألافيس",
+    "slug": "alaves",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

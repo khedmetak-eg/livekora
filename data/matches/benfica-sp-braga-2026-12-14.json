@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "benfica-sp-braga-2026-12-14",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Benfica",
+  "name_ar": "بنفيكا",
+  "slug": "benfica",
+  "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+ },
+ "away": {
+  "name": "Sp Braga",
+  "name_ar": "براغا",
+  "slug": "sp-braga",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+ },
+ "date": "2026-12-14",
+ "kickoff": "22:15",
+ "kickoff_local": "20:15",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 2
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 27,
+   "away": 12
+  },
+  "on_target": {
+   "home": 10,
+   "away": 5
+  },
+  "corners": {
+   "home": 8,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/benfica-sp-braga-2026-12-14/"
+}

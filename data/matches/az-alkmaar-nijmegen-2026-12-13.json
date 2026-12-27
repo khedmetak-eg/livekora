@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "az-alkmaar-nijmegen-2026-12-13",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "home": {
+  "name": "AZ Alkmaar",
+  "name_ar": "ألكمار",
+  "slug": "az-alkmaar",
+  "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/"
+ },
+ "away": {
+  "name": "Nijmegen",
+  "name_ar": "نيميغن",
+  "slug": "nijmegen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "16:45",
+ "kickoff_local": "15:45",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 1
+ },
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 8,
+   "away": 15
+  },
+  "on_target": {
+   "home": 4,
+   "away": 4
+  },
+  "corners": {
+   "home": 4,
+   "away": 9
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/az-alkmaar-nijmegen-2026-12-13/"
+}

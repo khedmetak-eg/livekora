@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "feyenoord-twente-2026-12-20",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "home": {
+  "name": "Feyenoord",
+  "name_ar": "فينورد",
+  "slug": "feyenoord",
+  "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+ },
+ "away": {
+  "name": "Twente",
+  "name_ar": "تفينتي",
+  "slug": "twente",
+  "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "14:30",
+ "kickoff_local": "13:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 4
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 10,
+   "away": 17
+  },
+  "on_target": {
+   "home": 3,
+   "away": 7
+  },
+  "corners": {
+   "home": 4,
+   "away": 1
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/feyenoord-twente-2026-12-20/"
+}

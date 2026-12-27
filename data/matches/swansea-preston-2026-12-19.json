@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "swansea-preston-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Swansea",
+  "name_ar": "سوانزي سيتي",
+  "slug": "swansea",
+  "url": "https://khedmetak-eg.github.io/livekora/team/swansea/"
+ },
+ "away": {
+  "name": "Preston",
+  "name_ar": "بريستون",
+  "slug": "preston",
+  "url": "https://khedmetak-eg.github.io/livekora/team/preston/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "14:30",
+ "kickoff_local": "12:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 13,
+   "away": 5
+  },
+  "on_target": {
+   "home": 5,
+   "away": 4
+  },
+  "corners": {
+   "home": 6,
+   "away": 5
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/swansea-preston-2026-12-19/"
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "elversberg-hamburg-2026-12-19",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "home": {
+  "name": "Elversberg",
+  "name_ar": "إلفرسبيرغ",
+  "slug": "elversberg",
+  "url": "https://khedmetak-eg.github.io/livekora/team/elversberg/"
+ },
+ "away": {
+  "name": "Hamburg",
+  "name_ar": "هامبورغ",
+  "slug": "hamburg",
+  "url": "https://khedmetak-eg.github.io/livekora/team/hamburg/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "15:30",
+ "kickoff_local": "14:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 19,
+   "away": 5
+  },
+  "on_target": {
+   "home": 7,
+   "away": 3
+  },
+  "corners": {
+   "home": 6,
+   "away": 5
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/elversberg-hamburg-2026-12-19/"
+}

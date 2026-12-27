@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "sassuolo",
+ "name": "Sassuolo",
+ "name_ar": "ساسولو",
+ "url": "https://khedmetak-eg.github.io/livekora/team/sassuolo/",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "standing": {
+  "rank": 15,
+  "points": 15,
+  "played": 16,
+  "won": 4,
+  "drawn": 3,
+  "lost": 9,
+  "goals_for": 22,
+  "goals_against": 34,
+  "goal_diff": -12,
+  "form": [
+   "L",
+   "D",
+   "L",
+   "W",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Parma",
+    "name_ar": "بارما",
+    "slug": "parma",
+    "url": "https://khedmetak-eg.github.io/livekora/team/parma/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Lecce",
+    "name_ar": "ليتشي",
+    "slug": "lecce",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lecce/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-07",
+   "opponent": {
+    "name": "Venezia",
+    "name_ar": "فينيسيا",
+    "slug": "venezia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/venezia/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Napoli",
+    "name_ar": "نابولي",
+    "slug": "napoli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/napoli/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Genoa",
+    "name_ar": "جنوى",
+    "slug": "genoa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/genoa/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Roma",
+    "name_ar": "روما",
+    "slug": "roma",
+    "url": "https://khedmetak-eg.github.io/livekora/team/roma/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "burnley-stoke-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Burnley",
+  "name_ar": "بيرنلي",
+  "slug": "burnley",
+  "url": "https://khedmetak-eg.github.io/livekora/team/burnley/"
+ },
+ "away": {
+  "name": "Stoke",
+  "name_ar": "ستوك سيتي",
+  "slug": "stoke",
+  "url": "https://khedmetak-eg.github.io/livekora/team/stoke/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "17:00",
+ "kickoff_local": "15:00",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 3
+ },
+ "halftime": {
+  "home": 0,
+  "away": 2
+ },
+ "stats": {
+  "shots": {
+   "home": 15,
+   "away": 15
+  },
+  "on_target": {
+   "home": 5,
+   "away": 11
+  },
+  "corners": {
+   "home": 5,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/burnley-stoke-2026-12-19/"
+}

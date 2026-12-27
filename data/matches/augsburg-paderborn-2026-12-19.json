@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "augsburg-paderborn-2026-12-19",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "home": {
+  "name": "Augsburg",
+  "name_ar": "أوغسبورغ",
+  "slug": "augsburg",
+  "url": "https://khedmetak-eg.github.io/livekora/team/augsburg/"
+ },
+ "away": {
+  "name": "Paderborn",
+  "name_ar": "بادربورن",
+  "slug": "paderborn",
+  "url": "https://khedmetak-eg.github.io/livekora/team/paderborn/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "15:30",
+ "kickoff_local": "14:30",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 2
+ },
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 17,
+   "away": 9
+  },
+  "on_target": {
+   "home": 6,
+   "away": 7
+  },
+  "corners": {
+   "home": 6,
+   "away": 0
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/augsburg-paderborn-2026-12-19/"
+}

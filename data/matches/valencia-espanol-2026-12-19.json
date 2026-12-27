@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "valencia-espanol-2026-12-19",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Valencia",
+  "name_ar": "فالنسيا",
+  "slug": "valencia",
+  "url": "https://khedmetak-eg.github.io/livekora/team/valencia/"
+ },
+ "away": {
+  "name": "Espanol",
+  "name_ar": "إسبانيول",
+  "slug": "espanol",
+  "url": "https://khedmetak-eg.github.io/livekora/team/espanol/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "16:15",
+ "kickoff_local": "15:15",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 2
+ },
+ "halftime": {
+  "home": 0,
+  "away": 2
+ },
+ "stats": {
+  "shots": {
+   "home": 14,
+   "away": 13
+  },
+  "on_target": {
+   "home": 4,
+   "away": 6
+  },
+  "corners": {
+   "home": 7,
+   "away": 7
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/valencia-espanol-2026-12-19/"
+}

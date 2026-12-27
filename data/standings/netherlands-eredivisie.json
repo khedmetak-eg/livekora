@@ -1,0 +1,444 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie",
+  "url": "https://khedmetak-eg.github.io/livekora/league/netherlands-eredivisie/"
+ },
+ "table": [
+  {
+   "rank": 1,
+   "team": {
+    "name": "PSV Eindhoven",
+    "name_ar": "آيندهوفن",
+    "slug": "psv-eindhoven",
+    "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/"
+   },
+   "played": 17,
+   "won": 13,
+   "drawn": 2,
+   "lost": 2,
+   "goals_for": 55,
+   "goals_against": 18,
+   "goal_diff": 37,
+   "points": 41,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 2,
+   "team": {
+    "name": "Ajax",
+    "name_ar": "أياكس",
+    "slug": "ajax",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+   },
+   "played": 17,
+   "won": 10,
+   "drawn": 6,
+   "lost": 1,
+   "goals_for": 42,
+   "goals_against": 17,
+   "goal_diff": 25,
+   "points": 36,
+   "form": [
+    "W",
+    "D",
+    "W",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 3,
+   "team": {
+    "name": "Heerenveen",
+    "name_ar": "هيرينفين",
+    "slug": "heerenveen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/heerenveen/"
+   },
+   "played": 17,
+   "won": 10,
+   "drawn": 4,
+   "lost": 3,
+   "goals_for": 34,
+   "goals_against": 19,
+   "goal_diff": 15,
+   "points": 34,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 4,
+   "team": {
+    "name": "Twente",
+    "name_ar": "تفينتي",
+    "slug": "twente",
+    "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+   },
+   "played": 16,
+   "won": 10,
+   "drawn": 3,
+   "lost": 3,
+   "goals_for": 39,
+   "goals_against": 17,
+   "goal_diff": 22,
+   "points": 33,
+   "form": [
+    "D",
+    "W",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 5,
+   "team": {
+    "name": "AZ Alkmaar",
+    "name_ar": "ألكمار",
+    "slug": "az-alkmaar",
+    "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/"
+   },
+   "played": 17,
+   "won": 9,
+   "drawn": 3,
+   "lost": 5,
+   "goals_for": 34,
+   "goals_against": 22,
+   "goal_diff": 12,
+   "points": 30,
+   "form": [
+    "W",
+    "D",
+    "L",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 6,
+   "team": {
+    "name": "Feyenoord",
+    "name_ar": "فينورد",
+    "slug": "feyenoord",
+    "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+   },
+   "played": 17,
+   "won": 7,
+   "drawn": 5,
+   "lost": 5,
+   "goals_for": 45,
+   "goals_against": 32,
+   "goal_diff": 13,
+   "points": 26,
+   "form": [
+    "L",
+    "D",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 7,
+   "team": {
+    "name": "For Sittard",
+    "name_ar": "فورتونا سيتارد",
+    "slug": "for-sittard",
+    "url": "https://khedmetak-eg.github.io/livekora/team/for-sittard/"
+   },
+   "played": 17,
+   "won": 6,
+   "drawn": 6,
+   "lost": 5,
+   "goals_for": 23,
+   "goals_against": 25,
+   "goal_diff": -2,
+   "points": 24,
+   "form": [
+    "W",
+    "L",
+    "D",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 8,
+   "team": {
+    "name": "Nijmegen",
+    "name_ar": "نيميغن",
+    "slug": "nijmegen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+   },
+   "played": 17,
+   "won": 6,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 28,
+   "goals_against": 26,
+   "goal_diff": 2,
+   "points": 23,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 9,
+   "team": {
+    "name": "Groningen",
+    "name_ar": "خرونينغن",
+    "slug": "groningen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+   },
+   "played": 17,
+   "won": 6,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 40,
+   "goals_against": 39,
+   "goal_diff": 1,
+   "points": 23,
+   "form": [
+    "L",
+    "D",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 10,
+   "team": {
+    "name": "Go Ahead Eagles",
+    "name_ar": "غو أهيد إيغلز",
+    "slug": "go-ahead-eagles",
+    "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/"
+   },
+   "played": 17,
+   "won": 5,
+   "drawn": 6,
+   "lost": 6,
+   "goals_for": 27,
+   "goals_against": 37,
+   "goal_diff": -10,
+   "points": 21,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 11,
+   "team": {
+    "name": "Excelsior",
+    "name_ar": "إكسلسيور",
+    "slug": "excelsior",
+    "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/"
+   },
+   "played": 16,
+   "won": 6,
+   "drawn": 2,
+   "lost": 8,
+   "goals_for": 23,
+   "goals_against": 34,
+   "goal_diff": -11,
+   "points": 20,
+   "form": [
+    "L",
+    "W",
+    "W",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 12,
+   "team": {
+    "name": "Cambuur",
+    "name_ar": "كامبور",
+    "slug": "cambuur",
+    "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/"
+   },
+   "played": 17,
+   "won": 5,
+   "drawn": 4,
+   "lost": 8,
+   "goals_for": 33,
+   "goals_against": 37,
+   "goal_diff": -4,
+   "points": 19,
+   "form": [
+    "W",
+    "D",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 13,
+   "team": {
+    "name": "Utrecht",
+    "name_ar": "أوترخت",
+    "slug": "utrecht",
+    "url": "https://khedmetak-eg.github.io/livekora/team/utrecht/"
+   },
+   "played": 17,
+   "won": 5,
+   "drawn": 4,
+   "lost": 8,
+   "goals_for": 28,
+   "goals_against": 44,
+   "goal_diff": -16,
+   "points": 19,
+   "form": [
+    "L",
+    "W",
+    "L",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 14,
+   "team": {
+    "name": "Zwolle",
+    "name_ar": "زفوله",
+    "slug": "zwolle",
+    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+   },
+   "played": 17,
+   "won": 4,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 17,
+   "goals_against": 29,
+   "goal_diff": -12,
+   "points": 17,
+   "form": [
+    "W",
+    "D",
+    "D",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 15,
+   "team": {
+    "name": "Sparta Rotterdam",
+    "name_ar": "سبارتا روتردام",
+    "slug": "sparta-rotterdam",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/"
+   },
+   "played": 16,
+   "won": 4,
+   "drawn": 4,
+   "lost": 8,
+   "goals_for": 26,
+   "goals_against": 40,
+   "goal_diff": -14,
+   "points": 16,
+   "form": [
+    "L",
+    "L",
+    "D",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 16,
+   "team": {
+    "name": "Telstar",
+    "name_ar": "تيلستار",
+    "slug": "telstar",
+    "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+   },
+   "played": 17,
+   "won": 3,
+   "drawn": 5,
+   "lost": 9,
+   "goals_for": 23,
+   "goals_against": 34,
+   "goal_diff": -11,
+   "points": 14,
+   "form": [
+    "L",
+    "L",
+    "D",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 17,
+   "team": {
+    "name": "Den Haag",
+    "name_ar": "دن هاخ",
+    "slug": "den-haag",
+    "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
+   },
+   "played": 16,
+   "won": 2,
+   "drawn": 4,
+   "lost": 10,
+   "goals_for": 19,
+   "goals_against": 35,
+   "goal_diff": -16,
+   "points": 10,
+   "form": [
+    "W",
+    "L",
+    "L",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 18,
+   "team": {
+    "name": "Willem II",
+    "name_ar": "فيليم الثاني",
+    "slug": "willem-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/"
+   },
+   "played": 17,
+   "won": 1,
+   "drawn": 5,
+   "lost": 11,
+   "goals_for": 14,
+   "goals_against": 45,
+   "goal_diff": -31,
+   "points": 8,
+   "form": [
+    "L",
+    "D",
+    "W",
+    "D",
+    "L"
+   ]
+  }
+ ]
+}

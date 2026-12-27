@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "mainz-freiburg-2026-12-13",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "home": {
+  "name": "Mainz",
+  "name_ar": "ماينز",
+  "slug": "mainz",
+  "url": "https://khedmetak-eg.github.io/livekora/team/mainz/"
+ },
+ "away": {
+  "name": "Freiburg",
+  "name_ar": "فرايبورغ",
+  "slug": "freiburg",
+  "url": "https://khedmetak-eg.github.io/livekora/team/freiburg/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "15:30",
+ "kickoff_local": "14:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 4
+ },
+ "halftime": {
+  "home": 1,
+  "away": 2
+ },
+ "stats": {
+  "shots": {
+   "home": 11,
+   "away": 14
+  },
+  "on_target": {
+   "home": 6,
+   "away": 9
+  },
+  "corners": {
+   "home": 6,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/mainz-freiburg-2026-12-13/"
+}

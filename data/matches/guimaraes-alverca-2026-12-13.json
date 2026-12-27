@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "guimaraes-alverca-2026-12-13",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Guimaraes",
+  "name_ar": "فيتوريا غيماريش",
+  "slug": "guimaraes",
+  "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+ },
+ "away": {
+  "name": "Alverca",
+  "name_ar": "ألفيركا",
+  "slug": "alverca",
+  "url": "https://khedmetak-eg.github.io/livekora/team/alverca/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "20:00",
+ "kickoff_local": "18:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": {
+  "home": 2,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 9,
+   "away": 12
+  },
+  "on_target": {
+   "home": 4,
+   "away": 4
+  },
+  "corners": {
+   "home": 5,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/guimaraes-alverca-2026-12-13/"
+}

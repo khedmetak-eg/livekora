@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "lyon-marseille-2026-12-13",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "home": {
+  "name": "Lyon",
+  "name_ar": "ليون",
+  "slug": "lyon",
+  "url": "https://khedmetak-eg.github.io/livekora/team/lyon/"
+ },
+ "away": {
+  "name": "Marseille",
+  "name_ar": "مارسيليا",
+  "slug": "marseille",
+  "url": "https://khedmetak-eg.github.io/livekora/team/marseille/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "20:45",
+ "kickoff_local": "19:45",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 2
+ },
+ "halftime": {
+  "home": 1,
+  "away": 2
+ },
+ "stats": {
+  "shots": {
+   "home": 26,
+   "away": 6
+  },
+  "on_target": {
+   "home": 7,
+   "away": 3
+  },
+  "corners": {
+   "home": 11,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/lyon-marseille-2026-12-13/"
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "psv-eindhoven-zwolle-2026-12-20",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "home": {
+  "name": "PSV Eindhoven",
+  "name_ar": "آيندهوفن",
+  "slug": "psv-eindhoven",
+  "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/"
+ },
+ "away": {
+  "name": "Zwolle",
+  "name_ar": "زفوله",
+  "slug": "zwolle",
+  "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "20:00",
+ "kickoff_local": "19:00",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 0
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 26,
+   "away": 3
+  },
+  "on_target": {
+   "home": 4,
+   "away": 1
+  },
+  "corners": {
+   "home": 13,
+   "away": 1
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/psv-eindhoven-zwolle-2026-12-20/"
+}

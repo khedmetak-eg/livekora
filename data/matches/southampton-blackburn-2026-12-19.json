@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-27T11:08:28.492Z",
+ "season": "2026/27",
+ "slug": "southampton-blackburn-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Southampton",
+  "name_ar": "ساوثهامبتون",
+  "slug": "southampton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/southampton/"
+ },
+ "away": {
+  "name": "Blackburn",
+  "name_ar": "بلاكبيرن روفرز",
+  "slug": "blackburn",
+  "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "17:00",
+ "kickoff_local": "15:00",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 2
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 26,
+   "away": 20
+  },
+  "on_target": {
+   "home": 9,
+   "away": 7
+  },
+  "corners": {
+   "home": 7,
+   "away": 5
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/southampton-blackburn-2026-12-19/"
+}
