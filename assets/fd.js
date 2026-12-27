@@ -77,7 +77,20 @@
     img.src = src;
   }
 
+  function teamFromRow(row, sideEl) {
+    if (!row || !D || !D.names) return null;
+    var away = sideEl && sideEl.classList && sideEl.classList.contains('side-away');
+    var name = row.getAttribute(away ? 'data-away' : 'data-home');
+    return name ? (D.names[norm(name)] || null) : null;
+  }
+
   function slugForMono(el) {
+    var mrow = el.closest ? el.closest('.match[data-home]') : null;
+    if (mrow) {
+      var mside = el.closest ? el.closest('.side') : null;
+      var ms = teamFromRow(mrow, mside);
+      if (ms) return ms;
+    }
     var a = el.closest ? el.closest('a[href*="/team/"]') : null;
     if (a) return teamSlugFromHref(a.getAttribute('href'));
     var row = el.closest ? el.closest('tr[data-team]') : null;
@@ -240,6 +253,39 @@
     } catch (e) { return null; }
   }
 
+  function matchKey(row) {
+    var home = teamFromRow(row, null);
+    var away = teamFromRow(row, { classList: { contains: function (c) { return c === 'side-away'; } } });
+    var date = row.getAttribute('data-date');
+    if (!home || !away || !date) return null;
+    return home + '-' + away + '-' + date;
+  }
+
+  function paintMatchScores() {
+    if (!D || !D.matches) return;
+    var rows = document.querySelectorAll('.match[data-home][data-away]');
+    for (var i = 0; i < rows.length; i++) {
+      var row = rows[i];
+      var key = matchKey(row);
+      var m = key && D.matches[key];
+      if (!m || !isStarted(m)) continue;
+      var sc = fmtScore(m);
+      if (!sc) continue;
+      var ko = row.querySelector('.kickoff');
+      if (ko && ko.textContent.trim() !== sc) {
+        ko.textContent = sc;
+        ko.classList.add('is-score');
+        ko.setAttribute('dir', 'ltr');
+        if (LIVE[m.status]) ko.classList.add('is-live');
+      }
+      var dt = row.querySelector('.match-date');
+      if (dt) {
+        var clean = dt.textContent.replace(/\s*[·|]\s*\d{1,2}:\d{2}\s*[صم]?\s*$/, '').trim();
+        if (clean && clean !== dt.textContent.trim()) dt.textContent = clean;
+      }
+    }
+  }
+
   function stampNote() {
     if (document.getElementById('fd-stamp')) return;
     if (!document.querySelector('a.match[data-home], .live-row')) return;
@@ -256,6 +302,7 @@
 
   function run() {
     try { paintCrests(); } catch (e) { }
+    try { paintMatchScores(); } catch (e) { }
     try { refreshRows(); } catch (e) { }
     try { refreshHero(); } catch (e) { }
     try { refreshLiveRows(); } catch (e) { }
