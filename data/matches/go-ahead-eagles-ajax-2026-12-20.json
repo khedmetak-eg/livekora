@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "go-ahead-eagles-ajax-2026-12-20",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "home": {
+  "name": "Go Ahead Eagles",
+  "name_ar": "غو أهيد إيغلز",
+  "slug": "go-ahead-eagles",
+  "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/"
+ },
+ "away": {
+  "name": "Ajax",
+  "name_ar": "أياكس",
+  "slug": "ajax",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "15:45",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 0
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 25,
+   "away": 18
+  },
+  "on_target": {
+   "home": 5,
+   "away": 2
+  },
+  "corners": {
+   "home": 11,
+   "away": 7
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/go-ahead-eagles-ajax-2026-12-20/"
+}

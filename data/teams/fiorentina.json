@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "fiorentina",
+ "name": "Fiorentina",
+ "name_ar": "فيورنتينا",
+ "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "standing": {
+  "rank": 17,
+  "points": 12,
+  "played": 16,
+  "won": 3,
+  "drawn": 3,
+  "lost": 10,
+  "goals_for": 21,
+  "goals_against": 34,
+  "goal_diff": -13,
+  "form": [
+   "L",
+   "L",
+   "W",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Bologna",
+    "name_ar": "بولونيا",
+    "slug": "bologna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bologna/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Parma",
+    "name_ar": "بارما",
+    "slug": "parma",
+    "url": "https://khedmetak-eg.github.io/livekora/team/parma/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-07",
+   "opponent": {
+    "name": "Cagliari",
+    "name_ar": "كالياري",
+    "slug": "cagliari",
+    "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Udinese",
+    "name_ar": "أودينيزي",
+    "slug": "udinese",
+    "url": "https://khedmetak-eg.github.io/livekora/team/udinese/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-23",
+   "opponent": {
+    "name": "Monza",
+    "name_ar": "مونزا",
+    "slug": "monza",
+    "url": "https://khedmetak-eg.github.io/livekora/team/monza/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Juventus",
+    "name_ar": "يوفنتوس",
+    "slug": "juventus",
+    "url": "https://khedmetak-eg.github.io/livekora/team/juventus/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

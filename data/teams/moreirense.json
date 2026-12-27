@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "moreirense",
+ "name": "Moreirense",
+ "name_ar": "موريرينسي",
+ "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "standing": {
+  "rank": 12,
+  "points": 16,
+  "played": 15,
+  "won": 4,
+  "drawn": 4,
+  "lost": 7,
+  "goals_for": 18,
+  "goals_against": 27,
+  "goal_diff": -9,
+  "form": [
+   "L",
+   "L",
+   "L",
+   "D",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Nacional",
+    "name_ar": "ناسيونال",
+    "slug": "nacional",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Famalicao",
+    "name_ar": "فاماليكاو",
+    "slug": "famalicao",
+    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-07",
+   "opponent": {
+    "name": "Alverca",
+    "name_ar": "ألفيركا",
+    "slug": "alverca",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alverca/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Santa Clara",
+    "name_ar": "سانتا كلارا",
+    "slug": "santa-clara",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Sp Lisbon",
+    "name_ar": "سبورتينغ لشبونة",
+    "slug": "sp-lisbon",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-10-31",
+   "opponent": {
+    "name": "Estrela",
+    "name_ar": "إستريلا",
+    "slug": "estrela",
+    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

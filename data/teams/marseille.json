@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "marseille",
+ "name": "Marseille",
+ "name_ar": "مارسيليا",
+ "url": "https://khedmetak-eg.github.io/livekora/team/marseille/",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "standing": {
+  "rank": 2,
+  "points": 27,
+  "played": 14,
+  "won": 9,
+  "drawn": 0,
+  "lost": 5,
+  "goals_for": 29,
+  "goals_against": 18,
+  "goal_diff": 11,
+  "form": [
+   "W",
+   "L",
+   "W",
+   "W",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Lyon",
+    "name_ar": "ليون",
+    "slug": "lyon",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lyon/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Nice",
+    "name_ar": "نيس",
+    "slug": "nice",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nice/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Auxerre",
+    "name_ar": "أوكسير",
+    "slug": "auxerre",
+    "url": "https://khedmetak-eg.github.io/livekora/team/auxerre/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Le Mans",
+    "name_ar": "لومان",
+    "slug": "le-mans",
+    "url": "https://khedmetak-eg.github.io/livekora/team/le-mans/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Lens",
+    "name_ar": "لانس",
+    "slug": "lens",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lens/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": {
+    "name": "Toulouse",
+    "name_ar": "تولوز",
+    "slug": "toulouse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/toulouse/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

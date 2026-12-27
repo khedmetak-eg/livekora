@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "watford",
+ "name": "Watford",
+ "name_ar": "واتفورد",
+ "url": "https://khedmetak-eg.github.io/livekora/team/watford/",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "standing": {
+  "rank": 20,
+  "points": 20,
+  "played": 22,
+  "won": 5,
+  "drawn": 5,
+  "lost": 12,
+  "goals_for": 22,
+  "goals_against": 38,
+  "goal_diff": -16,
+  "form": [
+   "D",
+   "L",
+   "D",
+   "L",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Bolton",
+    "name_ar": "بولتون",
+    "slug": "bolton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bolton/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 2,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "QPR",
+    "name_ar": "كوينز بارك رينجرز",
+    "slug": "qpr",
+    "url": "https://khedmetak-eg.github.io/livekora/team/qpr/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-08",
+   "opponent": {
+    "name": "Birmingham",
+    "name_ar": "برمنغهام",
+    "slug": "birmingham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 3,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Millwall",
+    "name_ar": "ميلوول",
+    "slug": "millwall",
+    "url": "https://khedmetak-eg.github.io/livekora/team/millwall/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Derby",
+    "name_ar": "ديربي كاونتي",
+    "slug": "derby",
+    "url": "https://khedmetak-eg.github.io/livekora/team/derby/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-25",
+   "opponent": {
+    "name": "Blackburn",
+    "name_ar": "بلاكبيرن روفرز",
+    "slug": "blackburn",
+    "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

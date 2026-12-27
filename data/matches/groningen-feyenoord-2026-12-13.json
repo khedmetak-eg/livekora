@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "groningen-feyenoord-2026-12-13",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "home": {
+  "name": "Groningen",
+  "name_ar": "خرونينغن",
+  "slug": "groningen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+ },
+ "away": {
+  "name": "Feyenoord",
+  "name_ar": "فينورد",
+  "slug": "feyenoord",
+  "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "13:30",
+ "status": "finished",
+ "score": {
+  "home": 6,
+  "away": 5
+ },
+ "halftime": {
+  "home": 3,
+  "away": 2
+ },
+ "stats": {
+  "shots": {
+   "home": 14,
+   "away": 21
+  },
+  "on_target": {
+   "home": 9,
+   "away": 12
+  },
+  "corners": {
+   "home": 2,
+   "away": 8
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/groningen-feyenoord-2026-12-13/"
+}

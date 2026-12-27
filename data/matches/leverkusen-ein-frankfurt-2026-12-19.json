@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "leverkusen-ein-frankfurt-2026-12-19",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "home": {
+  "name": "Leverkusen",
+  "name_ar": "باير ليفركوزن",
+  "slug": "leverkusen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/"
+ },
+ "away": {
+  "name": "Ein Frankfurt",
+  "name_ar": "أينتراخت فرانكفورت",
+  "slug": "ein-frankfurt",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ein-frankfurt/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "14:30",
+ "status": "finished",
+ "score": {
+  "home": 4,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 15,
+   "away": 16
+  },
+  "on_target": {
+   "home": 7,
+   "away": 3
+  },
+  "corners": {
+   "home": 6,
+   "away": 5
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/leverkusen-ein-frankfurt-2026-12-19/"
+}

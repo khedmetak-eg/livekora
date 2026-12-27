@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "auxerre",
+ "name": "Auxerre",
+ "name_ar": "أوكسير",
+ "url": "https://khedmetak-eg.github.io/livekora/team/auxerre/",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "standing": {
+  "rank": 16,
+  "points": 13,
+  "played": 14,
+  "won": 3,
+  "drawn": 4,
+  "lost": 7,
+  "goals_for": 16,
+  "goals_against": 29,
+  "goal_diff": -13,
+  "form": [
+   "L",
+   "D",
+   "L",
+   "D",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-11",
+   "opponent": {
+    "name": "Toulouse",
+    "name_ar": "تولوز",
+    "slug": "toulouse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/toulouse/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Lille",
+    "name_ar": "ليل",
+    "slug": "lille",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lille/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Marseille",
+    "name_ar": "مارسيليا",
+    "slug": "marseille",
+    "url": "https://khedmetak-eg.github.io/livekora/team/marseille/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Monaco",
+    "name_ar": "موناكو",
+    "slug": "monaco",
+    "url": "https://khedmetak-eg.github.io/livekora/team/monaco/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Paris FC",
+    "name_ar": "باريس إف سي",
+    "slug": "paris-fc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/paris-fc/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": {
+    "name": "Strasbourg",
+    "name_ar": "ستراسبورغ",
+    "slug": "strasbourg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/strasbourg/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 5,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

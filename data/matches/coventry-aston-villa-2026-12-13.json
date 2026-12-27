@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "coventry-aston-villa-2026-12-13",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Coventry",
+  "name_ar": "كوفنتري سيتي",
+  "slug": "coventry",
+  "url": "https://khedmetak-eg.github.io/livekora/team/coventry/"
+ },
+ "away": {
+  "name": "Aston Villa",
+  "name_ar": "أستون فيلا",
+  "slug": "aston-villa",
+  "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "16:30",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 6
+ },
+ "halftime": {
+  "home": 0,
+  "away": 2
+ },
+ "stats": {
+  "shots": {
+   "home": 14,
+   "away": 17
+  },
+  "on_target": {
+   "home": 0,
+   "away": 8
+  },
+  "corners": {
+   "home": 4,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/coventry-aston-villa-2026-12-13/"
+}

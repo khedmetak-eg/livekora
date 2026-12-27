@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "mainz-fc-koln-2026-12-19",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "home": {
+  "name": "Mainz",
+  "name_ar": "ماينز",
+  "slug": "mainz",
+  "url": "https://khedmetak-eg.github.io/livekora/team/mainz/"
+ },
+ "away": {
+  "name": "FC Koln",
+  "name_ar": "كولن",
+  "slug": "fc-koln",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fc-koln/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "14:30",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 2
+ },
+ "halftime": {
+  "home": 2,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 19,
+   "away": 10
+  },
+  "on_target": {
+   "home": 6,
+   "away": 4
+  },
+  "corners": {
+   "home": 10,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/mainz-fc-koln-2026-12-19/"
+}

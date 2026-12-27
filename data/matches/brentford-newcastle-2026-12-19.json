@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "brentford-newcastle-2026-12-19",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Brentford",
+  "name_ar": "برينتفورد",
+  "slug": "brentford",
+  "url": "https://khedmetak-eg.github.io/livekora/team/brentford/"
+ },
+ "away": {
+  "name": "Newcastle",
+  "name_ar": "نيوكاسل يونايتد",
+  "slug": "newcastle",
+  "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "12:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 4
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 16,
+   "away": 19
+  },
+  "on_target": {
+   "home": 3,
+   "away": 10
+  },
+  "corners": {
+   "home": 3,
+   "away": 8
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/brentford-newcastle-2026-12-19/"
+}

@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "torino-cagliari-2026-12-20",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Torino",
+  "name_ar": "تورينو",
+  "slug": "torino",
+  "url": "https://khedmetak-eg.github.io/livekora/team/torino/"
+ },
+ "away": {
+  "name": "Cagliari",
+  "name_ar": "كالياري",
+  "slug": "cagliari",
+  "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "14:00",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 0
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 13,
+   "away": 12
+  },
+  "on_target": {
+   "home": 5,
+   "away": 5
+  },
+  "corners": {
+   "home": 6,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/torino-cagliari-2026-12-20/"
+}

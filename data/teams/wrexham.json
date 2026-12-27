@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "wrexham",
+ "name": "Wrexham",
+ "name_ar": "ريكسهام",
+ "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "standing": {
+  "rank": 12,
+  "points": 32,
+  "played": 22,
+  "won": 8,
+  "drawn": 8,
+  "lost": 6,
+  "goals_for": 26,
+  "goals_against": 24,
+  "goal_diff": 2,
+  "form": [
+   "W",
+   "D",
+   "W",
+   "L",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "QPR",
+    "name_ar": "كوينز بارك رينجرز",
+    "slug": "qpr",
+    "url": "https://khedmetak-eg.github.io/livekora/team/qpr/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-11",
+   "opponent": {
+    "name": "Bolton",
+    "name_ar": "بولتون",
+    "slug": "bolton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bolton/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-08",
+   "opponent": {
+    "name": "Charlton",
+    "name_ar": "تشارلتون",
+    "slug": "charlton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/charlton/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Norwich",
+    "name_ar": "نورويتش سيتي",
+    "slug": "norwich",
+    "url": "https://khedmetak-eg.github.io/livekora/team/norwich/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Portsmouth",
+    "name_ar": "بورتسموث",
+    "slug": "portsmouth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-24",
+   "opponent": {
+    "name": "Bristol City",
+    "name_ar": "بريستول سيتي",
+    "slug": "bristol-city",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

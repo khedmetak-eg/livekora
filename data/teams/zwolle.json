@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "zwolle",
+ "name": "Zwolle",
+ "name_ar": "زفوله",
+ "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "standing": {
+  "rank": 14,
+  "points": 17,
+  "played": 17,
+  "won": 4,
+  "drawn": 5,
+  "lost": 8,
+  "goals_for": 17,
+  "goals_against": 29,
+  "goal_diff": -12,
+  "form": [
+   "W",
+   "D",
+   "D",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "PSV Eindhoven",
+    "name_ar": "آيندهوفن",
+    "slug": "psv-eindhoven",
+    "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Excelsior",
+    "name_ar": "إكسلسيور",
+    "slug": "excelsior",
+    "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "For Sittard",
+    "name_ar": "فورتونا سيتارد",
+    "slug": "for-sittard",
+    "url": "https://khedmetak-eg.github.io/livekora/team/for-sittard/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "AZ Alkmaar",
+    "name_ar": "ألكمار",
+    "slug": "az-alkmaar",
+    "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Telstar",
+    "name_ar": "تيلستار",
+    "slug": "telstar",
+    "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-06",
+   "opponent": {
+    "name": "Willem II",
+    "name_ar": "فيليم الثاني",
+    "slug": "willem-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

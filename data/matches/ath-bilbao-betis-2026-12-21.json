@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "ath-bilbao-betis-2026-12-21",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Ath Bilbao",
+  "name_ar": "أتلتيك بلباو",
+  "slug": "ath-bilbao",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/"
+ },
+ "away": {
+  "name": "Betis",
+  "name_ar": "ريال بيتيس",
+  "slug": "betis",
+  "url": "https://khedmetak-eg.github.io/livekora/team/betis/"
+ },
+ "date": "2026-12-21",
+ "kickoff": "20:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 18,
+   "away": 11
+  },
+  "on_target": {
+   "home": 4,
+   "away": 4
+  },
+  "corners": {
+   "home": 5,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/ath-bilbao-betis-2026-12-21/"
+}

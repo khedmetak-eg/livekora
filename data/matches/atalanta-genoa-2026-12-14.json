@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "atalanta-genoa-2026-12-14",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Atalanta",
+  "name_ar": "أتالانتا",
+  "slug": "atalanta",
+  "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/"
+ },
+ "away": {
+  "name": "Genoa",
+  "name_ar": "جنوى",
+  "slug": "genoa",
+  "url": "https://khedmetak-eg.github.io/livekora/team/genoa/"
+ },
+ "date": "2026-12-14",
+ "kickoff": "17:30",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 0
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 20,
+   "away": 12
+  },
+  "on_target": {
+   "home": 8,
+   "away": 3
+  },
+  "corners": {
+   "home": 5,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/atalanta-genoa-2026-12-14/"
+}

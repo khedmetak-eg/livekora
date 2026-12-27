@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "sociedad-getafe-2026-12-13",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Sociedad",
+  "name_ar": "ريال سوسيداد",
+  "slug": "sociedad",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/"
+ },
+ "away": {
+  "name": "Getafe",
+  "name_ar": "خيتافي",
+  "slug": "getafe",
+  "url": "https://khedmetak-eg.github.io/livekora/team/getafe/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "17:30",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 0
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 13,
+   "away": 12
+  },
+  "on_target": {
+   "home": 5,
+   "away": 3
+  },
+  "corners": {
+   "home": 10,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/sociedad-getafe-2026-12-13/"
+}

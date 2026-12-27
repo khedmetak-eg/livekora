@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "espanol-celta-2026-12-14",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Espanol",
+  "name_ar": "إسبانيول",
+  "slug": "espanol",
+  "url": "https://khedmetak-eg.github.io/livekora/team/espanol/"
+ },
+ "away": {
+  "name": "Celta",
+  "name_ar": "سيلتا فيغو",
+  "slug": "celta",
+  "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+ },
+ "date": "2026-12-14",
+ "kickoff": "20:00",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 21,
+   "away": 13
+  },
+  "on_target": {
+   "home": 6,
+   "away": 4
+  },
+  "corners": {
+   "home": 11,
+   "away": 7
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/espanol-celta-2026-12-14/"
+}

@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "derby-lincoln-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Derby",
+  "name_ar": "ديربي كاونتي",
+  "slug": "derby",
+  "url": "https://khedmetak-eg.github.io/livekora/team/derby/"
+ },
+ "away": {
+  "name": "Lincoln",
+  "name_ar": "لينكولن",
+  "slug": "lincoln",
+  "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "15:00",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 14,
+   "away": 9
+  },
+  "on_target": {
+   "home": 3,
+   "away": 3
+  },
+  "corners": {
+   "home": 6,
+   "away": 7
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/derby-lincoln-2026-12-19/"
+}

@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "werder-bremen-leverkusen-2026-12-13",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "home": {
+  "name": "Werder Bremen",
+  "name_ar": "فيردر بريمن",
+  "slug": "werder-bremen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/werder-bremen/"
+ },
+ "away": {
+  "name": "Leverkusen",
+  "name_ar": "باير ليفركوزن",
+  "slug": "leverkusen",
+  "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "18:30",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 3
+ },
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 10,
+   "away": 18
+  },
+  "on_target": {
+   "home": 3,
+   "away": 5
+  },
+  "corners": {
+   "home": 3,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/werder-bremen-leverkusen-2026-12-13/"
+}

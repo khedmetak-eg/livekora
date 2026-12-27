@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "hoffenheim-bayern-munich-2026-12-13",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "home": {
+  "name": "Hoffenheim",
+  "name_ar": "هوفنهايم",
+  "slug": "hoffenheim",
+  "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/"
+ },
+ "away": {
+  "name": "Bayern Munich",
+  "name_ar": "بايرن ميونخ",
+  "slug": "bayern-munich",
+  "url": "https://khedmetak-eg.github.io/livekora/team/bayern-munich/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "16:30",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 19,
+   "away": 8
+  },
+  "on_target": {
+   "home": 9,
+   "away": 2
+  },
+  "corners": {
+   "home": 4,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/hoffenheim-bayern-munich-2026-12-13/"
+}

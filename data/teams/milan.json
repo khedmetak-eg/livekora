@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "milan",
+ "name": "Milan",
+ "name_ar": "ميلان",
+ "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "standing": {
+  "rank": 3,
+  "points": 35,
+  "played": 16,
+  "won": 10,
+  "drawn": 5,
+  "lost": 1,
+  "goals_for": 32,
+  "goals_against": 16,
+  "goal_diff": 16,
+  "form": [
+   "W",
+   "W",
+   "W",
+   "D",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Como",
+    "name_ar": "كومو",
+    "slug": "como",
+    "url": "https://khedmetak-eg.github.io/livekora/team/como/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Napoli",
+    "name_ar": "نابولي",
+    "slug": "napoli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/napoli/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Parma",
+    "name_ar": "بارما",
+    "slug": "parma",
+    "url": "https://khedmetak-eg.github.io/livekora/team/parma/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-30",
+   "opponent": {
+    "name": "Cagliari",
+    "name_ar": "كالياري",
+    "slug": "cagliari",
+    "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Frosinone",
+    "name_ar": "فروزينوني",
+    "slug": "frosinone",
+    "url": "https://khedmetak-eg.github.io/livekora/team/frosinone/"
+   },
+   "home": true,
+   "goals_for": 5,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Genoa",
+    "name_ar": "جنوى",
+    "slug": "genoa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/genoa/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

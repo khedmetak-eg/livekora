@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "hull-tottenham-2026-12-14",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Hull",
+  "name_ar": "هال سيتي",
+  "slug": "hull",
+  "url": "https://khedmetak-eg.github.io/livekora/team/hull/"
+ },
+ "away": {
+  "name": "Tottenham",
+  "name_ar": "توتنهام",
+  "slug": "tottenham",
+  "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/"
+ },
+ "date": "2026-12-14",
+ "kickoff": "20:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 0
+ },
+ "halftime": {
+  "home": 2,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 11,
+   "away": 21
+  },
+  "on_target": {
+   "home": 5,
+   "away": 6
+  },
+  "corners": {
+   "home": 5,
+   "away": 12
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/hull-tottenham-2026-12-14/"
+}

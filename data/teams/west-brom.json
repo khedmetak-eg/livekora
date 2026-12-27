@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "west-brom",
+ "name": "West Brom",
+ "name_ar": "وست بروميتش",
+ "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "standing": {
+  "rank": 3,
+  "points": 42,
+  "played": 22,
+  "won": 12,
+  "drawn": 6,
+  "lost": 4,
+  "goals_for": 34,
+  "goals_against": 20,
+  "goal_diff": 14,
+  "form": [
+   "W",
+   "W",
+   "D",
+   "L",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-18",
+   "opponent": {
+    "name": "Sheffield United",
+    "name_ar": "شيفيلد يونايتد",
+    "slug": "sheffield-united",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Stoke",
+    "name_ar": "ستوك سيتي",
+    "slug": "stoke",
+    "url": "https://khedmetak-eg.github.io/livekora/team/stoke/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-08",
+   "opponent": {
+    "name": "Cardiff",
+    "name_ar": "كارديف سيتي",
+    "slug": "cardiff",
+    "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Portsmouth",
+    "name_ar": "بورتسموث",
+    "slug": "portsmouth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Bristol City",
+    "name_ar": "بريستول سيتي",
+    "slug": "bristol-city",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-25",
+   "opponent": {
+    "name": "Bolton",
+    "name_ar": "بولتون",
+    "slug": "bolton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bolton/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

@@ -1,0 +1,78 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "leagues": [
+  {
+   "id": "E0",
+   "name_ar": "الدوري الإنجليزي الممتاز",
+   "name_en": "Premier League",
+   "slug": "england-premier-league",
+   "country": "إنجلترا",
+   "teams": 20,
+   "url": "https://khedmetak-eg.github.io/livekora/league/england-premier-league/"
+  },
+  {
+   "id": "SP1",
+   "name_ar": "الدوري الإسباني",
+   "name_en": "LaLiga",
+   "slug": "spain-la-liga",
+   "country": "إسبانيا",
+   "teams": 20,
+   "url": "https://khedmetak-eg.github.io/livekora/league/spain-la-liga/"
+  },
+  {
+   "id": "I1",
+   "name_ar": "الدوري الإيطالي",
+   "name_en": "Serie A",
+   "slug": "italy-serie-a",
+   "country": "إيطاليا",
+   "teams": 20,
+   "url": "https://khedmetak-eg.github.io/livekora/league/italy-serie-a/"
+  },
+  {
+   "id": "D1",
+   "name_ar": "الدوري الألماني",
+   "name_en": "Bundesliga",
+   "slug": "germany-bundesliga",
+   "country": "ألمانيا",
+   "teams": 18,
+   "url": "https://khedmetak-eg.github.io/livekora/league/germany-bundesliga/"
+  },
+  {
+   "id": "F1",
+   "name_ar": "الدوري الفرنسي",
+   "name_en": "Ligue 1",
+   "slug": "france-ligue-1",
+   "country": "فرنسا",
+   "teams": 18,
+   "url": "https://khedmetak-eg.github.io/livekora/league/france-ligue-1/"
+  },
+  {
+   "id": "P1",
+   "name_ar": "الدوري البرتغالي",
+   "name_en": "Primeira Liga",
+   "slug": "portugal-primeira-liga",
+   "country": "البرتغال",
+   "teams": 18,
+   "url": "https://khedmetak-eg.github.io/livekora/league/portugal-primeira-liga/"
+  },
+  {
+   "id": "N1",
+   "name_ar": "الدوري الهولندي",
+   "name_en": "Eredivisie",
+   "slug": "netherlands-eredivisie",
+   "country": "هولندا",
+   "teams": 18,
+   "url": "https://khedmetak-eg.github.io/livekora/league/netherlands-eredivisie/"
+  },
+  {
+   "id": "E1",
+   "name_ar": "دوري البطولة الإنجليزي",
+   "name_en": "Championship",
+   "slug": "england-championship",
+   "country": "إنجلترا",
+   "teams": 24,
+   "url": "https://khedmetak-eg.github.io/livekora/league/england-championship/"
+  }
+ ]
+}

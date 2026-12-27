@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "moreirense-famalicao-2026-12-13",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Moreirense",
+  "name_ar": "موريرينسي",
+  "slug": "moreirense",
+  "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+ },
+ "away": {
+  "name": "Famalicao",
+  "name_ar": "فاماليكاو",
+  "slug": "famalicao",
+  "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "15:30",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 2
+ },
+ "halftime": {
+  "home": 2,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 6,
+   "away": 9
+  },
+  "on_target": {
+   "home": 2,
+   "away": 3
+  },
+  "corners": {
+   "home": 5,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/moreirense-famalicao-2026-12-13/"
+}

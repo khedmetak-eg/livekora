@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "telstar-willem-ii-2026-12-18",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "home": {
+  "name": "Telstar",
+  "name_ar": "تيلستار",
+  "slug": "telstar",
+  "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+ },
+ "away": {
+  "name": "Willem II",
+  "name_ar": "فيليم الثاني",
+  "slug": "willem-ii",
+  "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/"
+ },
+ "date": "2026-12-18",
+ "kickoff": "19:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 0
+ },
+ "halftime": {
+  "home": 2,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 10,
+   "away": 15
+  },
+  "on_target": {
+   "home": 2,
+   "away": 4
+  },
+  "corners": {
+   "home": 1,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/telstar-willem-ii-2026-12-18/"
+}

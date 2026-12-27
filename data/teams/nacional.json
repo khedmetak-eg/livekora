@@ -1,0 +1,131 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "nacional",
+ "name": "Nacional",
+ "name_ar": "ناسيونال",
+ "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "standing": {
+  "rank": 11,
+  "points": 17,
+  "played": 15,
+  "won": 5,
+  "drawn": 2,
+  "lost": 8,
+  "goals_for": 15,
+  "goals_against": 25,
+  "goal_diff": -10,
+  "form": [
+   "W",
+   "W",
+   "L",
+   "W",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Moreirense",
+    "name_ar": "موريرينسي",
+    "slug": "moreirense",
+    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Casa Pia",
+    "name_ar": "كازا بيا",
+    "slug": "casa-pia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Benfica",
+    "name_ar": "بنفيكا",
+    "slug": "benfica",
+    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": {
+    "name": "Maritimo",
+    "name_ar": "ماريتيمو",
+    "slug": "maritimo",
+    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Academico Viseu",
+    "name_ar": "أكاديميكو فيزيو",
+    "slug": "academico-viseu",
+    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": {
+    "name": "Arouca",
+    "name_ar": "أروكا",
+    "slug": "arouca",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  }
+ ],
+ "next": [
+  {
+   "slug": "porto-nacional-2026-12-28",
+   "date": "2026-12-28",
+   "kickoff": "20:45",
+   "home": {
+    "name": "Porto",
+    "name_ar": "بورتو",
+    "slug": "porto",
+    "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+   },
+   "away": {
+    "name": "Nacional",
+    "name_ar": "ناسيونال",
+    "slug": "nacional",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/porto-nacional-2026-12-28/"
+  }
+ ]
+}

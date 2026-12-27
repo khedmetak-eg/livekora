@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "casa-pia",
+ "name": "Casa Pia",
+ "name_ar": "كازا بيا",
+ "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "standing": {
+  "rank": 16,
+  "points": 11,
+  "played": 15,
+  "won": 2,
+  "drawn": 5,
+  "lost": 8,
+  "goals_for": 10,
+  "goals_against": 25,
+  "goal_diff": -15,
+  "form": [
+   "D",
+   "D",
+   "D",
+   "L",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Arouca",
+    "name_ar": "أروكا",
+    "slug": "arouca",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Nacional",
+    "name_ar": "ناسيونال",
+    "slug": "nacional",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Rio Ave",
+    "name_ar": "ريو أفي",
+    "slug": "rio-ave",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-30",
+   "opponent": {
+    "name": "Sp Braga",
+    "name_ar": "براغا",
+    "slug": "sp-braga",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Alverca",
+    "name_ar": "ألفيركا",
+    "slug": "alverca",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alverca/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-10-30",
+   "opponent": {
+    "name": "Sp Lisbon",
+    "name_ar": "سبورتينغ لشبونة",
+    "slug": "sp-lisbon",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "az-alkmaar",
+ "name": "AZ Alkmaar",
+ "name_ar": "ألكمار",
+ "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "standing": {
+  "rank": 5,
+  "points": 30,
+  "played": 17,
+  "won": 9,
+  "drawn": 3,
+  "lost": 5,
+  "goals_for": 34,
+  "goals_against": 22,
+  "goal_diff": 12,
+  "form": [
+   "W",
+   "D",
+   "L",
+   "L",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Excelsior",
+    "name_ar": "إكسلسيور",
+    "slug": "excelsior",
+    "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Nijmegen",
+    "name_ar": "نيميغن",
+    "slug": "nijmegen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "PSV Eindhoven",
+    "name_ar": "آيندهوفن",
+    "slug": "psv-eindhoven",
+    "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Zwolle",
+    "name_ar": "زفوله",
+    "slug": "zwolle",
+    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Sparta Rotterdam",
+    "name_ar": "سبارتا روتردام",
+    "slug": "sparta-rotterdam",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/"
+   },
+   "home": false,
+   "goals_for": 5,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Groningen",
+    "name_ar": "خرونينغن",
+    "slug": "groningen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 3,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

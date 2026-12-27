@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "valencia",
+ "name": "Valencia",
+ "name_ar": "فالنسيا",
+ "url": "https://khedmetak-eg.github.io/livekora/team/valencia/",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "standing": {
+  "rank": 15,
+  "points": 17,
+  "played": 17,
+  "won": 4,
+  "drawn": 5,
+  "lost": 8,
+  "goals_for": 15,
+  "goals_against": 25,
+  "goal_diff": -10,
+  "form": [
+   "W",
+   "D",
+   "W",
+   "D",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Espanol",
+    "name_ar": "إسبانيول",
+    "slug": "espanol",
+    "url": "https://khedmetak-eg.github.io/livekora/team/espanol/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Ath Madrid",
+    "name_ar": "أتلتيكو مدريد",
+    "slug": "ath-madrid",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Getafe",
+    "name_ar": "خيتافي",
+    "slug": "getafe",
+    "url": "https://khedmetak-eg.github.io/livekora/team/getafe/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Osasuna",
+    "name_ar": "أوساسونا",
+    "slug": "osasuna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Vallecano",
+    "name_ar": "رايو فاييكانو",
+    "slug": "vallecano",
+    "url": "https://khedmetak-eg.github.io/livekora/team/vallecano/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Real Madrid",
+    "name_ar": "ريال مدريد",
+    "slug": "real-madrid",
+    "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

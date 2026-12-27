@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "arouca-casa-pia-2026-12-19",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Arouca",
+  "name_ar": "أروكا",
+  "slug": "arouca",
+  "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+ },
+ "away": {
+  "name": "Casa Pia",
+  "name_ar": "كازا بيا",
+  "slug": "casa-pia",
+  "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "20:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 23,
+   "away": 13
+  },
+  "on_target": {
+   "home": 4,
+   "away": 5
+  },
+  "corners": {
+   "home": 9,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/arouca-casa-pia-2026-12-19/"
+}

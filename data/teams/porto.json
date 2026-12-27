@@ -1,0 +1,131 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "porto",
+ "name": "Porto",
+ "name_ar": "بورتو",
+ "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "standing": {
+  "rank": 1,
+  "points": 43,
+  "played": 15,
+  "won": 14,
+  "drawn": 1,
+  "lost": 0,
+  "goals_for": 38,
+  "goals_against": 12,
+  "goal_diff": 26,
+  "form": [
+   "W",
+   "W",
+   "D",
+   "W",
+   "W"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-21",
+   "opponent": {
+    "name": "Famalicao",
+    "name_ar": "فاماليكاو",
+    "slug": "famalicao",
+    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+   },
+   "home": false,
+   "goals_for": 4,
+   "goals_against": 3,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Estrela",
+    "name_ar": "إستريلا",
+    "slug": "estrela",
+    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 2,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Santa Clara",
+    "name_ar": "سانتا كلارا",
+    "slug": "santa-clara",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Sp Lisbon",
+    "name_ar": "سبورتينغ لشبونة",
+    "slug": "sp-lisbon",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Guimaraes",
+    "name_ar": "فيتوريا غيماريش",
+    "slug": "guimaraes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-10-31",
+   "opponent": {
+    "name": "Estoril",
+    "name_ar": "إستوريل",
+    "slug": "estoril",
+    "url": "https://khedmetak-eg.github.io/livekora/team/estoril/"
+   },
+   "home": true,
+   "goals_for": 4,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": [
+  {
+   "slug": "porto-nacional-2026-12-28",
+   "date": "2026-12-28",
+   "kickoff": "20:45",
+   "home": {
+    "name": "Porto",
+    "name_ar": "بورتو",
+    "slug": "porto",
+    "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+   },
+   "away": {
+    "name": "Nacional",
+    "name_ar": "ناسيونال",
+    "slug": "nacional",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/porto-nacional-2026-12-28/"
+  }
+ ]
+}

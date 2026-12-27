@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "man-city-hull-2026-12-19",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Man City",
+  "name_ar": "مانشستر سيتي",
+  "slug": "man-city",
+  "url": "https://khedmetak-eg.github.io/livekora/team/man-city/"
+ },
+ "away": {
+  "name": "Hull",
+  "name_ar": "هال سيتي",
+  "slug": "hull",
+  "url": "https://khedmetak-eg.github.io/livekora/team/hull/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "15:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 25,
+   "away": 6
+  },
+  "on_target": {
+   "home": 5,
+   "away": 4
+  },
+  "corners": {
+   "home": 5,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/man-city-hull-2026-12-19/"
+}

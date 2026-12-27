@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "middlesbrough-portsmouth-2026-12-19",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Middlesbrough",
+  "name_ar": "ميدلسبره",
+  "slug": "middlesbrough",
+  "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/"
+ },
+ "away": {
+  "name": "Portsmouth",
+  "name_ar": "بورتسموث",
+  "slug": "portsmouth",
+  "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "15:00",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 0
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 17,
+   "away": 6
+  },
+  "on_target": {
+   "home": 3,
+   "away": 1
+  },
+  "corners": {
+   "home": 6,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/middlesbrough-portsmouth-2026-12-19/"
+}

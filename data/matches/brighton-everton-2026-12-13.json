@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "brighton-everton-2026-12-13",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Brighton",
+  "name_ar": "برايتون",
+  "slug": "brighton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/brighton/"
+ },
+ "away": {
+  "name": "Everton",
+  "name_ar": "إيفرتون",
+  "slug": "everton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/everton/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "14:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 18,
+   "away": 13
+  },
+  "on_target": {
+   "home": 6,
+   "away": 3
+  },
+  "corners": {
+   "home": 1,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/brighton-everton-2026-12-13/"
+}

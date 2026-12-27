@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "freiburg-stuttgart-2026-12-20",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "home": {
+  "name": "Freiburg",
+  "name_ar": "فرايبورغ",
+  "slug": "freiburg",
+  "url": "https://khedmetak-eg.github.io/livekora/team/freiburg/"
+ },
+ "away": {
+  "name": "Stuttgart",
+  "name_ar": "شتوتغارت",
+  "slug": "stuttgart",
+  "url": "https://khedmetak-eg.github.io/livekora/team/stuttgart/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "14:30",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 20,
+   "away": 14
+  },
+  "on_target": {
+   "home": 8,
+   "away": 5
+  },
+  "corners": {
+   "home": 5,
+   "away": 9
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/freiburg-stuttgart-2026-12-20/"
+}

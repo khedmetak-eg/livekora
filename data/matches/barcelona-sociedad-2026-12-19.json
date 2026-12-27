@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "barcelona-sociedad-2026-12-19",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Barcelona",
+  "name_ar": "برشلونة",
+  "slug": "barcelona",
+  "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/"
+ },
+ "away": {
+  "name": "Sociedad",
+  "name_ar": "ريال سوسيداد",
+  "slug": "sociedad",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "20:00",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 0
+ },
+ "halftime": {
+  "home": 2,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 20,
+   "away": 11
+  },
+  "on_target": {
+   "home": 7,
+   "away": 4
+  },
+  "corners": {
+   "home": 6,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/barcelona-sociedad-2026-12-19/"
+}

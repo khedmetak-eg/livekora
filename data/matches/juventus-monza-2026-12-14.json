@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "juventus-monza-2026-12-14",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Juventus",
+  "name_ar": "يوفنتوس",
+  "slug": "juventus",
+  "url": "https://khedmetak-eg.github.io/livekora/team/juventus/"
+ },
+ "away": {
+  "name": "Monza",
+  "name_ar": "مونزا",
+  "slug": "monza",
+  "url": "https://khedmetak-eg.github.io/livekora/team/monza/"
+ },
+ "date": "2026-12-14",
+ "kickoff": "19:45",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 2
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 13,
+   "away": 5
+  },
+  "on_target": {
+   "home": 3,
+   "away": 2
+  },
+  "corners": {
+   "home": 3,
+   "away": 2
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/juventus-monza-2026-12-14/"
+}

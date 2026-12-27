@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "for-sittard-sparta-rotterdam-2026-12-19",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "home": {
+  "name": "For Sittard",
+  "name_ar": "فورتونا سيتارد",
+  "slug": "for-sittard",
+  "url": "https://khedmetak-eg.github.io/livekora/team/for-sittard/"
+ },
+ "away": {
+  "name": "Sparta Rotterdam",
+  "name_ar": "سبارتا روتردام",
+  "slug": "sparta-rotterdam",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "17:45",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 2
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 17,
+   "away": 10
+  },
+  "on_target": {
+   "home": 4,
+   "away": 5
+  },
+  "corners": {
+   "home": 12,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/for-sittard-sparta-rotterdam-2026-12-19/"
+}

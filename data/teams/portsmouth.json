@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "portsmouth",
+ "name": "Portsmouth",
+ "name_ar": "بورتسموث",
+ "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "standing": {
+  "rank": 14,
+  "points": 29,
+  "played": 22,
+  "won": 8,
+  "drawn": 5,
+  "lost": 9,
+  "goals_for": 23,
+  "goals_against": 24,
+  "goal_diff": -1,
+  "form": [
+   "L",
+   "L",
+   "W",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Middlesbrough",
+    "name_ar": "ميدلسبره",
+    "slug": "middlesbrough",
+    "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Birmingham",
+    "name_ar": "برمنغهام",
+    "slug": "birmingham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-09",
+   "opponent": {
+    "name": "Preston",
+    "name_ar": "بريستون",
+    "slug": "preston",
+    "url": "https://khedmetak-eg.github.io/livekora/team/preston/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "West Brom",
+    "name_ar": "وست بروميتش",
+    "slug": "west-brom",
+    "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Wrexham",
+    "name_ar": "ريكسهام",
+    "slug": "wrexham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-24",
+   "opponent": {
+    "name": "West Ham",
+    "name_ar": "وست هام",
+    "slug": "west-ham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": []
+}

@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "for-sittard",
+ "name": "For Sittard",
+ "name_ar": "فورتونا سيتارد",
+ "url": "https://khedmetak-eg.github.io/livekora/team/for-sittard/",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "standing": {
+  "rank": 7,
+  "points": 24,
+  "played": 17,
+  "won": 6,
+  "drawn": 6,
+  "lost": 5,
+  "goals_for": 23,
+  "goals_against": 25,
+  "goal_diff": -2,
+  "form": [
+   "W",
+   "L",
+   "D",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "Sparta Rotterdam",
+    "name_ar": "سبارتا روتردام",
+    "slug": "sparta-rotterdam",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Utrecht",
+    "name_ar": "أوترخت",
+    "slug": "utrecht",
+    "url": "https://khedmetak-eg.github.io/livekora/team/utrecht/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Zwolle",
+    "name_ar": "زفوله",
+    "slug": "zwolle",
+    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Heerenveen",
+    "name_ar": "هيرينفين",
+    "slug": "heerenveen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/heerenveen/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Go Ahead Eagles",
+    "name_ar": "غو أهيد إيغلز",
+    "slug": "go-ahead-eagles",
+    "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Telstar",
+    "name_ar": "تيلستار",
+    "slug": "telstar",
+    "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

@@ -1,0 +1,131 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "santa-clara",
+ "name": "Santa Clara",
+ "name_ar": "سانتا كلارا",
+ "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "standing": {
+  "rank": 4,
+  "points": 26,
+  "played": 15,
+  "won": 7,
+  "drawn": 5,
+  "lost": 3,
+  "goals_for": 21,
+  "goals_against": 13,
+  "goal_diff": 8,
+  "form": [
+   "L",
+   "W",
+   "D",
+   "L",
+   "D"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Guimaraes",
+    "name_ar": "فيتوريا غيماريش",
+    "slug": "guimaraes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Estoril",
+    "name_ar": "إستوريل",
+    "slug": "estoril",
+    "url": "https://khedmetak-eg.github.io/livekora/team/estoril/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Porto",
+    "name_ar": "بورتو",
+    "slug": "porto",
+    "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Moreirense",
+    "name_ar": "موريرينسي",
+    "slug": "moreirense",
+    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Gil Vicente",
+    "name_ar": "جيل فيسنتي",
+    "slug": "gil-vicente",
+    "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": {
+    "name": "Maritimo",
+    "name_ar": "ماريتيمو",
+    "slug": "maritimo",
+    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  }
+ ],
+ "next": [
+  {
+   "slug": "santa-clara-estrela-2026-12-27",
+   "date": "2026-12-27",
+   "kickoff": "15:30",
+   "home": {
+    "name": "Santa Clara",
+    "name_ar": "سانتا كلارا",
+    "slug": "santa-clara",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+   },
+   "away": {
+    "name": "Estrela",
+    "name_ar": "إستريلا",
+    "slug": "estrela",
+    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/santa-clara-estrela-2026-12-27/"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "lazio-roma-2026-12-13",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Lazio",
+  "name_ar": "لاتسيو",
+  "slug": "lazio",
+  "url": "https://khedmetak-eg.github.io/livekora/team/lazio/"
+ },
+ "away": {
+  "name": "Roma",
+  "name_ar": "روما",
+  "slug": "roma",
+  "url": "https://khedmetak-eg.github.io/livekora/team/roma/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "11:30",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 6,
+   "away": 18
+  },
+  "on_target": {
+   "home": 2,
+   "away": 2
+  },
+  "corners": {
+   "home": 2,
+   "away": 13
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/lazio-roma-2026-12-13/"
+}

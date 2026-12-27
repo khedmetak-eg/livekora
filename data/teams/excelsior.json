@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "excelsior",
+ "name": "Excelsior",
+ "name_ar": "إكسلسيور",
+ "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "standing": {
+  "rank": 11,
+  "points": 20,
+  "played": 16,
+  "won": 6,
+  "drawn": 2,
+  "lost": 8,
+  "goals_for": 23,
+  "goals_against": 34,
+  "goal_diff": -11,
+  "form": [
+   "L",
+   "W",
+   "W",
+   "W",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-19",
+   "opponent": {
+    "name": "AZ Alkmaar",
+    "name_ar": "ألكمار",
+    "slug": "az-alkmaar",
+    "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-12",
+   "opponent": {
+    "name": "Zwolle",
+    "name_ar": "زفوله",
+    "slug": "zwolle",
+    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-28",
+   "opponent": {
+    "name": "Telstar",
+    "name_ar": "تيلستار",
+    "slug": "telstar",
+    "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Feyenoord",
+    "name_ar": "فينورد",
+    "slug": "feyenoord",
+    "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 2,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-07",
+   "opponent": {
+    "name": "Go Ahead Eagles",
+    "name_ar": "غو أهيد إيغلز",
+    "slug": "go-ahead-eagles",
+    "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": {
+    "name": "Twente",
+    "name_ar": "تفينتي",
+    "slug": "twente",
+    "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 9,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

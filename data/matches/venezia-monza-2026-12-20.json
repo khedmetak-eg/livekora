@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "venezia-monza-2026-12-20",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Venezia",
+  "name_ar": "فينيسيا",
+  "slug": "venezia",
+  "url": "https://khedmetak-eg.github.io/livekora/team/venezia/"
+ },
+ "away": {
+  "name": "Monza",
+  "name_ar": "مونزا",
+  "slug": "monza",
+  "url": "https://khedmetak-eg.github.io/livekora/team/monza/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "14:00",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 2
+ },
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 6,
+   "away": 17
+  },
+  "on_target": {
+   "home": 3,
+   "away": 4
+  },
+  "corners": {
+   "home": 2,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/venezia-monza-2026-12-20/"
+}

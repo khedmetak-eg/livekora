@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "feyenoord",
+ "name": "Feyenoord",
+ "name_ar": "فينورد",
+ "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "standing": {
+  "rank": 6,
+  "points": 26,
+  "played": 17,
+  "won": 7,
+  "drawn": 5,
+  "lost": 5,
+  "goals_for": 45,
+  "goals_against": 32,
+  "goal_diff": 13,
+  "form": [
+   "L",
+   "D",
+   "L",
+   "L",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-20",
+   "opponent": {
+    "name": "Twente",
+    "name_ar": "تفينتي",
+    "slug": "twente",
+    "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Groningen",
+    "name_ar": "خرونينغن",
+    "slug": "groningen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+   },
+   "home": false,
+   "goals_for": 5,
+   "goals_against": 6,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Willem II",
+    "name_ar": "فيليم الثاني",
+    "slug": "willem-ii",
+    "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-29",
+   "opponent": {
+    "name": "Ajax",
+    "name_ar": "أياكس",
+    "slug": "ajax",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-21",
+   "opponent": {
+    "name": "Excelsior",
+    "name_ar": "إكسلسيور",
+    "slug": "excelsior",
+    "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-08",
+   "opponent": {
+    "name": "Heerenveen",
+    "name_ar": "هيرينفين",
+    "slug": "heerenveen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/heerenveen/"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 5,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

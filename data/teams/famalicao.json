@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "famalicao",
+ "name": "Famalicao",
+ "name_ar": "فاماليكاو",
+ "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "standing": {
+  "rank": 10,
+  "points": 17,
+  "played": 15,
+  "won": 4,
+  "drawn": 5,
+  "lost": 6,
+  "goals_for": 23,
+  "goals_against": 25,
+  "goal_diff": -2,
+  "form": [
+   "W",
+   "L",
+   "W",
+   "D",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-21",
+   "opponent": {
+    "name": "Porto",
+    "name_ar": "بورتو",
+    "slug": "porto",
+    "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Moreirense",
+    "name_ar": "موريرينسي",
+    "slug": "moreirense",
+    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-06",
+   "opponent": {
+    "name": "Academico Viseu",
+    "name_ar": "أكاديميكو فيزيو",
+    "slug": "academico-viseu",
+    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-30",
+   "opponent": {
+    "name": "Benfica",
+    "name_ar": "بنفيكا",
+    "slug": "benfica",
+    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 4,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-06",
+   "opponent": {
+    "name": "Arouca",
+    "name_ar": "أروكا",
+    "slug": "arouca",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-01",
+   "opponent": {
+    "name": "Sp Braga",
+    "name_ar": "براغا",
+    "slug": "sp-braga",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 3,
+   "result": "L"
+  }
+ ],
+ "next": []
+}

@@ -1,0 +1,444 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga",
+  "url": "https://khedmetak-eg.github.io/livekora/league/portugal-primeira-liga/"
+ },
+ "table": [
+  {
+   "rank": 1,
+   "team": {
+    "name": "Porto",
+    "name_ar": "بورتو",
+    "slug": "porto",
+    "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+   },
+   "played": 15,
+   "won": 14,
+   "drawn": 1,
+   "lost": 0,
+   "goals_for": 38,
+   "goals_against": 12,
+   "goal_diff": 26,
+   "points": 43,
+   "form": [
+    "W",
+    "W",
+    "D",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 2,
+   "team": {
+    "name": "Benfica",
+    "name_ar": "بنفيكا",
+    "slug": "benfica",
+    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+   },
+   "played": 15,
+   "won": 13,
+   "drawn": 1,
+   "lost": 1,
+   "goals_for": 46,
+   "goals_against": 14,
+   "goal_diff": 32,
+   "points": 40,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 3,
+   "team": {
+    "name": "Sp Lisbon",
+    "name_ar": "سبورتينغ لشبونة",
+    "slug": "sp-lisbon",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/"
+   },
+   "played": 15,
+   "won": 10,
+   "drawn": 3,
+   "lost": 2,
+   "goals_for": 34,
+   "goals_against": 16,
+   "goal_diff": 18,
+   "points": 33,
+   "form": [
+    "W",
+    "L",
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 4,
+   "team": {
+    "name": "Santa Clara",
+    "name_ar": "سانتا كلارا",
+    "slug": "santa-clara",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+   },
+   "played": 15,
+   "won": 7,
+   "drawn": 5,
+   "lost": 3,
+   "goals_for": 21,
+   "goals_against": 13,
+   "goal_diff": 8,
+   "points": 26,
+   "form": [
+    "L",
+    "W",
+    "D",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 5,
+   "team": {
+    "name": "Sp Braga",
+    "name_ar": "براغا",
+    "slug": "sp-braga",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+   },
+   "played": 15,
+   "won": 7,
+   "drawn": 3,
+   "lost": 5,
+   "goals_for": 22,
+   "goals_against": 19,
+   "goal_diff": 3,
+   "points": 24,
+   "form": [
+    "W",
+    "D",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 6,
+   "team": {
+    "name": "Gil Vicente",
+    "name_ar": "جيل فيسنتي",
+    "slug": "gil-vicente",
+    "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+   },
+   "played": 15,
+   "won": 7,
+   "drawn": 3,
+   "lost": 5,
+   "goals_for": 15,
+   "goals_against": 14,
+   "goal_diff": 1,
+   "points": 24,
+   "form": [
+    "W",
+    "W",
+    "L",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 7,
+   "team": {
+    "name": "Arouca",
+    "name_ar": "أروكا",
+    "slug": "arouca",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+   },
+   "played": 15,
+   "won": 6,
+   "drawn": 5,
+   "lost": 4,
+   "goals_for": 17,
+   "goals_against": 13,
+   "goal_diff": 4,
+   "points": 23,
+   "form": [
+    "L",
+    "D",
+    "L",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "rank": 8,
+   "team": {
+    "name": "Academico Viseu",
+    "name_ar": "أكاديميكو فيزيو",
+    "slug": "academico-viseu",
+    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+   },
+   "played": 15,
+   "won": 6,
+   "drawn": 3,
+   "lost": 6,
+   "goals_for": 20,
+   "goals_against": 22,
+   "goal_diff": -2,
+   "points": 21,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 9,
+   "team": {
+    "name": "Alverca",
+    "name_ar": "ألفيركا",
+    "slug": "alverca",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alverca/"
+   },
+   "played": 15,
+   "won": 5,
+   "drawn": 3,
+   "lost": 7,
+   "goals_for": 21,
+   "goals_against": 21,
+   "goal_diff": 0,
+   "points": 18,
+   "form": [
+    "D",
+    "W",
+    "W",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "rank": 10,
+   "team": {
+    "name": "Famalicao",
+    "name_ar": "فاماليكاو",
+    "slug": "famalicao",
+    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+   },
+   "played": 15,
+   "won": 4,
+   "drawn": 5,
+   "lost": 6,
+   "goals_for": 23,
+   "goals_against": 25,
+   "goal_diff": -2,
+   "points": 17,
+   "form": [
+    "W",
+    "L",
+    "W",
+    "D",
+    "L"
+   ]
+  },
+  {
+   "rank": 11,
+   "team": {
+    "name": "Nacional",
+    "name_ar": "ناسيونال",
+    "slug": "nacional",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+   },
+   "played": 15,
+   "won": 5,
+   "drawn": 2,
+   "lost": 8,
+   "goals_for": 15,
+   "goals_against": 25,
+   "goal_diff": -10,
+   "points": 17,
+   "form": [
+    "W",
+    "W",
+    "L",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 12,
+   "team": {
+    "name": "Moreirense",
+    "name_ar": "موريرينسي",
+    "slug": "moreirense",
+    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+   },
+   "played": 15,
+   "won": 4,
+   "drawn": 4,
+   "lost": 7,
+   "goals_for": 18,
+   "goals_against": 27,
+   "goal_diff": -9,
+   "points": 16,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "rank": 13,
+   "team": {
+    "name": "Guimaraes",
+    "name_ar": "فيتوريا غيماريش",
+    "slug": "guimaraes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+   },
+   "played": 15,
+   "won": 3,
+   "drawn": 6,
+   "lost": 6,
+   "goals_for": 15,
+   "goals_against": 15,
+   "goal_diff": 0,
+   "points": 15,
+   "form": [
+    "L",
+    "D",
+    "D",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 14,
+   "team": {
+    "name": "Estrela",
+    "name_ar": "إستريلا",
+    "slug": "estrela",
+    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+   },
+   "played": 15,
+   "won": 3,
+   "drawn": 6,
+   "lost": 6,
+   "goals_for": 22,
+   "goals_against": 27,
+   "goal_diff": -5,
+   "points": 15,
+   "form": [
+    "L",
+    "D",
+    "W",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 15,
+   "team": {
+    "name": "Rio Ave",
+    "name_ar": "ريو أفي",
+    "slug": "rio-ave",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+   },
+   "played": 15,
+   "won": 3,
+   "drawn": 3,
+   "lost": 9,
+   "goals_for": 15,
+   "goals_against": 32,
+   "goal_diff": -17,
+   "points": 12,
+   "form": [
+    "L",
+    "D",
+    "D",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 16,
+   "team": {
+    "name": "Casa Pia",
+    "name_ar": "كازا بيا",
+    "slug": "casa-pia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/"
+   },
+   "played": 15,
+   "won": 2,
+   "drawn": 5,
+   "lost": 8,
+   "goals_for": 10,
+   "goals_against": 25,
+   "goal_diff": -15,
+   "points": 11,
+   "form": [
+    "D",
+    "D",
+    "D",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 17,
+   "team": {
+    "name": "Maritimo",
+    "name_ar": "ماريتيمو",
+    "slug": "maritimo",
+    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+   },
+   "played": 14,
+   "won": 2,
+   "drawn": 3,
+   "lost": 9,
+   "goals_for": 14,
+   "goals_against": 29,
+   "goal_diff": -15,
+   "points": 9,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "D"
+   ]
+  },
+  {
+   "rank": 18,
+   "team": {
+    "name": "Estoril",
+    "name_ar": "إستوريل",
+    "slug": "estoril",
+    "url": "https://khedmetak-eg.github.io/livekora/team/estoril/"
+   },
+   "played": 14,
+   "won": 1,
+   "drawn": 3,
+   "lost": 10,
+   "goals_for": 9,
+   "goals_against": 26,
+   "goal_diff": -17,
+   "points": 6,
+   "form": [
+    "L",
+    "L",
+    "D",
+    "W",
+    "L"
+   ]
+  }
+ ]
+}

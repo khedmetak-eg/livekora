@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "crystal-palace-man-united-2026-12-13",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Crystal Palace",
+  "name_ar": "كريستال بالاس",
+  "slug": "crystal-palace",
+  "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+ },
+ "away": {
+  "name": "Man United",
+  "name_ar": "مانشستر يونايتد",
+  "slug": "man-united",
+  "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "19:00",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 9,
+   "away": 25
+  },
+  "on_target": {
+   "home": 4,
+   "away": 8
+  },
+  "corners": {
+   "home": 0,
+   "away": 10
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-man-united-2026-12-13/"
+}

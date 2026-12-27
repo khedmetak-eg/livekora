@@ -1,0 +1,30 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "crystal-palace-arsenal-2026-12-27",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Crystal Palace",
+  "name_ar": "كريستال بالاس",
+  "slug": "crystal-palace",
+  "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+ },
+ "away": {
+  "name": "Arsenal",
+  "name_ar": "أرسنال",
+  "slug": "arsenal",
+  "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+ },
+ "date": "2026-12-27",
+ "kickoff": "19:00",
+ "status": "today",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-arsenal-2026-12-27/"
+}

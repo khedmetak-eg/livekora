@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "alverca-gil-vicente-2026-12-19",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Alverca",
+  "name_ar": "ألفيركا",
+  "slug": "alverca",
+  "url": "https://khedmetak-eg.github.io/livekora/team/alverca/"
+ },
+ "away": {
+  "name": "Gil Vicente",
+  "name_ar": "جيل فيسنتي",
+  "slug": "gil-vicente",
+  "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+ },
+ "date": "2026-12-19",
+ "kickoff": "18:00",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 1
+ },
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 15,
+   "away": 10
+  },
+  "on_target": {
+   "home": 3,
+   "away": 4
+  },
+  "corners": {
+   "home": 5,
+   "away": 6
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/alverca-gil-vicente-2026-12-19/"
+}

@@ -1,0 +1,966 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "timezone": "Africa/Cairo",
+ "today": "2026-12-27",
+ "window": {
+  "from": "2026-12-20",
+  "to": "2027-01-10"
+ },
+ "days": [
+  {
+   "date": "2026-12-28",
+   "matches": [
+    {
+     "slug": "maritimo-sp-braga-2026-12-28",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Maritimo",
+      "name_ar": "ماريتيمو",
+      "slug": "maritimo",
+      "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+     },
+     "away": {
+      "name": "Sp Braga",
+      "name_ar": "براغا",
+      "slug": "sp-braga",
+      "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+     },
+     "date": "2026-12-28",
+     "kickoff": "18:00",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/maritimo-sp-braga-2026-12-28/"
+    },
+    {
+     "slug": "gil-vicente-arouca-2026-12-28",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Gil Vicente",
+      "name_ar": "جيل فيسنتي",
+      "slug": "gil-vicente",
+      "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+     },
+     "away": {
+      "name": "Arouca",
+      "name_ar": "أروكا",
+      "slug": "arouca",
+      "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+     },
+     "date": "2026-12-28",
+     "kickoff": "18:45",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/gil-vicente-arouca-2026-12-28/"
+    },
+    {
+     "slug": "porto-nacional-2026-12-28",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Porto",
+      "name_ar": "بورتو",
+      "slug": "porto",
+      "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+     },
+     "away": {
+      "name": "Nacional",
+      "name_ar": "ناسيونال",
+      "slug": "nacional",
+      "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+     },
+     "date": "2026-12-28",
+     "kickoff": "20:45",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/porto-nacional-2026-12-28/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "matches": [
+    {
+     "slug": "coventry-chelsea-2026-12-27",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Coventry",
+      "name_ar": "كوفنتري سيتي",
+      "slug": "coventry",
+      "url": "https://khedmetak-eg.github.io/livekora/team/coventry/"
+     },
+     "away": {
+      "name": "Chelsea",
+      "name_ar": "تشيلسي",
+      "slug": "chelsea",
+      "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
+     },
+     "date": "2026-12-27",
+     "kickoff": "14:00",
+     "status": "today",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/coventry-chelsea-2026-12-27/"
+    },
+    {
+     "slug": "santa-clara-estrela-2026-12-27",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Santa Clara",
+      "name_ar": "سانتا كلارا",
+      "slug": "santa-clara",
+      "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+     },
+     "away": {
+      "name": "Estrela",
+      "name_ar": "إستريلا",
+      "slug": "estrela",
+      "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+     },
+     "date": "2026-12-27",
+     "kickoff": "15:30",
+     "status": "today",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/santa-clara-estrela-2026-12-27/"
+    },
+    {
+     "slug": "man-united-nottm-forest-2026-12-27",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Man United",
+      "name_ar": "مانشستر يونايتد",
+      "slug": "man-united",
+      "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+     },
+     "away": {
+      "name": "Nott'm Forest",
+      "name_ar": "نوتنغهام فورست",
+      "slug": "nottm-forest",
+      "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/"
+     },
+     "date": "2026-12-27",
+     "kickoff": "16:30",
+     "status": "today",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/man-united-nottm-forest-2026-12-27/"
+    },
+    {
+     "slug": "crystal-palace-arsenal-2026-12-27",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Crystal Palace",
+      "name_ar": "كريستال بالاس",
+      "slug": "crystal-palace",
+      "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+     },
+     "away": {
+      "name": "Arsenal",
+      "name_ar": "أرسنال",
+      "slug": "arsenal",
+      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+     },
+     "date": "2026-12-27",
+     "kickoff": "19:00",
+     "status": "today",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-arsenal-2026-12-27/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "matches": [
+    {
+     "slug": "sp-braga-academico-viseu-2026-12-22",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Sp Braga",
+      "name_ar": "براغا",
+      "slug": "sp-braga",
+      "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+     },
+     "away": {
+      "name": "Academico Viseu",
+      "name_ar": "أكاديميكو فيزيو",
+      "slug": "academico-viseu",
+      "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+     },
+     "date": "2026-12-22",
+     "kickoff": "18:45",
+     "status": "finished",
+     "score": {
+      "home": 3,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/sp-braga-academico-viseu-2026-12-22/"
+    },
+    {
+     "slug": "sp-lisbon-estoril-2026-12-22",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Sp Lisbon",
+      "name_ar": "سبورتينغ لشبونة",
+      "slug": "sp-lisbon",
+      "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/"
+     },
+     "away": {
+      "name": "Estoril",
+      "name_ar": "إستوريل",
+      "slug": "estoril",
+      "url": "https://khedmetak-eg.github.io/livekora/team/estoril/"
+     },
+     "date": "2026-12-22",
+     "kickoff": "20:45",
+     "status": "finished",
+     "score": {
+      "home": 3,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/sp-lisbon-estoril-2026-12-22/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "matches": [
+    {
+     "slug": "rio-ave-benfica-2026-12-21",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Rio Ave",
+      "name_ar": "ريو أفي",
+      "slug": "rio-ave",
+      "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+     },
+     "away": {
+      "name": "Benfica",
+      "name_ar": "بنفيكا",
+      "slug": "benfica",
+      "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+     },
+     "date": "2026-12-21",
+     "kickoff": "18:45",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 5
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/rio-ave-benfica-2026-12-21/"
+    },
+    {
+     "slug": "chelsea-aston-villa-2026-12-21",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Chelsea",
+      "name_ar": "تشيلسي",
+      "slug": "chelsea",
+      "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
+     },
+     "away": {
+      "name": "Aston Villa",
+      "name_ar": "أستون فيلا",
+      "slug": "aston-villa",
+      "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/"
+     },
+     "date": "2026-12-21",
+     "kickoff": "20:00",
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/chelsea-aston-villa-2026-12-21/"
+    },
+    {
+     "slug": "ath-bilbao-betis-2026-12-21",
+     "league_slug": "spain-la-liga",
+     "league_name": "الدوري الإسباني",
+     "home": {
+      "name": "Ath Bilbao",
+      "name_ar": "أتلتيك بلباو",
+      "slug": "ath-bilbao",
+      "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/"
+     },
+     "away": {
+      "name": "Betis",
+      "name_ar": "ريال بيتيس",
+      "slug": "betis",
+      "url": "https://khedmetak-eg.github.io/livekora/team/betis/"
+     },
+     "date": "2026-12-21",
+     "kickoff": "20:00",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/ath-bilbao-betis-2026-12-21/"
+    },
+    {
+     "slug": "famalicao-porto-2026-12-21",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Famalicao",
+      "name_ar": "فاماليكاو",
+      "slug": "famalicao",
+      "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+     },
+     "away": {
+      "name": "Porto",
+      "name_ar": "بورتو",
+      "slug": "porto",
+      "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+     },
+     "date": "2026-12-21",
+     "kickoff": "20:45",
+     "status": "finished",
+     "score": {
+      "home": 3,
+      "away": 4
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/famalicao-porto-2026-12-21/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "matches": [
+    {
+     "slug": "nijmegen-den-haag-2026-12-20",
+     "league_slug": "netherlands-eredivisie",
+     "league_name": "الدوري الهولندي",
+     "home": {
+      "name": "Nijmegen",
+      "name_ar": "نيميغن",
+      "slug": "nijmegen",
+      "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+     },
+     "away": {
+      "name": "Den Haag",
+      "name_ar": "دن هاخ",
+      "slug": "den-haag",
+      "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "11:15",
+     "status": "finished",
+     "score": {
+      "home": 3,
+      "away": 0
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/nijmegen-den-haag-2026-12-20/"
+    },
+    {
+     "slug": "fiorentina-bologna-2026-12-20",
+     "league_slug": "italy-serie-a",
+     "league_name": "الدوري الإيطالي",
+     "home": {
+      "name": "Fiorentina",
+      "name_ar": "فيورنتينا",
+      "slug": "fiorentina",
+      "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/"
+     },
+     "away": {
+      "name": "Bologna",
+      "name_ar": "بولونيا",
+      "slug": "bologna",
+      "url": "https://khedmetak-eg.github.io/livekora/team/bologna/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "11:30",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 3
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/fiorentina-bologna-2026-12-20/"
+    },
+    {
+     "slug": "vallecano-malaga-2026-12-20",
+     "league_slug": "spain-la-liga",
+     "league_name": "الدوري الإسباني",
+     "home": {
+      "name": "Vallecano",
+      "name_ar": "رايو فاييكانو",
+      "slug": "vallecano",
+      "url": "https://khedmetak-eg.github.io/livekora/team/vallecano/"
+     },
+     "away": {
+      "name": "Malaga",
+      "name_ar": "مالقا",
+      "slug": "malaga",
+      "url": "https://khedmetak-eg.github.io/livekora/team/malaga/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "13:00",
+     "status": "finished",
+     "score": {
+      "home": 3,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/vallecano-malaga-2026-12-20/"
+    },
+    {
+     "slug": "cambuur-groningen-2026-12-20",
+     "league_slug": "netherlands-eredivisie",
+     "league_name": "الدوري الهولندي",
+     "home": {
+      "name": "Cambuur",
+      "name_ar": "كامبور",
+      "slug": "cambuur",
+      "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/"
+     },
+     "away": {
+      "name": "Groningen",
+      "name_ar": "خرونينغن",
+      "slug": "groningen",
+      "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "13:30",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/cambuur-groningen-2026-12-20/"
+    },
+    {
+     "slug": "feyenoord-twente-2026-12-20",
+     "league_slug": "netherlands-eredivisie",
+     "league_name": "الدوري الهولندي",
+     "home": {
+      "name": "Feyenoord",
+      "name_ar": "فينورد",
+      "slug": "feyenoord",
+      "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+     },
+     "away": {
+      "name": "Twente",
+      "name_ar": "تفينتي",
+      "slug": "twente",
+      "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "13:30",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 4
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/feyenoord-twente-2026-12-20/"
+    },
+    {
+     "slug": "brighton-ipswich-2026-12-20",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Brighton",
+      "name_ar": "برايتون",
+      "slug": "brighton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/brighton/"
+     },
+     "away": {
+      "name": "Ipswich",
+      "name_ar": "إبسويتش تاون",
+      "slug": "ipswich",
+      "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "14:00",
+     "status": "finished",
+     "score": {
+      "home": 4,
+      "away": 0
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/brighton-ipswich-2026-12-20/"
+    },
+    {
+     "slug": "nottm-forest-everton-2026-12-20",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Nott'm Forest",
+      "name_ar": "نوتنغهام فورست",
+      "slug": "nottm-forest",
+      "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/"
+     },
+     "away": {
+      "name": "Everton",
+      "name_ar": "إيفرتون",
+      "slug": "everton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/everton/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "14:00",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/nottm-forest-everton-2026-12-20/"
+    },
+    {
+     "slug": "sunderland-crystal-palace-2026-12-20",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Sunderland",
+      "name_ar": "سندرلاند",
+      "slug": "sunderland",
+      "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/"
+     },
+     "away": {
+      "name": "Crystal Palace",
+      "name_ar": "كريستال بالاس",
+      "slug": "crystal-palace",
+      "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "14:00",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/sunderland-crystal-palace-2026-12-20/"
+    },
+    {
+     "slug": "torino-cagliari-2026-12-20",
+     "league_slug": "italy-serie-a",
+     "league_name": "الدوري الإيطالي",
+     "home": {
+      "name": "Torino",
+      "name_ar": "تورينو",
+      "slug": "torino",
+      "url": "https://khedmetak-eg.github.io/livekora/team/torino/"
+     },
+     "away": {
+      "name": "Cagliari",
+      "name_ar": "كالياري",
+      "slug": "cagliari",
+      "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "14:00",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 0
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/torino-cagliari-2026-12-20/"
+    },
+    {
+     "slug": "venezia-monza-2026-12-20",
+     "league_slug": "italy-serie-a",
+     "league_name": "الدوري الإيطالي",
+     "home": {
+      "name": "Venezia",
+      "name_ar": "فينيسيا",
+      "slug": "venezia",
+      "url": "https://khedmetak-eg.github.io/livekora/team/venezia/"
+     },
+     "away": {
+      "name": "Monza",
+      "name_ar": "مونزا",
+      "slug": "monza",
+      "url": "https://khedmetak-eg.github.io/livekora/team/monza/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "14:00",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/venezia-monza-2026-12-20/"
+    },
+    {
+     "slug": "freiburg-stuttgart-2026-12-20",
+     "league_slug": "germany-bundesliga",
+     "league_name": "الدوري الألماني",
+     "home": {
+      "name": "Freiburg",
+      "name_ar": "فرايبورغ",
+      "slug": "freiburg",
+      "url": "https://khedmetak-eg.github.io/livekora/team/freiburg/"
+     },
+     "away": {
+      "name": "Stuttgart",
+      "name_ar": "شتوتغارت",
+      "slug": "stuttgart",
+      "url": "https://khedmetak-eg.github.io/livekora/team/stuttgart/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "14:30",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/freiburg-stuttgart-2026-12-20/"
+    },
+    {
+     "slug": "celta-ath-madrid-2026-12-20",
+     "league_slug": "spain-la-liga",
+     "league_name": "الدوري الإسباني",
+     "home": {
+      "name": "Celta",
+      "name_ar": "سيلتا فيغو",
+      "slug": "celta",
+      "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+     },
+     "away": {
+      "name": "Ath Madrid",
+      "name_ar": "أتلتيكو مدريد",
+      "slug": "ath-madrid",
+      "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "15:15",
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/celta-ath-madrid-2026-12-20/"
+    },
+    {
+     "slug": "nacional-moreirense-2026-12-20",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Nacional",
+      "name_ar": "ناسيونال",
+      "slug": "nacional",
+      "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+     },
+     "away": {
+      "name": "Moreirense",
+      "name_ar": "موريرينسي",
+      "slug": "moreirense",
+      "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "15:30",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/nacional-moreirense-2026-12-20/"
+    },
+    {
+     "slug": "go-ahead-eagles-ajax-2026-12-20",
+     "league_slug": "netherlands-eredivisie",
+     "league_name": "الدوري الهولندي",
+     "home": {
+      "name": "Go Ahead Eagles",
+      "name_ar": "غو أهيد إيغلز",
+      "slug": "go-ahead-eagles",
+      "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/"
+     },
+     "away": {
+      "name": "Ajax",
+      "name_ar": "أياكس",
+      "slug": "ajax",
+      "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "15:45",
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/go-ahead-eagles-ajax-2026-12-20/"
+    },
+    {
+     "slug": "arsenal-man-united-2026-12-20",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Arsenal",
+      "name_ar": "أرسنال",
+      "slug": "arsenal",
+      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+     },
+     "away": {
+      "name": "Man United",
+      "name_ar": "مانشستر يونايتد",
+      "slug": "man-united",
+      "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "16:30",
+     "status": "finished",
+     "score": {
+      "home": 3,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-man-united-2026-12-20/"
+    },
+    {
+     "slug": "union-berlin-hoffenheim-2026-12-20",
+     "league_slug": "germany-bundesliga",
+     "league_name": "الدوري الألماني",
+     "home": {
+      "name": "Union Berlin",
+      "name_ar": "أونيون برلين",
+      "slug": "union-berlin",
+      "url": "https://khedmetak-eg.github.io/livekora/team/union-berlin/"
+     },
+     "away": {
+      "name": "Hoffenheim",
+      "name_ar": "هوفنهايم",
+      "slug": "hoffenheim",
+      "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "16:30",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 5
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/union-berlin-hoffenheim-2026-12-20/"
+    },
+    {
+     "slug": "genoa-udinese-2026-12-20",
+     "league_slug": "italy-serie-a",
+     "league_name": "الدوري الإيطالي",
+     "home": {
+      "name": "Genoa",
+      "name_ar": "جنوى",
+      "slug": "genoa",
+      "url": "https://khedmetak-eg.github.io/livekora/team/genoa/"
+     },
+     "away": {
+      "name": "Udinese",
+      "name_ar": "أودينيزي",
+      "slug": "udinese",
+      "url": "https://khedmetak-eg.github.io/livekora/team/udinese/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "17:00",
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/genoa-udinese-2026-12-20/"
+    },
+    {
+     "slug": "alaves-elche-2026-12-20",
+     "league_slug": "spain-la-liga",
+     "league_name": "الدوري الإسباني",
+     "home": {
+      "name": "Alaves",
+      "name_ar": "ألافيس",
+      "slug": "alaves",
+      "url": "https://khedmetak-eg.github.io/livekora/team/alaves/"
+     },
+     "away": {
+      "name": "Elche",
+      "name_ar": "إلتشي",
+      "slug": "elche",
+      "url": "https://khedmetak-eg.github.io/livekora/team/elche/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "17:30",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 0
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/alaves-elche-2026-12-20/"
+    },
+    {
+     "slug": "getafe-levante-2026-12-20",
+     "league_slug": "spain-la-liga",
+     "league_name": "الدوري الإسباني",
+     "home": {
+      "name": "Getafe",
+      "name_ar": "خيتافي",
+      "slug": "getafe",
+      "url": "https://khedmetak-eg.github.io/livekora/team/getafe/"
+     },
+     "away": {
+      "name": "Levante",
+      "name_ar": "ليفانتي",
+      "slug": "levante",
+      "url": "https://khedmetak-eg.github.io/livekora/team/levante/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "17:30",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 0
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/getafe-levante-2026-12-20/"
+    },
+    {
+     "slug": "estrela-maritimo-2026-12-20",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Estrela",
+      "name_ar": "إستريلا",
+      "slug": "estrela",
+      "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
+     },
+     "away": {
+      "name": "Maritimo",
+      "name_ar": "ماريتيمو",
+      "slug": "maritimo",
+      "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "18:00",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/estrela-maritimo-2026-12-20/"
+    },
+    {
+     "slug": "schalke-04-mgladbach-2026-12-20",
+     "league_slug": "germany-bundesliga",
+     "league_name": "الدوري الألماني",
+     "home": {
+      "name": "Schalke 04",
+      "name_ar": "شالكه",
+      "slug": "schalke-04",
+      "url": "https://khedmetak-eg.github.io/livekora/team/schalke-04/"
+     },
+     "away": {
+      "name": "M'gladbach",
+      "name_ar": "بوروسيا مونشنغلادباخ",
+      "slug": "mgladbach",
+      "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "18:30",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/schalke-04-mgladbach-2026-12-20/"
+    },
+    {
+     "slug": "psv-eindhoven-zwolle-2026-12-20",
+     "league_slug": "netherlands-eredivisie",
+     "league_name": "الدوري الهولندي",
+     "home": {
+      "name": "PSV Eindhoven",
+      "name_ar": "آيندهوفن",
+      "slug": "psv-eindhoven",
+      "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/"
+     },
+     "away": {
+      "name": "Zwolle",
+      "name_ar": "زفوله",
+      "slug": "zwolle",
+      "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "19:00",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 0
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/psv-eindhoven-zwolle-2026-12-20/"
+    },
+    {
+     "slug": "atalanta-napoli-2026-12-20",
+     "league_slug": "italy-serie-a",
+     "league_name": "الدوري الإيطالي",
+     "home": {
+      "name": "Atalanta",
+      "name_ar": "أتالانتا",
+      "slug": "atalanta",
+      "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/"
+     },
+     "away": {
+      "name": "Napoli",
+      "name_ar": "نابولي",
+      "slug": "napoli",
+      "url": "https://khedmetak-eg.github.io/livekora/team/napoli/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "19:45",
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 2
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/atalanta-napoli-2026-12-20/"
+    },
+    {
+     "slug": "la-coruna-real-madrid-2026-12-20",
+     "league_slug": "spain-la-liga",
+     "league_name": "الدوري الإسباني",
+     "home": {
+      "name": "La Coruna",
+      "name_ar": "ديبورتيفو لاكورونيا",
+      "slug": "la-coruna",
+      "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+     },
+     "away": {
+      "name": "Real Madrid",
+      "name_ar": "ريال مدريد",
+      "slug": "real-madrid",
+      "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "20:00",
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 3
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/la-coruna-real-madrid-2026-12-20/"
+    },
+    {
+     "slug": "santa-clara-guimaraes-2026-12-20",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Santa Clara",
+      "name_ar": "سانتا كلارا",
+      "slug": "santa-clara",
+      "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/"
+     },
+     "away": {
+      "name": "Guimaraes",
+      "name_ar": "فيتوريا غيماريش",
+      "slug": "guimaraes",
+      "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+     },
+     "date": "2026-12-20",
+     "kickoff": "20:30",
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 1
+     },
+     "url": "https://khedmetak-eg.github.io/livekora/match/santa-clara-guimaraes-2026-12-20/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "rennes-monaco-2026-12-13",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "home": {
+  "name": "Rennes",
+  "name_ar": "رين",
+  "slug": "rennes",
+  "url": "https://khedmetak-eg.github.io/livekora/team/rennes/"
+ },
+ "away": {
+  "name": "Monaco",
+  "name_ar": "موناكو",
+  "slug": "monaco",
+  "url": "https://khedmetak-eg.github.io/livekora/team/monaco/"
+ },
+ "date": "2026-12-13",
+ "kickoff": "16:15",
+ "status": "finished",
+ "score": {
+  "home": 4,
+  "away": 2
+ },
+ "halftime": {
+  "home": 2,
+  "away": 1
+ },
+ "stats": {
+  "shots": {
+   "home": 30,
+   "away": 8
+  },
+  "on_target": {
+   "home": 11,
+   "away": 5
+  },
+  "corners": {
+   "home": 14,
+   "away": 3
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/rennes-monaco-2026-12-13/"
+}

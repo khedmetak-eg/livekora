@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "willem-ii",
+ "name": "Willem II",
+ "name_ar": "فيليم الثاني",
+ "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/",
+ "league": {
+  "id": "N1",
+  "name_ar": "الدوري الهولندي",
+  "slug": "netherlands-eredivisie"
+ },
+ "standing": {
+  "rank": 18,
+  "points": 8,
+  "played": 17,
+  "won": 1,
+  "drawn": 5,
+  "lost": 11,
+  "goals_for": 14,
+  "goals_against": 45,
+  "goal_diff": -31,
+  "form": [
+   "L",
+   "D",
+   "W",
+   "D",
+   "L"
+  ]
+ },
+ "recent": [
+  {
+   "date": "2026-12-18",
+   "opponent": {
+    "name": "Telstar",
+    "name_ar": "تيلستار",
+    "slug": "telstar",
+    "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-12-13",
+   "opponent": {
+    "name": "Den Haag",
+    "name_ar": "دن هاخ",
+    "slug": "den-haag",
+    "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
+  {
+   "date": "2026-12-05",
+   "opponent": {
+    "name": "Feyenoord",
+    "name_ar": "فينورد",
+    "slug": "feyenoord",
+    "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
+  {
+   "date": "2026-11-27",
+   "opponent": {
+    "name": "Groningen",
+    "name_ar": "خرونينغن",
+    "slug": "groningen",
+    "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
+  {
+   "date": "2026-11-22",
+   "opponent": {
+    "name": "Twente",
+    "name_ar": "تفينتي",
+    "slug": "twente",
+    "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
+  {
+   "date": "2026-11-06",
+   "opponent": {
+    "name": "Zwolle",
+    "name_ar": "زفوله",
+    "slug": "zwolle",
+    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  }
+ ],
+ "next": []
+}

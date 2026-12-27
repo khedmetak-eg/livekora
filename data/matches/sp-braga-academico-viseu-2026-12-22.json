@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "sp-braga-academico-viseu-2026-12-22",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Sp Braga",
+  "name_ar": "براغا",
+  "slug": "sp-braga",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+ },
+ "away": {
+  "name": "Academico Viseu",
+  "name_ar": "أكاديميكو فيزيو",
+  "slug": "academico-viseu",
+  "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+ },
+ "date": "2026-12-22",
+ "kickoff": "18:45",
+ "status": "finished",
+ "score": {
+  "home": 3,
+  "away": 2
+ },
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "shots": {
+   "home": 23,
+   "away": 7
+  },
+  "on_target": {
+   "home": 8,
+   "away": 3
+  },
+  "corners": {
+   "home": 10,
+   "away": 5
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/sp-braga-academico-viseu-2026-12-22/"
+}

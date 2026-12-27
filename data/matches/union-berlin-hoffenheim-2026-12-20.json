@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-27T11:03:15.266Z",
+ "season": "2026/27",
+ "slug": "union-berlin-hoffenheim-2026-12-20",
+ "league": {
+  "id": "D1",
+  "name_ar": "الدوري الألماني",
+  "slug": "germany-bundesliga"
+ },
+ "home": {
+  "name": "Union Berlin",
+  "name_ar": "أونيون برلين",
+  "slug": "union-berlin",
+  "url": "https://khedmetak-eg.github.io/livekora/team/union-berlin/"
+ },
+ "away": {
+  "name": "Hoffenheim",
+  "name_ar": "هوفنهايم",
+  "slug": "hoffenheim",
+  "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/"
+ },
+ "date": "2026-12-20",
+ "kickoff": "16:30",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 5
+ },
+ "halftime": {
+  "home": 0,
+  "away": 3
+ },
+ "stats": {
+  "shots": {
+   "home": 13,
+   "away": 19
+  },
+  "on_target": {
+   "home": 4,
+   "away": 11
+  },
+  "corners": {
+   "home": 5,
+   "away": 4
+  }
+ },
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/union-berlin-hoffenheim-2026-12-20/"
+}
