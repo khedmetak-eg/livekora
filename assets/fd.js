@@ -188,6 +188,11 @@
         ko.setAttribute('dir', 'ltr');
         if (LIVE[m.status]) ko.classList.add('is-live');
       }
+      var dt = row.querySelector('.match-date');
+      if (dt) {
+        var clean = dt.textContent.replace(/\s*[·|]\s*\d{1,2}:\d{2}\s*[صم]?\s*$/, '').trim();
+        if (clean && clean !== dt.textContent.trim()) dt.textContent = clean;
+      }
     }
   }
 
