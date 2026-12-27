@@ -534,7 +534,8 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   var KEY = 'sb_publishable_BMoO80qwoOzTt18sOSxB3w_zaXuZ_yX';
   var BASE = (window.LK_BASE || '');
   var SESS = 'lk_admin_session';
-  var state = { s: null, rows: [] };
+  var RULES = 'lk_lib_rules';
+  var state = { s: null, rows: [], matches: [], news: [], hidden: {}, settings: null, rules: [] };
 
   function $(id){ return document.getElementById(id); }
   function setMsg(el, text, ok){
@@ -545,6 +546,8 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   function loadSess(){ try { return JSON.parse(localStorage.getItem(SESS) || 'null'); } catch(e){ return null; } }
   function saveSess(s){ localStorage.setItem(SESS, JSON.stringify(s)); }
   function dropSess(){ localStorage.removeItem(SESS); }
+  function loadRules(){ try { return JSON.parse(localStorage.getItem(RULES) || '[]'); } catch(e){ return []; } }
+  function saveRules(r){ localStorage.setItem(RULES, JSON.stringify(r)); }
 
   function authFetch(path, opts){
     opts = opts || {};
@@ -553,64 +556,53 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     return fetch(SB + '/auth/v1' + path, { method: opts.method || 'GET', headers: headers, body: opts.body })
       .then(function(r){
         return r.text().then(function(t){
-          var b = null;
-          try { b = t ? JSON.parse(t) : null; } catch(e){ b = null; }
+          var b = null; try { b = t ? JSON.parse(t) : null; } catch(e){}
           if (!r.ok) {
             var m = (b && (b.msg || b.message || b.error_description || b.error)) || ('HTTP ' + r.status);
-            var err = new Error(m); err.status = r.status; err.body = b; throw err;
+            var err = new Error(m); err.status = r.status; throw err;
           }
           return b;
         });
       });
   }
-
   function store(d){
-    var s = {
-      access_token: d.access_token,
-      refresh_token: d.refresh_token,
+    var s = { access_token: d.access_token, refresh_token: d.refresh_token,
       expires_at: Date.now() + (((d.expires_in || 3600) * 1000) - 60000),
-      email: (d.user && d.user.email) || ''
-    };
+      email: (d.user && d.user.email) || '' };
     saveSess(s); state.s = s; return s;
   }
-
   function validSession(){
     var s = loadSess();
     if (!s || !s.access_token) return Promise.resolve(null);
     if (s.expires_at && s.expires_at > Date.now()) { state.s = s; return Promise.resolve(s); }
-    return authFetch('/token?grant_type=refresh_token', { method:'POST', body: JSON.stringify({ refresh_token: s.refresh_token }) })
-      .then(function(d){ return store(d); })
-      .catch(function(){ dropSess(); return null; });
+    return authFetch('/token?grant_type=refresh_token', { method: 'POST', body: JSON.stringify({ refresh_token: s.refresh_token }) })
+      .then(store).catch(function(){ dropSess(); return null; });
   }
+  function token(){ return state.s ? state.s.access_token : KEY; }
 
-  function rows(token){
-    return fetch(SB + '/rest/v1/broadcasts?select=slug,channel,url,updated_at&order=updated_at.desc', {
-      headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + (token || KEY) }, cache: 'no-store'
+  function apiGet(table, query){
+    return fetch(SB + '/rest/v1/' + table + (query || '?select=*'), {
+      headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + token() }, cache: 'no-store'
     }).then(function(r){
       if (!r.ok) { var e = new Error('HTTP ' + r.status); e.status = r.status; throw e; }
       return r.json();
     });
   }
-
-  function saveRow(row, token){
-    return fetch(SB + '/rest/v1/broadcasts', {
-      method: 'POST',
-      headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json', 'Prefer': 'resolution=merge-duplicates,return=representation' },
-      body: JSON.stringify(row)
-    }).then(function(r){
-      if (!r.ok) return r.text().then(function(t){
-        var e = new Error('HTTP ' + r.status + (t ? ' — ' + t.slice(0,160) : '')); e.status = r.status; throw e;
+  function apiWrite(method, table, query, body, prefer){
+    var h = { 'apikey': KEY, 'Authorization': 'Bearer ' + token(), 'Content-Type': 'application/json' };
+    if (prefer) h['Prefer'] = prefer;
+    return fetch(SB + '/rest/v1/' + table + (query || ''), { method: method, headers: h, body: body ? JSON.stringify(body) : undefined })
+      .then(function(r){
+        if (!r.ok) return r.text().then(function(t){ var e = new Error('HTTP ' + r.status + (t ? ' — ' + t.slice(0,140) : '')); e.status = r.status; throw e; });
+        return r.text().then(function(t){ try { return t ? JSON.parse(t) : null; } catch(e){ return null; } });
       });
-      return r.json();
-    });
   }
 
-  function deleteRow(slug, token){
-    return fetch(SB + '/rest/v1/broadcasts?slug=eq.' + encodeURIComponent(slug), {
-      method: 'DELETE',
-      headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + token, 'Prefer': 'return=minimal' }
-    }).then(function(r){ if (!r.ok) { var e = new Error('HTTP ' + r.status); e.status = r.status; throw e; } return true; });
+  function expired(){
+    dropSess(); state.s = null;
+    showLogin('انتهت الجلسة — سجّل الدخول تاني');
   }
+  function guard(e){ if (e && (e.status === 401 || e.status === 403)) { expired(); return true; } return false; }
 
   function upcoming(){
     return fetch(BASE + '/live/', { cache: 'no-store' })
@@ -618,14 +610,28 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       .then(function(html){
         var doc = new DOMParser().parseFromString(html, 'text/html');
         return Array.prototype.map.call(doc.querySelectorAll('.live-row[data-match]'), function(el){
-          var t = el.querySelector('.lr-teams');
-          var top = el.querySelector('.lr-top');
+          var t = el.querySelector('.lr-teams'), top = el.querySelector('.lr-top');
           return {
             slug: el.getAttribute('data-match'),
+            league: el.getAttribute('data-league') || '',
+            leagueName: el.getAttribute('data-league-name') || '',
+            date: el.getAttribute('data-date') || '',
+            time: el.getAttribute('data-time') || '',
             teams: t ? t.textContent.replace(/\s+/g, ' ').trim() : el.getAttribute('data-match'),
             meta: top ? top.textContent.replace(/\s+/g, ' ').trim() : ''
           };
         });
+      });
+  }
+  function generatedNews(){
+    return fetch(BASE + '/news/', { cache: 'no-store' })
+      .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+      .then(function(html){
+        var doc = new DOMParser().parseFromString(html, 'text/html');
+        return Array.prototype.map.call(doc.querySelectorAll('.news-list article.news-item'), function(el){
+          var k = el.querySelector('.news-kicker'), t = el.querySelector('.news-title');
+          return { id: el.getAttribute('id') || '', kicker: k ? k.textContent.trim() : '', title: t ? t.textContent.trim() : '' };
+        }).filter(function(x){ return x.id; });
       });
   }
 
@@ -641,174 +647,313 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     return '';
   }
 
-  function card(m, row){
+  /* ---------- tabs ---------- */
+  var TABS = ['matches', 'library', 'news', 'settings'];
+  function showTab(name){
+    TABS.forEach(function(t){
+      var btn = $('tab-' + t), sec = $('sec-' + t);
+      if (btn) btn.setAttribute('aria-selected', t === name ? 'true' : 'false');
+      if (sec) sec.hidden = (t !== name);
+    });
+    if (name === 'library') renderLibrary();
+    if (name === 'news') renderNews();
+    if (name === 'settings') fillSettings();
+  }
+
+  /* ---------- section 1: matches ---------- */
+  function matchCard(m, row){
     var box = document.createElement('div');
     box.className = 'card card-pad lk-card';
-
     var title = document.createElement('div');
-    title.style.fontWeight = '600';
-    title.textContent = m.teams;
-    box.appendChild(title);
-
+    title.style.fontWeight = '600'; title.textContent = m.teams; box.appendChild(title);
     var meta = document.createElement('div');
-    meta.className = 'muted small';
-    meta.style.marginBottom = '8px';
-    meta.textContent = m.meta || '';
-    box.appendChild(meta);
+    meta.className = 'muted small'; meta.style.marginBottom = '8px'; meta.textContent = m.meta || ''; box.appendChild(meta);
 
-    var chLab = document.createElement('label');
-    chLab.className = 'small';
-    chLab.style.display = 'block';
-    chLab.textContent = 'القناة';
-    var ch = document.createElement('input');
-    ch.className = 'lk-in';
-    ch.placeholder = 'beIN Sports 1';
-    ch.value = (row && row.channel) || '';
-    chLab.appendChild(ch);
-    box.appendChild(chLab);
+    var chLab = document.createElement('label'); chLab.className = 'small'; chLab.style.display = 'block'; chLab.textContent = 'القناة';
+    var ch = document.createElement('input'); ch.className = 'lk-in'; ch.placeholder = 'beIN Sports 1'; ch.value = (row && row.channel) || '';
+    chLab.appendChild(ch); box.appendChild(chLab);
 
-    var urlLab = document.createElement('label');
-    urlLab.className = 'small';
-    urlLab.style.display = 'block';
-    urlLab.textContent = 'الرابط الرسمي';
-    var url = document.createElement('input');
-    url.className = 'lk-in';
-    url.dir = 'ltr';
-    url.placeholder = 'https://...';
-    url.value = (row && row.url) || '';
-    urlLab.appendChild(url);
-    box.appendChild(urlLab);
+    var urlLab = document.createElement('label'); urlLab.className = 'small'; urlLab.style.display = 'block'; urlLab.textContent = 'الرابط الرسمي';
+    var url = document.createElement('input'); url.className = 'lk-in'; url.dir = 'ltr'; url.placeholder = 'https://...'; url.value = (row && row.url) || '';
+    urlLab.appendChild(url); box.appendChild(urlLab);
 
-    var bar = document.createElement('div');
-    bar.className = 'lk-row';
-    var btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'lk-btn';
-    btn.textContent = 'حفظ';
-    var link = document.createElement('a');
-    link.className = 'small';
-    link.href = BASE + '/match/' + m.slug + '/';
-    link.target = '_blank';
-    link.rel = 'noopener';
-    link.textContent = 'شوف صفحة المباراة';
-    bar.appendChild(btn);
-    bar.appendChild(link);
-    box.appendChild(bar);
-
-    var st = document.createElement('p');
-    st.className = 'small lk-st';
-    box.appendChild(st);
-
-    function expired(){
-      dropSess();
-      showLogin('انتهت الجلسة — سجّل الدخول تاني');
-    }
+    var bar = document.createElement('div'); bar.className = 'lk-row';
+    var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'lk-btn'; btn.textContent = 'حفظ';
+    var link = document.createElement('a'); link.className = 'small'; link.href = BASE + '/match/' + m.slug + '/';
+    link.target = '_blank'; link.rel = 'noopener'; link.textContent = 'شوف صفحة المباراة';
+    bar.appendChild(btn); bar.appendChild(link); box.appendChild(bar);
+    var st = document.createElement('p'); st.className = 'small lk-st'; box.appendChild(st);
 
     btn.addEventListener('click', function(){
-      var v = url.value.trim();
-      var err = checkUrl(v);
+      var v = url.value.trim(), err = checkUrl(v), c = ch.value.trim();
       if (err) { setMsg(st, err, false); return; }
-      var c = ch.value.trim();
       if (!c && !v) {
         if (!row) { setMsg(st, 'اكتب اسم القناة أو اللينك الأول', false); return; }
         btn.disabled = true; setMsg(st, 'بحذف…', true);
-        deleteRow(m.slug, state.s.access_token).then(function(){
-          btn.disabled = false; setMsg(st, 'تم الحذف — المباراة رجعت تقول «سيتم الإعلان عن القناة»', true);
-          row = null; refreshRows();
-        }).catch(function(e){
-          btn.disabled = false;
-          if (e.status === 401 || e.status === 403) return expired();
-          setMsg(st, 'مش قادر أحذف: ' + e.message, false);
-        });
+        apiWrite('DELETE', 'broadcasts', '?slug=eq.' + encodeURIComponent(m.slug), null, 'return=minimal')
+          .then(function(){ btn.disabled = false; setMsg(st, 'تم الحذف — المباراة رجعت تقول «سيتم الإعلان عن القناة»', true); row = null; loadRows().then(renderMatches); })
+          .catch(function(e){ btn.disabled = false; if (guard(e)) return; setMsg(st, 'مش قادر أحذف: ' + e.message, false); });
         return;
       }
       btn.disabled = true; setMsg(st, 'بحفظ…', true);
-      saveRow({ slug: m.slug, channel: c || null, url: v || null }, state.s.access_token).then(function(){
-        btn.disabled = false;
-        setMsg(st, 'تم الحفظ — ظاهر على الموقع حالاً', true);
-        row = { slug: m.slug, channel: c, url: v };
-        refreshRows();
-      }).catch(function(e){
-        btn.disabled = false;
-        if (e.status === 401 || e.status === 403) return expired();
-        setMsg(st, 'مش قادر أحفظ: ' + e.message, false);
-      });
+      apiWrite('POST', 'broadcasts', '', [{ slug: m.slug, channel: c || null, url: v || null }], 'resolution=merge-duplicates,return=representation')
+        .then(function(){ btn.disabled = false; setMsg(st, 'تم الحفظ — ظاهر على الموقع حالاً', true); row = { slug: m.slug, channel: c, url: v }; loadRows(); })
+        .catch(function(e){ btn.disabled = false; if (guard(e)) return; setMsg(st, 'مش قادر أحفظ: ' + e.message, false); });
     });
-
     return box;
   }
-
-  function refreshRows(){
-    return rows(state.s.access_token).then(function(r){
-      state.rows = r || [];
-      return r || [];
-    }).catch(function(){ return state.rows; });
+  function loadRows(){
+    return apiGet('broadcasts', '?select=slug,channel,url,updated_at&order=updated_at.desc')
+      .then(function(r){ state.rows = r || []; return state.rows; })
+      .catch(function(){ return state.rows; });
   }
-
-  function render(){
+  function renderMatches(){
     var map = {};
     (state.rows || []).forEach(function(r){ map[r.slug] = r; });
-    var box = $('editor');
-    box.textContent = '';
-    var loading = document.createElement('p');
-    loading.className = 'small muted';
-    loading.textContent = 'بحمّل المباريات…';
-    box.appendChild(loading);
+    var box = $('editor'); box.textContent = '';
+    var loading = document.createElement('p'); loading.className = 'small muted'; loading.textContent = 'بحمّل المباريات…'; box.appendChild(loading);
     upcoming().then(function(list){
+      state.matches = list;
       box.textContent = '';
       var seen = {};
       list.forEach(function(m){ seen[m.slug] = true; });
-      Object.keys(map).forEach(function(slug){
-        if (!seen[slug]) list.push({ slug: slug, teams: slug, meta: 'رابط محفوظ لمباراة مش في القائمة الحالية' });
-      });
-      if (!list.length) {
-        var p = document.createElement('p');
-        p.className = 'small muted';
-        p.textContent = 'مفيش مباريات في قسم «بث مباشر» دلوقتي. لما الموقع يتحدّث بمباريات جديدة هتظهر هنا.';
-        box.appendChild(p);
-        return;
-      }
-      list.forEach(function(m){ box.appendChild(card(m, map[m.slug])); });
+      Object.keys(map).forEach(function(slug){ if (!seen[slug]) list.push({ slug: slug, teams: slug, meta: 'رابط محفوظ لمباراة مش في القائمة الحالية' }); });
+      if (!list.length) { var p = document.createElement('p'); p.className = 'small muted'; p.textContent = 'مفيش مباريات في قسم «بث مباشر» دلوقتي.'; box.appendChild(p); return; }
+      list.forEach(function(m){ box.appendChild(matchCard(m, map[m.slug])); });
     }).catch(function(e){
       box.textContent = '';
-      var p = document.createElement('p');
-      p.className = 'small lk-err';
-      p.textContent = 'مش قادر أقرأ قائمة المباريات من الموقع: ' + e.message;
-      box.appendChild(p);
+      var p = document.createElement('p'); p.className = 'small lk-err'; p.textContent = 'مش قادر أقرأ قائمة المباريات من الموقع: ' + e.message; box.appendChild(p);
     });
   }
 
+  /* ---------- section 2: library ---------- */
+  function ruleLabel(r){
+    var parts = [r.league === 'any' || !r.league ? 'كل الدوريات' : (r.leagueName || r.league)];
+    if (r.from && r.to) parts.push('من ' + r.from + ' إلى ' + r.to);
+    return parts.join(' · ');
+  }
+  function ruleMatches(r, m){
+    if (r.league && r.league !== 'any' && r.league !== m.league) return false;
+    if (r.from && r.to) { var t = m.time || '00:00'; if (!(t >= r.from && t < r.to)) return false; }
+    return true;
+  }
+  function assign(m){
+    for (var i = 0; i < state.rules.length; i++) { if (ruleMatches(state.rules[i], m)) return { rule: state.rules[i], index: i }; }
+    return null;
+  }
+  function renderLibrary(){
+    var sel = $('r-league');
+    if (sel && !sel.options.length) {
+      var lg = {}; lg['any'] = 'كل الدوريات';
+      (state.matches || []).forEach(function(m){ if (m.league) lg[m.league] = m.leagueName || m.league; });
+      Object.keys(lg).forEach(function(k){ var o = document.createElement('option'); o.value = k; o.textContent = lg[k]; sel.appendChild(o); });
+    }
+    var box = $('lib-rules');
+    if (box) {
+      box.textContent = '';
+      if (!state.rules.length) { var d = document.createElement('div'); d.className = 'small muted'; d.textContent = 'لا توجد قواعد بعد. أضف قناة ورابط من الأعلى.'; box.appendChild(d); }
+      state.rules.forEach(function(r, i){
+        var el = document.createElement('div'); el.className = 'lk-item';
+        var t = document.createElement('div'); t.className = 't'; t.textContent = r.channel || 'بدون اسم'; el.appendChild(t);
+        var m = document.createElement('div'); m.className = 'm'; m.textContent = ruleLabel(r); el.appendChild(m);
+        var u = document.createElement('div'); u.className = 'small'; u.dir = 'ltr'; u.style.wordBreak = 'break-all'; u.textContent = r.url || ''; el.appendChild(u);
+        var del = document.createElement('button'); del.type = 'button'; del.className = 'lk-mini danger'; del.textContent = 'حذف'; del.style.marginTop = '6px';
+        del.addEventListener('click', function(){ state.rules.splice(i, 1); saveRules(state.rules); renderLibrary(); });
+        el.appendChild(del); box.appendChild(el);
+      });
+    }
+    var tb = $('lib-table');
+    if (tb) {
+      tb.textContent = '';
+      if (!(state.matches || []).length) { var n = document.createElement('div'); n.className = 'small muted'; n.textContent = 'لا توجد مباريات قادمة في الصفحة الآن.'; tb.appendChild(n); }
+      else {
+        var wrap = document.createElement('div'); wrap.className = 'lk-table-wrap';
+        var table = document.createElement('table'); table.className = 'lk-table';
+        table.innerHTML = '<thead><tr><th>المباراة</th><th>هيتعين لها</th><th>الموجود الآن</th></tr></thead>';
+        var body = document.createElement('tbody');
+        var dbmap = {}; (state.rows || []).forEach(function(r){ dbmap[r.slug] = r; });
+        state.matches.forEach(function(m){
+          var a = assign(m), cur = dbmap[m.slug];
+          var tr = document.createElement('tr');
+          var c1 = document.createElement('td');
+          var b = document.createElement('b'); b.textContent = m.teams; c1.appendChild(b);
+          var s1 = document.createElement('div'); s1.className = 'muted small'; s1.textContent = (m.leagueName || m.league || '') + ' · ' + (m.date || '') + ' ' + (m.time || ''); c1.appendChild(s1);
+          var c2 = document.createElement('td');
+          c2.textContent = a ? (a.rule.channel || 'قناة بدون اسم') : '—';
+          var s2 = document.createElement('div'); s2.className = 'muted small'; s2.textContent = a ? ('قاعدة ' + (a.index + 1) + ': ' + ruleLabel(a.rule)) : 'لا قاعدة مطابقة'; c2.appendChild(s2);
+          var c3 = document.createElement('td');
+          if (cur && cur.url) { var ln = document.createElement('a'); ln.href = cur.url; ln.target = '_blank'; ln.rel = 'noopener nofollow'; ln.textContent = cur.channel || 'رابط'; c3.appendChild(ln); }
+          else { c3.textContent = 'سيتم الإعلان عن القناة'; }
+          tr.appendChild(c1); tr.appendChild(c2); tr.appendChild(c3); body.appendChild(tr);
+        });
+        table.appendChild(body); wrap.appendChild(table); tb.appendChild(wrap);
+      }
+    }
+    if ($('lib-publish')) $('lib-publish').disabled = !(state.s && state.s.access_token);
+  }
+  function addRule(){
+    var ch = ($('r-channel').value || '').trim();
+    var url = ($('r-url').value || '').trim();
+    var lgEl = $('r-league');
+    var lg = lgEl.value || 'any';
+    var from = ($('r-from').value || '').trim(), to = ($('r-to').value || '').trim();
+    if (!ch) { setMsg($('lib-msg'), 'اكتب اسم القناة أولاً.', false); return; }
+    var err = checkUrl(url); if (err) { setMsg($('lib-msg'), err, false); return; }
+    if (!url) { setMsg($('lib-msg'), 'اكتب الرابط الرسمي.', false); return; }
+    if ((from && !to) || (!from && to)) { setMsg($('lib-msg'), 'لو حددت وقت البداية لازم تحدد النهاية والعكس.', false); return; }
+    if (from && to && from >= to) { setMsg($('lib-msg'), 'وقت البداية لازم يكون قبل النهاية.', false); return; }
+    var lgName = lgEl.selectedOptions[0] ? lgEl.selectedOptions[0].textContent : '';
+    state.rules.push({ channel: ch, url: url, league: lg, leagueName: lgName, from: from, to: to });
+    saveRules(state.rules);
+    $('r-channel').value = ''; $('r-url').value = ''; $('r-from').value = ''; $('r-to').value = '';
+    setMsg($('lib-msg'), 'تمت إضافة القاعدة. شوف الجدول تحت.', true);
+    renderLibrary();
+  }
+  function publishRules(){
+    if (!(state.s && state.s.access_token)) { setMsg($('lib-msg'), 'لازم تسجل دخول الأول.', false); return; }
+    var rows = [];
+    (state.matches || []).forEach(function(m){ var a = assign(m); if (a && a.rule.url) rows.push({ slug: m.slug, channel: a.rule.channel || null, url: a.rule.url }); });
+    if (!rows.length) { setMsg($('lib-msg'), 'مفيش مباريات هتتعين لها روابط بالقواعد الحالية.', false); return; }
+    $('lib-publish').disabled = true;
+    apiWrite('POST', 'broadcasts', '', rows, 'resolution=merge-duplicates,return=representation')
+      .then(function(){ setMsg($('lib-msg'), 'تم نشر ' + rows.length + ' رابط على الموقع.', true); return loadRows(); })
+      .then(renderLibrary)
+      .catch(function(e){ if (guard(e)) return; setMsg($('lib-msg'), 'فشل النشر: ' + e.message, false); })
+      .then(function(){ $('lib-publish').disabled = false; });
+  }
+
+  /* ---------- section 3: news ---------- */
+  function loadNews(){
+    return Promise.all([
+      apiGet('news', '?select=id,title,body,hidden,created_at&source=eq.manual&order=created_at.desc'),
+      apiGet('news_hidden', '?select=key,hidden')
+    ]).then(function(res){
+      state.news = res[0] || [];
+      state.hidden = {};
+      (res[1] || []).forEach(function(r){ state.hidden[r.key] = r.hidden !== false; });
+      return state.news;
+    }).catch(function(){ return state.news; });
+  }
+  function renderNews(){
+    var nb = $('n-list');
+    if (nb) {
+      nb.textContent = '';
+      if (!state.news.length) { var d = document.createElement('div'); d.className = 'small muted'; d.textContent = 'لا توجد أخبار منشورة منك بعد.'; nb.appendChild(d); }
+      state.news.forEach(function(it){
+        var el = document.createElement('div'); el.className = 'lk-item';
+        var t = document.createElement('div'); t.className = 't'; t.textContent = it.title; el.appendChild(t);
+        var m = document.createElement('div'); m.className = 'm';
+        m.textContent = new Date(it.created_at).toLocaleDateString('ar-EG') + (it.hidden ? ' · مخفي' : ' · ظاهر');
+        el.appendChild(m);
+        var bar = document.createElement('div'); bar.style.display = 'flex'; bar.style.gap = '6px';
+        var tg = document.createElement('button'); tg.type = 'button'; tg.className = 'lk-mini plain'; tg.textContent = it.hidden ? 'إظهار' : 'إخفاء';
+        tg.addEventListener('click', function(){
+          apiWrite('PATCH', 'news', '?id=eq.' + it.id, { hidden: !it.hidden }, 'return=minimal')
+            .then(function(){ return loadNews(); }).then(renderNews)
+            .catch(function(e){ if (guard(e)) return; setMsg($('n-msg'), 'مش قادر أعدّل: ' + e.message, false); });
+        });
+        var del = document.createElement('button'); del.type = 'button'; del.className = 'lk-mini danger'; del.textContent = 'حذف';
+        del.addEventListener('click', function(){
+          if (!window.confirm('تحذف الخبر نهائياً؟')) return;
+          apiWrite('DELETE', 'news', '?id=eq.' + it.id, null, 'return=minimal')
+            .then(function(){ return loadNews(); }).then(renderNews)
+            .catch(function(e){ if (guard(e)) return; setMsg($('n-msg'), 'مش قادر أحذف: ' + e.message, false); });
+        });
+        bar.appendChild(tg); bar.appendChild(del); el.appendChild(bar);
+        nb.appendChild(el);
+      });
+    }
+    var gb = $('g-list');
+    if (gb) {
+      gb.textContent = '';
+      generatedNews().then(function(items){
+        gb.textContent = '';
+        if (!items.length) { var d2 = document.createElement('div'); d2.className = 'small muted'; d2.textContent = 'مفيش أخبار تلقائية في الصفحة دلوقتي.'; gb.appendChild(d2); return; }
+        items.forEach(function(it){
+          var hid = !!state.hidden[it.id];
+          var el = document.createElement('div'); el.className = 'lk-item';
+          var t = document.createElement('div'); t.className = 't'; t.textContent = it.title; el.appendChild(t);
+          var m = document.createElement('div'); m.className = 'm'; m.textContent = it.kicker + (hid ? ' · مخفي' : ' · ظاهر'); el.appendChild(m);
+          var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'lk-mini plain'; btn.textContent = hid ? 'إظهار' : 'إخفاء';
+          btn.addEventListener('click', function(){
+            apiWrite('POST', 'news_hidden', '', [{ key: it.id, hidden: !hid }], 'resolution=merge-duplicates,return=minimal')
+              .then(function(){ return loadNews(); }).then(renderNews)
+              .catch(function(e){ if (guard(e)) return; setMsg($('n-msg'), 'مش قادر أعدّل: ' + e.message, false); });
+          });
+          el.appendChild(btn); gb.appendChild(el);
+        });
+      }).catch(function(e){
+        gb.textContent = '';
+        var p = document.createElement('div'); p.className = 'small lk-err'; p.textContent = 'مش قادر أقرأ صفحة الأخبار: ' + e.message; gb.appendChild(p);
+      });
+    }
+  }
+  function addNews(){
+    var title = ($('n-title').value || '').trim(), body = ($('n-body').value || '').trim();
+    if (title.length < 3) { setMsg($('n-msg'), 'العنوان قصير جداً', false); return; }
+    if (!body) { setMsg($('n-msg'), 'اكتب نص الخبر', false); return; }
+    $('n-add').disabled = true;
+    apiWrite('POST', 'news', '', [{ title: title, body: body, source: 'manual', hidden: false }], 'return=representation')
+      .then(function(){ $('n-add').disabled = false; $('n-title').value = ''; $('n-body').value = ''; setMsg($('n-msg'), 'تم النشر — ظاهر على صفحة الأخبار حالاً', true); return loadNews(); })
+      .then(renderNews)
+      .catch(function(e){ $('n-add').disabled = false; if (guard(e)) return; setMsg($('n-msg'), 'مش قادر أنشر: ' + e.message, false); });
+  }
+
+  /* ---------- section 4: settings ---------- */
+  function loadSettings(){
+    return apiGet('settings', '?select=site_name,tagline,contact_line,live_enabled&id=eq.site')
+      .then(function(rows){ state.settings = (rows && rows[0]) || null; return state.settings; })
+      .catch(function(){ return state.settings; });
+  }
+  function fillSettings(){
+    loadSettings().then(function(s){
+      s = s || {};
+      $('s-name').value = s.site_name || '';
+      $('s-tagline').value = s.tagline || '';
+      $('s-contact').value = s.contact_line || '';
+      $('s-live').checked = s.live_enabled !== false;
+    });
+  }
+  function saveSettings(){
+    var body = {
+      id: 'site',
+      site_name: ($('s-name').value || '').trim() || null,
+      tagline: ($('s-tagline').value || '').trim() || null,
+      contact_line: ($('s-contact').value || '').trim() || null,
+      live_enabled: !!$('s-live').checked
+    };
+    $('s-save').disabled = true;
+    apiWrite('POST', 'settings', '', [body], 'resolution=merge-duplicates,return=representation')
+      .then(function(){ $('s-save').disabled = false; setMsg($('s-msg'), 'تم الحفظ — ظاهر على الموقع حالاً', true); return loadSettings(); })
+      .catch(function(e){ $('s-save').disabled = false; if (guard(e)) return; setMsg($('s-msg'), 'مش قادر أحفظ: ' + e.message, false); });
+  }
+
+  /* ---------- boot ---------- */
   function showLogin(text){
-    $('login-card').hidden = false;
-    $('panel').hidden = true;
+    $('login-card').hidden = false; $('panel').hidden = true;
     setMsg($('login-msg'), text || '', false);
   }
-
   function showPanel(){
-    $('login-card').hidden = true;
-    $('panel').hidden = false;
+    $('login-card').hidden = true; $('panel').hidden = false;
     $('who').textContent = (state.s && state.s.email) || '';
-    setMsg($('panel-msg'), '', true);
-    render();
+    showTab('matches');
   }
-
   function afterAuth(){
-    refreshRows().then(function(){ showPanel(); });
+    Promise.all([loadRows(), loadSettings(), loadNews()]).then(function(){
+      return upcoming().catch(function(){ return []; });
+    }).then(function(ms){
+      state.matches = ms || [];
+      showPanel();
+      renderMatches();
+    });
   }
 
   $('login-btn').addEventListener('click', function(){
-    var email = $('email').value.trim();
-    var pw = $('password').value;
+    var email = $('email').value.trim(), pw = $('password').value;
     if (!email || !pw) { setMsg($('login-msg'), 'اكتب البريد وكلمة المرور', false); return; }
-    $('login-btn').disabled = true;
-    setMsg($('login-msg'), 'بدخل…', true);
+    $('login-btn').disabled = true; setMsg($('login-msg'), 'بدخل…', true);
     authFetch('/token?grant_type=password', { method: 'POST', body: JSON.stringify({ email: email, password: pw }) })
-      .then(function(d){
-        store(d);
-        $('password').value = '';
-        $('login-btn').disabled = false;
-        afterAuth();
-      })
+      .then(function(d){ store(d); $('password').value = ''; $('login-btn').disabled = false; afterAuth(); })
       .catch(function(e){
         $('login-btn').disabled = false;
         var m = e.message || 'فشل الدخول';
@@ -817,15 +962,19 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
         setMsg($('login-msg'), m, false);
       });
   });
-
   $('password').addEventListener('keydown', function(e){ if (e.key === 'Enter') $('login-btn').click(); });
-
   $('logout-btn').addEventListener('click', function(){
-    dropSess(); state.s = null; state.rows = [];
-    $('editor').textContent = '';
-    showLogin('');
+    dropSess(); state.s = null; state.rows = []; state.news = []; state.hidden = {};
+    $('editor').textContent = ''; showLogin('');
   });
-
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('.lk-tab') : null;
+    if (b && b.id && b.id.indexOf('tab-') === 0) showTab(b.id.slice(4));
+  });
+  $('r-add').addEventListener('click', addRule);
+  $('lib-publish').addEventListener('click', publishRules);
+  $('n-add').addEventListener('click', addNews);
+  $('s-save').addEventListener('click', saveSettings);
   $('pw-btn').addEventListener('click', function(){
     var v = $('newpw').value;
     if (v.length < 8) { setMsg($('pw-msg'), 'كلمة المرور الجديدة لازم 8 حروف على الأقل', false); return; }
@@ -835,9 +984,8 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       .catch(function(e){ $('pw-btn').disabled = false; setMsg($('pw-msg'), 'مش قادر أغيرها: ' + e.message, false); });
   });
 
-  validSession().then(function(s){
-    if (s) afterAuth(); else showLogin('');
-  });
+  state.rules = loadRules();
+  validSession().then(function(s){ if (s) afterAuth(); else showLogin(''); });
 })();
 </script>
 
