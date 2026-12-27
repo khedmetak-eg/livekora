@@ -517,7 +517,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 </footer>
 <nav class="bottom-nav"><a href="/livekora/" class=""><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>الرئيسية</span></a><a href="/livekora/matches/" class=""><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.2l3.1 2.3-1.2 3.7h-3.8L9 9.5z" fill="currentColor"/></svg><span>مباريات اليوم</span></a><a href="/livekora/live/" class=""><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 10.5l5-3v9l-5-3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>بث مباشر</span></a><a href="/livekora/leagues/" class=""><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.8"/></svg><span>الدوريات</span></a><a href="/livekora/articles/" class=""><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.7"/></svg><span>مقالات</span></a></nav>
 <script>window.LK_BASE="/livekora"</script>
-<script src="/livekora/assets/app.js?v=20261227d" defer></script>
+<script src="/livekora/assets/app.js?v=20261227g" defer></script>
 
 <script>
 (function(){
@@ -603,9 +603,12 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
         var doc = new DOMParser().parseFromString(html, 'text/html');
         return Array.prototype.map.call(doc.querySelectorAll('.live-row[data-match]'), function(el){
           var t = el.querySelector('.lr-teams'), top = el.querySelector('.lr-top');
+          var lga = el.querySelector('a[href*="/league/"]');
+          var lgm = lga ? /\/league\/([^\/"?#]+)/.exec(lga.getAttribute('href') || '') : null;
           return {
             slug: el.getAttribute('data-match'),
-            league: el.getAttribute('data-league') || '',
+            league: lgm ? lgm[1] : '',
+            leagueCode: el.getAttribute('data-league') || '',
             leagueName: el.getAttribute('data-league-name') || '',
             date: el.getAttribute('data-date') || '',
             time: el.getAttribute('data-time') || '',
@@ -625,6 +628,16 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
           return { id: el.getAttribute('id') || '', kicker: k ? k.textContent.trim() : '', title: t ? t.textContent.trim() : '' };
         }).filter(function(x){ return x.id; });
       });
+  }
+
+  function defaultChannelFor(league){
+    if (!league) return '';
+    var best = null;
+    (state.rows || []).forEach(function(r){
+      if (!r.league || r.league !== league || !r.channel) return;
+      if (!best || String(r.updated_at || '') > String(best.updated_at || '')) best = r;
+    });
+    return best ? best.channel : '';
   }
 
   function checkUrl(v){
@@ -661,7 +674,19 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     var meta = document.createElement('div');
     meta.className = 'muted small'; meta.style.marginBottom = '8px'; meta.textContent = m.meta || ''; box.appendChild(meta);
 
-    var chLab = document.createElement('label'); chLab.className = 'small'; chLab.style.display = 'block'; chLab.textContent = 'القناة';
+    var pickLab = document.createElement('label'); pickLab.className = 'small'; pickLab.style.display = 'block'; pickLab.textContent = 'القناة من المكتبة';
+    var pick = document.createElement('select'); pick.className = 'lk-in';
+    var blank = document.createElement('option'); blank.value = ''; blank.textContent = '— بدون قناة —'; pick.appendChild(blank);
+    (state.library || []).forEach(function(r){
+      var o = document.createElement('option'); o.value = r.channel; o.textContent = r.channel; pick.appendChild(o);
+    });
+    var current = (row && row.channel) || defaultChannelFor(m.league) || '';
+    var inList = (state.library || []).some(function(r){ return normChannel(r.channel) === normChannel(current); });
+    if (current && !inList) { var o2 = document.createElement('option'); o2.value = current; o2.textContent = current + ' (مش في المكتبة)'; pick.appendChild(o2); }
+    pick.value = current;
+    pickLab.appendChild(pick); box.appendChild(pickLab);
+
+    var chLab = document.createElement('label'); chLab.className = 'small'; chLab.style.display = 'block'; chLab.textContent = 'أو اكتب اسم القناة';
     var ch = document.createElement('input'); ch.className = 'lk-in'; ch.placeholder = 'beIN SPORTS 1'; ch.value = (row && row.channel) || '';
     chLab.appendChild(ch); box.appendChild(chLab);
 
@@ -680,6 +705,26 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     urlLab.appendChild(url); box.appendChild(urlLab);
 
     updateHint();
+
+    function saveChannel(name, statusEl){
+      var url = (row && row.url) || null;
+      statusEl.disabled = true; setMsg(st, 'بحفظ…', true);
+      apiWrite('POST', 'broadcasts', '', [{ slug: m.slug, channel: name || null, url: url, league: m.league || null }], 'resolution=merge-duplicates,return=representation')
+        .then(function(){
+          statusEl.disabled = false;
+          row = { slug: m.slug, channel: name || null, url: url, league: m.league || null, updated_at: new Date().toISOString() };
+          setMsg(st, name ? ('تم الحفظ — «' + name + '»') : 'تم الحفظ — بدون قناة', true);
+          return loadRows().then(function(){ updateHint(); });
+        })
+        .catch(function(e){ statusEl.disabled = false; if (guard(e)) return; setMsg(st, 'مش قادر أحفظ: ' + e.message, false); });
+    }
+
+    pick.addEventListener('change', function(){
+      ch.value = pick.value;
+      updateHint();
+      saveChannel(pick.value, pick);
+    });
+
     var bar = document.createElement('div'); bar.className = 'lk-row';
     var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'lk-btn'; btn.textContent = 'حفظ';
     var link = document.createElement('a'); link.className = 'small'; link.href = BASE + '/match/' + m.slug + '/';
@@ -699,14 +744,14 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
         return;
       }
       btn.disabled = true; setMsg(st, 'بحفظ…', true);
-      apiWrite('POST', 'broadcasts', '', [{ slug: m.slug, channel: c || null, url: v || null }], 'resolution=merge-duplicates,return=representation')
+      apiWrite('POST', 'broadcasts', '', [{ slug: m.slug, channel: c || null, url: v || null, league: m.league || null }], 'resolution=merge-duplicates,return=representation')
         .then(function(){ btn.disabled = false; setMsg(st, 'تم الحفظ — ظاهر على الموقع حالاً', true); row = { slug: m.slug, channel: c, url: v }; loadRows(); })
         .catch(function(e){ btn.disabled = false; if (guard(e)) return; setMsg(st, 'مش قادر أحفظ: ' + e.message, false); });
     });
     return box;
   }
   function loadRows(){
-    return apiGet('broadcasts', '?select=slug,channel,url,updated_at&order=updated_at.desc')
+    return apiGet('broadcasts', '?select=slug,channel,url,league,updated_at&order=updated_at.desc')
       .then(function(r){ state.rows = r || []; return state.rows; })
       .catch(function(){ return state.rows; });
   }
@@ -831,10 +876,10 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       .then(function(){
         $('r-add').disabled = false;
         $('r-channel').value = ''; $('r-url').value = '';
-        setMsg($('lib-msg'), 'تمت إضافة القناة — أي مباراة بنفس الاسم هتاخد الرابط ده', true);
+        setMsg($('lib-msg'), 'تمت إضافة القناة — بقت في اختيار القناة عند كل مباراة', true);
         return loadLibrary();
       })
-      .then(renderLibrary)
+      .then(function(){ renderLibrary(); renderMatches(); })
       .catch(function(e){
         $('r-add').disabled = false;
         if (guard(e)) return;
