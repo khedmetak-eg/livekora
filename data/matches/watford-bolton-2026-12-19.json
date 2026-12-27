@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "watford-bolton-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Watford",
   "name_ar": "واتفورد",
   "slug": "watford",
-  "url": "https://khedmetak-eg.github.io/livekora/team/watford/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/watford/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/watford.png"
  },
  "away": {
   "name": "Bolton",
   "name_ar": "بولتون",
   "slug": "bolton",
-  "url": "https://khedmetak-eg.github.io/livekora/team/bolton/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/bolton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bolton.png"
  },
  "date": "2026-12-19",
  "kickoff": "14:30",

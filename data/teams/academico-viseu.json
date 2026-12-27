@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "academico-viseu",
  "name": "Academico Viseu",
  "name_ar": "أكاديميكو فيزيو",
  "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/academico-viseu.png",
  "league": {
   "id": "P1",
   "name_ar": "الدوري البرتغالي",
@@ -35,7 +36,8 @@
     "name": "Sp Braga",
     "name_ar": "براغا",
     "slug": "sp-braga",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
    },
    "home": false,
    "goals_for": 2,
@@ -48,7 +50,8 @@
     "name": "Arouca",
     "name_ar": "أروكا",
     "slug": "arouca",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arouca.png"
    },
    "home": true,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Famalicao",
     "name_ar": "فاماليكاو",
     "slug": "famalicao",
-    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/famalicao.png"
    },
    "home": false,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "Alverca",
     "name_ar": "ألفيركا",
     "slug": "alverca",
-    "url": "https://khedmetak-eg.github.io/livekora/team/alverca/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/alverca/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alverca.png"
    },
    "home": true,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Nacional",
     "name_ar": "ناسيونال",
     "slug": "nacional",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
    },
    "home": false,
    "goals_for": 0,
@@ -100,7 +106,8 @@
     "name": "Rio Ave",
     "name_ar": "ريو أفي",
     "slug": "rio-ave",
-    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rio-ave.png"
    },
    "home": true,
    "goals_for": 2,

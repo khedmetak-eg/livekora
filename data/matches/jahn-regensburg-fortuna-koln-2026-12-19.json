@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "jahn-regensburg-fortuna-koln-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Jahn Regensburg",
   "name_ar": "يان ريغنسبورغ",
   "slug": "jahn-regensburg",
-  "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/",
+  "crest": null
  },
  "away": {
   "name": "Fortuna Köln",
   "name_ar": "فورتونا كولن",
   "slug": "fortuna-koln",
-  "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/",
+  "crest": null
  },
  "date": "2026-12-19",
  "kickoff": "15:00",

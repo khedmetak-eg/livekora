@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "espanol",
  "name": "Espanol",
  "name_ar": "إسبانيول",
  "url": "https://khedmetak-eg.github.io/livekora/team/espanol/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/espanol.png",
  "league": {
   "id": "SP1",
   "name_ar": "الدوري الإسباني",
@@ -35,7 +36,8 @@
     "name": "Valencia",
     "name_ar": "فالنسيا",
     "slug": "valencia",
-    "url": "https://khedmetak-eg.github.io/livekora/team/valencia/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/valencia/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/valencia.png"
    },
    "home": false,
    "goals_for": 2,
@@ -48,7 +50,8 @@
     "name": "Celta",
     "name_ar": "سيلتا فيغو",
     "slug": "celta",
-    "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/celta/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/celta.png"
    },
    "home": true,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Alaves",
     "name_ar": "ألافيس",
     "slug": "alaves",
-    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alaves.png"
    },
    "home": false,
    "goals_for": 2,
@@ -74,7 +78,8 @@
     "name": "Getafe",
     "name_ar": "خيتافي",
     "slug": "getafe",
-    "url": "https://khedmetak-eg.github.io/livekora/team/getafe/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/getafe/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/getafe.png"
    },
    "home": true,
    "goals_for": 0,
@@ -87,7 +92,8 @@
     "name": "Ath Bilbao",
     "name_ar": "أتلتيك بلباو",
     "slug": "ath-bilbao",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-bilbao/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-bilbao.png"
    },
    "home": false,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "La Coruna",
     "name_ar": "ديبورتيفو لاكورونيا",
     "slug": "la-coruna",
-    "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/la-coruna.png"
    },
    "home": true,
    "goals_for": 0,

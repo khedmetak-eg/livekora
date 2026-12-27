@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "arsenal",
  "name": "Arsenal",
  "name_ar": "أرسنال",
  "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png",
  "league": {
   "id": "E0",
   "name_ar": "الدوري الإنجليزي الممتاز",
@@ -35,7 +36,8 @@
     "name": "Man United",
     "name_ar": "مانشستر يونايتد",
     "slug": "man-united",
-    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
    },
    "home": true,
    "goals_for": 3,
@@ -48,7 +50,8 @@
     "name": "Bournemouth",
     "name_ar": "بورنموث",
     "slug": "bournemouth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
    },
    "home": true,
    "goals_for": 4,
@@ -61,7 +64,8 @@
     "name": "Tottenham",
     "name_ar": "توتنهام",
     "slug": "tottenham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
    },
    "home": false,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "Brentford",
     "name_ar": "برينتفورد",
     "slug": "brentford",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
    },
    "home": false,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Man City",
     "name_ar": "مانشستر سيتي",
     "slug": "man-city",
-    "url": "https://khedmetak-eg.github.io/livekora/team/man-city/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-city/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-city.png"
    },
    "home": true,
    "goals_for": 2,
@@ -100,7 +106,8 @@
     "name": "Newcastle",
     "name_ar": "نيوكاسل يونايتد",
     "slug": "newcastle",
-    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/newcastle.png"
    },
    "home": false,
    "goals_for": 2,
@@ -118,13 +125,15 @@
     "name": "Crystal Palace",
     "name_ar": "كريستال بالاس",
     "slug": "crystal-palace",
-    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
    },
    "away": {
     "name": "Arsenal",
     "name_ar": "أرسنال",
     "slug": "arsenal",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-arsenal-2026-12-27/"
   }

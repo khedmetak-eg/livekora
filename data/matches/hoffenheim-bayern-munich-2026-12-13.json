@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "hoffenheim-bayern-munich-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Hoffenheim",
   "name_ar": "هوفنهايم",
   "slug": "hoffenheim",
-  "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hoffenheim.png"
  },
  "away": {
   "name": "Bayern Munich",
   "name_ar": "بايرن ميونخ",
   "slug": "bayern-munich",
-  "url": "https://khedmetak-eg.github.io/livekora/team/bayern-munich/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/bayern-munich/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bayern-munich.png"
  },
  "date": "2026-12-13",
  "kickoff": "17:30",

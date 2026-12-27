@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "konyaspor",
  "name": "Konyaspor",
  "name_ar": "قونية سبور",
  "url": "https://khedmetak-eg.github.io/livekora/team/konyaspor/",
+ "crest": null,
  "league": {
   "id": "T1",
   "name_ar": "الدوري التركي",
@@ -35,7 +36,8 @@
     "name": "Eyupspor",
     "name_ar": "إيوب سبور",
     "slug": "eyupspor",
-    "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/",
+    "crest": null
    },
    "home": true,
    "goals_for": 1,
@@ -48,7 +50,8 @@
     "name": "Goztep",
     "name_ar": "غوزتبه",
     "slug": "goztep",
-    "url": "https://khedmetak-eg.github.io/livekora/team/goztep/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/goztep/",
+    "crest": null
    },
    "home": false,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Gaziantep",
     "name_ar": "غازي عنتاب",
     "slug": "gaziantep",
-    "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/",
+    "crest": null
    },
    "home": true,
    "goals_for": 2,
@@ -74,7 +78,8 @@
     "name": "Alanyaspor",
     "name_ar": "ألانيا سبور",
     "slug": "alanyaspor",
-    "url": "https://khedmetak-eg.github.io/livekora/team/alanyaspor/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/alanyaspor/",
+    "crest": null
    },
    "home": false,
    "goals_for": 2,
@@ -87,7 +92,8 @@
     "name": "Besiktas",
     "name_ar": "بشكتاش",
     "slug": "besiktas",
-    "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/",
+    "crest": null
    },
    "home": true,
    "goals_for": 2,
@@ -100,7 +106,8 @@
     "name": "Samsunspor",
     "name_ar": "سامسون سبور",
     "slug": "samsunspor",
-    "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/",
+    "crest": null
    },
    "home": false,
    "goals_for": 0,

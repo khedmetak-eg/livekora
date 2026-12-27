@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "brighton-everton-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Brighton",
   "name_ar": "برايتون",
   "slug": "brighton",
-  "url": "https://khedmetak-eg.github.io/livekora/team/brighton/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
  },
  "away": {
   "name": "Everton",
   "name_ar": "إيفرتون",
   "slug": "everton",
-  "url": "https://khedmetak-eg.github.io/livekora/team/everton/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
  },
  "date": "2026-12-13",
  "kickoff": "16:00",

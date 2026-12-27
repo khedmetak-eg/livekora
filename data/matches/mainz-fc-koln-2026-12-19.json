@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "mainz-fc-koln-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Mainz",
   "name_ar": "ماينز",
   "slug": "mainz",
-  "url": "https://khedmetak-eg.github.io/livekora/team/mainz/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/mainz/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/mainz.png"
  },
  "away": {
   "name": "FC Koln",
   "name_ar": "كولن",
   "slug": "fc-koln",
-  "url": "https://khedmetak-eg.github.io/livekora/team/fc-koln/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/fc-koln/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-koln.png"
  },
  "date": "2026-12-19",
  "kickoff": "15:30",

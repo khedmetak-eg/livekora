@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "frosinone-lazio-2026-12-18",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Frosinone",
   "name_ar": "فروزينوني",
   "slug": "frosinone",
-  "url": "https://khedmetak-eg.github.io/livekora/team/frosinone/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/frosinone/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/frosinone.png"
  },
  "away": {
   "name": "Lazio",
   "name_ar": "لاتسيو",
   "slug": "lazio",
-  "url": "https://khedmetak-eg.github.io/livekora/team/lazio/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/lazio/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lazio.png"
  },
  "date": "2026-12-18",
  "kickoff": "18:30",

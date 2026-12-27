@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "amedspor-goztep-2026-12-18",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Amedspor",
   "name_ar": "أمد سبور",
   "slug": "amedspor",
-  "url": "https://khedmetak-eg.github.io/livekora/team/amedspor/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/amedspor/",
+  "crest": null
  },
  "away": {
   "name": "Goztep",
   "name_ar": "غوزتبه",
   "slug": "goztep",
-  "url": "https://khedmetak-eg.github.io/livekora/team/goztep/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/goztep/",
+  "crest": null
  },
  "date": "2026-12-18",
  "kickoff": "16:00",

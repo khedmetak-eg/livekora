@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "lecce-inter-2026-12-18",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Lecce",
   "name_ar": "ليتشي",
   "slug": "lecce",
-  "url": "https://khedmetak-eg.github.io/livekora/team/lecce/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/lecce/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lecce.png"
  },
  "away": {
   "name": "Inter",
   "name_ar": "إنتر ميلان",
   "slug": "inter",
-  "url": "https://khedmetak-eg.github.io/livekora/team/inter/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/inter/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/inter.png"
  },
  "date": "2026-12-18",
  "kickoff": "20:45",

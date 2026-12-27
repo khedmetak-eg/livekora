@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "west-brom",
  "name": "West Brom",
  "name_ar": "وست بروميتش",
  "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-brom.png",
  "league": {
   "id": "E1",
   "name_ar": "دوري البطولة الإنجليزي",
@@ -35,7 +36,8 @@
     "name": "Sheffield United",
     "name_ar": "شيفيلد يونايتد",
     "slug": "sheffield-united",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png"
    },
    "home": true,
    "goals_for": 2,
@@ -48,7 +50,8 @@
     "name": "Stoke",
     "name_ar": "ستوك سيتي",
     "slug": "stoke",
-    "url": "https://khedmetak-eg.github.io/livekora/team/stoke/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/stoke/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/stoke.png"
    },
    "home": false,
    "goals_for": 0,
@@ -61,7 +64,8 @@
     "name": "Cardiff",
     "name_ar": "كارديف سيتي",
     "slug": "cardiff",
-    "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cardiff.png"
    },
    "home": true,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "Portsmouth",
     "name_ar": "بورتسموث",
     "slug": "portsmouth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/portsmouth.png"
    },
    "home": false,
    "goals_for": 2,
@@ -87,7 +92,8 @@
     "name": "Bristol City",
     "name_ar": "بريستول سيتي",
     "slug": "bristol-city",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bristol-city.png"
    },
    "home": true,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Bolton",
     "name_ar": "بولتون",
     "slug": "bolton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bolton/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/bolton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bolton.png"
    },
    "home": false,
    "goals_for": 3,

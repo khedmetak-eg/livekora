@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "norwich-wolves-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Norwich",
   "name_ar": "نورويتش سيتي",
   "slug": "norwich",
-  "url": "https://khedmetak-eg.github.io/livekora/team/norwich/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/norwich/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/norwich.png"
  },
  "away": {
   "name": "Wolves",
   "name_ar": "وولفرهامبتون",
   "slug": "wolves",
-  "url": "https://khedmetak-eg.github.io/livekora/team/wolves/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/wolves/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wolves.png"
  },
  "date": "2026-12-19",
  "kickoff": "17:00",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "burnley-stoke-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Burnley",
   "name_ar": "بيرنلي",
   "slug": "burnley",
-  "url": "https://khedmetak-eg.github.io/livekora/team/burnley/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/burnley/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
  },
  "away": {
   "name": "Stoke",
   "name_ar": "ستوك سيتي",
   "slug": "stoke",
-  "url": "https://khedmetak-eg.github.io/livekora/team/stoke/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/stoke/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/stoke.png"
  },
  "date": "2026-12-19",
  "kickoff": "17:00",

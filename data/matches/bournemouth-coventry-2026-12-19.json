@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "bournemouth-coventry-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Bournemouth",
   "name_ar": "بورنموث",
   "slug": "bournemouth",
-  "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
  },
  "away": {
   "name": "Coventry",
   "name_ar": "كوفنتري سيتي",
   "slug": "coventry",
-  "url": "https://khedmetak-eg.github.io/livekora/team/coventry/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/coventry/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/coventry.png"
  },
  "date": "2026-12-19",
  "kickoff": "17:00",

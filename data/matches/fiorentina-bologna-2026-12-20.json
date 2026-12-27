@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "fiorentina-bologna-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Fiorentina",
   "name_ar": "فيورنتينا",
   "slug": "fiorentina",
-  "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fiorentina.png"
  },
  "away": {
   "name": "Bologna",
   "name_ar": "بولونيا",
   "slug": "bologna",
-  "url": "https://khedmetak-eg.github.io/livekora/team/bologna/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/bologna/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bologna.png"
  },
  "date": "2026-12-20",
  "kickoff": "12:30",

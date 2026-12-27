@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "excelsior",
  "name": "Excelsior",
  "name_ar": "إكسلسيور",
  "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/excelsior.png",
  "league": {
   "id": "N1",
   "name_ar": "الدوري الهولندي",
@@ -35,7 +36,8 @@
     "name": "AZ Alkmaar",
     "name_ar": "ألكمار",
     "slug": "az-alkmaar",
-    "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/az-alkmaar.png"
    },
    "home": true,
    "goals_for": 1,
@@ -48,7 +50,8 @@
     "name": "Zwolle",
     "name_ar": "زفوله",
     "slug": "zwolle",
-    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/zwolle.png"
    },
    "home": false,
    "goals_for": 2,
@@ -61,7 +64,8 @@
     "name": "Telstar",
     "name_ar": "تيلستار",
     "slug": "telstar",
-    "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/telstar/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/telstar.png"
    },
    "home": true,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "Feyenoord",
     "name_ar": "فينورد",
     "slug": "feyenoord",
-    "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/feyenoord.png"
    },
    "home": false,
    "goals_for": 3,
@@ -87,7 +92,8 @@
     "name": "Go Ahead Eagles",
     "name_ar": "غو أهيد إيغلز",
     "slug": "go-ahead-eagles",
-    "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/go-ahead-eagles.png"
    },
    "home": true,
    "goals_for": 0,
@@ -100,7 +106,8 @@
     "name": "Twente",
     "name_ar": "تفينتي",
     "slug": "twente",
-    "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/twente/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/twente.png"
    },
    "home": true,
    "goals_for": 0,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "nacional-moreirense-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Nacional",
   "name_ar": "ناسيونال",
   "slug": "nacional",
-  "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
  },
  "away": {
   "name": "Moreirense",
   "name_ar": "موريرينسي",
   "slug": "moreirense",
-  "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/moreirense.png"
  },
  "date": "2026-12-20",
  "kickoff": "17:30",

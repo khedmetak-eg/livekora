@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "1-fc-nurnberg-vfl-osnabruck-2026-12-18",
  "league": {
@@ -11,13 +11,15 @@
   "name": "1. FC Nürnberg",
   "name_ar": "نورنبرغ",
   "slug": "1-fc-nurnberg",
-  "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/",
+  "crest": null
  },
  "away": {
   "name": "VfL Osnabrück",
   "name_ar": "أوسنابروك",
   "slug": "vfl-osnabruck",
-  "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/",
+  "crest": null
  },
  "date": "2026-12-18",
  "kickoff": "19:30",

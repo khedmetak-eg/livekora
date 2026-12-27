@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "barcelona-sociedad-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Barcelona",
   "name_ar": "برشلونة",
   "slug": "barcelona",
-  "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/barcelona.png"
  },
  "away": {
   "name": "Sociedad",
   "name_ar": "ريال سوسيداد",
   "slug": "sociedad",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sociedad.png"
  },
  "date": "2026-12-19",
  "kickoff": "21:00",

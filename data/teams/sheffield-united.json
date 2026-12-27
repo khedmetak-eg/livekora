@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "sheffield-united",
  "name": "Sheffield United",
  "name_ar": "شيفيلد يونايتد",
  "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png",
  "league": {
   "id": "E1",
   "name_ar": "دوري البطولة الإنجليزي",
@@ -35,7 +36,8 @@
     "name": "West Brom",
     "name_ar": "وست بروميتش",
     "slug": "west-brom",
-    "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-brom.png"
    },
    "home": false,
    "goals_for": 0,
@@ -48,7 +50,8 @@
     "name": "Burnley",
     "name_ar": "بيرنلي",
     "slug": "burnley",
-    "url": "https://khedmetak-eg.github.io/livekora/team/burnley/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/burnley/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
    },
    "home": true,
    "goals_for": 3,
@@ -61,7 +64,8 @@
     "name": "Millwall",
     "name_ar": "ميلوول",
     "slug": "millwall",
-    "url": "https://khedmetak-eg.github.io/livekora/team/millwall/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/millwall/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/millwall.png"
    },
    "home": false,
    "goals_for": 2,
@@ -74,7 +78,8 @@
     "name": "West Ham",
     "name_ar": "وست هام",
     "slug": "west-ham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-ham.png"
    },
    "home": true,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "QPR",
     "name_ar": "كوينز بارك رينجرز",
     "slug": "qpr",
-    "url": "https://khedmetak-eg.github.io/livekora/team/qpr/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/qpr/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
    },
    "home": false,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Southampton",
     "name_ar": "ساوثهامبتون",
     "slug": "southampton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/southampton/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/southampton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/southampton.png"
    },
    "home": true,
    "goals_for": 1,

@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "le-havre",
  "name": "Le Havre",
  "name_ar": "لوهافر",
  "url": "https://khedmetak-eg.github.io/livekora/team/le-havre/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-havre.png",
  "league": {
   "id": "F1",
   "name_ar": "الدوري الفرنسي",
@@ -35,7 +36,8 @@
     "name": "Le Mans",
     "name_ar": "لومان",
     "slug": "le-mans",
-    "url": "https://khedmetak-eg.github.io/livekora/team/le-mans/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/le-mans/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-mans.png"
    },
    "home": true,
    "goals_for": 2,
@@ -48,7 +50,8 @@
     "name": "Lens",
     "name_ar": "لانس",
     "slug": "lens",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lens/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lens/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lens.png"
    },
    "home": false,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Strasbourg",
     "name_ar": "ستراسبورغ",
     "slug": "strasbourg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/strasbourg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/strasbourg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/strasbourg.png"
    },
    "home": true,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "Troyes",
     "name_ar": "تروا",
     "slug": "troyes",
-    "url": "https://khedmetak-eg.github.io/livekora/team/troyes/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/troyes/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/troyes.png"
    },
    "home": false,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Lorient",
     "name_ar": "لوريان",
     "slug": "lorient",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lorient/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lorient/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lorient.png"
    },
    "home": true,
    "goals_for": 0,
@@ -100,7 +106,8 @@
     "name": "Paris SG",
     "name_ar": "باريس سان جيرمان",
     "slug": "paris-sg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/paris-sg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/paris-sg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/paris-sg.png"
    },
    "home": true,
    "goals_for": 1,

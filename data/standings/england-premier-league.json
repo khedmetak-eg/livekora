@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "league": {
   "id": "E0",
@@ -14,7 +14,8 @@
     "name": "Arsenal",
     "name_ar": "أرسنال",
     "slug": "arsenal",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
    },
    "played": 16,
    "won": 11,
@@ -38,7 +39,8 @@
     "name": "Man City",
     "name_ar": "مانشستر سيتي",
     "slug": "man-city",
-    "url": "https://khedmetak-eg.github.io/livekora/team/man-city/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-city/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-city.png"
    },
    "played": 16,
    "won": 9,
@@ -62,7 +64,8 @@
     "name": "Brighton",
     "name_ar": "برايتون",
     "slug": "brighton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
    },
    "played": 16,
    "won": 9,
@@ -86,7 +89,8 @@
     "name": "Liverpool",
     "name_ar": "ليفربول",
     "slug": "liverpool",
-    "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png"
    },
    "played": 16,
    "won": 8,
@@ -110,7 +114,8 @@
     "name": "Leeds",
     "name_ar": "ليدز يونايتد",
     "slug": "leeds",
-    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
    },
    "played": 16,
    "won": 7,
@@ -134,7 +139,8 @@
     "name": "Brentford",
     "name_ar": "برينتفورد",
     "slug": "brentford",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
    },
    "played": 16,
    "won": 6,
@@ -158,7 +164,8 @@
     "name": "Aston Villa",
     "name_ar": "أستون فيلا",
     "slug": "aston-villa",
-    "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
    },
    "played": 16,
    "won": 6,
@@ -182,7 +189,8 @@
     "name": "Newcastle",
     "name_ar": "نيوكاسل يونايتد",
     "slug": "newcastle",
-    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/newcastle.png"
    },
    "played": 16,
    "won": 7,
@@ -206,7 +214,8 @@
     "name": "Hull",
     "name_ar": "هال سيتي",
     "slug": "hull",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hull/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
    },
    "played": 16,
    "won": 6,
@@ -230,7 +239,8 @@
     "name": "Chelsea",
     "name_ar": "تشيلسي",
     "slug": "chelsea",
-    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
    },
    "played": 16,
    "won": 7,
@@ -254,7 +264,8 @@
     "name": "Bournemouth",
     "name_ar": "بورنموث",
     "slug": "bournemouth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
    },
    "played": 16,
    "won": 6,
@@ -278,7 +289,8 @@
     "name": "Tottenham",
     "name_ar": "توتنهام",
     "slug": "tottenham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
    },
    "played": 16,
    "won": 5,
@@ -302,7 +314,8 @@
     "name": "Nott'm Forest",
     "name_ar": "نوتنغهام فورست",
     "slug": "nottm-forest",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
    },
    "played": 16,
    "won": 4,
@@ -326,7 +339,8 @@
     "name": "Everton",
     "name_ar": "إيفرتون",
     "slug": "everton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/everton/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
    },
    "played": 16,
    "won": 4,
@@ -350,7 +364,8 @@
     "name": "Coventry",
     "name_ar": "كوفنتري سيتي",
     "slug": "coventry",
-    "url": "https://khedmetak-eg.github.io/livekora/team/coventry/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/coventry/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/coventry.png"
    },
    "played": 16,
    "won": 5,
@@ -374,7 +389,8 @@
     "name": "Sunderland",
     "name_ar": "سندرلاند",
     "slug": "sunderland",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
    },
    "played": 16,
    "won": 3,
@@ -398,7 +414,8 @@
     "name": "Fulham",
     "name_ar": "فولهام",
     "slug": "fulham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fulham/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
    },
    "played": 16,
    "won": 2,
@@ -422,7 +439,8 @@
     "name": "Crystal Palace",
     "name_ar": "كريستال بالاس",
     "slug": "crystal-palace",
-    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
    },
    "played": 16,
    "won": 3,
@@ -446,7 +464,8 @@
     "name": "Ipswich",
     "name_ar": "إبسويتش تاون",
     "slug": "ipswich",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
    },
    "played": 16,
    "won": 3,
@@ -470,7 +489,8 @@
     "name": "Man United",
     "name_ar": "مانشستر يونايتد",
     "slug": "man-united",
-    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
    },
    "played": 16,
    "won": 2,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "fc-ingolstadt-04-fortuna-koln-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "FC Ingolstadt 04",
   "name_ar": "إنغولشتات",
   "slug": "fc-ingolstadt-04",
-  "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
+  "crest": null
  },
  "away": {
   "name": "Fortuna Köln",
   "name_ar": "فورتونا كولن",
   "slug": "fortuna-koln",
-  "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-koln/",
+  "crest": null
  },
  "date": "2026-12-13",
  "kickoff": "17:30",

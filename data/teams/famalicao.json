@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "famalicao",
  "name": "Famalicao",
  "name_ar": "فاماليكاو",
  "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/famalicao.png",
  "league": {
   "id": "P1",
   "name_ar": "الدوري البرتغالي",
@@ -35,7 +36,8 @@
     "name": "Porto",
     "name_ar": "بورتو",
     "slug": "porto",
-    "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/porto.png"
    },
    "home": true,
    "goals_for": 3,
@@ -48,7 +50,8 @@
     "name": "Moreirense",
     "name_ar": "موريرينسي",
     "slug": "moreirense",
-    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/moreirense.png"
    },
    "home": false,
    "goals_for": 2,
@@ -61,7 +64,8 @@
     "name": "Academico Viseu",
     "name_ar": "أكاديميكو فيزيو",
     "slug": "academico-viseu",
-    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/academico-viseu.png"
    },
    "home": true,
    "goals_for": 3,
@@ -74,7 +78,8 @@
     "name": "Benfica",
     "name_ar": "بنفيكا",
     "slug": "benfica",
-    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/benfica.png"
    },
    "home": false,
    "goals_for": 0,
@@ -87,7 +92,8 @@
     "name": "Arouca",
     "name_ar": "أروكا",
     "slug": "arouca",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arouca.png"
    },
    "home": true,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Sp Braga",
     "name_ar": "براغا",
     "slug": "sp-braga",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
    },
    "home": false,
    "goals_for": 0,

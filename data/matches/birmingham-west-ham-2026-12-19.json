@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "birmingham-west-ham-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Birmingham",
   "name_ar": "برمنغهام",
   "slug": "birmingham",
-  "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/birmingham.png"
  },
  "away": {
   "name": "West Ham",
   "name_ar": "وست هام",
   "slug": "west-ham",
-  "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-ham.png"
  },
  "date": "2026-12-19",
  "kickoff": "14:30",

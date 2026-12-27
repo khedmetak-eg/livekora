@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "rb-leipzig-dortmund-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "RB Leipzig",
   "name_ar": "لايبزيغ",
   "slug": "rb-leipzig",
-  "url": "https://khedmetak-eg.github.io/livekora/team/rb-leipzig/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/rb-leipzig/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rb-leipzig.png"
  },
  "away": {
   "name": "Dortmund",
   "name_ar": "بوروسيا دورتموند",
   "slug": "dortmund",
-  "url": "https://khedmetak-eg.github.io/livekora/team/dortmund/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/dortmund/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/dortmund.png"
  },
  "date": "2026-12-19",
  "kickoff": "18:30",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "rennes-monaco-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Rennes",
   "name_ar": "رين",
   "slug": "rennes",
-  "url": "https://khedmetak-eg.github.io/livekora/team/rennes/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/rennes/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rennes.png"
  },
  "away": {
   "name": "Monaco",
   "name_ar": "موناكو",
   "slug": "monaco",
-  "url": "https://khedmetak-eg.github.io/livekora/team/monaco/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/monaco/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monaco.png"
  },
  "date": "2026-12-13",
  "kickoff": "17:15",

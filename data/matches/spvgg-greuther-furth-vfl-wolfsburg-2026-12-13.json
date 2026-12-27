@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "spvgg-greuther-furth-vfl-wolfsburg-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "SpVgg Greuther Fürth",
   "name_ar": "غرويتر فورت",
   "slug": "spvgg-greuther-furth",
-  "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/",
+  "crest": null
  },
  "away": {
   "name": "VfL Wolfsburg",
   "name_ar": "فولفسبورغ",
   "slug": "vfl-wolfsburg",
-  "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/",
+  "crest": null
  },
  "date": "2026-12-13",
  "kickoff": "14:30",

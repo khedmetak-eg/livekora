@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "ath-madrid-valencia-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Ath Madrid",
   "name_ar": "أتلتيكو مدريد",
   "slug": "ath-madrid",
-  "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-madrid.png"
  },
  "away": {
   "name": "Valencia",
   "name_ar": "فالنسيا",
   "slug": "valencia",
-  "url": "https://khedmetak-eg.github.io/livekora/team/valencia/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/valencia/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/valencia.png"
  },
  "date": "2026-12-13",
  "kickoff": "14:00",

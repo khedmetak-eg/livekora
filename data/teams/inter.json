@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "inter",
  "name": "Inter",
  "name_ar": "إنتر ميلان",
  "url": "https://khedmetak-eg.github.io/livekora/team/inter/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/inter.png",
  "league": {
   "id": "I1",
   "name_ar": "الدوري الإيطالي",
@@ -35,7 +36,8 @@
     "name": "Lecce",
     "name_ar": "ليتشي",
     "slug": "lecce",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lecce/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lecce/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lecce.png"
    },
    "home": false,
    "goals_for": 5,
@@ -48,7 +50,8 @@
     "name": "Torino",
     "name_ar": "تورينو",
     "slug": "torino",
-    "url": "https://khedmetak-eg.github.io/livekora/team/torino/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/torino/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/torino.png"
    },
    "home": true,
    "goals_for": 3,
@@ -61,7 +64,8 @@
     "name": "Frosinone",
     "name_ar": "فروزينوني",
     "slug": "frosinone",
-    "url": "https://khedmetak-eg.github.io/livekora/team/frosinone/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/frosinone/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/frosinone.png"
    },
    "home": false,
    "goals_for": 4,
@@ -74,7 +78,8 @@
     "name": "Genoa",
     "name_ar": "جنوى",
     "slug": "genoa",
-    "url": "https://khedmetak-eg.github.io/livekora/team/genoa/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/genoa/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genoa.png"
    },
    "home": true,
    "goals_for": 4,
@@ -87,7 +92,8 @@
     "name": "Atalanta",
     "name_ar": "أتالانتا",
     "slug": "atalanta",
-    "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/atalanta.png"
    },
    "home": false,
    "goals_for": 4,
@@ -100,7 +106,8 @@
     "name": "Como",
     "name_ar": "كومو",
     "slug": "como",
-    "url": "https://khedmetak-eg.github.io/livekora/team/como/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/como/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/como.png"
    },
    "home": true,
    "goals_for": 2,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "league": {
   "id": "F1",
@@ -14,7 +14,8 @@
     "name": "Paris SG",
     "name_ar": "باريس سان جيرمان",
     "slug": "paris-sg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/paris-sg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/paris-sg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/paris-sg.png"
    },
    "played": 14,
    "won": 11,
@@ -38,7 +39,8 @@
     "name": "Marseille",
     "name_ar": "مارسيليا",
     "slug": "marseille",
-    "url": "https://khedmetak-eg.github.io/livekora/team/marseille/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/marseille/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/marseille.png"
    },
    "played": 14,
    "won": 9,
@@ -62,7 +64,8 @@
     "name": "Paris FC",
     "name_ar": "باريس إف سي",
     "slug": "paris-fc",
-    "url": "https://khedmetak-eg.github.io/livekora/team/paris-fc/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/paris-fc/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/paris-fc.png"
    },
    "played": 14,
    "won": 7,
@@ -86,7 +89,8 @@
     "name": "Lyon",
     "name_ar": "ليون",
     "slug": "lyon",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lyon/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lyon/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lyon.png"
    },
    "played": 14,
    "won": 7,
@@ -110,7 +114,8 @@
     "name": "Monaco",
     "name_ar": "موناكو",
     "slug": "monaco",
-    "url": "https://khedmetak-eg.github.io/livekora/team/monaco/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/monaco/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monaco.png"
    },
    "played": 14,
    "won": 6,
@@ -134,7 +139,8 @@
     "name": "Rennes",
     "name_ar": "رين",
     "slug": "rennes",
-    "url": "https://khedmetak-eg.github.io/livekora/team/rennes/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/rennes/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rennes.png"
    },
    "played": 14,
    "won": 7,
@@ -158,7 +164,8 @@
     "name": "Lille",
     "name_ar": "ليل",
     "slug": "lille",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lille/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lille/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lille.png"
    },
    "played": 14,
    "won": 6,
@@ -182,7 +189,8 @@
     "name": "Lorient",
     "name_ar": "لوريان",
     "slug": "lorient",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lorient/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lorient/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lorient.png"
    },
    "played": 14,
    "won": 6,
@@ -206,7 +214,8 @@
     "name": "Brest",
     "name_ar": "بريست",
     "slug": "brest",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brest/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/brest/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brest.png"
    },
    "played": 14,
    "won": 6,
@@ -230,7 +239,8 @@
     "name": "Lens",
     "name_ar": "لانس",
     "slug": "lens",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lens/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lens/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lens.png"
    },
    "played": 14,
    "won": 6,
@@ -254,7 +264,8 @@
     "name": "Nice",
     "name_ar": "نيس",
     "slug": "nice",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nice/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nice/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nice.png"
    },
    "played": 14,
    "won": 6,
@@ -278,7 +289,8 @@
     "name": "Toulouse",
     "name_ar": "تولوز",
     "slug": "toulouse",
-    "url": "https://khedmetak-eg.github.io/livekora/team/toulouse/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/toulouse/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/toulouse.png"
    },
    "played": 14,
    "won": 4,
@@ -302,7 +314,8 @@
     "name": "Le Mans",
     "name_ar": "لومان",
     "slug": "le-mans",
-    "url": "https://khedmetak-eg.github.io/livekora/team/le-mans/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/le-mans/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-mans.png"
    },
    "played": 14,
    "won": 3,
@@ -326,7 +339,8 @@
     "name": "Troyes",
     "name_ar": "تروا",
     "slug": "troyes",
-    "url": "https://khedmetak-eg.github.io/livekora/team/troyes/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/troyes/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/troyes.png"
    },
    "played": 14,
    "won": 4,
@@ -350,7 +364,8 @@
     "name": "Strasbourg",
     "name_ar": "ستراسبورغ",
     "slug": "strasbourg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/strasbourg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/strasbourg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/strasbourg.png"
    },
    "played": 14,
    "won": 4,
@@ -374,7 +389,8 @@
     "name": "Auxerre",
     "name_ar": "أوكسير",
     "slug": "auxerre",
-    "url": "https://khedmetak-eg.github.io/livekora/team/auxerre/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/auxerre/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/auxerre.png"
    },
    "played": 14,
    "won": 3,
@@ -398,7 +414,8 @@
     "name": "Angers",
     "name_ar": "أنجيه",
     "slug": "angers",
-    "url": "https://khedmetak-eg.github.io/livekora/team/angers/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/angers/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/angers.png"
    },
    "played": 14,
    "won": 3,
@@ -422,7 +439,8 @@
     "name": "Le Havre",
     "name_ar": "لوهافر",
     "slug": "le-havre",
-    "url": "https://khedmetak-eg.github.io/livekora/team/le-havre/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/le-havre/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-havre.png"
    },
    "played": 14,
    "won": 2,

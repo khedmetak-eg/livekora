@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "ajax-cambuur-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Ajax",
   "name_ar": "أياكس",
   "slug": "ajax",
-  "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/ajax/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ajax.png"
  },
  "away": {
   "name": "Cambuur",
   "name_ar": "كامبور",
   "slug": "cambuur",
-  "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cambuur.png"
  },
  "date": "2026-12-13",
  "kickoff": "20:00",

@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "bolton",
  "name": "Bolton",
  "name_ar": "بولتون",
  "url": "https://khedmetak-eg.github.io/livekora/team/bolton/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bolton.png",
  "league": {
   "id": "E1",
   "name_ar": "دوري البطولة الإنجليزي",
@@ -35,7 +36,8 @@
     "name": "Watford",
     "name_ar": "واتفورد",
     "slug": "watford",
-    "url": "https://khedmetak-eg.github.io/livekora/team/watford/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/watford/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/watford.png"
    },
    "home": false,
    "goals_for": 2,
@@ -48,7 +50,8 @@
     "name": "Wrexham",
     "name_ar": "ريكسهام",
     "slug": "wrexham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wrexham.png"
    },
    "home": true,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Swansea",
     "name_ar": "سوانزي سيتي",
     "slug": "swansea",
-    "url": "https://khedmetak-eg.github.io/livekora/team/swansea/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/swansea/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/swansea.png"
    },
    "home": false,
    "goals_for": 2,
@@ -74,7 +78,8 @@
     "name": "Blackburn",
     "name_ar": "بلاكبيرن روفرز",
     "slug": "blackburn",
-    "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/blackburn.png"
    },
    "home": true,
    "goals_for": 3,
@@ -87,7 +92,8 @@
     "name": "Birmingham",
     "name_ar": "برمنغهام",
     "slug": "birmingham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/birmingham.png"
    },
    "home": false,
    "goals_for": 4,
@@ -100,7 +106,8 @@
     "name": "West Brom",
     "name_ar": "وست بروميتش",
     "slug": "west-brom",
-    "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-brom.png"
    },
    "home": true,
    "goals_for": 1,

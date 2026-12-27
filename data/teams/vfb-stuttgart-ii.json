@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "vfb-stuttgart-ii",
  "name": "VfB Stuttgart II",
  "name_ar": "شتوتغارت 2",
  "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
+ "crest": null,
  "league": {
   "id": "BL3",
   "name_ar": "دوري الدرجة الثالثة الألماني",
@@ -35,7 +36,8 @@
     "name": "1. FC Saarbrücken",
     "name_ar": "ساربروكن",
     "slug": "1-fc-saarbrucken",
-    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/",
+    "crest": null
    },
    "home": true,
    "goals_for": 0,
@@ -48,7 +50,8 @@
     "name": "SV Wehen Wiesbaden",
     "name_ar": "فيهن فيسبادن",
     "slug": "sv-wehen-wiesbaden",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/",
+    "crest": null
    },
    "home": false,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "SG Sonnenhof Großaspach",
     "name_ar": "زوننهوف غروساسباخ",
     "slug": "sg-sonnenhof-gro-aspach",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/",
+    "crest": null
    },
    "home": true,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "SV Waldhof Mannheim",
     "name_ar": "فالدوف مانهايم",
     "slug": "sv-waldhof-mannheim",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
+    "crest": null
    },
    "home": false,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "FC Ingolstadt 04",
     "name_ar": "إنغولشتات",
     "slug": "fc-ingolstadt-04",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
+    "crest": null
    },
    "home": true,
    "goals_for": 5,
@@ -100,7 +106,8 @@
     "name": "SC Verl",
     "name_ar": "فيرل",
     "slug": "sc-verl",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/",
+    "crest": null
    },
    "home": true,
    "goals_for": 1,
@@ -118,13 +125,15 @@
     "name": "Rot-Weiss Essen",
     "name_ar": "روت فايس إيسن",
     "slug": "rot-weiss-essen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/",
+    "crest": null
    },
    "away": {
     "name": "VfB Stuttgart II",
     "name_ar": "شتوتغارت 2",
     "slug": "vfb-stuttgart-ii",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/rot-weiss-essen-vfb-stuttgart-ii-2027-01-16/"
   },
@@ -137,13 +146,15 @@
     "name": "VfB Stuttgart II",
     "name_ar": "شتوتغارت 2",
     "slug": "vfb-stuttgart-ii",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
+    "crest": null
    },
    "away": {
     "name": "TSV Havelse",
     "name_ar": "هافيلزه",
     "slug": "tsv-havelse",
-    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/vfb-stuttgart-ii-tsv-havelse-2027-01-23/"
   },
@@ -156,13 +167,15 @@
     "name": "Viktoria Köln",
     "name_ar": "فيكتوريا كولن",
     "slug": "viktoria-koln",
-    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/",
+    "crest": null
    },
    "away": {
     "name": "VfB Stuttgart II",
     "name_ar": "شتوتغارت 2",
     "slug": "vfb-stuttgart-ii",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/viktoria-koln-vfb-stuttgart-ii-2027-01-30/"
   },
@@ -175,13 +188,15 @@
     "name": "VfB Stuttgart II",
     "name_ar": "شتوتغارت 2",
     "slug": "vfb-stuttgart-ii",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
+    "crest": null
    },
    "away": {
     "name": "Fortuna Düsseldorf",
     "name_ar": "فورتونا دوسلدورف",
     "slug": "fortuna-dusseldorf",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/vfb-stuttgart-ii-fortuna-dusseldorf-2027-02-06/"
   },
@@ -194,13 +209,15 @@
     "name": "VfB Stuttgart II",
     "name_ar": "شتوتغارت 2",
     "slug": "vfb-stuttgart-ii",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
+    "crest": null
    },
    "away": {
     "name": "Würzburger Kickers",
     "name_ar": "فورتسبورغر كيكرز",
     "slug": "wurzburger-kickers",
-    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/vfb-stuttgart-ii-wurzburger-kickers-2027-02-13/"
   }

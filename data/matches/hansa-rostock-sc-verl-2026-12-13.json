@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "hansa-rostock-sc-verl-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Hansa Rostock",
   "name_ar": "هانزا روستوك",
   "slug": "hansa-rostock",
-  "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/",
+  "crest": null
  },
  "away": {
   "name": "SC Verl",
   "name_ar": "فيرل",
   "slug": "sc-verl",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/",
+  "crest": null
  },
  "date": "2026-12-13",
  "kickoff": "20:30",

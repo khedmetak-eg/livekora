@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "besiktas-rizespor-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Besiktas",
   "name_ar": "بشكتاش",
   "slug": "besiktas",
-  "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/",
+  "crest": null
  },
  "away": {
   "name": "Rizespor",
   "name_ar": "ريزا سبور",
   "slug": "rizespor",
-  "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/",
+  "crest": null
  },
  "date": "2026-12-20",
  "kickoff": "15:00",

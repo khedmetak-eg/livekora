@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "werder-bremen",
  "name": "Werder Bremen",
  "name_ar": "فيردر بريمن",
  "url": "https://khedmetak-eg.github.io/livekora/team/werder-bremen/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/werder-bremen.png",
  "league": {
   "id": "D1",
   "name_ar": "الدوري الألماني",
@@ -35,7 +36,8 @@
     "name": "Bayern Munich",
     "name_ar": "بايرن ميونخ",
     "slug": "bayern-munich",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bayern-munich/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/bayern-munich/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bayern-munich.png"
    },
    "home": false,
    "goals_for": 0,
@@ -48,7 +50,8 @@
     "name": "Leverkusen",
     "name_ar": "باير ليفركوزن",
     "slug": "leverkusen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leverkusen.png"
    },
    "home": true,
    "goals_for": 0,
@@ -61,7 +64,8 @@
     "name": "Ein Frankfurt",
     "name_ar": "أينتراخت فرانكفورت",
     "slug": "ein-frankfurt",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ein-frankfurt/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ein-frankfurt/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ein-frankfurt.png"
    },
    "home": false,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "M'gladbach",
     "name_ar": "بوروسيا مونشنغلادباخ",
     "slug": "mgladbach",
-    "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/mgladbach.png"
    },
    "home": true,
    "goals_for": 3,
@@ -87,7 +92,8 @@
     "name": "Hamburg",
     "name_ar": "هامبورغ",
     "slug": "hamburg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hamburg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hamburg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hamburg.png"
    },
    "home": true,
    "goals_for": 4,
@@ -100,7 +106,8 @@
     "name": "Stuttgart",
     "name_ar": "شتوتغارت",
     "slug": "stuttgart",
-    "url": "https://khedmetak-eg.github.io/livekora/team/stuttgart/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/stuttgart/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/stuttgart.png"
    },
    "home": false,
    "goals_for": 0,

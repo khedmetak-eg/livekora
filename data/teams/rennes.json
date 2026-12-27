@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "rennes",
  "name": "Rennes",
  "name_ar": "رين",
  "url": "https://khedmetak-eg.github.io/livekora/team/rennes/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rennes.png",
  "league": {
   "id": "F1",
   "name_ar": "الدوري الفرنسي",
@@ -35,7 +36,8 @@
     "name": "Monaco",
     "name_ar": "موناكو",
     "slug": "monaco",
-    "url": "https://khedmetak-eg.github.io/livekora/team/monaco/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/monaco/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monaco.png"
    },
    "home": true,
    "goals_for": 4,
@@ -48,7 +50,8 @@
     "name": "Brest",
     "name_ar": "بريست",
     "slug": "brest",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brest/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/brest/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brest.png"
    },
    "home": true,
    "goals_for": 4,
@@ -61,7 +64,8 @@
     "name": "Toulouse",
     "name_ar": "تولوز",
     "slug": "toulouse",
-    "url": "https://khedmetak-eg.github.io/livekora/team/toulouse/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/toulouse/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/toulouse.png"
    },
    "home": false,
    "goals_for": 2,
@@ -74,7 +78,8 @@
     "name": "Lorient",
     "name_ar": "لوريان",
     "slug": "lorient",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lorient/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lorient/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lorient.png"
    },
    "home": false,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Lille",
     "name_ar": "ليل",
     "slug": "lille",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lille/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lille/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lille.png"
    },
    "home": true,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Nice",
     "name_ar": "نيس",
     "slug": "nice",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nice/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nice/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nice.png"
    },
    "home": false,
    "goals_for": 2,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "sassuolo-parma-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Sassuolo",
   "name_ar": "ساسولو",
   "slug": "sassuolo",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sassuolo/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sassuolo/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sassuolo.png"
  },
  "away": {
   "name": "Parma",
   "name_ar": "بارما",
   "slug": "parma",
-  "url": "https://khedmetak-eg.github.io/livekora/team/parma/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/parma/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/parma.png"
  },
  "date": "2026-12-19",
  "kickoff": "15:00",

@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "alverca",
  "name": "Alverca",
  "name_ar": "ألفيركا",
  "url": "https://khedmetak-eg.github.io/livekora/team/alverca/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alverca.png",
  "league": {
   "id": "P1",
   "name_ar": "الدوري البرتغالي",
@@ -35,7 +36,8 @@
     "name": "Gil Vicente",
     "name_ar": "جيل فيسنتي",
     "slug": "gil-vicente",
-    "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/gil-vicente.png"
    },
    "home": true,
    "goals_for": 0,
@@ -48,7 +50,8 @@
     "name": "Guimaraes",
     "name_ar": "فيتوريا غيماريش",
     "slug": "guimaraes",
-    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/guimaraes.png"
    },
    "home": false,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Moreirense",
     "name_ar": "موريرينسي",
     "slug": "moreirense",
-    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/moreirense.png"
    },
    "home": true,
    "goals_for": 4,
@@ -74,7 +78,8 @@
     "name": "Academico Viseu",
     "name_ar": "أكاديميكو فيزيو",
     "slug": "academico-viseu",
-    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/academico-viseu.png"
    },
    "home": false,
    "goals_for": 2,
@@ -87,7 +92,8 @@
     "name": "Casa Pia",
     "name_ar": "كازا بيا",
     "slug": "casa-pia",
-    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/casa-pia.png"
    },
    "home": true,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Benfica",
     "name_ar": "بنفيكا",
     "slug": "benfica",
-    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/benfica.png"
    },
    "home": false,
    "goals_for": 0,

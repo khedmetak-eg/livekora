@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "sg-sonnenhof-gro-aspach-alemannia-aachen-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "SG Sonnenhof Großaspach",
   "name_ar": "زوننهوف غروساسباخ",
   "slug": "sg-sonnenhof-gro-aspach",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/",
+  "crest": null
  },
  "away": {
   "name": "Alemannia Aachen",
   "name_ar": "ألمانيا آخن",
   "slug": "alemannia-aachen",
-  "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/",
+  "crest": null
  },
  "date": "2026-12-13",
  "kickoff": "14:30",

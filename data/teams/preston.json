@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "preston",
  "name": "Preston",
  "name_ar": "بريستون",
  "url": "https://khedmetak-eg.github.io/livekora/team/preston/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preston.png",
  "league": {
   "id": "E1",
   "name_ar": "دوري البطولة الإنجليزي",
@@ -35,7 +36,8 @@
     "name": "Swansea",
     "name_ar": "سوانزي سيتي",
     "slug": "swansea",
-    "url": "https://khedmetak-eg.github.io/livekora/team/swansea/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/swansea/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/swansea.png"
    },
    "home": false,
    "goals_for": 1,
@@ -48,7 +50,8 @@
     "name": "Middlesbrough",
     "name_ar": "ميدلسبره",
     "slug": "middlesbrough",
-    "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/middlesbrough.png"
    },
    "home": true,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Portsmouth",
     "name_ar": "بورتسموث",
     "slug": "portsmouth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/portsmouth.png"
    },
    "home": true,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "Burnley",
     "name_ar": "بيرنلي",
     "slug": "burnley",
-    "url": "https://khedmetak-eg.github.io/livekora/team/burnley/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/burnley/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
    },
    "home": false,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Norwich",
     "name_ar": "نورويتش سيتي",
     "slug": "norwich",
-    "url": "https://khedmetak-eg.github.io/livekora/team/norwich/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/norwich/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/norwich.png"
    },
    "home": true,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Cardiff",
     "name_ar": "كارديف سيتي",
     "slug": "cardiff",
-    "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cardiff.png"
    },
    "home": false,
    "goals_for": 4,

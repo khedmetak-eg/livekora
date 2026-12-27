@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "kasimpasa-fenerbahce-2026-12-18",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Kasimpasa",
   "name_ar": "قاسم باشا",
   "slug": "kasimpasa",
-  "url": "https://khedmetak-eg.github.io/livekora/team/kasimpasa/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/kasimpasa/",
+  "crest": null
  },
  "away": {
   "name": "Fenerbahce",
   "name_ar": "فنربخشة",
   "slug": "fenerbahce",
-  "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/",
+  "crest": null
  },
  "date": "2026-12-18",
  "kickoff": "16:00",

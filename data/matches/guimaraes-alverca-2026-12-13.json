@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "guimaraes-alverca-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Guimaraes",
   "name_ar": "فيتوريا غيماريش",
   "slug": "guimaraes",
-  "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/guimaraes.png"
  },
  "away": {
   "name": "Alverca",
   "name_ar": "ألفيركا",
   "slug": "alverca",
-  "url": "https://khedmetak-eg.github.io/livekora/team/alverca/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/alverca/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alverca.png"
  },
  "date": "2026-12-13",
  "kickoff": "20:00",

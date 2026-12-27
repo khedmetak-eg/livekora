@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "1-fc-heidenheim-1846-eintracht-braunschweig-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "1. FC Heidenheim 1846",
   "name_ar": "هايدنهايم",
   "slug": "1-fc-heidenheim-1846",
-  "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/",
+  "crest": null
  },
  "away": {
   "name": "Eintracht Braunschweig",
   "name_ar": "أينتراخت براونشفايغ",
   "slug": "eintracht-braunschweig",
-  "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/",
+  "crest": null
  },
  "date": "2026-12-20",
  "kickoff": "14:30",

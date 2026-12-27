@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "elche",
  "name": "Elche",
  "name_ar": "إلتشي",
  "url": "https://khedmetak-eg.github.io/livekora/team/elche/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/elche.png",
  "league": {
   "id": "SP1",
   "name_ar": "الدوري الإسباني",
@@ -35,7 +36,8 @@
     "name": "Alaves",
     "name_ar": "ألافيس",
     "slug": "alaves",
-    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alaves.png"
    },
    "home": false,
    "goals_for": 0,
@@ -48,7 +50,8 @@
     "name": "Sevilla",
     "name_ar": "إشبيلية",
     "slug": "sevilla",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sevilla/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sevilla.png"
    },
    "home": true,
    "goals_for": 0,
@@ -61,7 +64,8 @@
     "name": "Osasuna",
     "name_ar": "أوساسونا",
     "slug": "osasuna",
-    "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/osasuna.png"
    },
    "home": false,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "Ath Madrid",
     "name_ar": "أتلتيكو مدريد",
     "slug": "ath-madrid",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-madrid.png"
    },
    "home": true,
    "goals_for": 2,
@@ -87,7 +92,8 @@
     "name": "Levante",
     "name_ar": "ليفانتي",
     "slug": "levante",
-    "url": "https://khedmetak-eg.github.io/livekora/team/levante/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/levante/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/levante.png"
    },
    "home": false,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Betis",
     "name_ar": "ريال بيتيس",
     "slug": "betis",
-    "url": "https://khedmetak-eg.github.io/livekora/team/betis/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/betis/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/betis.png"
    },
    "home": true,
    "goals_for": 0,

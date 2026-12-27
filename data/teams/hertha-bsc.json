@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "hertha-bsc",
  "name": "Hertha BSC",
  "name_ar": "هيرتا برلين",
  "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/",
+ "crest": null,
  "league": {
   "id": "BL2",
   "name_ar": "دوري الدرجة الثانية الألماني",
@@ -35,7 +36,8 @@
     "name": "FC St. Pauli",
     "name_ar": "سانت باولي",
     "slug": "fc-st-pauli",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/",
+    "crest": null
    },
    "home": false,
    "goals_for": 4,
@@ -48,7 +50,8 @@
     "name": "SV Darmstadt 98",
     "name_ar": "دارمشتات 98",
     "slug": "sv-darmstadt-98",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/",
+    "crest": null
    },
    "home": true,
    "goals_for": 1,
@@ -61,7 +64,8 @@
     "name": "Hannover 96",
     "name_ar": "هانوفر 96",
     "slug": "hannover-96",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/",
+    "crest": null
    },
    "home": false,
    "goals_for": 3,
@@ -74,7 +78,8 @@
     "name": "Karlsruher SC",
     "name_ar": "كارلسروه",
     "slug": "karlsruher-sc",
-    "url": "https://khedmetak-eg.github.io/livekora/team/karlsruher-sc/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/karlsruher-sc/",
+    "crest": null
    },
    "home": true,
    "goals_for": 4,
@@ -87,7 +92,8 @@
     "name": "Energie Cottbus",
     "name_ar": "إنرجي كوتبوس",
     "slug": "energie-cottbus",
-    "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/",
+    "crest": null
    },
    "home": false,
    "goals_for": 4,
@@ -100,7 +106,8 @@
     "name": "VfL Wolfsburg",
     "name_ar": "فولفسبورغ",
     "slug": "vfl-wolfsburg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/",
+    "crest": null
    },
    "home": true,
    "goals_for": 2,
@@ -118,13 +125,15 @@
     "name": "Hertha BSC",
     "name_ar": "هيرتا برلين",
     "slug": "hertha-bsc",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/",
+    "crest": null
    },
    "away": {
     "name": "1. FC Nürnberg",
     "name_ar": "نورنبرغ",
     "slug": "1-fc-nurnberg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/hertha-bsc-1-fc-nurnberg-2027-01-16/"
   },
@@ -137,13 +146,15 @@
     "name": "Hertha BSC",
     "name_ar": "هيرتا برلين",
     "slug": "hertha-bsc",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/",
+    "crest": null
    },
    "away": {
     "name": "VfL Bochum",
     "name_ar": "بوخوم",
     "slug": "vfl-bochum",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/hertha-bsc-vfl-bochum-2027-01-23/"
   },
@@ -156,13 +167,15 @@
     "name": "1. FC Heidenheim 1846",
     "name_ar": "هايدنهايم",
     "slug": "1-fc-heidenheim-1846",
-    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/",
+    "crest": null
    },
    "away": {
     "name": "Hertha BSC",
     "name_ar": "هيرتا برلين",
     "slug": "hertha-bsc",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/1-fc-heidenheim-1846-hertha-bsc-2027-01-31/"
   },
@@ -175,13 +188,15 @@
     "name": "Hertha BSC",
     "name_ar": "هيرتا برلين",
     "slug": "hertha-bsc",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/",
+    "crest": null
    },
    "away": {
     "name": "Eintracht Braunschweig",
     "name_ar": "أينتراخت براونشفايغ",
     "slug": "eintracht-braunschweig",
-    "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/hertha-bsc-eintracht-braunschweig-2027-02-06/"
   },
@@ -194,13 +209,15 @@
     "name": "1. FC Magdeburg",
     "name_ar": "ماغديبورغ",
     "slug": "1-fc-magdeburg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/",
+    "crest": null
    },
    "away": {
     "name": "Hertha BSC",
     "name_ar": "هيرتا برلين",
     "slug": "hertha-bsc",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/",
+    "crest": null
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/1-fc-magdeburg-hertha-bsc-2027-02-13/"
   }

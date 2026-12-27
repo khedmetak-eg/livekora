@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "valencia-espanol-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Valencia",
   "name_ar": "فالنسيا",
   "slug": "valencia",
-  "url": "https://khedmetak-eg.github.io/livekora/team/valencia/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/valencia/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/valencia.png"
  },
  "away": {
   "name": "Espanol",
   "name_ar": "إسبانيول",
   "slug": "espanol",
-  "url": "https://khedmetak-eg.github.io/livekora/team/espanol/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/espanol/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/espanol.png"
  },
  "date": "2026-12-19",
  "kickoff": "16:15",

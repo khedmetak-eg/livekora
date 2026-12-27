@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "feyenoord",
  "name": "Feyenoord",
  "name_ar": "فينورد",
  "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/feyenoord.png",
  "league": {
   "id": "N1",
   "name_ar": "الدوري الهولندي",
@@ -35,7 +36,8 @@
     "name": "Twente",
     "name_ar": "تفينتي",
     "slug": "twente",
-    "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/twente/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/twente.png"
    },
    "home": true,
    "goals_for": 1,
@@ -48,7 +50,8 @@
     "name": "Groningen",
     "name_ar": "خرونينغن",
     "slug": "groningen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/groningen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/groningen.png"
    },
    "home": false,
    "goals_for": 5,
@@ -61,7 +64,8 @@
     "name": "Willem II",
     "name_ar": "فيليم الثاني",
     "slug": "willem-ii",
-    "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/willem-ii.png"
    },
    "home": false,
    "goals_for": 0,
@@ -74,7 +78,8 @@
     "name": "Ajax",
     "name_ar": "أياكس",
     "slug": "ajax",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ajax/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ajax.png"
    },
    "home": true,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "Excelsior",
     "name_ar": "إكسلسيور",
     "slug": "excelsior",
-    "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/excelsior.png"
    },
    "home": true,
    "goals_for": 2,
@@ -100,7 +106,8 @@
     "name": "Heerenveen",
     "name_ar": "هيرينفين",
     "slug": "heerenveen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/heerenveen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/heerenveen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/heerenveen.png"
    },
    "home": false,
    "goals_for": 3,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "sunderland-crystal-palace-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Sunderland",
   "name_ar": "سندرلاند",
   "slug": "sunderland",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
  },
  "away": {
   "name": "Crystal Palace",
   "name_ar": "كريستال بالاس",
   "slug": "crystal-palace",
-  "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
  },
  "date": "2026-12-20",
  "kickoff": "16:00",

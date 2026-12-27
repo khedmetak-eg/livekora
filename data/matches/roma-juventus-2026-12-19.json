@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "roma-juventus-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Roma",
   "name_ar": "روما",
   "slug": "roma",
-  "url": "https://khedmetak-eg.github.io/livekora/team/roma/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/roma/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/roma.png"
  },
  "away": {
   "name": "Juventus",
   "name_ar": "يوفنتوس",
   "slug": "juventus",
-  "url": "https://khedmetak-eg.github.io/livekora/team/juventus/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/juventus/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/juventus.png"
  },
  "date": "2026-12-19",
  "kickoff": "20:45",

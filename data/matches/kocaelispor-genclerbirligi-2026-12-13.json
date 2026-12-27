@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "kocaelispor-genclerbirligi-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Kocaelispor",
   "name_ar": "كوجالي سبور",
   "slug": "kocaelispor",
-  "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/",
+  "crest": null
  },
  "away": {
   "name": "Genclerbirligi",
   "name_ar": "غنجر بيرليغي",
   "slug": "genclerbirligi",
-  "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/",
+  "crest": null
  },
  "date": "2026-12-13",
  "kickoff": "09:30",

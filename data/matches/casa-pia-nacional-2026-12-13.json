@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "casa-pia-nacional-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Casa Pia",
   "name_ar": "كازا بيا",
   "slug": "casa-pia",
-  "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/casa-pia.png"
  },
  "away": {
   "name": "Nacional",
   "name_ar": "ناسيونال",
   "slug": "nacional",
-  "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
  },
  "date": "2026-12-13",
  "kickoff": "17:30",

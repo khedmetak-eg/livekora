@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "milan-como-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Milan",
   "name_ar": "ميلان",
   "slug": "milan",
-  "url": "https://khedmetak-eg.github.io/livekora/team/milan/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
  },
  "away": {
   "name": "Como",
   "name_ar": "كومو",
   "slug": "como",
-  "url": "https://khedmetak-eg.github.io/livekora/team/como/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/como/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/como.png"
  },
  "date": "2026-12-19",
  "kickoff": "18:00",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "napoli-milan-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Napoli",
   "name_ar": "نابولي",
   "slug": "napoli",
-  "url": "https://khedmetak-eg.github.io/livekora/team/napoli/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/napoli/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/napoli.png"
  },
  "away": {
   "name": "Milan",
   "name_ar": "ميلان",
   "slug": "milan",
-  "url": "https://khedmetak-eg.github.io/livekora/team/milan/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
  },
  "date": "2026-12-13",
  "kickoff": "20:45",

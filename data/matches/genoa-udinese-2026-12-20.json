@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "genoa-udinese-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Genoa",
   "name_ar": "جنوى",
   "slug": "genoa",
-  "url": "https://khedmetak-eg.github.io/livekora/team/genoa/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/genoa/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genoa.png"
  },
  "away": {
   "name": "Udinese",
   "name_ar": "أودينيزي",
   "slug": "udinese",
-  "url": "https://khedmetak-eg.github.io/livekora/team/udinese/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/udinese/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/udinese.png"
  },
  "date": "2026-12-20",
  "kickoff": "18:00",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "league": {
   "id": "I1",
@@ -14,7 +14,8 @@
     "name": "Lazio",
     "name_ar": "لاتسيو",
     "slug": "lazio",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lazio/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lazio/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lazio.png"
    },
    "played": 16,
    "won": 13,
@@ -38,7 +39,8 @@
     "name": "Inter",
     "name_ar": "إنتر ميلان",
     "slug": "inter",
-    "url": "https://khedmetak-eg.github.io/livekora/team/inter/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/inter/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/inter.png"
    },
    "played": 16,
    "won": 11,
@@ -62,7 +64,8 @@
     "name": "Milan",
     "name_ar": "ميلان",
     "slug": "milan",
-    "url": "https://khedmetak-eg.github.io/livekora/team/milan/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
    },
    "played": 16,
    "won": 10,
@@ -86,7 +89,8 @@
     "name": "Roma",
     "name_ar": "روما",
     "slug": "roma",
-    "url": "https://khedmetak-eg.github.io/livekora/team/roma/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/roma/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/roma.png"
    },
    "played": 16,
    "won": 10,
@@ -110,7 +114,8 @@
     "name": "Como",
     "name_ar": "كومو",
     "slug": "como",
-    "url": "https://khedmetak-eg.github.io/livekora/team/como/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/como/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/como.png"
    },
    "played": 16,
    "won": 10,
@@ -134,7 +139,8 @@
     "name": "Juventus",
     "name_ar": "يوفنتوس",
     "slug": "juventus",
-    "url": "https://khedmetak-eg.github.io/livekora/team/juventus/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/juventus/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/juventus.png"
    },
    "played": 16,
    "won": 8,
@@ -158,7 +164,8 @@
     "name": "Frosinone",
     "name_ar": "فروزينوني",
     "slug": "frosinone",
-    "url": "https://khedmetak-eg.github.io/livekora/team/frosinone/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/frosinone/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/frosinone.png"
    },
    "played": 16,
    "won": 8,
@@ -182,7 +189,8 @@
     "name": "Bologna",
     "name_ar": "بولونيا",
     "slug": "bologna",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bologna/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/bologna/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bologna.png"
    },
    "played": 16,
    "won": 7,
@@ -206,7 +214,8 @@
     "name": "Atalanta",
     "name_ar": "أتالانتا",
     "slug": "atalanta",
-    "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/atalanta.png"
    },
    "played": 16,
    "won": 6,
@@ -230,7 +239,8 @@
     "name": "Napoli",
     "name_ar": "نابولي",
     "slug": "napoli",
-    "url": "https://khedmetak-eg.github.io/livekora/team/napoli/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/napoli/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/napoli.png"
    },
    "played": 16,
    "won": 5,
@@ -254,7 +264,8 @@
     "name": "Torino",
     "name_ar": "تورينو",
     "slug": "torino",
-    "url": "https://khedmetak-eg.github.io/livekora/team/torino/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/torino/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/torino.png"
    },
    "played": 16,
    "won": 5,
@@ -278,7 +289,8 @@
     "name": "Monza",
     "name_ar": "مونزا",
     "slug": "monza",
-    "url": "https://khedmetak-eg.github.io/livekora/team/monza/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/monza/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monza.png"
    },
    "played": 16,
    "won": 6,
@@ -302,7 +314,8 @@
     "name": "Cagliari",
     "name_ar": "كالياري",
     "slug": "cagliari",
-    "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cagliari.png"
    },
    "played": 16,
    "won": 5,
@@ -326,7 +339,8 @@
     "name": "Genoa",
     "name_ar": "جنوى",
     "slug": "genoa",
-    "url": "https://khedmetak-eg.github.io/livekora/team/genoa/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/genoa/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genoa.png"
    },
    "played": 16,
    "won": 5,
@@ -350,7 +364,8 @@
     "name": "Sassuolo",
     "name_ar": "ساسولو",
     "slug": "sassuolo",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sassuolo/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sassuolo/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sassuolo.png"
    },
    "played": 16,
    "won": 4,
@@ -374,7 +389,8 @@
     "name": "Lecce",
     "name_ar": "ليتشي",
     "slug": "lecce",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lecce/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/lecce/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lecce.png"
    },
    "played": 16,
    "won": 4,
@@ -398,7 +414,8 @@
     "name": "Fiorentina",
     "name_ar": "فيورنتينا",
     "slug": "fiorentina",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fiorentina.png"
    },
    "played": 16,
    "won": 3,
@@ -422,7 +439,8 @@
     "name": "Udinese",
     "name_ar": "أودينيزي",
     "slug": "udinese",
-    "url": "https://khedmetak-eg.github.io/livekora/team/udinese/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/udinese/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/udinese.png"
    },
    "played": 16,
    "won": 3,
@@ -446,7 +464,8 @@
     "name": "Venezia",
     "name_ar": "فينيسيا",
     "slug": "venezia",
-    "url": "https://khedmetak-eg.github.io/livekora/team/venezia/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/venezia/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/venezia.png"
    },
    "played": 16,
    "won": 3,
@@ -470,7 +489,8 @@
     "name": "Parma",
     "name_ar": "بارما",
     "slug": "parma",
-    "url": "https://khedmetak-eg.github.io/livekora/team/parma/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/parma/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/parma.png"
    },
    "played": 16,
    "won": 3,

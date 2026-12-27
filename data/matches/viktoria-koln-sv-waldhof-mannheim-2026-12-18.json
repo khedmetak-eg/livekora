@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "viktoria-koln-sv-waldhof-mannheim-2026-12-18",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Viktoria Köln",
   "name_ar": "فيكتوريا كولن",
   "slug": "viktoria-koln",
-  "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/",
+  "crest": null
  },
  "away": {
   "name": "SV Waldhof Mannheim",
   "name_ar": "فالدوف مانهايم",
   "slug": "sv-waldhof-mannheim",
-  "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
+  "crest": null
  },
  "date": "2026-12-18",
  "kickoff": "20:00",

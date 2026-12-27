@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "espanol-celta-2026-12-14",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Espanol",
   "name_ar": "إسبانيول",
   "slug": "espanol",
-  "url": "https://khedmetak-eg.github.io/livekora/team/espanol/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/espanol/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/espanol.png"
  },
  "away": {
   "name": "Celta",
   "name_ar": "سيلتا فيغو",
   "slug": "celta",
-  "url": "https://khedmetak-eg.github.io/livekora/team/celta/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/celta/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/celta.png"
  },
  "date": "2026-12-14",
  "kickoff": "21:00",

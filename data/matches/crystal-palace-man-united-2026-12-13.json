@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "crystal-palace-man-united-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Crystal Palace",
   "name_ar": "كريستال بالاس",
   "slug": "crystal-palace",
-  "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
  },
  "away": {
   "name": "Man United",
   "name_ar": "مانشستر يونايتد",
   "slug": "man-united",
-  "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
  },
  "date": "2026-12-13",
  "kickoff": "21:00",

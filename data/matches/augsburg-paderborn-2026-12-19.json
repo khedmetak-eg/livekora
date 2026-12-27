@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "augsburg-paderborn-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Augsburg",
   "name_ar": "أوغسبورغ",
   "slug": "augsburg",
-  "url": "https://khedmetak-eg.github.io/livekora/team/augsburg/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/augsburg/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/augsburg.png"
  },
  "away": {
   "name": "Paderborn",
   "name_ar": "بادربورن",
   "slug": "paderborn",
-  "url": "https://khedmetak-eg.github.io/livekora/team/paderborn/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/paderborn/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/paderborn.png"
  },
  "date": "2026-12-19",
  "kickoff": "15:30",

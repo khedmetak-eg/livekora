@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "lorient-lille-2026-12-13",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Lorient",
   "name_ar": "لوريان",
   "slug": "lorient",
-  "url": "https://khedmetak-eg.github.io/livekora/team/lorient/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/lorient/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lorient.png"
  },
  "away": {
   "name": "Lille",
   "name_ar": "ليل",
   "slug": "lille",
-  "url": "https://khedmetak-eg.github.io/livekora/team/lille/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/lille/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lille.png"
  },
  "date": "2026-12-13",
  "kickoff": "15:00",

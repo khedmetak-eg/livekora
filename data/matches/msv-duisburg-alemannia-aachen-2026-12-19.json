@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "msv-duisburg-alemannia-aachen-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "MSV Duisburg",
   "name_ar": "دويسبورغ",
   "slug": "msv-duisburg",
-  "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/",
+  "crest": null
  },
  "away": {
   "name": "Alemannia Aachen",
   "name_ar": "ألمانيا آخن",
   "slug": "alemannia-aachen",
-  "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/",
+  "crest": null
  },
  "date": "2026-12-19",
  "kickoff": "15:00",

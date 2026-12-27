@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "brighton-ipswich-2026-12-20",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Brighton",
   "name_ar": "برايتون",
   "slug": "brighton",
-  "url": "https://khedmetak-eg.github.io/livekora/team/brighton/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
  },
  "away": {
   "name": "Ipswich",
   "name_ar": "إبسويتش تاون",
   "slug": "ipswich",
-  "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
  },
  "date": "2026-12-20",
  "kickoff": "16:00",

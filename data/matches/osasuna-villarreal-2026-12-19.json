@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "osasuna-villarreal-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Osasuna",
   "name_ar": "أوساسونا",
   "slug": "osasuna",
-  "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/osasuna.png"
  },
  "away": {
   "name": "Villarreal",
   "name_ar": "فياريال",
   "slug": "villarreal",
-  "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/villarreal.png"
  },
  "date": "2026-12-19",
  "kickoff": "18:30",

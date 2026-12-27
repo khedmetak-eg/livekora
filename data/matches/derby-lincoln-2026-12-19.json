@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "derby-lincoln-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Derby",
   "name_ar": "ديربي كاونتي",
   "slug": "derby",
-  "url": "https://khedmetak-eg.github.io/livekora/team/derby/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/derby/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/derby.png"
  },
  "away": {
   "name": "Lincoln",
   "name_ar": "لينكولن",
   "slug": "lincoln",
-  "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lincoln.png"
  },
  "date": "2026-12-19",
  "kickoff": "17:00",

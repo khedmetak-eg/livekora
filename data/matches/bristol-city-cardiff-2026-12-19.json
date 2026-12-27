@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "bristol-city-cardiff-2026-12-19",
  "league": {
@@ -11,13 +11,15 @@
   "name": "Bristol City",
   "name_ar": "بريستول سيتي",
   "slug": "bristol-city",
-  "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bristol-city.png"
  },
  "away": {
   "name": "Cardiff",
   "name_ar": "كارديف سيتي",
   "slug": "cardiff",
-  "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/"
+  "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cardiff.png"
  },
  "date": "2026-12-19",
  "kickoff": "14:30",

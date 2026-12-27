@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "league": {
   "id": "N1",
@@ -14,7 +14,8 @@
     "name": "PSV Eindhoven",
     "name_ar": "آيندهوفن",
     "slug": "psv-eindhoven",
-    "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/psv-eindhoven/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/psv-eindhoven.png"
    },
    "played": 17,
    "won": 13,
@@ -38,7 +39,8 @@
     "name": "Ajax",
     "name_ar": "أياكس",
     "slug": "ajax",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/ajax/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ajax.png"
    },
    "played": 17,
    "won": 10,
@@ -62,7 +64,8 @@
     "name": "Heerenveen",
     "name_ar": "هيرينفين",
     "slug": "heerenveen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/heerenveen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/heerenveen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/heerenveen.png"
    },
    "played": 17,
    "won": 10,
@@ -86,7 +89,8 @@
     "name": "Twente",
     "name_ar": "تفينتي",
     "slug": "twente",
-    "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/twente/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/twente.png"
    },
    "played": 16,
    "won": 10,
@@ -110,7 +114,8 @@
     "name": "AZ Alkmaar",
     "name_ar": "ألكمار",
     "slug": "az-alkmaar",
-    "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/az-alkmaar/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/az-alkmaar.png"
    },
    "played": 17,
    "won": 9,
@@ -134,7 +139,8 @@
     "name": "Feyenoord",
     "name_ar": "فينورد",
     "slug": "feyenoord",
-    "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/feyenoord/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/feyenoord.png"
    },
    "played": 17,
    "won": 7,
@@ -158,7 +164,8 @@
     "name": "For Sittard",
     "name_ar": "فورتونا سيتارد",
     "slug": "for-sittard",
-    "url": "https://khedmetak-eg.github.io/livekora/team/for-sittard/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/for-sittard/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/for-sittard.png"
    },
    "played": 17,
    "won": 6,
@@ -182,7 +189,8 @@
     "name": "Nijmegen",
     "name_ar": "نيميغن",
     "slug": "nijmegen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/nijmegen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nijmegen.png"
    },
    "played": 17,
    "won": 6,
@@ -206,7 +214,8 @@
     "name": "Groningen",
     "name_ar": "خرونينغن",
     "slug": "groningen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/groningen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/groningen.png"
    },
    "played": 17,
    "won": 6,
@@ -230,7 +239,8 @@
     "name": "Go Ahead Eagles",
     "name_ar": "غو أهيد إيغلز",
     "slug": "go-ahead-eagles",
-    "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/go-ahead-eagles/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/go-ahead-eagles.png"
    },
    "played": 17,
    "won": 5,
@@ -254,7 +264,8 @@
     "name": "Excelsior",
     "name_ar": "إكسلسيور",
     "slug": "excelsior",
-    "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/excelsior/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/excelsior.png"
    },
    "played": 16,
    "won": 6,
@@ -278,7 +289,8 @@
     "name": "Cambuur",
     "name_ar": "كامبور",
     "slug": "cambuur",
-    "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/cambuur/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cambuur.png"
    },
    "played": 17,
    "won": 5,
@@ -302,7 +314,8 @@
     "name": "Utrecht",
     "name_ar": "أوترخت",
     "slug": "utrecht",
-    "url": "https://khedmetak-eg.github.io/livekora/team/utrecht/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/utrecht/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/utrecht.png"
    },
    "played": 17,
    "won": 5,
@@ -326,7 +339,8 @@
     "name": "Zwolle",
     "name_ar": "زفوله",
     "slug": "zwolle",
-    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/zwolle.png"
    },
    "played": 17,
    "won": 4,
@@ -350,7 +364,8 @@
     "name": "Sparta Rotterdam",
     "name_ar": "سبارتا روتردام",
     "slug": "sparta-rotterdam",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/sparta-rotterdam/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sparta-rotterdam.png"
    },
    "played": 16,
    "won": 4,
@@ -374,7 +389,8 @@
     "name": "Telstar",
     "name_ar": "تيلستار",
     "slug": "telstar",
-    "url": "https://khedmetak-eg.github.io/livekora/team/telstar/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/telstar/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/telstar.png"
    },
    "played": 17,
    "won": 3,
@@ -398,7 +414,8 @@
     "name": "Den Haag",
     "name_ar": "دن هاخ",
     "slug": "den-haag",
-    "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/den-haag.png"
    },
    "played": 16,
    "won": 2,
@@ -422,7 +439,8 @@
     "name": "Willem II",
     "name_ar": "فيليم الثاني",
     "slug": "willem-ii",
-    "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/willem-ii/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/willem-ii.png"
    },
    "played": 17,
    "won": 1,

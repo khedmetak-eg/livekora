@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-27T11:56:47.400Z",
+ "generated_at": "2026-12-27T13:14:40.983Z",
  "season": "2026/27",
  "slug": "dortmund",
  "name": "Dortmund",
  "name_ar": "بوروسيا دورتموند",
  "url": "https://khedmetak-eg.github.io/livekora/team/dortmund/",
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/dortmund.png",
  "league": {
   "id": "D1",
   "name_ar": "الدوري الألماني",
@@ -35,7 +36,8 @@
     "name": "RB Leipzig",
     "name_ar": "لايبزيغ",
     "slug": "rb-leipzig",
-    "url": "https://khedmetak-eg.github.io/livekora/team/rb-leipzig/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/rb-leipzig/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rb-leipzig.png"
    },
    "home": false,
    "goals_for": 0,
@@ -48,7 +50,8 @@
     "name": "Augsburg",
     "name_ar": "أوغسبورغ",
     "slug": "augsburg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/augsburg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/augsburg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/augsburg.png"
    },
    "home": true,
    "goals_for": 4,
@@ -61,7 +64,8 @@
     "name": "Schalke 04",
     "name_ar": "شالكه",
     "slug": "schalke-04",
-    "url": "https://khedmetak-eg.github.io/livekora/team/schalke-04/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/schalke-04/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/schalke-04.png"
    },
    "home": false,
    "goals_for": 1,
@@ -74,7 +78,8 @@
     "name": "Leverkusen",
     "name_ar": "باير ليفركوزن",
     "slug": "leverkusen",
-    "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/leverkusen/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leverkusen.png"
    },
    "home": true,
    "goals_for": 1,
@@ -87,7 +92,8 @@
     "name": "M'gladbach",
     "name_ar": "بوروسيا مونشنغلادباخ",
     "slug": "mgladbach",
-    "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/mgladbach.png"
    },
    "home": false,
    "goals_for": 1,
@@ -100,7 +106,8 @@
     "name": "Elversberg",
     "name_ar": "إلفرسبيرغ",
     "slug": "elversberg",
-    "url": "https://khedmetak-eg.github.io/livekora/team/elversberg/"
+    "url": "https://khedmetak-eg.github.io/livekora/team/elversberg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/elversberg.png"
    },
    "home": true,
    "goals_for": 2,
