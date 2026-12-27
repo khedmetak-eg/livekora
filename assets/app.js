@@ -29,12 +29,17 @@
 
   function setText(el, v) { if (el && el.textContent !== String(v)) el.textContent = v; }
 
+  // 12-hour Arabic clock, western digits to match the rest of the page
+  function time12(d) {
+    var h = d.getHours(), m = String(d.getMinutes()).padStart(2, '0');
+    var suffix = h >= 12 ? 'م' : 'ص';
+    h = h % 12; if (h === 0) h = 12;
+    return h + ':' + m + ' ' + suffix;
+  }
+
   function markFresh() {
     if (!note) return;
-    var d = new Date();
-    var hh = String(d.getHours()).padStart(2, '0');
-    var mm = String(d.getMinutes()).padStart(2, '0');
-    note.textContent = 'تم التحديث ' + hh + ':' + mm;
+    note.textContent = 'تم التحديث ' + time12(new Date());
     note.classList.add('is-live');
   }
 
