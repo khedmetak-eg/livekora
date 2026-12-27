@@ -1,7 +1,8 @@
 {
- "generated_at": "2026-12-27T11:05:13.284Z",
+ "generated_at": "2026-12-27T11:07:18.140Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
+ "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
  "today": "2026-12-27",
  "window": {
   "from": "2026-12-20",
@@ -28,7 +29,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/"
      },
      "date": "2026-12-28",
-     "kickoff": "18:00",
+     "kickoff": "20:00",
+     "kickoff_local": "18:00",
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/maritimo-sp-braga-2026-12-28/"
@@ -50,7 +52,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/arouca/"
      },
      "date": "2026-12-28",
-     "kickoff": "18:45",
+     "kickoff": "20:45",
+     "kickoff_local": "18:45",
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/gil-vicente-arouca-2026-12-28/"
@@ -72,7 +75,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/nacional/"
      },
      "date": "2026-12-28",
-     "kickoff": "20:45",
+     "kickoff": "22:45",
+     "kickoff_local": "20:45",
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/porto-nacional-2026-12-28/"
@@ -99,7 +103,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
      },
      "date": "2026-12-27",
-     "kickoff": "14:00",
+     "kickoff": "16:00",
+     "kickoff_local": "14:00",
      "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/coventry-chelsea-2026-12-27/"
@@ -121,7 +126,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
      },
      "date": "2026-12-27",
-     "kickoff": "15:30",
+     "kickoff": "17:30",
+     "kickoff_local": "15:30",
      "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/santa-clara-estrela-2026-12-27/"
@@ -143,7 +149,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/"
      },
      "date": "2026-12-27",
-     "kickoff": "16:30",
+     "kickoff": "18:30",
+     "kickoff_local": "16:30",
      "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/man-united-nottm-forest-2026-12-27/"
@@ -165,7 +172,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/"
      },
      "date": "2026-12-27",
-     "kickoff": "19:00",
+     "kickoff": "21:00",
+     "kickoff_local": "19:00",
      "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-arsenal-2026-12-27/"
@@ -192,7 +200,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/"
      },
      "date": "2026-12-22",
-     "kickoff": "18:45",
+     "kickoff": "20:45",
+     "kickoff_local": "18:45",
      "status": "finished",
      "score": {
       "home": 3,
@@ -217,7 +226,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/estoril/"
      },
      "date": "2026-12-22",
-     "kickoff": "20:45",
+     "kickoff": "22:45",
+     "kickoff_local": "20:45",
      "status": "finished",
      "score": {
       "home": 3,
@@ -247,7 +257,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/benfica/"
      },
      "date": "2026-12-21",
-     "kickoff": "18:45",
+     "kickoff": "20:45",
+     "kickoff_local": "18:45",
      "status": "finished",
      "score": {
       "home": 2,
@@ -272,7 +283,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/"
      },
      "date": "2026-12-21",
-     "kickoff": "20:00",
+     "kickoff": "22:00",
+     "kickoff_local": "20:00",
      "status": "finished",
      "score": {
       "home": 0,
@@ -297,7 +309,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/betis/"
      },
      "date": "2026-12-21",
-     "kickoff": "20:00",
+     "kickoff": "21:00",
+     "kickoff_local": "20:00",
      "status": "finished",
      "score": {
       "home": 2,
@@ -322,7 +335,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
      },
      "date": "2026-12-21",
-     "kickoff": "20:45",
+     "kickoff": "22:45",
+     "kickoff_local": "20:45",
      "status": "finished",
      "score": {
       "home": 3,
@@ -352,7 +366,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/den-haag/"
      },
      "date": "2026-12-20",
-     "kickoff": "11:15",
+     "kickoff": "12:15",
+     "kickoff_local": "11:15",
      "status": "finished",
      "score": {
       "home": 3,
@@ -377,7 +392,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/bologna/"
      },
      "date": "2026-12-20",
-     "kickoff": "11:30",
+     "kickoff": "12:30",
+     "kickoff_local": "11:30",
      "status": "finished",
      "score": {
       "home": 1,
@@ -402,7 +418,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/malaga/"
      },
      "date": "2026-12-20",
-     "kickoff": "13:00",
+     "kickoff": "14:00",
+     "kickoff_local": "13:00",
      "status": "finished",
      "score": {
       "home": 3,
@@ -427,7 +444,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/groningen/"
      },
      "date": "2026-12-20",
-     "kickoff": "13:30",
+     "kickoff": "14:30",
+     "kickoff_local": "13:30",
      "status": "finished",
      "score": {
       "home": 1,
@@ -452,7 +470,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/twente/"
      },
      "date": "2026-12-20",
-     "kickoff": "13:30",
+     "kickoff": "14:30",
+     "kickoff_local": "13:30",
      "status": "finished",
      "score": {
       "home": 1,
@@ -477,7 +496,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/"
      },
      "date": "2026-12-20",
-     "kickoff": "14:00",
+     "kickoff": "16:00",
+     "kickoff_local": "14:00",
      "status": "finished",
      "score": {
       "home": 4,
@@ -502,7 +522,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/everton/"
      },
      "date": "2026-12-20",
-     "kickoff": "14:00",
+     "kickoff": "16:00",
+     "kickoff_local": "14:00",
      "status": "finished",
      "score": {
       "home": 2,
@@ -527,7 +548,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/"
      },
      "date": "2026-12-20",
-     "kickoff": "14:00",
+     "kickoff": "16:00",
+     "kickoff_local": "14:00",
      "status": "finished",
      "score": {
       "home": 2,
@@ -552,7 +574,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/"
      },
      "date": "2026-12-20",
-     "kickoff": "14:00",
+     "kickoff": "15:00",
+     "kickoff_local": "14:00",
      "status": "finished",
      "score": {
       "home": 1,
@@ -577,7 +600,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/monza/"
      },
      "date": "2026-12-20",
-     "kickoff": "14:00",
+     "kickoff": "15:00",
+     "kickoff_local": "14:00",
      "status": "finished",
      "score": {
       "home": 1,
@@ -602,7 +626,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/stuttgart/"
      },
      "date": "2026-12-20",
-     "kickoff": "14:30",
+     "kickoff": "15:30",
+     "kickoff_local": "14:30",
      "status": "finished",
      "score": {
       "home": 2,
@@ -627,7 +652,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/"
      },
      "date": "2026-12-20",
-     "kickoff": "15:15",
+     "kickoff": "16:15",
+     "kickoff_local": "15:15",
      "status": "finished",
      "score": {
       "home": 0,
@@ -652,7 +678,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/"
      },
      "date": "2026-12-20",
-     "kickoff": "15:30",
+     "kickoff": "17:30",
+     "kickoff_local": "15:30",
      "status": "finished",
      "score": {
       "home": 1,
@@ -677,7 +704,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/ajax/"
      },
      "date": "2026-12-20",
-     "kickoff": "15:45",
+     "kickoff": "16:45",
+     "kickoff_local": "15:45",
      "status": "finished",
      "score": {
       "home": 0,
@@ -702,7 +730,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/man-united/"
      },
      "date": "2026-12-20",
-     "kickoff": "16:30",
+     "kickoff": "18:30",
+     "kickoff_local": "16:30",
      "status": "finished",
      "score": {
       "home": 3,
@@ -727,7 +756,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/hoffenheim/"
      },
      "date": "2026-12-20",
-     "kickoff": "16:30",
+     "kickoff": "17:30",
+     "kickoff_local": "16:30",
      "status": "finished",
      "score": {
       "home": 1,
@@ -752,7 +782,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/udinese/"
      },
      "date": "2026-12-20",
-     "kickoff": "17:00",
+     "kickoff": "18:00",
+     "kickoff_local": "17:00",
      "status": "finished",
      "score": {
       "home": 0,
@@ -777,7 +808,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/elche/"
      },
      "date": "2026-12-20",
-     "kickoff": "17:30",
+     "kickoff": "18:30",
+     "kickoff_local": "17:30",
      "status": "finished",
      "score": {
       "home": 2,
@@ -802,7 +834,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/levante/"
      },
      "date": "2026-12-20",
-     "kickoff": "17:30",
+     "kickoff": "18:30",
+     "kickoff_local": "17:30",
      "status": "finished",
      "score": {
       "home": 1,
@@ -827,7 +860,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/"
      },
      "date": "2026-12-20",
-     "kickoff": "18:00",
+     "kickoff": "20:00",
+     "kickoff_local": "18:00",
      "status": "finished",
      "score": {
       "home": 1,
@@ -852,7 +886,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/mgladbach/"
      },
      "date": "2026-12-20",
-     "kickoff": "18:30",
+     "kickoff": "19:30",
+     "kickoff_local": "18:30",
      "status": "finished",
      "score": {
       "home": 2,
@@ -877,7 +912,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/zwolle/"
      },
      "date": "2026-12-20",
-     "kickoff": "19:00",
+     "kickoff": "20:00",
+     "kickoff_local": "19:00",
      "status": "finished",
      "score": {
       "home": 1,
@@ -902,7 +938,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/napoli/"
      },
      "date": "2026-12-20",
-     "kickoff": "19:45",
+     "kickoff": "20:45",
+     "kickoff_local": "19:45",
      "status": "finished",
      "score": {
       "home": 2,
@@ -927,7 +964,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/"
      },
      "date": "2026-12-20",
-     "kickoff": "20:00",
+     "kickoff": "21:00",
+     "kickoff_local": "20:00",
      "status": "finished",
      "score": {
       "home": 0,
@@ -952,7 +990,8 @@
       "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/"
      },
      "date": "2026-12-20",
-     "kickoff": "20:30",
+     "kickoff": "22:30",
+     "kickoff_local": "20:30",
      "status": "finished",
      "score": {
       "home": 1,

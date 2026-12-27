@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:05:13.284Z",
+ "generated_at": "2026-12-27T11:07:18.140Z",
  "season": "2026/27",
  "slug": "sevilla-santander-2026-12-19",
  "league": {
@@ -20,7 +20,8 @@
   "url": "https://khedmetak-eg.github.io/livekora/team/santander/"
  },
  "date": "2026-12-19",
- "kickoff": "13:00",
+ "kickoff": "14:00",
+ "kickoff_local": "13:00",
  "status": "finished",
  "score": {
   "home": 4,

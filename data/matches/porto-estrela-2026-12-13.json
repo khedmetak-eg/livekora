@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:05:13.284Z",
+ "generated_at": "2026-12-27T11:07:18.140Z",
  "season": "2026/27",
  "slug": "porto-estrela-2026-12-13",
  "league": {
@@ -20,7 +20,8 @@
   "url": "https://khedmetak-eg.github.io/livekora/team/estrela/"
  },
  "date": "2026-12-13",
- "kickoff": "20:30",
+ "kickoff": "22:30",
+ "kickoff_local": "20:30",
  "status": "finished",
  "score": {
   "home": 3,

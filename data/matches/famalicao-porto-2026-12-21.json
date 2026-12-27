@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:05:13.284Z",
+ "generated_at": "2026-12-27T11:07:18.140Z",
  "season": "2026/27",
  "slug": "famalicao-porto-2026-12-21",
  "league": {
@@ -20,7 +20,8 @@
   "url": "https://khedmetak-eg.github.io/livekora/team/porto/"
  },
  "date": "2026-12-21",
- "kickoff": "20:45",
+ "kickoff": "22:45",
+ "kickoff_local": "20:45",
  "status": "finished",
  "score": {
   "home": 3,

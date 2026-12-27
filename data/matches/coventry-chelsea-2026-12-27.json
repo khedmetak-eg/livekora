@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:05:13.284Z",
+ "generated_at": "2026-12-27T11:07:18.140Z",
  "season": "2026/27",
  "slug": "coventry-chelsea-2026-12-27",
  "league": {
@@ -20,7 +20,8 @@
   "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/"
  },
  "date": "2026-12-27",
- "kickoff": "14:00",
+ "kickoff": "16:00",
+ "kickoff_local": "14:00",
  "status": "today",
  "score": null,
  "halftime": null,

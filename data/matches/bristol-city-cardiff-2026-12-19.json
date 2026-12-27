@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:05:13.284Z",
+ "generated_at": "2026-12-27T11:07:18.140Z",
  "season": "2026/27",
  "slug": "bristol-city-cardiff-2026-12-19",
  "league": {
@@ -20,7 +20,8 @@
   "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/"
  },
  "date": "2026-12-19",
- "kickoff": "12:30",
+ "kickoff": "14:30",
+ "kickoff_local": "12:30",
  "status": "finished",
  "score": {
   "home": 1,
