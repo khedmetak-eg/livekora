@@ -77,20 +77,7 @@
     img.src = src;
   }
 
-  function teamFromRow(row, sideEl) {
-    if (!row || !D || !D.names) return null;
-    var away = sideEl && sideEl.classList && sideEl.classList.contains('side-away');
-    var name = row.getAttribute(away ? 'data-away' : 'data-home');
-    return name ? (D.names[norm(name)] || null) : null;
-  }
-
   function slugForMono(el) {
-    var mrow = el.closest ? el.closest('.match[data-home]') : null;
-    if (mrow) {
-      var side = el.closest ? el.closest('.side') : null;
-      var s = teamFromRow(mrow, side);
-      if (s) return s;
-    }
     var a = el.closest ? el.closest('a[href*="/team/"]') : null;
     if (a) return teamSlugFromHref(a.getAttribute('href'));
     var row = el.closest ? el.closest('tr[data-team]') : null;
@@ -160,40 +147,6 @@
       }
     }
     return changed;
-  }
-
-  // 1b) قائمة المباريات: النتيجة بدل موعد الانطلاق للمباريات المنتهية
-  function matchKey(row) {
-    var home = teamFromRow(row, null);
-    var away = teamFromRow(row, { classList: { contains: function (c) { return c === 'side-away'; } } });
-    var date = row.getAttribute('data-date');
-    if (!home || !away || !date) return null;
-    return home + '-' + away + '-' + date;
-  }
-
-  function paintMatchScores() {
-    if (!D || !D.matches) return;
-    var rows = document.querySelectorAll('.match[data-home][data-away]');
-    for (var i = 0; i < rows.length; i++) {
-      var row = rows[i];
-      var key = matchKey(row);
-      var m = key && D.matches[key];
-      if (!m || !isStarted(m)) continue;
-      var s = fmtScore(m);
-      if (!s) continue;
-      var ko = row.querySelector('.kickoff');
-      if (ko && ko.textContent.trim() !== s) {
-        ko.textContent = s;
-        ko.classList.add('is-score');
-        ko.setAttribute('dir', 'ltr');
-        if (LIVE[m.status]) ko.classList.add('is-live');
-      }
-      var dt = row.querySelector('.match-date');
-      if (dt) {
-        var clean = dt.textContent.replace(/\s*[·|]\s*\d{1,2}:\d{2}\s*[صم]?\s*$/, '').trim();
-        if (clean && clean !== dt.textContent.trim()) dt.textContent = clean;
-      }
-    }
   }
 
   // 2) صفحة المباراة: النتيجة في الهيرو
@@ -277,30 +230,57 @@
     });
   }
 
+  function cairoTime(iso) {
+    try {
+      var d = new Date(iso);
+      if (isNaN(d.getTime())) return null;
+      return new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit', hour12: false
+      }).format(d);
+    } catch (e) { return null; }
+  }
+
+  function stampNote() {
+    if (document.getElementById('fd-stamp')) return;
+    if (!document.querySelector('a.match[data-home], .live-row')) return;
+    var t = D.updated ? cairoTime(D.updated) : null;
+    var n = document.createElement('div');
+    n.id = 'fd-stamp';
+    n.className = 'fd-note';
+    n.style.textAlign = 'center';
+    n.style.margin = '18px auto 6px';
+    n.textContent = 'النتايج من football-data.org' + (t ? ' — آخر تحديث ' + t + ' بتوقيت القاهرة' : '');
+    var main = document.querySelector('main') || document.body;
+    main.appendChild(n);
+  }
+
   function run() {
     try { paintCrests(); } catch (e) { }
-    try { paintMatchScores(); } catch (e) { }
     try { refreshRows(); } catch (e) { }
     try { refreshHero(); } catch (e) { }
     try { refreshLiveRows(); } catch (e) { }
     try { addScorers(); } catch (e) { }
+    try { stampNote(); } catch (e) { }
   }
 
-  var url = BASE + '/data/fd.json';
-  var urlMatches = BASE + '/data/fd-matches.json';
-  fetch(url, { cache: 'no-cache' }).then(function (r) {
-    if (!r.ok) throw new Error('fd');
-    return r.json();
-  }).then(function (d) {
-    D = d;
-    return fetch(urlMatches, { cache: 'no-cache' }).then(function (r) {
-      if (!r.ok) throw new Error('fdm');
-      return r.json();
-    }).then(function (dm) {
-      D.matches = (dm && dm.matches) || {};
-    }).catch(function () { D.matches = D.matches || {}; });
-  }).then(function () {
+  function get(path) {
+    return fetch(BASE + path, { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; });
+  }
+
+  Promise.all([get('/data/fd.json'), get('/data/fd-matches.json')]).then(function (res) {
+    var base = res[0] || {};
+    var live = res[1] || {};
+    if (!base.teams && !live.matches) return;
+    D = {
+      teams: base.teams || {},
+      names: base.names || {},
+      leagues: base.leagues || {},
+      matches: live.matches || base.matches || {},
+      updated: live.updated || base.updated || null
+    };
     if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 1500 });
     else setTimeout(run, 60);
-  }).catch(function () { });
+  });
 })();
