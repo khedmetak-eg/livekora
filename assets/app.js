@@ -106,21 +106,27 @@
 
   var conn = navigator.connection || {};
   var slow = conn.saveData === true || /(^|-)2g$|(^|-)3g$/.test(conn.effectiveType || '');
-  if (slow) { return; }
+  // heavy CSV refreshes are skipped on slow connections; the small JSON layers below always run
 
   // 3) official watch links: Supabase table first, static JSON only if the table is unreachable
   var SB_URL = 'https://kcflbapeptqeqfbpttcd.supabase.co';
   var SB_KEY = 'sb_publishable_BMoO80qwoOzTt18sOSxB3w_zaXuZ_yX';
 
+  function badLink(url) {
+    var u;
+    try { u = new URL(url); } catch (e) { return true; }
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return true;
+    var p = (u.pathname + u.search).toLowerCase();
+    if (/\.(m3u8|mpd|m4s|ts)(\?|$)/.test(p)) return true;
+    if (/(^|\.)omxx\.net$/.test(u.hostname.toLowerCase())) return true;
+    return false;
+  }
+
   function paintWatch(map) {
     Array.prototype.forEach.call(document.querySelectorAll('.watch-slot[data-match]'), function (el) {
       var b = map[el.getAttribute('data-match')];
       var url = (b && typeof b.url === 'string') ? b.url : '';
-      var ok = false;
-      if (url) {
-        try { var u = new URL(url); ok = (u.protocol === 'http:' || u.protocol === 'https:'); } catch (e) { ok = false; }
-      }
-      if (!ok) return;
+      if (!url || badLink(url)) return;
       var a = document.createElement('a');
       a.className = 'watch-on';
       a.href = url;
@@ -248,8 +254,8 @@
   }
 
   if ('requestIdleCallback' in window) {
-    requestIdleCallback(function () { hydrateBroadcasts(); refreshMatches(); refreshTable(); applySettings(); applyNews(); }, { timeout: 2500 });
+    requestIdleCallback(function () { hydrateBroadcasts(); applySettings(); applyNews(); if (!slow) { refreshMatches(); refreshTable(); } }, { timeout: 2500 });
   } else {
-    setTimeout(function () { hydrateBroadcasts(); refreshMatches(); refreshTable(); applySettings(); applyNews(); }, 1200);
+    setTimeout(function () { hydrateBroadcasts(); applySettings(); applyNews(); if (!slow) { refreshMatches(); refreshTable(); } }, 1200);
   }
 })();
