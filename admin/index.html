@@ -517,7 +517,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 </footer>
 <nav class="bottom-nav"><a href="/livekora/" class=""><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>الرئيسية</span></a><a href="/livekora/matches/" class=""><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.2l3.1 2.3-1.2 3.7h-3.8L9 9.5z" fill="currentColor"/></svg><span>مباريات اليوم</span></a><a href="/livekora/live/" class=""><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 10.5l5-3v9l-5-3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>بث مباشر</span></a><a href="/livekora/leagues/" class=""><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.8"/></svg><span>الدوريات</span></a><a href="/livekora/articles/" class=""><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.7"/></svg><span>مقالات</span></a></nav>
 <script>window.LK_BASE="/livekora"</script>
-<script src="/livekora/assets/app.js?v=20261227h" defer></script>
+<script src="/livekora/assets/app.js?v=20261227i" defer></script>
 
 <script>
 (function(){
@@ -585,7 +585,12 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     if (prefer) h['Prefer'] = prefer;
     return fetch(SB + '/rest/v1/' + table + (query || ''), { method: method, headers: h, body: body ? JSON.stringify(body) : undefined })
       .then(function(r){
-        if (!r.ok) return r.text().then(function(t){ var e = new Error('HTTP ' + r.status + (t ? ' — ' + t.slice(0,140) : '')); e.status = r.status; throw e; });
+        if (!r.ok) return r.text().then(function(t){
+          var b = null; try { b = t ? JSON.parse(t) : null; } catch(err){}
+          var e = new Error((b && (b.message || b.msg || b.error_description)) || ('HTTP ' + r.status));
+          e.status = r.status; e.code = b && b.code; e.detail = b && b.details;
+          throw e;
+        });
         return r.text().then(function(t){ try { return t ? JSON.parse(t) : null; } catch(e){ return null; } });
       });
   }
@@ -595,6 +600,19 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     showLogin('انتهت الجلسة — سجّل الدخول تاني');
   }
   function guard(e){ if (e && (e.status === 401 || e.status === 403)) { expired(); return true; } return false; }
+
+  // never show a raw Postgres error to him
+  function friendlyError(e){
+    var m = String(((e && e.code) ? e.code + ' ' : '') + ((e && e.message) || ''));
+    if (/23505|duplicate key/.test(m)) return 'القناة دي موجودة في المكتبة بالفعل — احذف القديمة الأول أو غيّر اسمها.';
+    if (/library_url_not_stream|broadcasts_url_not_stream|m3u8|mpd/.test(m)) return 'ده ملف بث (m3u8/mpd) مش صفحة. الخانة دي للصفحة الرسمية اللي المشاهد يتفرج عليها على القناة، مش للبث نفسه.';
+    if (/url_scheme|23514|check constraint/.test(m)) return 'القيمة دي مش مقبولة — الرابط لازم يبدأ بـ http أو https، واسم القناة مطلوب.';
+    if (/23502|null value/.test(m)) return 'فيه خانة مطلوبة فاضية.';
+    if (/22001|too long/.test(m)) return 'النص أطول من المسموح.';
+    if (/42501|row-level security|permission denied/.test(m)) return 'مش مسموح بالعملية دي — سجّل الدخول تاني.';
+    if (/JWT|invalid claim/.test(m)) return 'انتهت الجلسة — سجّل الدخول تاني.';
+    return 'حصل خطأ ومحصلش حفظ — جرّب تاني.';
+  }
 
   function upcoming(){
     return fetch(BASE + '/live/', { cache: 'no-store' })
@@ -645,8 +663,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     var u;
     try { u = new URL(v); } catch(e){ return 'الرابط مش صحيح — اكتبه كامل زي https://example.com/page'; }
     if (u.protocol !== 'http:' && u.protocol !== 'https:') return 'الرابط لازم يبدأ بـ https:// فقط';
-    var p = (u.pathname + u.search).toLowerCase();
-    if (/\.(m3u8|mpd|m4s|ts)(\?|$)/.test(p)) return 'ده ملف بث (m3u8/mpd) مش صفحة. الخانة دي للصفحة الرسمية اللي المشاهد يتفرج عليها على القناة، مش للبث نفسه.';
+    if (/\.(m3u8|mpd|m4s|ts)(\?|$|#)/i.test(v)) return 'ده ملف بث (m3u8/mpd) مش صفحة. الخانة دي للصفحة الرسمية اللي المشاهد يتفرج عليها على القناة، مش للبث نفسه.';
     if (/(^|\.)omxx\.net$/.test(u.hostname.toLowerCase())) return 'ده سيرفر بث مش صفحة رسمية. حط صفحة القناة أو المنصة الرسمية.';
     if (/(^|\.)(m3u8|m3u|iptv|xtream)/.test(u.hostname.toLowerCase())) return 'ده سيرفر بث مش صفحة رسمية.';
     return '';
@@ -716,7 +733,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
           setMsg(st, name ? ('تم الحفظ — «' + name + '»') : 'تم الحفظ — بدون قناة', true);
           return loadRows().then(function(){ updateHint(); });
         })
-        .catch(function(e){ statusEl.disabled = false; if (guard(e)) return; setMsg(st, 'مش قادر أحفظ: ' + e.message, false); });
+        .catch(function(e){ statusEl.disabled = false; if (guard(e)) return; setMsg(st, friendlyError(e), false); });
     }
 
     pick.addEventListener('change', function(){
@@ -740,13 +757,13 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
         btn.disabled = true; setMsg(st, 'بحذف…', true);
         apiWrite('DELETE', 'broadcasts', '?slug=eq.' + encodeURIComponent(m.slug), null, 'return=minimal')
           .then(function(){ btn.disabled = false; setMsg(st, 'تم الحذف — المباراة رجعت تقول «سيتم الإعلان عن القناة»', true); row = null; loadRows().then(renderMatches); })
-          .catch(function(e){ btn.disabled = false; if (guard(e)) return; setMsg(st, 'مش قادر أحذف: ' + e.message, false); });
+          .catch(function(e){ btn.disabled = false; if (guard(e)) return; setMsg(st, friendlyError(e), false); });
         return;
       }
       btn.disabled = true; setMsg(st, 'بحفظ…', true);
       apiWrite('POST', 'broadcasts', '', [{ slug: m.slug, channel: c || null, url: v || null, league: m.league || null }], 'resolution=merge-duplicates,return=representation')
         .then(function(){ btn.disabled = false; setMsg(st, 'تم الحفظ — ظاهر على الموقع حالاً', true); row = { slug: m.slug, channel: c, url: v }; loadRows(); })
-        .catch(function(e){ btn.disabled = false; if (guard(e)) return; setMsg(st, 'مش قادر أحفظ: ' + e.message, false); });
+        .catch(function(e){ btn.disabled = false; if (guard(e)) return; setMsg(st, friendlyError(e), false); });
     });
     return box;
   }
@@ -770,7 +787,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       list.forEach(function(m){ box.appendChild(matchCard(m, map[m.slug])); });
     }).catch(function(e){
       box.textContent = '';
-      var p = document.createElement('p'); p.className = 'small lk-err'; p.textContent = 'مش قادر أقرأ قائمة المباريات من الموقع: ' + e.message; box.appendChild(p);
+      var p = document.createElement('p'); p.className = 'small lk-err'; p.textContent = 'مش قادر أقرأ قائمة المباريات من الموقع — حدّث الصفحة وجرّب تاني.'; box.appendChild(p);
     });
   }
 
@@ -819,7 +836,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
         del.addEventListener('click', function(){
           apiWrite('DELETE', 'library', '?id=eq.' + r.id, null, 'return=minimal')
             .then(loadLibrary).then(renderLibrary)
-            .catch(function(e){ if (guard(e)) return; setMsg($('lib-msg'), 'مش قادر أحذف: ' + e.message, false); });
+            .catch(function(e){ if (guard(e)) return; setMsg($('lib-msg'), friendlyError(e), false); });
         });
         el.appendChild(del); box.appendChild(el);
       });
@@ -883,7 +900,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       .catch(function(e){
         $('r-add').disabled = false;
         if (guard(e)) return;
-        var m = /duplicate key|23505/.test(e.message) ? 'القناة دي موجودة في المكتبة بالفعل — احذف القديمة الأول.' : ('مش قادر أضيف: ' + e.message);
+        var m = friendlyError(e);
         setMsg($('lib-msg'), m, false);
       });
   }
@@ -916,14 +933,14 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
         tg.addEventListener('click', function(){
           apiWrite('PATCH', 'news', '?id=eq.' + it.id, { hidden: !it.hidden }, 'return=minimal')
             .then(function(){ return loadNews(); }).then(renderNews)
-            .catch(function(e){ if (guard(e)) return; setMsg($('n-msg'), 'مش قادر أعدّل: ' + e.message, false); });
+            .catch(function(e){ if (guard(e)) return; setMsg($('n-msg'), friendlyError(e), false); });
         });
         var del = document.createElement('button'); del.type = 'button'; del.className = 'lk-mini danger'; del.textContent = 'حذف';
         del.addEventListener('click', function(){
           if (!window.confirm('تحذف الخبر نهائياً؟')) return;
           apiWrite('DELETE', 'news', '?id=eq.' + it.id, null, 'return=minimal')
             .then(function(){ return loadNews(); }).then(renderNews)
-            .catch(function(e){ if (guard(e)) return; setMsg($('n-msg'), 'مش قادر أحذف: ' + e.message, false); });
+            .catch(function(e){ if (guard(e)) return; setMsg($('n-msg'), friendlyError(e), false); });
         });
         bar.appendChild(tg); bar.appendChild(del); el.appendChild(bar);
         nb.appendChild(el);
@@ -944,13 +961,13 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
           btn.addEventListener('click', function(){
             apiWrite('POST', 'news_hidden', '', [{ key: it.id, hidden: !hid }], 'resolution=merge-duplicates,return=minimal')
               .then(function(){ return loadNews(); }).then(renderNews)
-              .catch(function(e){ if (guard(e)) return; setMsg($('n-msg'), 'مش قادر أعدّل: ' + e.message, false); });
+              .catch(function(e){ if (guard(e)) return; setMsg($('n-msg'), friendlyError(e), false); });
           });
           el.appendChild(btn); gb.appendChild(el);
         });
       }).catch(function(e){
         gb.textContent = '';
-        var p = document.createElement('div'); p.className = 'small lk-err'; p.textContent = 'مش قادر أقرأ صفحة الأخبار: ' + e.message; gb.appendChild(p);
+        var p = document.createElement('div'); p.className = 'small lk-err'; p.textContent = 'مش قادر أقرأ صفحة الأخبار — حدّث الصفحة وجرّب تاني.'; gb.appendChild(p);
       });
     }
   }
@@ -962,7 +979,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     apiWrite('POST', 'news', '', [{ title: title, body: body, source: 'manual', hidden: false }], 'return=representation')
       .then(function(){ $('n-add').disabled = false; $('n-title').value = ''; $('n-body').value = ''; setMsg($('n-msg'), 'تم النشر — ظاهر على صفحة الأخبار حالاً', true); return loadNews(); })
       .then(renderNews)
-      .catch(function(e){ $('n-add').disabled = false; if (guard(e)) return; setMsg($('n-msg'), 'مش قادر أنشر: ' + e.message, false); });
+      .catch(function(e){ $('n-add').disabled = false; if (guard(e)) return; setMsg($('n-msg'), friendlyError(e), false); });
   }
 
   /* ---------- section 4: settings ---------- */
@@ -991,7 +1008,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     $('s-save').disabled = true;
     apiWrite('POST', 'settings', '', [body], 'resolution=merge-duplicates,return=representation')
       .then(function(){ $('s-save').disabled = false; setMsg($('s-msg'), 'تم الحفظ — ظاهر على الموقع حالاً', true); return loadSettings(); })
-      .catch(function(e){ $('s-save').disabled = false; if (guard(e)) return; setMsg($('s-msg'), 'مش قادر أحفظ: ' + e.message, false); });
+      .catch(function(e){ $('s-save').disabled = false; if (guard(e)) return; setMsg($('s-msg'), friendlyError(e), false); });
   }
 
   /* ---------- boot ---------- */
@@ -1025,6 +1042,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
         var m = e.message || 'فشل الدخول';
         if (/invalid login credentials/i.test(m)) m = 'البريد أو كلمة المرور غلط';
         else if (/email not confirmed/i.test(m)) m = 'الحساب مش مفعّل';
+        else if (!/[\u0600-\u06FF]/.test(m)) m = 'مش قادر أدخل — جرّب تاني.';
         setMsg($('login-msg'), m, false);
       });
   });
@@ -1046,7 +1064,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     $('pw-btn').disabled = true;
     authFetch('/user', { method: 'PUT', token: state.s.access_token, body: JSON.stringify({ password: v }) })
       .then(function(){ $('pw-btn').disabled = false; $('newpw').value = ''; setMsg($('pw-msg'), 'تم تغيير كلمة المرور — استخدمها في الدخول من الآن', true); })
-      .catch(function(e){ $('pw-btn').disabled = false; setMsg($('pw-msg'), 'مش قادر أغيرها: ' + e.message, false); });
+      .catch(function(e){ $('pw-btn').disabled = false; setMsg($('pw-msg'), friendlyError(e), false); });
   });
 
   state.rules = loadRules();
