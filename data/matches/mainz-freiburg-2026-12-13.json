@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:19:57.860Z",
+ "generated_at": "2026-12-27T11:22:12.233Z",
  "season": "2026/27",
  "slug": "mainz-freiburg-2026-12-13",
  "league": {
@@ -21,7 +21,9 @@
  },
  "date": "2026-12-13",
  "kickoff": "15:30",
+ "kickoff_display": "3:30 م",
  "kickoff_local": "14:30",
+ "kickoff_local_display": "2:30 م",
  "status": "finished",
  "score": {
   "home": 1,

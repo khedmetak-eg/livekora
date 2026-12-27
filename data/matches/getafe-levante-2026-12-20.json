@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:19:57.860Z",
+ "generated_at": "2026-12-27T11:22:12.233Z",
  "season": "2026/27",
  "slug": "getafe-levante-2026-12-20",
  "league": {
@@ -21,7 +21,9 @@
  },
  "date": "2026-12-20",
  "kickoff": "18:30",
+ "kickoff_display": "6:30 م",
  "kickoff_local": "17:30",
+ "kickoff_local_display": "5:30 م",
  "status": "finished",
  "score": {
   "home": 1,

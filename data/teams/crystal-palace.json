@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:19:57.860Z",
+ "generated_at": "2026-12-27T11:22:12.233Z",
  "season": "2026/27",
  "slug": "crystal-palace",
  "name": "Crystal Palace",
@@ -113,6 +113,7 @@
    "slug": "crystal-palace-arsenal-2026-12-27",
    "date": "2026-12-27",
    "kickoff": "21:00",
+   "kickoff_display": "9:00 م",
    "home": {
     "name": "Crystal Palace",
     "name_ar": "كريستال بالاس",

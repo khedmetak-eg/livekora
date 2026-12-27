@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:19:57.860Z",
+ "generated_at": "2026-12-27T11:22:12.233Z",
  "season": "2026/27",
  "slug": "gil-vicente",
  "name": "Gil Vicente",
@@ -113,6 +113,7 @@
    "slug": "gil-vicente-arouca-2026-12-28",
    "date": "2026-12-28",
    "kickoff": "20:45",
+   "kickoff_display": "8:45 م",
    "home": {
     "name": "Gil Vicente",
     "name_ar": "جيل فيسنتي",

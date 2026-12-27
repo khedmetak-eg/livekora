@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:19:57.860Z",
+ "generated_at": "2026-12-27T11:22:12.233Z",
  "season": "2026/27",
  "slug": "leeds-fulham-2026-12-19",
  "league": {
@@ -21,7 +21,9 @@
  },
  "date": "2026-12-19",
  "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
  "kickoff_local": "15:00",
+ "kickoff_local_display": "3:00 م",
  "status": "finished",
  "score": {
   "home": 3,

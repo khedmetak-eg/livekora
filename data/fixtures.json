@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:19:57.860Z",
+ "generated_at": "2026-12-27T11:22:12.233Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -30,7 +30,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "12:15",
+     "kickoff_display": "12:15 م",
      "kickoff_local": "11:15",
+     "kickoff_local_display": "11:15 ص",
      "status": "finished",
      "score": {
       "home": 3,
@@ -56,7 +58,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "12:30",
+     "kickoff_display": "12:30 م",
      "kickoff_local": "11:30",
+     "kickoff_local_display": "11:30 ص",
      "status": "finished",
      "score": {
       "home": 1,
@@ -82,7 +86,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "14:00",
+     "kickoff_display": "2:00 م",
      "kickoff_local": "13:00",
+     "kickoff_local_display": "1:00 م",
      "status": "finished",
      "score": {
       "home": 3,
@@ -108,7 +114,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "14:30",
+     "kickoff_display": "2:30 م",
      "kickoff_local": "13:30",
+     "kickoff_local_display": "1:30 م",
      "status": "finished",
      "score": {
       "home": 1,
@@ -134,7 +142,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "14:30",
+     "kickoff_display": "2:30 م",
      "kickoff_local": "13:30",
+     "kickoff_local_display": "1:30 م",
      "status": "finished",
      "score": {
       "home": 1,
@@ -160,7 +170,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "15:00",
+     "kickoff_display": "3:00 م",
      "kickoff_local": "14:00",
+     "kickoff_local_display": "2:00 م",
      "status": "finished",
      "score": {
       "home": 1,
@@ -186,7 +198,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "15:00",
+     "kickoff_display": "3:00 م",
      "kickoff_local": "14:00",
+     "kickoff_local_display": "2:00 م",
      "status": "finished",
      "score": {
       "home": 1,
@@ -212,7 +226,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "15:30",
+     "kickoff_display": "3:30 م",
      "kickoff_local": "14:30",
+     "kickoff_local_display": "2:30 م",
      "status": "finished",
      "score": {
       "home": 2,
@@ -238,7 +254,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "16:00",
+     "kickoff_display": "4:00 م",
      "kickoff_local": "14:00",
+     "kickoff_local_display": "2:00 م",
      "status": "finished",
      "score": {
       "home": 4,
@@ -264,7 +282,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "16:00",
+     "kickoff_display": "4:00 م",
      "kickoff_local": "14:00",
+     "kickoff_local_display": "2:00 م",
      "status": "finished",
      "score": {
       "home": 2,
@@ -290,7 +310,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "16:00",
+     "kickoff_display": "4:00 م",
      "kickoff_local": "14:00",
+     "kickoff_local_display": "2:00 م",
      "status": "finished",
      "score": {
       "home": 2,
@@ -316,7 +338,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "16:15",
+     "kickoff_display": "4:15 م",
      "kickoff_local": "15:15",
+     "kickoff_local_display": "3:15 م",
      "status": "finished",
      "score": {
       "home": 0,
@@ -342,7 +366,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "16:45",
+     "kickoff_display": "4:45 م",
      "kickoff_local": "15:45",
+     "kickoff_local_display": "3:45 م",
      "status": "finished",
      "score": {
       "home": 0,
@@ -368,7 +394,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "17:30",
+     "kickoff_display": "5:30 م",
      "kickoff_local": "16:30",
+     "kickoff_local_display": "4:30 م",
      "status": "finished",
      "score": {
       "home": 1,
@@ -394,7 +422,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "17:30",
+     "kickoff_display": "5:30 م",
      "kickoff_local": "15:30",
+     "kickoff_local_display": "3:30 م",
      "status": "finished",
      "score": {
       "home": 1,
@@ -420,7 +450,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "18:00",
+     "kickoff_display": "6:00 م",
      "kickoff_local": "17:00",
+     "kickoff_local_display": "5:00 م",
      "status": "finished",
      "score": {
       "home": 0,
@@ -446,7 +478,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "18:30",
+     "kickoff_display": "6:30 م",
      "kickoff_local": "16:30",
+     "kickoff_local_display": "4:30 م",
      "status": "finished",
      "score": {
       "home": 3,
@@ -472,7 +506,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "18:30",
+     "kickoff_display": "6:30 م",
      "kickoff_local": "17:30",
+     "kickoff_local_display": "5:30 م",
      "status": "finished",
      "score": {
       "home": 2,
@@ -498,7 +534,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "18:30",
+     "kickoff_display": "6:30 م",
      "kickoff_local": "17:30",
+     "kickoff_local_display": "5:30 م",
      "status": "finished",
      "score": {
       "home": 1,
@@ -524,7 +562,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "19:30",
+     "kickoff_display": "7:30 م",
      "kickoff_local": "18:30",
+     "kickoff_local_display": "6:30 م",
      "status": "finished",
      "score": {
       "home": 2,
@@ -550,7 +590,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "20:00",
+     "kickoff_display": "8:00 م",
      "kickoff_local": "18:00",
+     "kickoff_local_display": "6:00 م",
      "status": "finished",
      "score": {
       "home": 1,
@@ -576,7 +618,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "20:00",
+     "kickoff_display": "8:00 م",
      "kickoff_local": "19:00",
+     "kickoff_local_display": "7:00 م",
      "status": "finished",
      "score": {
       "home": 1,
@@ -602,7 +646,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "20:45",
+     "kickoff_display": "8:45 م",
      "kickoff_local": "19:45",
+     "kickoff_local_display": "7:45 م",
      "status": "finished",
      "score": {
       "home": 2,
@@ -628,7 +674,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "21:00",
+     "kickoff_display": "9:00 م",
      "kickoff_local": "20:00",
+     "kickoff_local_display": "8:00 م",
      "status": "finished",
      "score": {
       "home": 0,
@@ -654,7 +702,9 @@
      },
      "date": "2026-12-20",
      "kickoff": "22:30",
+     "kickoff_display": "10:30 م",
      "kickoff_local": "20:30",
+     "kickoff_local_display": "8:30 م",
      "status": "finished",
      "score": {
       "home": 1,
@@ -685,7 +735,9 @@
      },
      "date": "2026-12-21",
      "kickoff": "20:45",
+     "kickoff_display": "8:45 م",
      "kickoff_local": "18:45",
+     "kickoff_local_display": "6:45 م",
      "status": "finished",
      "score": {
       "home": 2,
@@ -711,7 +763,9 @@
      },
      "date": "2026-12-21",
      "kickoff": "21:00",
+     "kickoff_display": "9:00 م",
      "kickoff_local": "20:00",
+     "kickoff_local_display": "8:00 م",
      "status": "finished",
      "score": {
       "home": 2,
@@ -737,7 +791,9 @@
      },
      "date": "2026-12-21",
      "kickoff": "22:00",
+     "kickoff_display": "10:00 م",
      "kickoff_local": "20:00",
+     "kickoff_local_display": "8:00 م",
      "status": "finished",
      "score": {
       "home": 0,
@@ -763,7 +819,9 @@
      },
      "date": "2026-12-21",
      "kickoff": "22:45",
+     "kickoff_display": "10:45 م",
      "kickoff_local": "20:45",
+     "kickoff_local_display": "8:45 م",
      "status": "finished",
      "score": {
       "home": 3,
@@ -794,7 +852,9 @@
      },
      "date": "2026-12-22",
      "kickoff": "20:45",
+     "kickoff_display": "8:45 م",
      "kickoff_local": "18:45",
+     "kickoff_local_display": "6:45 م",
      "status": "finished",
      "score": {
       "home": 3,
@@ -820,7 +880,9 @@
      },
      "date": "2026-12-22",
      "kickoff": "22:45",
+     "kickoff_display": "10:45 م",
      "kickoff_local": "20:45",
+     "kickoff_local_display": "8:45 م",
      "status": "finished",
      "score": {
       "home": 3,
@@ -851,7 +913,9 @@
      },
      "date": "2026-12-27",
      "kickoff": "16:00",
+     "kickoff_display": "4:00 م",
      "kickoff_local": "14:00",
+     "kickoff_local_display": "2:00 م",
      "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/coventry-chelsea-2026-12-27/"
@@ -874,7 +938,9 @@
      },
      "date": "2026-12-27",
      "kickoff": "17:30",
+     "kickoff_display": "5:30 م",
      "kickoff_local": "15:30",
+     "kickoff_local_display": "3:30 م",
      "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/santa-clara-estrela-2026-12-27/"
@@ -897,7 +963,9 @@
      },
      "date": "2026-12-27",
      "kickoff": "18:30",
+     "kickoff_display": "6:30 م",
      "kickoff_local": "16:30",
+     "kickoff_local_display": "4:30 م",
      "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/man-united-nottm-forest-2026-12-27/"
@@ -920,7 +988,9 @@
      },
      "date": "2026-12-27",
      "kickoff": "21:00",
+     "kickoff_display": "9:00 م",
      "kickoff_local": "19:00",
+     "kickoff_local_display": "7:00 م",
      "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-arsenal-2026-12-27/"
@@ -948,7 +1018,9 @@
      },
      "date": "2026-12-28",
      "kickoff": "20:00",
+     "kickoff_display": "8:00 م",
      "kickoff_local": "18:00",
+     "kickoff_local_display": "6:00 م",
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/maritimo-sp-braga-2026-12-28/"
@@ -971,7 +1043,9 @@
      },
      "date": "2026-12-28",
      "kickoff": "20:45",
+     "kickoff_display": "8:45 م",
      "kickoff_local": "18:45",
+     "kickoff_local_display": "6:45 م",
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/gil-vicente-arouca-2026-12-28/"
@@ -994,7 +1068,9 @@
      },
      "date": "2026-12-28",
      "kickoff": "22:45",
+     "kickoff_display": "10:45 م",
      "kickoff_local": "20:45",
+     "kickoff_local_display": "8:45 م",
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/porto-nacional-2026-12-28/"

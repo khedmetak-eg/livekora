@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:19:57.860Z",
+ "generated_at": "2026-12-27T11:22:12.233Z",
  "season": "2026/27",
  "slug": "benfica-sp-braga-2026-12-14",
  "league": {
@@ -21,7 +21,9 @@
  },
  "date": "2026-12-14",
  "kickoff": "22:15",
+ "kickoff_display": "10:15 م",
  "kickoff_local": "20:15",
+ "kickoff_local_display": "8:15 م",
  "status": "finished",
  "score": {
   "home": 3,

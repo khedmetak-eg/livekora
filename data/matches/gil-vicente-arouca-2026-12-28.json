@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:19:57.860Z",
+ "generated_at": "2026-12-27T11:22:12.233Z",
  "season": "2026/27",
  "slug": "gil-vicente-arouca-2026-12-28",
  "league": {
@@ -21,7 +21,9 @@
  },
  "date": "2026-12-28",
  "kickoff": "20:45",
+ "kickoff_display": "8:45 م",
  "kickoff_local": "18:45",
+ "kickoff_local_display": "6:45 م",
  "status": "scheduled",
  "score": null,
  "halftime": null,
