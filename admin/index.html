@@ -517,7 +517,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 </footer>
 <nav class="bottom-nav"><a href="/livekora/" class=""><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>الرئيسية</span></a><a href="/livekora/matches/" class=""><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.2l3.1 2.3-1.2 3.7h-3.8L9 9.5z" fill="currentColor"/></svg><span>مباريات اليوم</span></a><a href="/livekora/live/" class=""><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 10.5l5-3v9l-5-3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>بث مباشر</span></a><a href="/livekora/leagues/" class=""><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.8"/></svg><span>الدوريات</span></a><a href="/livekora/articles/" class=""><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.7"/></svg><span>مقالات</span></a></nav>
 <script>window.LK_BASE="/livekora"</script>
-<script src="/livekora/assets/app.js?v=20261227i" defer></script>
+<script src="/livekora/assets/app.js?v=20261227j" defer></script>
 
 <script>
 (function(){
@@ -792,6 +792,15 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   }
 
   /* ---------- section 2: library ---------- */
+  function fmtTime(v){
+    var m = /^(\d{1,2}):(\d{2})/.exec(String(v == null ? '' : v));
+    if (!m) return String(v == null ? '' : v);
+    var h = parseInt(m[1], 10);
+    var suffix = h < 12 ? 'ص' : 'م';
+    var h12 = h % 12; if (h12 === 0) h12 = 12;
+    return h12 + ':' + m[2] + ' ' + suffix;
+  }
+
   function normChannel(v){ return String(v || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
   function badUrl(v){
     var u;
@@ -862,7 +871,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
           var tr = document.createElement('tr');
           var c1 = document.createElement('td');
           var b = document.createElement('b'); b.textContent = m.teams; c1.appendChild(b);
-          var s1 = document.createElement('div'); s1.className = 'muted small'; s1.textContent = (m.leagueName || m.league || '') + ' · ' + (m.date || '') + ' ' + (m.time || ''); c1.appendChild(s1);
+          var s1 = document.createElement('div'); s1.className = 'muted small'; s1.textContent = (m.leagueName || m.league || '') + ' · ' + (m.date || '') + ' ' + fmtTime(m.time); c1.appendChild(s1);
           var c2 = document.createElement('td'); c2.textContent = ch || '—';
           var c3 = document.createElement('td');
           if (res) {
