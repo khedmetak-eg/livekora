@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:19:57.860Z",
+ "generated_at": "2026-12-27T11:25:41.818Z",
  "season": "2026/27",
  "slug": "celta-ath-madrid-2026-12-20",
  "league": {
@@ -21,7 +21,9 @@
  },
  "date": "2026-12-20",
  "kickoff": "16:15",
+ "kickoff_display": "4:15 م",
  "kickoff_local": "15:15",
+ "kickoff_local_display": "3:15 م",
  "status": "finished",
  "score": {
   "home": 0,

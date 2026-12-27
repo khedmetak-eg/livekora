@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:19:57.860Z",
+ "generated_at": "2026-12-27T11:25:41.818Z",
  "season": "2026/27",
  "slug": "nacional",
  "name": "Nacional",
@@ -113,6 +113,7 @@
    "slug": "porto-nacional-2026-12-28",
    "date": "2026-12-28",
    "kickoff": "22:45",
+   "kickoff_display": "10:45 م",
    "home": {
     "name": "Porto",
     "name_ar": "بورتو",
