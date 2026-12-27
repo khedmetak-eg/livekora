@@ -122,17 +122,24 @@
     return false;
   }
 
-  function paintWatch(map) {
+  function normChannel(v) { return String(v || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+
+  function paintWatch(bySlug, lib) {
     Array.prototype.forEach.call(document.querySelectorAll('.watch-slot[data-match]'), function (el) {
-      var b = map[el.getAttribute('data-match')];
-      var url = (b && typeof b.url === 'string') ? b.url : '';
-      if (!url || badLink(url)) return;
+      var b = bySlug[el.getAttribute('data-match')] || null;
+      var channel = (b && b.channel) ? String(b.channel).trim() : '';
+      var url = (b && typeof b.url === 'string' && !badLink(b.url)) ? b.url : '';
+      if (!url && channel) {
+        var rule = lib[normChannel(channel)];
+        if (rule && typeof rule.url === 'string' && !badLink(rule.url)) url = rule.url;
+      }
+      if (!url) return;
       var a = document.createElement('a');
       a.className = 'watch-on';
       a.href = url;
       a.target = '_blank';
       a.rel = 'noopener nofollow';
-      a.textContent = 'شاهد رسمي' + (b.channel ? ' · ' + b.channel : '');
+      a.textContent = channel ? ('شاهد على ' + channel) : 'شاهد رسمي';
       el.textContent = '';
       el.appendChild(a);
     });
@@ -143,23 +150,32 @@
       if (!r.ok) throw new Error('bad status');
       return r.json();
     }).then(function (d) {
-      paintWatch((d && d.matches) || {});
+      paintWatch((d && d.matches) || {}, {});
     }).catch(function () {});
   }
 
-  function hydrateBroadcasts() {
-    if (!document.querySelector('.watch-slot[data-match]')) return Promise.resolve();
-    var base = (window.LK_BASE || '');
-    return fetch(SB_URL + '/rest/v1/broadcasts?select=slug,channel,url', {
+  function sbGet(path) {
+    return fetch(SB_URL + path, {
       cache: 'no-store',
       headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY }
     }).then(function (r) {
       if (!r.ok) throw new Error('bad status');
       return r.json();
-    }).then(function (rows) {
-      var map = {};
-      (rows || []).forEach(function (r) { map[r.slug] = { channel: r.channel, url: r.url }; });
-      paintWatch(map);
+    });
+  }
+
+  // per-match channel (broadcasts) resolved against the links library; a manual per-match url wins
+  function hydrateBroadcasts() {
+    if (!document.querySelector('.watch-slot[data-match]')) return Promise.resolve();
+    var base = (window.LK_BASE || '');
+    return Promise.all([
+      sbGet('/rest/v1/broadcasts?select=slug,channel,url'),
+      sbGet('/rest/v1/library?select=channel,url').catch(function () { return []; })
+    ]).then(function (res) {
+      var bySlug = {}, lib = {};
+      (res[0] || []).forEach(function (r) { bySlug[r.slug] = r; });
+      (res[1] || []).forEach(function (r) { if (r.channel) lib[normChannel(r.channel)] = r; });
+      paintWatch(bySlug, lib);
     }).catch(function () {
       return watchFromJson(base);
     });
