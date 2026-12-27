@@ -293,14 +293,14 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   .today-pill { display: none; }
   body { padding-bottom: 64px; }
   .bottom-nav {
-    display: grid; grid-template-columns: repeat(4, 1fr);
+    display: grid; grid-template-columns: repeat(5, 1fr);
     position: fixed; bottom: 0; inset-inline-start: 116px; inset-inline-end: 0; z-index: 60;
     background: rgba(255,255,255,.96); backdrop-filter: blur(10px);
     border-top: 1px solid var(--line);
   }
   .bottom-nav a {
     display: grid; justify-items: center; gap: 2px; padding: 8px 0 7px;
-    font-size: 11px; color: var(--muted);
+    font-size: 10.5px; color: var(--muted);
   }
   .bottom-nav svg { width: 22px; height: 22px; }
   .bottom-nav a.on { color: var(--green-d); font-weight: 600; }
@@ -340,14 +340,25 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   .kickoff { min-width: 52px; font-size: 13.5px; }
   .mono-sm { width: 24px; height: 24px; font-size: 12px; }
 }
+
+/* live watch links */
+.watch { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); }
+.watch-on { color: var(--green-d); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.watch-chip { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--green-soft); color: var(--green-d); font-size: 11.5px; font-weight: 600; }
+.live-row { display: grid; gap: 4px; padding: 12px 14px; border-bottom: 1px solid var(--line-2); }
+.live-row:last-child { border-bottom: 0; }
+.live-row .lr-top { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+.live-row .lr-teams { font-weight: 600; font-size: 14.5px; }
+.live-row .lr-foot { display: flex; align-items: center; gap: 10px; margin-top: 2px; }
 </style>
+
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsEvent","name":"سيلتا فيغو × أتلتيكو مدريد","startDate":"2026-12-20T15:15:00+02:00","eventStatus":"https://schema.org/EventScheduled","sport":"Football","competitor":[{"@type":"SportsTeam","name":"سيلتا فيغو"},{"@type":"SportsTeam","name":"أتلتيكو مدريد"}],"superEvent":{"@type":"SportsEvent","name":"الدوري الإسباني"}}</script>
 </head>
 <body class="" >
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="/livekora/"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.2l3.1 2.3-1.2 3.7h-3.8L9 9.5z" fill="currentColor"/><path d="M12 3v4.2M4.2 9.5l4.8 1M19.8 9.5l-4.8 1M7 20l3.1-3M17 20l-3.1-3" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></span><span class="brand-text">لايف كورة</span></a>
-    <nav class="main-nav"><a href="/livekora/" class="">الرئيسية</a><a href="/livekora/matches/" class="on">مباريات اليوم</a><a href="/livekora/leagues/" class="">الدوريات</a><a href="/livekora/articles/" class="">مقالات</a></nav>
+    <nav class="main-nav"><a href="/livekora/" class="">الرئيسية</a><a href="/livekora/matches/" class="on">مباريات اليوم</a><a href="/livekora/live/" class="">بث مباشر</a><a href="/livekora/leagues/" class="">الدوريات</a><a href="/livekora/articles/" class="">مقالات</a></nav>
     <a class="today-pill" href="/livekora/matches/">مباريات اليوم</a>
   </div>
 </header>
@@ -363,6 +374,8 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     </div>
     <div class="mh-when">الأحد 20 ديسمبر 2026 · 15:15 بتوقيت القاهرة</div>
   </div>
+
+  
 
   <section class="section">
     <div class="stat-grid"><div class="stat"><div class="k">سيلتا فيغو</div><div class="v">17<span class="muted" style="font-size:13px;font-weight:500"> · 14 نقطة</span></div>
@@ -410,6 +423,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     <div>
       <h4>الموقع</h4>
       <a href="/livekora/matches/">مباريات اليوم</a>
+      <a href="/livekora/live/">بث مباشر</a>
       <a href="/livekora/leagues/">الدوريات</a>
       <a href="/livekora/articles/">مقالات</a>
     </div>
@@ -426,7 +440,8 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     <span>أسماء الأندية وشعاراتها ملك لأصحابها. الموقع لا يبث أي مباريات ولا يعرض فيديو.</span>
   </div>
 </footer>
-<nav class="bottom-nav"><a href="/livekora/" class=""><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>الرئيسية</span></a><a href="/livekora/matches/" class="on"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.2l3.1 2.3-1.2 3.7h-3.8L9 9.5z" fill="currentColor"/></svg><span>مباريات اليوم</span></a><a href="/livekora/leagues/" class=""><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.8"/></svg><span>الدوريات</span></a><a href="/livekora/articles/" class=""><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.7"/></svg><span>مقالات</span></a></nav>
+<nav class="bottom-nav"><a href="/livekora/" class=""><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>الرئيسية</span></a><a href="/livekora/matches/" class="on"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.2l3.1 2.3-1.2 3.7h-3.8L9 9.5z" fill="currentColor"/></svg><span>مباريات اليوم</span></a><a href="/livekora/live/" class=""><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 10.5l5-3v9l-5-3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>بث مباشر</span></a><a href="/livekora/leagues/" class=""><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.8"/></svg><span>الدوريات</span></a><a href="/livekora/articles/" class=""><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.7"/></svg><span>مقالات</span></a></nav>
+<script>window.LK_BASE="/livekora"</script>
 <script src="/livekora/assets/app.js" defer></script>
 </body>
 </html>

@@ -108,9 +108,33 @@
   var slow = conn.saveData === true || /(^|-)2g$|(^|-)3g$/.test(conn.effectiveType || '');
   if (slow) { return; }
 
+  function hydrateBroadcasts() {
+    var slots = document.querySelectorAll('.watch-slot[data-match]');
+    if (!slots.length) return Promise.resolve();
+    var base = (window.LK_BASE || '');
+    return fetch(base + '/data/broadcasts.json', { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('bad status');
+      return r.json();
+    }).then(function (d) {
+      var m = (d && d.matches) || {};
+      Array.prototype.forEach.call(slots, function (el) {
+        var b = m[el.getAttribute('data-match')];
+        if (!b || !b.url || !/^https?:\/\//i.test(b.url)) return;
+        var a = document.createElement('a');
+        a.className = 'watch-on';
+        a.href = b.url;
+        a.target = '_blank';
+        a.rel = 'noopener nofollow';
+        a.textContent = 'شاهد رسمي' + (b.channel ? ' · ' + b.channel : '');
+        el.textContent = '';
+        el.appendChild(a);
+      });
+    }).catch(function () {});
+  }
+
   if ('requestIdleCallback' in window) {
-    requestIdleCallback(function () { refreshMatches(); refreshTable(); }, { timeout: 2500 });
+    requestIdleCallback(function () { hydrateBroadcasts(); refreshMatches(); refreshTable(); }, { timeout: 2500 });
   } else {
-    setTimeout(function () { refreshMatches(); refreshTable(); }, 1200);
+    setTimeout(function () { hydrateBroadcasts(); refreshMatches(); refreshTable(); }, 1200);
   }
 })();
