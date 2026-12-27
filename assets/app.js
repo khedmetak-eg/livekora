@@ -129,10 +129,23 @@
 
   function normChannel(v) { return String(v || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
 
-  function paintWatch(bySlug, lib) {
+  function leagueSlugFor(el) {
+    var scope = (el.closest && el.closest('.live-row')) || (el.closest && el.closest('main')) || document;
+    var a = scope.querySelector ? scope.querySelector('a[href*="/league/"]') : null;
+    if (!a) return '';
+    var m = /\/league\/([^\/"?#]+)/.exec(a.getAttribute('href') || '');
+    return m ? m[1] : '';
+  }
+
+  function paintWatch(bySlug, lib, leagueDefault) {
+    leagueDefault = leagueDefault || {};
     Array.prototype.forEach.call(document.querySelectorAll('.watch-slot[data-match]'), function (el) {
       var b = bySlug[el.getAttribute('data-match')] || null;
       var channel = (b && b.channel) ? String(b.channel).trim() : '';
+      if (!channel) {
+        var def = leagueDefault[leagueSlugFor(el)];
+        if (def) channel = String(def).trim();
+      }
       var url = (b && typeof b.url === 'string' && !badLink(b.url)) ? b.url : '';
       if (!url && channel) {
         var rule = lib[normChannel(channel)];
@@ -174,13 +187,19 @@
     if (!document.querySelector('.watch-slot[data-match]')) return Promise.resolve();
     var base = (window.LK_BASE || '');
     return Promise.all([
-      sbGet('/rest/v1/broadcasts?select=slug,channel,url'),
+      sbGet('/rest/v1/broadcasts?select=slug,channel,url,league,updated_at'),
       sbGet('/rest/v1/library?select=channel,url').catch(function () { return []; })
     ]).then(function (res) {
-      var bySlug = {}, lib = {};
-      (res[0] || []).forEach(function (r) { bySlug[r.slug] = r; });
+      var bySlug = {}, lib = {}, leagueDefault = {}, seen = {};
+      (res[0] || []).forEach(function (r) {
+        bySlug[r.slug] = r;
+        if (r.league && r.channel) {
+          var cur = seen[r.league];
+          if (!cur || String(r.updated_at || '') > String(cur.updated_at || '')) { seen[r.league] = r; leagueDefault[r.league] = r.channel; }
+        }
+      });
       (res[1] || []).forEach(function (r) { if (r.channel) lib[normChannel(r.channel)] = r; });
-      paintWatch(bySlug, lib);
+      paintWatch(bySlug, lib, leagueDefault);
     }).catch(function () {
       return watchFromJson(base);
     });
