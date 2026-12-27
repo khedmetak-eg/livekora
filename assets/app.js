@@ -108,28 +108,55 @@
   var slow = conn.saveData === true || /(^|-)2g$|(^|-)3g$/.test(conn.effectiveType || '');
   if (slow) { return; }
 
-  function hydrateBroadcasts() {
-    var slots = document.querySelectorAll('.watch-slot[data-match]');
-    if (!slots.length) return Promise.resolve();
-    var base = (window.LK_BASE || '');
+  // 3) official watch links: Supabase table first, static JSON only if the table is unreachable
+  var SB_URL = 'https://kcflbapeptqeqfbpttcd.supabase.co';
+  var SB_KEY = 'sb_publishable_BMoO80qwoOzTt18sOSxB3w_zaXuZ_yX';
+
+  function paintWatch(map) {
+    Array.prototype.forEach.call(document.querySelectorAll('.watch-slot[data-match]'), function (el) {
+      var b = map[el.getAttribute('data-match')];
+      var url = (b && typeof b.url === 'string') ? b.url : '';
+      var ok = false;
+      if (url) {
+        try { var u = new URL(url); ok = (u.protocol === 'http:' || u.protocol === 'https:'); } catch (e) { ok = false; }
+      }
+      if (!ok) return;
+      var a = document.createElement('a');
+      a.className = 'watch-on';
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener nofollow';
+      a.textContent = 'شاهد رسمي' + (b.channel ? ' · ' + b.channel : '');
+      el.textContent = '';
+      el.appendChild(a);
+    });
+  }
+
+  function watchFromJson(base) {
     return fetch(base + '/data/broadcasts.json', { cache: 'no-store' }).then(function (r) {
       if (!r.ok) throw new Error('bad status');
       return r.json();
     }).then(function (d) {
-      var m = (d && d.matches) || {};
-      Array.prototype.forEach.call(slots, function (el) {
-        var b = m[el.getAttribute('data-match')];
-        if (!b || !b.url || !/^https?:\/\//i.test(b.url)) return;
-        var a = document.createElement('a');
-        a.className = 'watch-on';
-        a.href = b.url;
-        a.target = '_blank';
-        a.rel = 'noopener nofollow';
-        a.textContent = 'شاهد رسمي' + (b.channel ? ' · ' + b.channel : '');
-        el.textContent = '';
-        el.appendChild(a);
-      });
+      paintWatch((d && d.matches) || {});
     }).catch(function () {});
+  }
+
+  function hydrateBroadcasts() {
+    if (!document.querySelector('.watch-slot[data-match]')) return Promise.resolve();
+    var base = (window.LK_BASE || '');
+    return fetch(SB_URL + '/rest/v1/broadcasts?select=slug,channel,url', {
+      cache: 'no-store',
+      headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY }
+    }).then(function (r) {
+      if (!r.ok) throw new Error('bad status');
+      return r.json();
+    }).then(function (rows) {
+      var map = {};
+      (rows || []).forEach(function (r) { map[r.slug] = { channel: r.channel, url: r.url }; });
+      paintWatch(map);
+    }).catch(function () {
+      return watchFromJson(base);
+    });
   }
 
   if ('requestIdleCallback' in window) {
