@@ -54,20 +54,26 @@
     var size = el.classList.contains('mono-lg') ? 'crest-lg'
       : el.classList.contains('mono-sm') ? 'crest-sm'
         : el.classList.contains('mono-xs') ? 'crest-xs' : '';
+    var letter = el.textContent;
     var img = new Image();
     img.alt = '';
     img.className = 'crest ' + size;
-    img.loading = 'lazy';
     img.decoding = 'async';
-    img.onload = function () {
-      el.setAttribute('data-crested', '1');
-      el.textContent = '';
-      el.appendChild(img);
-      el.style.background = 'transparent';
-      el.style.border = '0';
-      el.style.width = 'auto';
-      el.style.height = 'auto';
+    img.onerror = function () {
+      el.style.background = '';
+      el.style.border = '';
+      el.style.width = '';
+      el.style.height = '';
+      el.textContent = letter;
+      el.removeAttribute('data-crested');
     };
+    img.onload = function () { el.setAttribute('data-crested', '1'); };
+    el.textContent = '';
+    el.appendChild(img);
+    el.style.background = 'transparent';
+    el.style.border = '0';
+    el.style.width = 'auto';
+    el.style.height = 'auto';
     img.src = src;
   }
 
