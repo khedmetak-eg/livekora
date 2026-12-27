@@ -77,7 +77,20 @@
     img.src = src;
   }
 
+  function teamFromRow(row, sideEl) {
+    if (!row || !D || !D.names) return null;
+    var away = sideEl && sideEl.classList && sideEl.classList.contains('side-away');
+    var name = row.getAttribute(away ? 'data-away' : 'data-home');
+    return name ? (D.names[norm(name)] || null) : null;
+  }
+
   function slugForMono(el) {
+    var mrow = el.closest ? el.closest('.match[data-home]') : null;
+    if (mrow) {
+      var side = el.closest ? el.closest('.side') : null;
+      var s = teamFromRow(mrow, side);
+      if (s) return s;
+    }
     var a = el.closest ? el.closest('a[href*="/team/"]') : null;
     if (a) return teamSlugFromHref(a.getAttribute('href'));
     var row = el.closest ? el.closest('tr[data-team]') : null;
@@ -147,6 +160,35 @@
       }
     }
     return changed;
+  }
+
+  // 1b) قائمة المباريات: النتيجة بدل موعد الانطلاق للمباريات المنتهية
+  function matchKey(row) {
+    var home = teamFromRow(row, null);
+    var away = teamFromRow(row, { classList: { contains: function (c) { return c === 'side-away'; } } });
+    var date = row.getAttribute('data-date');
+    if (!home || !away || !date) return null;
+    return home + '-' + away + '-' + date;
+  }
+
+  function paintMatchScores() {
+    if (!D || !D.matches) return;
+    var rows = document.querySelectorAll('.match[data-home][data-away]');
+    for (var i = 0; i < rows.length; i++) {
+      var row = rows[i];
+      var key = matchKey(row);
+      var m = key && D.matches[key];
+      if (!m || !isStarted(m)) continue;
+      var s = fmtScore(m);
+      if (!s) continue;
+      var ko = row.querySelector('.kickoff');
+      if (ko && ko.textContent.trim() !== s) {
+        ko.textContent = s;
+        ko.classList.add('is-score');
+        ko.setAttribute('dir', 'ltr');
+        if (LIVE[m.status]) ko.classList.add('is-live');
+      }
+    }
   }
 
   // 2) صفحة المباراة: النتيجة في الهيرو
@@ -232,6 +274,7 @@
 
   function run() {
     try { paintCrests(); } catch (e) { }
+    try { paintMatchScores(); } catch (e) { }
     try { refreshRows(); } catch (e) { }
     try { refreshHero(); } catch (e) { }
     try { refreshLiveRows(); } catch (e) { }
@@ -239,11 +282,19 @@
   }
 
   var url = BASE + '/data/fd.json';
+  var urlMatches = BASE + '/data/fd-matches.json';
   fetch(url, { cache: 'no-cache' }).then(function (r) {
     if (!r.ok) throw new Error('fd');
     return r.json();
   }).then(function (d) {
     D = d;
+    return fetch(urlMatches, { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('fdm');
+      return r.json();
+    }).then(function (dm) {
+      D.matches = (dm && dm.matches) || {};
+    }).catch(function () { D.matches = D.matches || {}; });
+  }).then(function () {
     if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 1500 });
     else setTimeout(run, 60);
   }).catch(function () { });
