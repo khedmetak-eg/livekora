@@ -159,9 +159,97 @@
     });
   }
 
+  // 4) site settings: name, tagline, contact line, live-section switch
+  function applySettings() {
+    return fetch(SB_URL + '/rest/v1/settings?select=site_name,tagline,contact_line,live_enabled&id=eq.site', {
+      cache: 'no-store',
+      headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY }
+    }).then(function (r) {
+      if (!r.ok) throw new Error('bad status');
+      return r.json();
+    }).then(function (rows) {
+      var s = rows && rows[0];
+      if (!s) return;
+      if (s.site_name) {
+        Array.prototype.forEach.call(document.querySelectorAll('.brand-text'), function (el) { el.textContent = s.site_name; });
+        document.title = document.title.replace('لايف كورة', s.site_name);
+      }
+      if (s.tagline) {
+        var note = document.querySelector('.foot-note');
+        if (note) note.textContent = s.tagline;
+      }
+      if (s.contact_line) {
+        var prose = document.querySelectorAll('.prose p, .prose li');
+        Array.prototype.forEach.call(prose, function (el) {
+          if (el.textContent.indexOf('amre4036@gmail.com') >= 0 && !el.hasAttribute('data-lk-contact')) {
+            el.setAttribute('data-lk-contact', '1');
+            el.textContent = s.contact_line;
+          }
+        });
+      }
+      if (s.live_enabled === false) {
+        Array.prototype.forEach.call(document.querySelectorAll('a[href$="/live/"]'), function (a) {
+          var li = a.closest('li, nav a');
+          var item = a.closest('li') || a;
+          item.style.display = 'none';
+          if (li && li.parentNode && li.parentNode.children.length === 1) li.parentNode.style.display = 'none';
+        });
+        var liveMain = document.querySelector('main .live-row');
+        if (liveMain) {
+          var wrap = document.querySelector('main .wrap');
+          if (wrap) {
+            wrap.textContent = '';
+            var p = document.createElement('p');
+            p.className = 'muted';
+            p.style.padding = '30px 0';
+            p.textContent = 'قسم «بث مباشر» متوقف حالياً.';
+            wrap.appendChild(p);
+          }
+        }
+      }
+    }).catch(function () {});
+  }
+
+  // 5) news: owner-written items appended, hidden generated items removed
+  function applyNews() {
+    var list = document.querySelector('.news-list');
+    if (!list) return Promise.resolve();
+    var db = fetch(SB_URL + '/rest/v1/news?select=title,body,created_at&source=eq.manual&hidden=eq.false&order=created_at.desc', {
+      cache: 'no-store',
+      headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY }
+    }).then(function (r) { if (!r.ok) throw new Error('bad status'); return r.json(); }).catch(function () { return []; });
+    var hid = fetch(SB_URL + '/rest/v1/news_hidden?select=key,hidden', {
+      cache: 'no-store',
+      headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY }
+    }).then(function (r) { if (!r.ok) throw new Error('bad status'); return r.json(); }).catch(function () { return []; });
+    return Promise.all([db, hid]).then(function (res) {
+      (res[1] || []).forEach(function (h) {
+        if (h.hidden === false) return;
+        var el = document.getElementById(h.key);
+        if (el) el.style.display = 'none';
+      });
+      (res[0] || []).forEach(function (it) {
+        var art = document.createElement('article');
+        art.className = 'card card-pad news-item';
+        var kick = document.createElement('div');
+        kick.className = 'news-kicker';
+        kick.textContent = 'من الموقع';
+        var h2 = document.createElement('h2');
+        h2.className = 'news-title';
+        h2.textContent = it.title;
+        var body = document.createElement('div');
+        body.className = 'news-body';
+        body.style.whiteSpace = 'pre-line';
+        body.textContent = it.body;
+        art.appendChild(kick); art.appendChild(h2); art.appendChild(body);
+        list.insertBefore(art, list.firstChild);
+      });
+    });
+  }
+
   if ('requestIdleCallback' in window) {
-    requestIdleCallback(function () { hydrateBroadcasts(); refreshMatches(); refreshTable(); }, { timeout: 2500 });
+    requestIdleCallback(function () { hydrateBroadcasts(); refreshMatches(); refreshTable(); applySettings(); applyNews(); }, { timeout: 2500 });
   } else {
-    setTimeout(function () { hydrateBroadcasts(); refreshMatches(); refreshTable(); }, 1200);
+    setTimeout(function () { hydrateBroadcasts(); refreshMatches(); refreshTable(); applySettings(); applyNews(); }, 1200);
   }
 })();
