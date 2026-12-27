@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khedmetak-eg.github.io/livekora/sitemap.xml
