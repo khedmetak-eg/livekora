@@ -350,6 +350,13 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 .live-row .lr-top { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
 .live-row .lr-teams { font-weight: 600; font-size: 14.5px; }
 .live-row .lr-foot { display: flex; align-items: center; gap: 10px; margin-top: 2px; }
+
+/* admin status */
+.admin-status { margin: 10px 0; padding: 10px 12px; border-radius: 10px; font-size: 14px; line-height: 1.7; }
+.admin-status.ok { background: var(--green-soft); color: var(--green-d); }
+.admin-status.bad { background: #fdecec; color: #8a1f1f; }
+.admin-status.warn { background: #fdf5e6; color: #7a4b00; }
+.admin-status ul { margin: 6px 0 0; padding-inline-start: 1.1em; }
 </style>
 <meta name="robots" content="noindex,nofollow">
 
@@ -368,21 +375,21 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   <p>هذه الصفحة لا تحفظ شيئاً بنفسها. عدّل الروابط هنا، اضغط «توليد الملف»، ثم انسخ الناتج والصقه في ملف <code>data/broadcasts.json</code> على GitHub. بعد الحفظ تنعكس التغييرات على الموقع خلال دقيقة، بدون أي إعادة بناء.</p>
   <p class="small muted">ضع روابط رسمية فقط: القناة أو المنصة التي تملك حقوق العرض في مصر/الشرق الأوسط. أي رابط بث غير مرخّص يعرّض الموقع والإعلانات للإيقاف.</p>
   <div id="editor">
-    <div class="card card-pad" style="margin-bottom:10px" data-slug="coventry-chelsea-2026-12-27">
+    <div class="card card-pad" style="margin-bottom:10px" data-slug="coventry-chelsea-2026-12-27" data-name="كوفنتري سيتي × تشيلسي">
         <div style="font-weight:600;margin-bottom:4px">كوفنتري سيتي × تشيلسي</div>
         <div class="muted small" style="margin-bottom:8px">الدوري الإنجليزي الممتاز · 2026-12-27 · 14:00</div>
         <label class="small" style="display:block">القناة
           <input class="ch" style="width:100%;padding:7px;margin:3px 0 8px;border:1px solid var(--line);border-radius:8px" value="" placeholder="beIN Sports 1"></label>
         <label class="small" style="display:block">الرابط الرسمي
           <input class="url" dir="ltr" style="width:100%;padding:7px;margin:3px 0;border:1px solid var(--line);border-radius:8px" value="" placeholder="https://..."></label>
-      </div><div class="card card-pad" style="margin-bottom:10px" data-slug="man-united-nottm-forest-2026-12-27">
+      </div><div class="card card-pad" style="margin-bottom:10px" data-slug="man-united-nottm-forest-2026-12-27" data-name="مانشستر يونايتد × نوتنغهام فورست">
         <div style="font-weight:600;margin-bottom:4px">مانشستر يونايتد × نوتنغهام فورست</div>
         <div class="muted small" style="margin-bottom:8px">الدوري الإنجليزي الممتاز · 2026-12-27 · 16:30</div>
         <label class="small" style="display:block">القناة
           <input class="ch" style="width:100%;padding:7px;margin:3px 0 8px;border:1px solid var(--line);border-radius:8px" value="" placeholder="beIN Sports 1"></label>
         <label class="small" style="display:block">الرابط الرسمي
           <input class="url" dir="ltr" style="width:100%;padding:7px;margin:3px 0;border:1px solid var(--line);border-radius:8px" value="" placeholder="https://..."></label>
-      </div><div class="card card-pad" style="margin-bottom:10px" data-slug="crystal-palace-arsenal-2026-12-27">
+      </div><div class="card card-pad" style="margin-bottom:10px" data-slug="crystal-palace-arsenal-2026-12-27" data-name="كريستال بالاس × أرسنال">
         <div style="font-weight:600;margin-bottom:4px">كريستال بالاس × أرسنال</div>
         <div class="muted small" style="margin-bottom:8px">الدوري الإنجليزي الممتاز · 2026-12-27 · 19:00</div>
         <label class="small" style="display:block">القناة
@@ -392,27 +399,11 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       </div>
   </div>
   <p style="margin-top:16px"><button id="gen" type="button" style="padding:9px 18px;border:0;border-radius:999px;background:var(--green);color:#fff;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer">توليد الملف</button></p>
+  <div id="status" class="admin-status" role="status" aria-live="polite" style="display:none"></div>
   <textarea id="out" style="width:100%;min-height:200px;font-family:monospace;direction:ltr;font-size:12px;padding:10px;border:1px solid var(--line);border-radius:10px" spellcheck="false" placeholder="اضغط «توليد الملف» ثم انسخ الناتج"></textarea>
   <p><a href="https://github.com/khedmetak-eg/livekora/edit/main/data/broadcasts.json" target="_blank" rel="noopener">افتح ملف broadcasts.json على GitHub</a></p>
 </div></div>
-<script>
-(function(){
-  var box = document.getElementById('out');
-  document.getElementById('gen').addEventListener('click', function () {
-    var out = { _readme: "روابط المشاهدة الرسمية. المفتاح هو معرّف المباراة (نفسه في رابط صفحة المباراة). ضع channel اسم القناة و url رابط المشاهدة الرسمي فقط. أي مباراة بدون رابط تظهر برسالة: سيتم الإعلان عن القناة.", matches: {} };
-    var cards = document.querySelectorAll('#editor [data-slug]');
-    for (var i = 0; i < cards.length; i++) {
-      var slug = cards[i].getAttribute('data-slug');
-      var ch = cards[i].querySelector('.ch').value.trim();
-      var url = cards[i].querySelector('.url').value.trim();
-      if (url && !/^https?:///i.test(url)) { alert('الرابط لازم يبدأ بـ https:// — تم تجاهل: ' + url); continue; }
-      if (ch || url) out.matches[slug] = { channel: ch, url: url };
-    }
-    box.value = JSON.stringify(out, null, 2);
-    box.select();
-  });
-})();
-</script>
+<script src="/livekora/assets/admin.js" defer></script>
 </main>
 <footer class="site-foot">
   <div class="wrap foot-grid">
