@@ -11,7 +11,9 @@
     '.crest-xs{width:16px;height:16px}' +
     '.crest-lg{width:44px;height:44px}' +
     '.mh-team .crest-lg{width:52px;height:52px}' +
-    '.kickoff.is-score{font-weight:700;letter-spacing:.02em}' +
+    '.kickoff.is-score,.lr-score,.fd-score{font-weight:700;letter-spacing:.02em;display:inline-block;direction:ltr;unicode-bidi:isolate}' +
+    '.mh-num{direction:ltr;unicode-bidi:isolate}' +
+    '.mh-num b{unicode-bidi:isolate}' +
     '.kickoff.is-live{color:#c62828}' +
     '.scorers-list{display:flex;flex-direction:column;gap:2px}' +
     '.scorers-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #eceee8}' +
@@ -146,6 +148,7 @@
       var s = fmtScore(m);
       if (!s || !ko) continue;
       if (ko.textContent.trim() !== s) { ko.textContent = s; changed = true; }
+      ko.setAttribute('dir', 'ltr');
       ko.classList.add('is-score');
       if (LIVE[m.status]) ko.classList.add('is-live');
       var chip = a.querySelector('.chip-live');
@@ -169,20 +172,30 @@
     var slug = slugFromMatchHref(path);
     var m = slug && D.matches ? D.matches[slug] : null;
     if (!m) return false;
+    num.setAttribute('dir', 'ltr');
     var s = fmtScore(m);
-    if (!s) return false;
-    var b = num.querySelectorAll('b');
-    if (b.length < 2) return false;
+    if (!s || !isStarted(m)) return false;
     var changed = false;
-    if (b[0].textContent.trim() !== String(m.home)) { b[0].textContent = m.home; changed = true; }
-    if (b[1].textContent.trim() !== String(m.away)) { b[1].textContent = m.away; changed = true; }
+    var b = num.querySelectorAll('b');
+    if (b.length >= 2) {
+      if (b[0].textContent.trim() !== String(m.home)) { b[0].textContent = m.home; changed = true; }
+      if (b[1].textContent.trim() !== String(m.away)) { b[1].textContent = m.away; changed = true; }
+    } else {
+      num.innerHTML = '<b>' + m.home + '</b><i>-</i><b>' + m.away + '</b>';
+      changed = true;
+    }
+    var vs = document.querySelector('.mh-vs');
+    if (vs) {
+      var label = LIVE[m.status] ? 'مباشر' : (DONE[m.status] ? 'انتهت' : '');
+      if (label && vs.textContent.trim() !== label) { vs.textContent = label; changed = true; }
+    }
     var hero = document.querySelector('.match-hero');
     if (LIVE[m.status] && hero && !hero.querySelector('.chip-live-now')) {
       var chip = document.createElement('span');
       chip.className = 'chip chip-live chip-live-now';
-      chip.textContent = m.minute ? 'مباشر · ' + m.minute + "'" : 'مباشر';
+      chip.textContent = 'مباشر';
       var meta = hero.querySelector('.mh-league');
-      if (meta) meta.appendChild(document.createTextNode(' · ')), meta.appendChild(chip);
+      if (meta) meta.appendChild(chip);
     }
     return changed;
   }
