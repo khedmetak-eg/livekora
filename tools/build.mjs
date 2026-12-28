@@ -232,6 +232,13 @@ const RIGHTS = {
 };
 const rightsFor = div => RIGHTS[div] || '';
 
+// ملعب كل نادي: من خريطة مجمّعة مسبقاً (ويكي بيانات، خاصية P115)، مش استعلام وقت البناء.
+// بننشر الملف زي ما هو في data/ عشان التطبيق يقرأ منه.
+let VENUES = {};
+try { VENUES = JSON.parse(fs.readFileSync('data/venues-wikidata.json', 'utf8')).venues || {}; } catch (e) { VENUES = {}; }
+const venueFor = slug => (VENUES[slug] && String(VENUES[slug]).trim()) || '';
+try { writeRaw('data/venues-wikidata.json', JSON.stringify({ source: 'wikidata', property: 'P115 home venue', venues: VENUES }, null, 1)); } catch (e) {}
+
 // القناة الناقلة تظهر كاسم فقط — مفيش أي رابط مشاهدة أو بث على الموقع
 const watchBlock = (m, compact) => {
   const slug = matchSlug(m);
@@ -641,8 +648,10 @@ function matchPage(m) {
   // Only rows we actually have data for. No blanks, no filler.
   const channel = channelFor(matchSlug(m), m.div);
   const kickoffIso = m.utcInstant || kickoffUtc(m.date, m.time, m.div);
+  const venue = venueFor(slugify(m.home));
   const factRows = [
     channel ? ['القناة الناقلة', esc(channel)] : null,
+    venue ? ['الملعب', esc(venue)] : null,
     refereeFor(m) ? ['الحكم', esc(refereeFor(m))] : null,
     matchdayFor(m) ? ['الجولة', esc(String(matchdayFor(m)))] : null,
   ].filter(Boolean);
@@ -965,6 +974,7 @@ for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
     kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), kickoff_iso: m.utcInstant || kickoffUtc(m.date, m.time, m.div),
     status: matchStatus(m),
     referee: refereeFor(m) || null, matchday: matchdayFor(m), channel: channelFor(matchSlug(m), m.div) || null,
+    venue: venueFor(slugify(m.home)) || null,
     score: m.played ? { home: m.hg, away: m.ag } : null,
     halftime: (m.hthg != null && m.htag != null) ? { home: m.hthg, away: m.htag } : null,
     stats: (m.hs != null || m.hxg != null) ? {

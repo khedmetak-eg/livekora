@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:52:19.288Z",
+ "generated_at": "2026-12-28T16:53:35.097Z",
  "season": "2026/27",
  "slug": "utrecht-heerenveen-2026-12-19",
  "league": {
@@ -31,6 +31,7 @@
  "referee": null,
  "matchday": null,
  "channel": null,
+ "venue": "Stadion Galgenwaard",
  "score": {
   "home": 0,
   "away": 0
