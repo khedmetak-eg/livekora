@@ -62,8 +62,8 @@ export function statusChip(match, today) {
   if (match.played) return '<span class="chip chip-done">انتهت</span>';
   if (match.date === today) return '<span class="chip chip-today">اليوم</span>';
   if (match.date > today) return '<span class="chip">قادمة</span>';
-  // past match with no result yet: show the kickoff time, no status claim
-  return '';
+  // past match with no result yet: say so, never imply it has not started
+  return '<span class="chip">النتيجة لم تُحدَّث بعد</span>';
 }
 
 export function matchRow(m, opts = {}) {
@@ -72,7 +72,7 @@ export function matchRow(m, opts = {}) {
   const tag = linked ? 'a' : 'div';
   const hrefAttr = linked ? ` href="/match/${matchSlug(m)}/"` : '';
   const scoreOrTime = m.played
-    ? `<span class="score"><b>${m.hg}</b><i>-</i><b>${m.ag}</b></span>`
+    ? `<span class="score" style="unicode-bidi:isolate"><b dir="ltr">${m.hg}</b><i>-</i><b dir="ltr">${m.ag}</b></span>`
     : `<span class="kickoff">${fmtTime12(m.timeCairo || m.time) || '—'}</span>`;
   const league = opts.league ? `<span class="match-league">${esc(opts.league)}</span>` : '';
   return `<${tag} class="match"${hrefAttr} data-home="${esc(m.home)}" data-away="${esc(m.away)}" data-date="${m.date}">

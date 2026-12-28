@@ -4,7 +4,7 @@ import { esc } from './render.mjs';
 function scoreLine(m) {
   const home = esc(teamAr(m.home));
   const away = esc(teamAr(m.away));
-  return `<li><b>${home}</b> <span class="score-inline"><b>${m.hg}</b><i>-</i><b>${m.ag}</b></span> <b>${away}</b></li>`;
+  return `<li><b>${home}</b> ${m.hg} مقابل ${m.ag} <b>${away}</b></li>`;
 }
 
 export function buildNews(leagues, today, todaysMatches) {

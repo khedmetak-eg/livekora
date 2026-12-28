@@ -106,6 +106,18 @@ const fixtures = loadFixtures()
   })
   .sort((a, b) => a.date.localeCompare(b.date) || (a.timeCairo || a.time || '').localeCompare(b.timeCairo || b.time || ''));
 
+// Fill results the season CSV has not published yet from the fast scores table.
+let fastScores = {};
+try { fastScores = JSON.parse(fs.readFileSync('data/open/scores.json', 'utf8')); } catch (e) { fastScores = {}; }
+let fastFilled = 0;
+for (const f of fixtures) {
+  const s = fastScores[matchSlug(f)];
+  if (!s || s.status !== 'FINISHED' || s.home === null || s.away === null) continue;
+  if (f.played) continue;
+  f.hg = s.home; f.ag = s.away; f.played = true; f.fromScores = true; fastFilled++;
+}
+if (fastFilled) console.error('results filled from scores table: ' + fastFilled);
+
 const upcoming = fixtures.filter(f => !f.played && f.date >= TODAY);
 // matches from the OpenLigaDB competitions: full season schedule, so upcoming comes from them
 const openPending = leagues.filter(l => l.open).flatMap(l => l.matches.filter(m => !m.played).map(m => ({ ...m, league: l })));
@@ -117,10 +129,21 @@ const pageDates = new Set();
 for (let i = 0; i <= 14; i++) pageDates.add(isoAdd(TODAY, -i));
 const generated = new Set();
 for (const f of upcoming) generated.add(matchSlug(f));
+// yesterday's and the day before's fixtures whose result has not landed yet still deserve a page
+for (const f of fixtures) if (!f.played && f.date >= isoAdd(TODAY, -2)) generated.add(matchSlug(f));
 for (const l of leagues) for (const m of l.matches) if (m.played && pageDates.has(m.date)) generated.add(matchSlug(m));
 
+const pendingRecent = fixtures.filter(f => !f.played && f.date >= isoAdd(TODAY, -2) && f.date < TODAY);
 const resultsAll = leagues.flatMap(l => l.matches.filter(m => m.played).map(m => ({ ...m, league: l })))
   .sort((a, b) => b.date.localeCompare(a.date));
+// matches whose result came from the fast scores table are not in the CSV yet: treat them
+// as results so they get pages, rows and a place in the results lists
+const fastPlayed = fixtures.filter(f => f.fromScores && f.played && pageDates.has(f.date))
+  .map(f => ({ ...f, league: leagueByDiv[f.div] }));
+for (const m of fastPlayed) generated.add(matchSlug(m));
+resultsAll.push(...fastPlayed);
+resultsAll.sort((a, b) => b.date.localeCompare(a.date));
+
 const latestResults = resultsAll.slice(0, 12);
 
 const todayMatches = [
@@ -283,6 +306,23 @@ write('matches/index.html', page({
   path: '/matches/', active: '/matches/', body: matchesBody,
 }));
 
+// ---------------------------------------------------------------- prune stale match pages
+// Match pages fall out of the window as days pass. Delete the ones this build did not
+// generate so the site never serves last week's fixture as if it were current.
+(function pruneMatchPages() {
+  const dir = path.join(DIST, 'match');
+  let entries = [];
+  try { entries = fs.readdirSync(dir, { withFileTypes: true }); } catch (e) { return; }
+  let removed = 0;
+  for (const e of entries) {
+    if (!e.isDirectory()) continue;
+    if (generated.has(e.name)) continue;
+    fs.rmSync(path.join(dir, e.name), { recursive: true, force: true });
+    removed++;
+  }
+  if (removed) console.error('pruned match pages: ' + removed);
+})();
+
 // ---------------------------------------------------------------- cups (OpenLigaDB)
 const CUP_ROUNDS_AR = {
   '1. Runde': 'الدور الأول', '2. Runde': 'الدور الثاني', 'Achtelfinale': 'دور الـ16',
@@ -308,7 +348,7 @@ for (const c of CUPS) {
     const rows = r.matches.map(m => `<tr>
         <td class="muted small" style="white-space:nowrap">${arDate(m.dateCairo)} · ${fmtTime12(m.timeCairo)}</td>
         <td class="team-cell">${esc(teamAr(m.home))} × ${esc(teamAr(m.away))}</td>
-        <td style="text-align:center">${m.played ? `<b>${m.hg} - ${m.ag}</b>` : '<span class="muted">—</span>'}</td>
+        <td style="text-align:center;white-space:nowrap">${m.played ? `<b>${m.hg} مقابل ${m.ag}</b>` : '<span class="muted">—</span>'}</td>
       </tr>`).join('');
     return `<section class="section">
     <div class="section-head"><h2>${esc(CUP_ROUNDS_AR[r.name] || r.name)}</h2><span class="muted small">${r.matches.length} مباراة</span></div>
@@ -430,7 +470,7 @@ for (const l of leagues) {
       <thead><tr><th>التاريخ</th><th class="team-cell">الخصم</th><th>النتيجة</th><th>الملعب</th></tr></thead>
       <tbody>${recent.map(x => `<tr><td>${arDate(x.date)}</td>
         <td class="team-cell"><a href="/team/${slugify(x.opp)}/">${esc(x.oppAr)}</a></td>
-        <td>${x.gf} - ${x.ga}</td><td class="muted">${x.home ? 'على أرضه' : 'خارج الأرض'}</td></tr>`).join('')}</tbody></table></div>`
+        <td style="white-space:nowrap">${x.gf} مقابل ${x.ga}</td><td class="muted">${x.home ? 'على أرضه' : 'خارج الأرض'}</td></tr>`).join('')}</tbody></table></div>`
       : '<div class="card card-pad muted">لا توجد نتائج مسجلة بعد.</div>';
 
     const body = `<div class="wrap">
@@ -480,11 +520,11 @@ function matchPage(m) {
   const hs = l.byTeam.get(m.home), as = l.byTeam.get(m.away);
   const played = m.played;
   const title = played
-    ? `${teamAr(m.home)} ${m.hg} - ${m.ag} ${teamAr(m.away)}`
+    ? `${teamAr(m.home)} ${m.hg} مقابل ${m.ag} ${teamAr(m.away)}`
     : `${teamAr(m.home)} × ${teamAr(m.away)} — ${arDate(m.date)}`;
 
   const summary = played
-    ? `<p>${m.hg === m.ag ? 'انتهت المباراة بالتعادل' : 'فاز ' + (m.hg > m.ag ? esc(teamAr(m.home)) : esc(teamAr(m.away)))} ${m.hg === m.ag ? esc(`${m.hg} - ${m.ag}`) : 'بنتيجة ' + Math.max(m.hg, m.ag) + ' - ' + Math.min(m.hg, m.ag)} في مباراة ${esc(l.ar)} أقيمت يوم ${arLongDate(m.date)}${m.hthg !== null && m.htag !== null ? '، وكان الشوط الأول قد انتهى ' + m.hthg + ' - ' + m.htag : ''}.</p>`
+    ? `<p>${m.hg === m.ag ? 'انتهت المباراة بالتعادل' : 'فاز ' + (m.hg > m.ag ? esc(teamAr(m.home)) : esc(teamAr(m.away)))} ${m.hg === m.ag ? esc(`${m.hg} مقابل ${m.ag}`) : 'بنتيجة ' + Math.max(m.hg, m.ag) + ' مقابل ' + Math.min(m.hg, m.ag)} في مباراة ${esc(l.ar)} أقيمت يوم ${arLongDate(m.date)}${m.hthg != null && m.htag != null ? '، وكان الشوط الأول قد انتهى ' + m.hthg + ' مقابل ' + m.htag : ''}.</p>`
     : `<p>مباراة في ${esc(l.ar)} تجمع ${esc(teamAr(m.home))} و${esc(teamAr(m.away))} يوم ${arLongDate(m.date)}${(m.timeCairo || m.time) ? ' الساعة ' + fmtTime12(m.timeCairo || m.time) : ''} بتوقيت القاهرة.${hs ? ' ' + esc(teamAr(m.home)) + ' في المركز ' + hs.rank + ' برصيد ' + hs.pts + ' نقطة،' : ''}${as ? ' و' + esc(teamAr(m.away)) + ' في المركز ' + as.rank + ' برصيد ' + as.pts + ' نقطة.' : ''}</p>`;
 
   const sideBox = (r, name) => r ? `<div class="stat"><div class="k">${esc(r.ar)}</div><div class="v">${r.rank}<span class="muted" style="font-size:13px;font-weight:500"> · ${r.pts} نقطة</span></div>
@@ -496,7 +536,7 @@ function matchPage(m) {
     <div class="mh-league"><a href="/league/${l.slug}/">${esc(l.ar)}</a> · ${arDate(m.date)}</div>
     <div class="mh-score">
       <div class="mh-team"><a href="/team/${slugify(m.home)}/">${monogram(m.home, 'mono-lg')}<span>${esc(teamAr(m.home))}</span></a></div>
-      <div>${played ? `<div class="mh-num"><b>${m.hg}</b><i>-</i><b>${m.ag}</b></div>` : `<div class="mh-num" style="font-size:22px">${fmtTime12(m.timeCairo || m.time) || '—'}</div><div class="mh-vs">${m.date === TODAY ? 'اليوم' : 'لم تبدأ'}</div>`}</div>
+      <div>${played ? `<div class="mh-num" style="unicode-bidi:isolate"><b dir="ltr">${m.hg}</b><i>-</i><b dir="ltr">${m.ag}</b></div>` : `<div class="mh-num" style="font-size:22px">${fmtTime12(m.timeCairo || m.time) || '—'}</div><div class="mh-vs">${m.date === TODAY ? 'اليوم' : (m.date < TODAY ? 'النتيجة لم تُحدَّث بعد' : 'لم تبدأ')}</div>`}</div>
       <div class="mh-team"><a href="/team/${slugify(m.away)}/">${monogram(m.away, 'mono-lg')}<span>${esc(teamAr(m.away))}</span></a></div>
     </div>
     <div class="mh-when">${arLongDate(m.date)}${(m.timeCairo || m.time) ? ' · ' + fmtTime12(m.timeCairo || m.time) + ' بتوقيت القاهرة' : ''}</div>
@@ -510,8 +550,8 @@ function matchPage(m) {
 
   <div class="section">${summary}</div>
 
-  ${played ? `<div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
-    <div class="small muted">${m.hs !== null && m.as !== null ? 'التسديدات: ' + m.hs + ' - ' + m.as + ' · ' : ''}${m.hst !== null && m.ast !== null ? 'على المرمى: ' + m.hst + ' - ' + m.ast + ' · ' : ''}${m.hc !== null && m.ac !== null ? 'الركنيات: ' + m.hc + ' - ' + m.ac : ''}</div></div>` : ''}
+  ${played && (m.hs != null || m.hst != null || m.hc != null) ? `<div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
+    <div class="small muted">${m.hs != null && m.as != null ? 'التسديدات: ' + m.hs + ' مقابل ' + m.as + ' · ' : ''}${m.hst != null && m.ast != null ? 'على المرمى: ' + m.hst + ' مقابل ' + m.ast + ' · ' : ''}${m.hc != null && m.ac != null ? 'الركنيات: ' + m.hc + ' مقابل ' + m.ac : ''}</div></div>` : ''}
 
   <section class="section">
     <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>
@@ -519,7 +559,7 @@ function matchPage(m) {
       ${[hs, as].filter(Boolean).map(r => `<div class="card card-pad">
         <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">${monogram(r.name, 'mono-xs')}<b>${esc(r.ar)}</b>${formDots(r.form5)}</div>
         ${r.results.slice(-5).reverse().map(x => `<div class="fr-row"><span class="fr-res fr-${x.res.toLowerCase()}">${x.res === 'W' ? 'ف' : x.res === 'D' ? 'ت' : 'خ'}</span>
-          <span class="tn">${esc(x.oppAr)}</span><b dir="ltr">${x.gf} - ${x.ga}</b><span class="muted small">${x.home ? 'أرضه' : 'خارج'}</span></div>`).join('')}
+          <span class="tn">${esc(x.oppAr)}</span><b>${x.gf} مقابل ${x.ga}</b><span class="muted small">${x.home ? 'أرضه' : 'خارج'}</span></div>`).join('')}
       </div>`).join('')}
     </div>
   </section>
@@ -542,6 +582,8 @@ function matchPage(m) {
 }
 
 for (const f of upcoming) matchPage(f);
+for (const f of pendingRecent) matchPage(f);
+for (const f of fastPlayed) matchPage(f);
 for (const l of leagues) for (const m of l.matches) if (m.played && pageDates.has(m.date)) matchPage({ ...m, league: l });
 
 // ---------------------------------------------------------------- articles
@@ -697,7 +739,7 @@ for (const l of leagues) {
 
 const WIN_FROM = isoAdd(TODAY, -7), WIN_TO = isoAdd(TODAY, 14);
 const byDate = {};
-for (const m of [...resultsAll, ...upcoming]) {
+for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
   if (m.date < WIN_FROM || m.date > WIN_TO) continue;
   (byDate[m.date] = byDate[m.date] || []).push(m);
 }
@@ -726,7 +768,7 @@ const watchOf = (m) => {
   return b && b.url ? { channel: b.channel || '', url: b.url } : null;
 };
 
-for (const m of [...resultsAll, ...upcoming]) {
+for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
   if (!generated.has(matchSlug(m))) continue;
   const l = m.league;
   writeRaw(`data/matches/${matchSlug(m)}.json`, JSON.stringify({
@@ -736,8 +778,8 @@ for (const m of [...resultsAll, ...upcoming]) {
     date: m.date, kickoff: m.timeCairo || m.time || '', kickoff_display: fmtTime12(m.timeCairo || m.time),
     kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), status: matchStatus(m),
     score: m.played ? { home: m.hg, away: m.ag } : null,
-    halftime: (m.hthg !== null && m.hthg !== undefined && m.htag !== null) ? { home: m.hthg, away: m.htag } : null,
-    stats: (m.hs !== null && m.hs !== undefined) ? { shots: { home: m.hs, away: m.as }, on_target: { home: m.hst, away: m.ast }, corners: { home: m.hc, away: m.ac } } : null,
+    halftime: (m.hthg != null && m.htag != null) ? { home: m.hthg, away: m.htag } : null,
+    stats: (m.hs != null && m.hst != null) ? { shots: { home: m.hs, away: m.as }, on_target: { home: m.hst, away: m.ast }, corners: { home: m.hc, away: m.ac } } : null,
     watch: watchOf(m),
     url: `${SITE.url}/match/${matchSlug(m)}/`,
   }, null, 1));
@@ -817,6 +859,45 @@ fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `<url><loc>${SITE.url}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n')}
 </urlset>`);
+
+// ---------------------------------------------------------------- prose guard
+// A score written as "3 - 1" inside an Arabic sentence reads backwards. Fail loudly.
+try {
+  const { execFileSync } = await import('node:child_process');
+  execFileSync(process.execPath, ['scripts/news-prose.mjs', '--check'], { stdio: 'inherit', cwd: DIST });
+} catch (e) {
+  console.error('prose check failed: a score inside Arabic text still uses a dash');
+  process.exitCode = 1;
+}
+
+// ---------------------------------------------------------------- keep tools/ in step
+// CI builds from tools/, so the copy there must always be this exact source. Syncing at the
+// end of every build means the published builder can never drift from what produced the pages.
+try {
+  const srcFiles = [['build.mjs', 'build.mjs'], ['fetch-data.mjs', 'fetch-data.mjs']];
+  for (const [from, to] of srcFiles) {
+    if (fs.existsSync(from)) {
+      fs.mkdirSync(path.join(DIST, 'tools'), { recursive: true });
+      fs.copyFileSync(from, path.join(DIST, 'tools', to));
+    }
+  }
+  for (const f of fs.readdirSync('lib')) {
+    if (!f.endsWith('.mjs')) continue;
+    fs.mkdirSync(path.join(DIST, 'tools/lib'), { recursive: true });
+    fs.copyFileSync(path.join('lib', f), path.join(DIST, 'tools/lib', f));
+  }
+  const copyTree = (from, to) => {
+    fs.mkdirSync(to, { recursive: true });
+    for (const e of fs.readdirSync(from, { withFileTypes: true })) {
+      const a = path.join(from, e.name), b = path.join(to, e.name);
+      if (e.isDirectory()) copyTree(a, b);
+      else fs.copyFileSync(a, b);
+    }
+  };
+  if (fs.existsSync('static')) copyTree('static', path.join(DIST, 'tools/static'));
+} catch (e) {
+  console.error('tools sync failed: ' + e.message);
+}
 
 const toml = ['[build]', '  publish = "."', '', '[functions]', '  directory = "netlify/functions"', ''];
 for (const l of leagues) {

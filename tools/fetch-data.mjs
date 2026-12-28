@@ -57,5 +57,40 @@ for (const [shortcut, name] of OPEN) {
   }
 }
 
+
+// Scores land in Supabase minutes after full time, well before the season CSV catches up.
+// Build-time snapshot only: the pages never call Supabase themselves.
+const SB_URL = 'https://kcflbapeptqeqfbpttcd.supabase.co';
+const SB_KEY = 'sb_publishable_BMoO80qwoOzTt18sOSxB3w_zaXuZ_yX';
+try {
+  const r = await fetch(`${SB_URL}/rest/v1/fd_scores?select=slug,status,home,away,utc_date`, {
+    headers: { apikey: SB_KEY, authorization: `Bearer ${SB_KEY}` },
+    signal: AbortSignal.timeout(30000),
+  });
+  if (!r.ok) throw new Error(String(r.status));
+  const rows = await r.json();
+  const map = {};
+  for (const row of rows) if (row && row.slug) map[row.slug] = row;
+  fs.writeFileSync('data/open/scores.json', JSON.stringify(map));
+  report.scores = Object.keys(map).length;
+} catch (e) {
+  report.failed.push('scores: ' + e.message);
+}
+try {
+  const r = await fetch(`${SB_URL}/rest/v1/fd_state?id=eq.1&select=fired_at`, {
+    headers: { apikey: SB_KEY, authorization: `Bearer ${SB_KEY}` },
+    signal: AbortSignal.timeout(20000),
+  });
+  if (r.ok) {
+    const rows = await r.json();
+    if (rows && rows[0] && rows[0].fired_at) {
+      fs.writeFileSync('data/open/state.json', JSON.stringify({ fired_at: rows[0].fired_at }));
+      report.sourceCheckedAt = rows[0].fired_at;
+    }
+  }
+} catch (e) {
+  report.failed.push('state: ' + e.message);
+}
+
 console.log(JSON.stringify(report));
 if (report.failed.length) process.exitCode = 1;
