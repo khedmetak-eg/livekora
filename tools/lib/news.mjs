@@ -31,7 +31,7 @@ export function buildNews(leagues, today, todaysMatches) {
     const topScorer = [...round].sort((a, b) => (b.hg + b.ag) - (a.hg + a.ag))[0];
     const goals = round.reduce((s, m) => s + m.hg + m.ag, 0);
 
-    const notable = topScorer ? `${esc(teamAr(topScorer.home))} و${esc(teamAr(topScorer.away))} قدّما أعلى نتيجة في الجولة (${topScorer.hg}-${topScorer.ag})` : '';
+    const notable = topScorer ? `${esc(teamAr(topScorer.home))} و${esc(teamAr(topScorer.away))} قدّما أعلى نتيجة في الجولة (${topScorer.hg} مقابل ${topScorer.ag})` : '';
 
     items.push({
       id: `${l.div.toLowerCase()}-round-${lastDate}`,
