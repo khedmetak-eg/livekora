@@ -29,6 +29,14 @@ jobs:
       - name: fetch sources
         working-directory: build
         run: node fetch-data.mjs
+      - name: lineups
+        # A missing lineup is not a reason to stop publishing scores: this step never
+        # fails the run. The key lives in the repository secret, never in this file.
+        continue-on-error: true
+        working-directory: build/dist
+        env:
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
+        run: node scripts/lineups-build.mjs
       - name: build pages and data
         working-directory: build
         env:
