@@ -11,13 +11,9 @@
     '.crest-xs{width:16px;height:16px}' +
     '.crest-lg{width:44px;height:44px}' +
     '.mh-team .crest-lg{width:52px;height:52px}' +
-    '.kickoff.is-score,.lr-score,.fd-score{font-weight:700;letter-spacing:.02em;display:inline-block;direction:ltr;unicode-bidi:isolate}' +
-    '.mh-num{direction:ltr;unicode-bidi:isolate}' +
-    '.mh-score{direction:ltr}' +
-    '.mh-team{direction:rtl}' +
-    '.match-teams{direction:ltr}' +
-    '.match-teams .side{direction:rtl}' +
-    '.mh-num b{unicode-bidi:isolate}' +
+    '.kickoff.is-score,.lr-score{font-weight:700;display:inline-flex;align-items:center;gap:5px;direction:rtl}' +
+    '.kickoff.is-score i,.lr-score i{font-style:normal;font-weight:400;color:#8a8f84}' +
+    '.kickoff.is-score span,.lr-score span{unicode-bidi:isolate}' +
     '.kickoff.is-live{color:#c62828}' +
     '.scorers-list{display:flex;flex-direction:column;gap:2px}' +
     '.scorers-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #eceee8}' +
@@ -127,6 +123,24 @@
     }
   }
 
+  // home number, dash, away number as separate elements: in the RTL flow the
+  // home number lands next to the home team, so no bidi reordering can swap them
+  function paintScore(el, m, prefix) {
+    el.textContent = '';
+    if (prefix) el.appendChild(document.createTextNode(prefix));
+    var h = document.createElement('span');
+    h.className = 'sc-home';
+    h.textContent = m.home;
+    var d = document.createElement('i');
+    d.textContent = '-';
+    var a = document.createElement('span');
+    a.className = 'sc-away';
+    a.textContent = m.away;
+    el.appendChild(h);
+    el.appendChild(d);
+    el.appendChild(a);
+  }
+
   function fmtScore(m) {
     if (!m || m.home === null || m.away === null || m.home === undefined) return null;
     return m.home + ' - ' + m.away;
@@ -151,8 +165,7 @@
       var ko = a.querySelector('.kickoff');
       var s = fmtScore(m);
       if (!s || !ko) continue;
-      if (ko.textContent.trim() !== s) { ko.textContent = s; changed = true; }
-      ko.setAttribute('dir', 'ltr');
+      if (ko.getAttribute('data-sc') !== s) { paintScore(ko, m); ko.setAttribute('data-sc', s); changed = true; }
       ko.classList.add('is-score');
       if (LIVE[m.status]) ko.classList.add('is-live');
       var chip = a.querySelector('.chip-live');
@@ -176,7 +189,6 @@
     var slug = slugFromMatchHref(path);
     var m = slug && D.matches ? D.matches[slug] : null;
     if (!m) return false;
-    num.setAttribute('dir', 'ltr');
     var s = fmtScore(m);
     if (!s || !isStarted(m)) return false;
     var changed = false;
@@ -223,7 +235,8 @@
         badge.style.marginInlineStart = '8px';
         teams.appendChild(badge);
       }
-      badge.textContent = ' · ' + s;
+      badge.setAttribute('data-sc', s);
+      paintScore(badge, m, ' · ');
     }
   }
 
