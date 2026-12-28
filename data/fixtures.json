@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:46:46.034Z",
+ "generated_at": "2026-12-28T22:50:17.632Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -860,7 +860,7 @@
      "kickoff_display": "10:45 م",
      "kickoff_local": "20:45",
      "kickoff_local_display": "8:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 3,
       "away": 1
