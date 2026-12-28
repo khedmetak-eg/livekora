@@ -116,6 +116,62 @@ async function dayMatches(day) {
 // Player portraits: the lineup payload carries ids only, so the image comes from the
 // player endpoint and is cached by id across runs. A player fetched once is reused for
 // every later match, so a normal run costs a handful of calls. No image, no field.
+// Portraits are mirrored into the site instead of hot-linked: the CDN sends no
+// Access-Control-Allow-Origin, so a cross-origin <img> cannot be painted by the
+// web build and every face falls back to a number disc. Files live in
+// assets/players/<player id>.webp and the lineup file carries the site URL.
+const SITE_ORIGIN = process.env.SITE_ORIGIN || 'https://khedmetak-eg.github.io/livekora';
+const PORTRAIT_DIR = path.join(ROOT, 'assets/players');
+const PORTRAIT_MAX = 800;        // hard cap, whatever the ages say
+const PORTRAIT_KEEP_DAYS = 30;   // a face nobody has needed for this long can go
+const seenPlayers = new Set();
+
+async function mirrorPortrait(id, cdnUrl) {
+  if (!id || !cdnUrl) return null;
+  const file = path.join(PORTRAIT_DIR, `${id}.webp`);
+  const url = `${SITE_ORIGIN}/assets/players/${id}.webp`;
+  if (!fs.existsSync(file)) {
+    try {
+      const res = await fetch(cdnUrl, { signal: AbortSignal.timeout(20000) });
+      if (!res.ok) throw new Error(`cdn ${res.status}`);
+      const type = res.headers.get('content-type') || '';
+      if (!type.startsWith('image/')) throw new Error(`not an image (${type})`);
+      const buf = Buffer.from(await res.arrayBuffer());
+      if (buf.length < 512) throw new Error(`too small (${buf.length} bytes)`);
+      fs.mkdirSync(PORTRAIT_DIR, { recursive: true });
+      fs.writeFileSync(file, buf);
+    } catch (e) {
+      console.error(`portrait ${id}: ${e.message}`);
+      return fs.existsSync(file) ? url : null;
+    }
+  }
+  return url;
+}
+
+function prunePortraits() {
+  let files = [];
+  try { files = fs.readdirSync(PORTRAIT_DIR); } catch (e) { return; }
+  const cutoff = Date.now() - PORTRAIT_KEEP_DAYS * 86400000;
+  const kept = [];
+  let removed = 0;
+  for (const f of files) {
+    if (!f.endsWith('.webp')) continue;
+    const id = f.slice(0, -5);
+    const full = path.join(PORTRAIT_DIR, f);
+    let lastSeen = 0;
+    try { lastSeen = fs.statSync(full).mtimeMs; } catch (e) { continue; }
+    const stamp = Date.parse((playerCache[id] && playerCache[id].seen) || '');
+    if (stamp) lastSeen = Math.max(lastSeen, stamp);
+    if (!seenPlayers.has(id) && lastSeen < cutoff) { fs.rmSync(full, { force: true }); removed++; continue; }
+    kept.push({ full, lastSeen });
+  }
+  if (kept.length > PORTRAIT_MAX) {
+    kept.sort((a, b) => a.lastSeen - b.lastSeen);
+    for (const k of kept.slice(0, kept.length - PORTRAIT_MAX)) { fs.rmSync(k.full, { force: true }); removed++; }
+  }
+  if (removed) console.log('pruned portraits:', removed);
+}
+
 const CACHE_FILE = path.join(DATA, 'lineup-players.json');
 let playerCache = {};
 try { playerCache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8')).players || {}; } catch (e) { playerCache = {}; }
@@ -191,7 +247,13 @@ for (const [code, fixtures] of Object.entries(byLeague)) {
       if (!sd) continue;
       for (const pl of (sd.starters || []).concat(sd.subs || [])) {
         const img = await portrait(pl.id);
-        if (img) pl.image_url = img;
+        if (!img) continue;
+        if (pl.id) {
+          seenPlayers.add(pl.id);
+          if (playerCache[pl.id]) playerCache[pl.id].seen = out.updated;
+        }
+        const site = await mirrorPortrait(pl.id, img);
+        if (site) pl.image_url = site;
       }
     }
     out.matches[f.slug] = { match_id: best.id, kickoff: f.m.utcDate, home, away };
@@ -202,6 +264,7 @@ for (const [code, fixtures] of Object.entries(byLeague)) {
 console.log(report0.concat(report).join('\n'));
 console.log(`fixtures in window: ${upcoming.length}, written: ${Object.keys(out.matches).length}`);
 if (!DRY) {
+  prunePortraits();
   fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
   fs.writeFileSync(CACHE_FILE, JSON.stringify({ updated: out.updated, players: playerCache }, null, 1));
   console.log('wrote', OUT, '| new player calls:', newPlayerCalls);

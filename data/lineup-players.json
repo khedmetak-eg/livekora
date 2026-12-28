@@ -3,151 +3,188 @@
  "players": {
   "p_4bDDbd": {
    "name": "Goncalo Tabuaco",
-   "image_url": "https://cdn.pitchapi.dev/images/players/191a28f1bc8b71fb0d98e4fbe21310449971b36c25899a90dab6ba1d6d1d4807.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/191a28f1bc8b71fb0d98e4fbe21310449971b36c25899a90dab6ba1d6d1d4807.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0ltc1C": {
    "name": "Igor Julião",
-   "image_url": "https://cdn.pitchapi.dev/images/players/9aac8928f50c89faa984445676e73eda6044ca9ee8487d50617511f165c2381b.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/9aac8928f50c89faa984445676e73eda6044ca9ee8487d50617511f165c2381b.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_3nLcTt": {
    "name": "Rafael Fernandes",
-   "image_url": "https://cdn.pitchapi.dev/images/players/b776ebf7876aaf0ff0d98f36023b9ca493c66948997087d9fbdf233791c5e7e1.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/b776ebf7876aaf0ff0d98f36023b9ca493c66948997087d9fbdf233791c5e7e1.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_3LG72C": {
    "name": "Romain Correia",
-   "image_url": "https://cdn.pitchapi.dev/images/players/dea149fd902b4968fa6f4124c1de4854ed7f06903b3ca44a8c348b24136343d4.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/dea149fd902b4968fa6f4124c1de4854ed7f06903b3ca44a8c348b24136343d4.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_2SFqDa": {
    "name": "Paulo Henrique",
-   "image_url": "https://cdn.pitchapi.dev/images/players/ee4492f78f5420a585ca29887416b1a45fceef44a524f306d65a0ed491d5af57.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/ee4492f78f5420a585ca29887416b1a45fceef44a524f306d65a0ed491d5af57.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0GNCk3": {
    "name": "Maxime Dominguez",
-   "image_url": "https://cdn.pitchapi.dev/images/players/01d87ee1727134a9cc9ea1e67470b1b7c53af4464edcb184a3354d1bf2822826.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/01d87ee1727134a9cc9ea1e67470b1b7c53af4464edcb184a3354d1bf2822826.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_4GEQe0": {
    "name": "Vladan Danilović",
-   "image_url": "https://cdn.pitchapi.dev/images/players/197c4794917dbdf736c551a598abd3d2f0f811ac453d122dff2e21d22e278682.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/197c4794917dbdf736c551a598abd3d2f0f811ac453d122dff2e21d22e278682.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_3B9M3Y": {
    "name": "Simo Bouzaidi",
-   "image_url": "https://cdn.pitchapi.dev/images/players/c6b46597eeef3d04245e8c122ad2b4836bcf53a1b71a2f7f4dc0202fc3cf0fe6.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/c6b46597eeef3d04245e8c122ad2b4836bcf53a1b71a2f7f4dc0202fc3cf0fe6.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_2cSySH": {
    "name": "Martín Tejón",
-   "image_url": "https://cdn.pitchapi.dev/images/players/26fbffc4803aa31d2f513cb66c6f542a668de27e52bb66d3cf2dd8ce88531402.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/26fbffc4803aa31d2f513cb66c6f542a668de27e52bb66d3cf2dd8ce88531402.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_43nER9": {
    "name": "Samuel Bamba",
-   "image_url": "https://cdn.pitchapi.dev/images/players/ee4b5f9ae032a4cff566b5b5ebef58ef2e26631b4490e0e90b0c0dfa56758b61.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/ee4b5f9ae032a4cff566b5b5ebef58ef2e26631b4490e0e90b0c0dfa56758b61.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0sO3u6": {
    "name": "Adrián Butzke",
-   "image_url": "https://cdn.pitchapi.dev/images/players/9dbeb80ef0a2179bf5bdd0a7dda2d2c2d80fee709b2cf931c227bc6dd6fb20af.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/9dbeb80ef0a2179bf5bdd0a7dda2d2c2d80fee709b2cf931c227bc6dd6fb20af.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_3db61n": {
    "name": "Raphael Guzzo",
-   "image_url": "https://cdn.pitchapi.dev/images/players/892ecd5db5671fbeee383e02068f06e8ec0e311bddd39a13133167bf9853753f.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/892ecd5db5671fbeee383e02068f06e8ec0e311bddd39a13133167bf9853753f.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_2VVCzw": {
    "name": "Maurice Boakye",
-   "image_url": "https://cdn.pitchapi.dev/images/players/36e4a92526bc5e328c810ee9cf30406db6a0fd4c8dfbf877b32cbf33db3c2b4d.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/36e4a92526bc5e328c810ee9cf30406db6a0fd4c8dfbf877b32cbf33db3c2b4d.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_3XjHI4": {
    "name": "Nathanael Ogbeta",
-   "image_url": "https://cdn.pitchapi.dev/images/players/37ed3e4f480f6b6697639573ec1e0db2482894f4e4dcbb66c2a13f45bca876b8.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/37ed3e4f480f6b6697639573ec1e0db2482894f4e4dcbb66c2a13f45bca876b8.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_02x3uq": {
    "name": "Tomás Tavares",
-   "image_url": "https://cdn.pitchapi.dev/images/players/c3453eab15c69c819d11ce7a546aa9979514dbadf6f3148e20eb303bf5ecb446.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/c3453eab15c69c819d11ce7a546aa9979514dbadf6f3148e20eb303bf5ecb446.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_3kmBV9": {
    "name": "Mons Bassouamina",
-   "image_url": "https://cdn.pitchapi.dev/images/players/edaac42e95b685bb1354bbd767e4134d3d5c8b14f42e5817dd39fbd1b71cae1b.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/edaac42e95b685bb1354bbd767e4134d3d5c8b14f42e5817dd39fbd1b71cae1b.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0uS2XE": {
    "name": "Alfonso Pastor",
-   "image_url": "https://cdn.pitchapi.dev/images/players/26c53fc0e8c24f100b379eee6cacf0e51284830ceb47a951036ea84bf8f8c052.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/26c53fc0e8c24f100b379eee6cacf0e51284830ceb47a951036ea84bf8f8c052.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_436TdG": {
    "name": "Francisco Vieites",
-   "image_url": "https://cdn.pitchapi.dev/images/players/9ff5211f6501179ae9b059f8ed0bf783833052785411be78699a5e7c512cf8a1.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/9ff5211f6501179ae9b059f8ed0bf783833052785411be78699a5e7c512cf8a1.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_3NlXa1": {
    "name": "Gábor Szalai",
-   "image_url": "https://cdn.pitchapi.dev/images/players/ff1a18fbe5fa061f3176d3d5b32c6a0d4688f947ca4777d4028699ceff278047.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/ff1a18fbe5fa061f3176d3d5b32c6a0d4688f947ca4777d4028699ceff278047.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_4e965e": {
    "name": "Nilton Varela",
-   "image_url": "https://cdn.pitchapi.dev/images/players/d670d069c75ae1063a6fba3d0e6c480ea08e49ee932c7507c5d014480752d8a1.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/d670d069c75ae1063a6fba3d0e6c480ea08e49ee932c7507c5d014480752d8a1.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_4967ff": {
    "name": "Israel Isaac Ayuma",
-   "image_url": "https://cdn.pitchapi.dev/images/players/9a5544c991d94fe168540a68ef37e8e2aa804d745292b1a64b1d6a31c519f3fd.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/9a5544c991d94fe168540a68ef37e8e2aa804d745292b1a64b1d6a31c519f3fd.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_2T7GoF": {
    "name": "Rodrigo Andrade",
-   "image_url": "https://cdn.pitchapi.dev/images/players/841ceea20737a7a57a8c9a450b2e8474db36785776f016288c3c0c8fff643e93.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/841ceea20737a7a57a8c9a450b2e8474db36785776f016288c3c0c8fff643e93.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_2FBo5h": {
    "name": "Bryan Limbombe",
-   "image_url": "https://cdn.pitchapi.dev/images/players/a6f93218522bb8a000728dd36d670ec27ef662ea85a04aa7c1373ab9a039a979.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/a6f93218522bb8a000728dd36d670ec27ef662ea85a04aa7c1373ab9a039a979.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0r5syT": {
    "name": "Bernardo Fontes",
-   "image_url": "https://cdn.pitchapi.dev/images/players/10c0d52ce4e71bad2e9f9c1dff39cd250815699da63036b039a25771aa268826.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/10c0d52ce4e71bad2e9f9c1dff39cd250815699da63036b039a25771aa268826.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0GgjIk": {
    "name": "Víctor Gómez",
-   "image_url": "https://cdn.pitchapi.dev/images/players/6c8a180029480716600a44ba6254d1ac878921de25144170f596968b011694c6.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/6c8a180029480716600a44ba6254d1ac878921de25144170f596968b011694c6.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_19nEZs": {
    "name": "Sergio Barcia",
-   "image_url": "https://cdn.pitchapi.dev/images/players/9f3301839a2e566f4a7200318cc8ef24779e961e104d71be6a51efcea61d97d6.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/9f3301839a2e566f4a7200318cc8ef24779e961e104d71be6a51efcea61d97d6.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_1ay8JS": {
    "name": "Adrian Bajrami",
-   "image_url": "https://cdn.pitchapi.dev/images/players/b664d3c332b80a1ba8f9ab7767fae268afee7527cd22a7eb19aef800183f93ed.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/b664d3c332b80a1ba8f9ab7767fae268afee7527cd22a7eb19aef800183f93ed.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_2JxFD8": {
    "name": "Diogo Travassos",
-   "image_url": "https://cdn.pitchapi.dev/images/players/f74e5dda92c5a59b4e3bb2e54e3aefb5e2f50780d1d691b1e8bd53e15a9d217a.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/f74e5dda92c5a59b4e3bb2e54e3aefb5e2f50780d1d691b1e8bd53e15a9d217a.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0yfJIo": {
    "name": "João Moutinho",
-   "image_url": "https://cdn.pitchapi.dev/images/players/f3f1a699f81bcdc7318dcb6da6046518d0a1bfe8914b8e8f78e7f11d5c51afc2.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/f3f1a699f81bcdc7318dcb6da6046518d0a1bfe8914b8e8f78e7f11d5c51afc2.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_2DAzs2": {
    "name": "Jean-Baptiste Gorby",
-   "image_url": "https://cdn.pitchapi.dev/images/players/d3e8e78ec755e5452be64601d646d270b5384a4309a7f007c54678b9d65e798e.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/d3e8e78ec755e5452be64601d646d270b5384a4309a7f007c54678b9d65e798e.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0bHXyu": {
    "name": "Gabriel Silva",
-   "image_url": "https://cdn.pitchapi.dev/images/players/f605d1c41f2dc91283ae13745f21d1096c87e63199ab2734c1c7ad747cef56ec.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/f605d1c41f2dc91283ae13745f21d1096c87e63199ab2734c1c7ad747cef56ec.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0UyvSE": {
    "name": "Ricardo Horta",
-   "image_url": "https://cdn.pitchapi.dev/images/players/6116c217056d8b30d0a1aa4fd0c7f8787f706ff5730b5db8c43e435b15c7b4a0.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/6116c217056d8b30d0a1aa4fd0c7f8787f706ff5730b5db8c43e435b15c7b4a0.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_12Dqd4": {
    "name": "Gabri Martínez",
-   "image_url": "https://cdn.pitchapi.dev/images/players/d63c1ccacc71ea96bfb8bf7cfdc0d6e125621bf6aa4f1c4083015c49ce67977b.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/d63c1ccacc71ea96bfb8bf7cfdc0d6e125621bf6aa4f1c4083015c49ce67977b.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_1aV8Nj": {
    "name": "Pau Víctor",
-   "image_url": "https://cdn.pitchapi.dev/images/players/bd29bd1bc7393f932b94f185e25c2fbde2e320f9919008208f3a58986d3eb4e5.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/bd29bd1bc7393f932b94f185e25c2fbde2e320f9919008208f3a58986d3eb4e5.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_1LOTAx": {
    "name": "Demir Tıknaz",
-   "image_url": "https://cdn.pitchapi.dev/images/players/b36c1e039a1ef80d9d87f0383ad97630ce183412ffe7157ceeff259ee927b485.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/b36c1e039a1ef80d9d87f0383ad97630ce183412ffe7157ceeff259ee927b485.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_1KOuUI": {
    "name": "Mario Dorgeles",
-   "image_url": "https://cdn.pitchapi.dev/images/players/8af0100b9bc9b668129bf9ee1984052839b3d9ac5555571b0f8fe1a8324e7784.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/8af0100b9bc9b668129bf9ee1984052839b3d9ac5555571b0f8fe1a8324e7784.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_4HO1W0": {
    "name": "Fran Navarro",
-   "image_url": "https://cdn.pitchapi.dev/images/players/22a794c53e71d3a2a60de3b4eef48904f8a091670978ff3fe2a1a7d15a7a70dc.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/22a794c53e71d3a2a60de3b4eef48904f8a091670978ff3fe2a1a7d15a7a70dc.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0IPoSg": {
    "name": "Flinto Costa",
@@ -155,35 +192,43 @@
   },
   "p_0V3q29": {
    "name": "Diego Rodrigues",
-   "image_url": "https://cdn.pitchapi.dev/images/players/a456f6535c0b2cde55b2af38a7bd34f0918e9cf8f777438f7ecfe0d92f73dcc0.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/a456f6535c0b2cde55b2af38a7bd34f0918e9cf8f777438f7ecfe0d92f73dcc0.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_2eFHLv": {
    "name": "Tiago Sá",
-   "image_url": "https://cdn.pitchapi.dev/images/players/49db323322caa1f23d2c748727617a68f48195a07bfc1a5ce6304807eaf08ca8.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/49db323322caa1f23d2c748727617a68f48195a07bfc1a5ce6304807eaf08ca8.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_0hQkIG": {
    "name": "Afonso Sousa",
-   "image_url": "https://cdn.pitchapi.dev/images/players/67475339275abf596410a7e6cd52f5cb311363de3fcc73bb0abd28c622ff24ca.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/67475339275abf596410a7e6cd52f5cb311363de3fcc73bb0abd28c622ff24ca.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_16afOl": {
    "name": "Bright Arrey-Mbi",
-   "image_url": "https://cdn.pitchapi.dev/images/players/cd59ddcd7f5f32b278570b62bdf7d9d7df37727ba0f017b10255ed17f6d3ec54.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/cd59ddcd7f5f32b278570b62bdf7d9d7df37727ba0f017b10255ed17f6d3ec54.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_32dyZc": {
    "name": "Carvalho",
-   "image_url": "https://cdn.pitchapi.dev/images/players/ef0907db37bdb7dc796f320163babafdcbdaf9c8d88c6c4d9e773d585f4f0689.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/ef0907db37bdb7dc796f320163babafdcbdaf9c8d88c6c4d9e773d585f4f0689.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_2RcdiU": {
    "name": "Gustaf Lagerbielke",
-   "image_url": "https://cdn.pitchapi.dev/images/players/2b2831dca6ed28363a73d6c731e34b08cc5e8ca65922dc37f72487cf235c504d.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/2b2831dca6ed28363a73d6c731e34b08cc5e8ca65922dc37f72487cf235c504d.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_1vPtpI": {
    "name": "Denis Huseinbašić",
-   "image_url": "https://cdn.pitchapi.dev/images/players/faa9011d69a3be6f96e5d51e57e16b298df9e7bf0888e730841793c928c56e84.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/faa9011d69a3be6f96e5d51e57e16b298df9e7bf0888e730841793c928c56e84.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   },
   "p_18N5nH": {
    "name": "Jovan Milošević",
-   "image_url": "https://cdn.pitchapi.dev/images/players/62a2ae08052e0b8a4a4fbdd43107ae06bb9dd4c784fb51ad4c9f2927e1282637.webp"
+   "image_url": "https://cdn.pitchapi.dev/images/players/62a2ae08052e0b8a4a4fbdd43107ae06bb9dd4c784fb51ad4c9f2927e1282637.webp",
+   "seen": "2026-12-28T20:32:04.902Z"
   }
  }
 }
