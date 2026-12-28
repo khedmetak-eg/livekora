@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "fortuna-dusseldorf-rot-weiss-essen-2026-12-20",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "فورتونا دوسلدورف",
   "slug": "fortuna-dusseldorf",
   "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fortuna-dusseldorf.png"
  },
  "away": {
   "name": "Rot-Weiss Essen",
   "name_ar": "روت فايس إيسن",
   "slug": "rot-weiss-essen",
   "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rot-weiss-essen.png"
  },
  "date": "2026-12-20",
  "kickoff": "20:30",

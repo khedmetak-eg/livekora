@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "tsg-1899-hoffenheim-ii-sv-wehen-wiesbaden-2026-12-19",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "هوفنهايم 2",
   "slug": "tsg-1899-hoffenheim-ii",
   "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tsg-1899-hoffenheim-ii.png"
  },
  "away": {
   "name": "SV Wehen Wiesbaden",
   "name_ar": "فيهن فيسبادن",
   "slug": "sv-wehen-wiesbaden",
   "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-wehen-wiesbaden.png"
  },
  "date": "2026-12-19",
  "kickoff": "15:00",

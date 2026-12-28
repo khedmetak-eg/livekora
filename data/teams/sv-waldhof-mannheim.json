@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "sv-waldhof-mannheim",
  "name": "SV Waldhof Mannheim",
  "name_ar": "فالدوف مانهايم",
  "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
- "crest": null,
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-waldhof-mannheim.png",
  "league": {
   "id": "BL3",
   "name_ar": "دوري الدرجة الثالثة الألماني",
@@ -37,7 +37,7 @@
     "name_ar": "فيكتوريا كولن",
     "slug": "viktoria-koln",
     "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/viktoria-koln.png"
    },
    "home": false,
    "goals_for": 0,
@@ -51,7 +51,7 @@
     "name_ar": "يان ريغنسبورغ",
     "slug": "jahn-regensburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/jahn-regensburg.png"
    },
    "home": true,
    "goals_for": 1,
@@ -65,7 +65,7 @@
     "name_ar": "دويسبورغ",
     "slug": "msv-duisburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/msv-duisburg.png"
    },
    "home": false,
    "goals_for": 1,
@@ -79,7 +79,7 @@
     "name_ar": "شتوتغارت 2",
     "slug": "vfb-stuttgart-ii",
     "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfb-stuttgart-ii.png"
    },
    "home": true,
    "goals_for": 1,
@@ -93,7 +93,7 @@
     "name_ar": "ألمانيا آخن",
     "slug": "alemannia-aachen",
     "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alemannia-aachen.png"
    },
    "home": false,
    "goals_for": 0,
@@ -126,14 +126,14 @@
     "name_ar": "فالدوف مانهايم",
     "slug": "sv-waldhof-mannheim",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-waldhof-mannheim.png"
    },
    "away": {
     "name": "SV Meppen",
     "name_ar": "ميبين",
     "slug": "sv-meppen",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-meppen.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sv-waldhof-mannheim-sv-meppen-2027-01-16/"
   },
@@ -147,14 +147,14 @@
     "name_ar": "فورتونا دوسلدورف",
     "slug": "fortuna-dusseldorf",
     "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fortuna-dusseldorf.png"
    },
    "away": {
     "name": "SV Waldhof Mannheim",
     "name_ar": "فالدوف مانهايم",
     "slug": "sv-waldhof-mannheim",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-waldhof-mannheim.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/fortuna-dusseldorf-sv-waldhof-mannheim-2027-01-23/"
   },
@@ -168,14 +168,14 @@
     "name_ar": "فالدوف مانهايم",
     "slug": "sv-waldhof-mannheim",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-waldhof-mannheim.png"
    },
    "away": {
     "name": "Hansa Rostock",
     "name_ar": "هانزا روستوك",
     "slug": "hansa-rostock",
     "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hansa-rostock.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sv-waldhof-mannheim-hansa-rostock-2027-01-30/"
   },
@@ -189,14 +189,14 @@
     "name_ar": "فالدوف مانهايم",
     "slug": "sv-waldhof-mannheim",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-waldhof-mannheim.png"
    },
    "away": {
     "name": "TSV Havelse",
     "name_ar": "هافيلزه",
     "slug": "tsv-havelse",
     "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tsv-havelse.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sv-waldhof-mannheim-tsv-havelse-2027-02-06/"
   },
@@ -210,14 +210,14 @@
     "name_ar": "فيرل",
     "slug": "sc-verl",
     "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sc-verl.png"
    },
    "away": {
     "name": "SV Waldhof Mannheim",
     "name_ar": "فالدوف مانهايم",
     "slug": "sv-waldhof-mannheim",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-waldhof-mannheim.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sc-verl-sv-waldhof-mannheim-2027-02-13/"
   }

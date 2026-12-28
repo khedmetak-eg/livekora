@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "sc-verl-tsv-havelse-2026-12-20",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "فيرل",
   "slug": "sc-verl",
   "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sc-verl.png"
  },
  "away": {
   "name": "TSV Havelse",
   "name_ar": "هافيلزه",
   "slug": "tsv-havelse",
   "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tsv-havelse.png"
  },
  "date": "2026-12-20",
  "kickoff": "17:30",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "wurzburger-kickers-sg-sonnenhof-gro-aspach-2026-12-19",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "فورتسبورغر كيكرز",
   "slug": "wurzburger-kickers",
   "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wurzburger-kickers.png"
  },
  "away": {
   "name": "SG Sonnenhof Großaspach",
   "name_ar": "زوننهوف غروساسباخ",
   "slug": "sg-sonnenhof-gro-aspach",
   "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sg-sonnenhof-gro-aspach.png"
  },
  "date": "2026-12-19",
  "kickoff": "15:00",

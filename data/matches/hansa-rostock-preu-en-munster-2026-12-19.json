@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "hansa-rostock-preu-en-munster-2026-12-19",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "هانزا روستوك",
   "slug": "hansa-rostock",
   "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hansa-rostock.png"
  },
  "away": {
   "name": "Preußen Münster",
   "name_ar": "بروسيا مونستر",
   "slug": "preu-en-munster",
   "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preu-en-munster.png"
  },
  "date": "2026-12-19",
  "kickoff": "15:00",

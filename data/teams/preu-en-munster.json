@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "preu-en-munster",
  "name": "Preußen Münster",
  "name_ar": "بروسيا مونستر",
  "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/",
- "crest": null,
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preu-en-munster.png",
  "league": {
   "id": "BL3",
   "name_ar": "دوري الدرجة الثالثة الألماني",
@@ -37,7 +37,7 @@
     "name_ar": "هانزا روستوك",
     "slug": "hansa-rostock",
     "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hansa-rostock.png"
    },
    "home": false,
    "goals_for": 1,
@@ -51,7 +51,7 @@
     "name_ar": "ميبين",
     "slug": "sv-meppen",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-meppen.png"
    },
    "home": true,
    "goals_for": 2,
@@ -65,7 +65,7 @@
     "name_ar": "يان ريغنسبورغ",
     "slug": "jahn-regensburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/jahn-regensburg.png"
    },
    "home": false,
    "goals_for": 1,
@@ -79,7 +79,7 @@
     "name_ar": "فيرل",
     "slug": "sc-verl",
     "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sc-verl.png"
    },
    "home": true,
    "goals_for": 0,
@@ -93,7 +93,7 @@
     "name_ar": "هوفنهايم 2",
     "slug": "tsg-1899-hoffenheim-ii",
     "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tsg-1899-hoffenheim-ii.png"
    },
    "home": false,
    "goals_for": 0,
@@ -107,7 +107,7 @@
     "name_ar": "دويسبورغ",
     "slug": "msv-duisburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/msv-duisburg.png"
    },
    "home": true,
    "goals_for": 1,
@@ -126,14 +126,14 @@
     "name_ar": "بروسيا مونستر",
     "slug": "preu-en-munster",
     "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preu-en-munster.png"
    },
    "away": {
     "name": "Würzburger Kickers",
     "name_ar": "فورتسبورغر كيكرز",
     "slug": "wurzburger-kickers",
     "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wurzburger-kickers.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/preu-en-munster-wurzburger-kickers-2027-01-16/"
   },
@@ -147,14 +147,14 @@
     "name_ar": "بروسيا مونستر",
     "slug": "preu-en-munster",
     "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preu-en-munster.png"
    },
    "away": {
     "name": "SV Wehen Wiesbaden",
     "name_ar": "فيهن فيسبادن",
     "slug": "sv-wehen-wiesbaden",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-wehen-wiesbaden.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/preu-en-munster-sv-wehen-wiesbaden-2027-01-24/"
   },
@@ -168,14 +168,14 @@
     "name_ar": "إنغولشتات",
     "slug": "fc-ingolstadt-04",
     "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-ingolstadt-04.png"
    },
    "away": {
     "name": "Preußen Münster",
     "name_ar": "بروسيا مونستر",
     "slug": "preu-en-munster",
     "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preu-en-munster.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/fc-ingolstadt-04-preu-en-munster-2027-01-30/"
   },
@@ -189,14 +189,14 @@
     "name_ar": "بروسيا مونستر",
     "slug": "preu-en-munster",
     "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preu-en-munster.png"
    },
    "away": {
     "name": "Viktoria Köln",
     "name_ar": "فيكتوريا كولن",
     "slug": "viktoria-koln",
     "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/viktoria-koln.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/preu-en-munster-viktoria-koln-2027-02-06/"
   },
@@ -210,14 +210,14 @@
     "name_ar": "هافيلزه",
     "slug": "tsv-havelse",
     "url": "https://khedmetak-eg.github.io/livekora/team/tsv-havelse/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tsv-havelse.png"
    },
    "away": {
     "name": "Preußen Münster",
     "name_ar": "بروسيا مونستر",
     "slug": "preu-en-munster",
     "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preu-en-munster.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/tsv-havelse-preu-en-munster-2027-02-13/"
   }

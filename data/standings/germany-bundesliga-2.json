@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "league": {
   "id": "BL2",
@@ -15,7 +15,7 @@
     "name_ar": "هيرتا برلين",
     "slug": "hertha-bsc",
     "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hertha-bsc.png"
    },
    "played": 16,
    "won": 13,
@@ -40,7 +40,7 @@
     "name_ar": "ماغديبورغ",
     "slug": "1-fc-magdeburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-magdeburg.png"
    },
    "played": 16,
    "won": 10,
@@ -65,7 +65,7 @@
     "name_ar": "فولفسبورغ",
     "slug": "vfl-wolfsburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfl-wolfsburg.png"
    },
    "played": 16,
    "won": 7,
@@ -90,7 +90,7 @@
     "name_ar": "نورنبرغ",
     "slug": "1-fc-nurnberg",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-nurnberg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-nurnberg.png"
    },
    "played": 16,
    "won": 7,
@@ -115,7 +115,7 @@
     "name_ar": "كايزرسلاوترن",
     "slug": "1-fc-kaiserslautern",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-kaiserslautern.png"
    },
    "played": 16,
    "won": 7,
@@ -140,7 +140,7 @@
     "name_ar": "بوخوم",
     "slug": "vfl-bochum",
     "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfl-bochum.png"
    },
    "played": 16,
    "won": 7,
@@ -165,7 +165,7 @@
     "name_ar": "دينامو دريسدن",
     "slug": "dynamo-dresden",
     "url": "https://khedmetak-eg.github.io/livekora/team/dynamo-dresden/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/dynamo-dresden.png"
    },
    "played": 16,
    "won": 6,
@@ -190,7 +190,7 @@
     "name_ar": "هايدنهايم",
     "slug": "1-fc-heidenheim-1846",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-heidenheim-1846.png"
    },
    "played": 16,
    "won": 6,
@@ -215,7 +215,7 @@
     "name_ar": "هانوفر 96",
     "slug": "hannover-96",
     "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hannover-96.png"
    },
    "played": 16,
    "won": 6,
@@ -240,7 +240,7 @@
     "name_ar": "أرمينيا بيليفيلد",
     "slug": "dsc-arminia-bielefeld",
     "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/dsc-arminia-bielefeld.png"
    },
    "played": 16,
    "won": 5,
@@ -265,7 +265,7 @@
     "name_ar": "سانت باولي",
     "slug": "fc-st-pauli",
     "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-st-pauli.png"
    },
    "played": 16,
    "won": 4,
@@ -290,7 +290,7 @@
     "name_ar": "دارمشتات 98",
     "slug": "sv-darmstadt-98",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-darmstadt-98.png"
    },
    "played": 16,
    "won": 5,
@@ -315,7 +315,7 @@
     "name_ar": "أينتراخت براونشفايغ",
     "slug": "eintracht-braunschweig",
     "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/eintracht-braunschweig.png"
    },
    "played": 16,
    "won": 5,
@@ -340,7 +340,7 @@
     "name_ar": "هولشتاين كيل",
     "slug": "holstein-kiel",
     "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/holstein-kiel.png"
    },
    "played": 16,
    "won": 4,
@@ -365,7 +365,7 @@
     "name_ar": "إنرجي كوتبوس",
     "slug": "energie-cottbus",
     "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/energie-cottbus.png"
    },
    "played": 16,
    "won": 4,
@@ -390,7 +390,7 @@
     "name_ar": "أوسنابروك",
     "slug": "vfl-osnabruck",
     "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfl-osnabruck.png"
    },
    "played": 16,
    "won": 3,
@@ -415,7 +415,7 @@
     "name_ar": "غرويتر فورت",
     "slug": "spvgg-greuther-furth",
     "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/spvgg-greuther-furth.png"
    },
    "played": 16,
    "won": 3,
@@ -440,7 +440,7 @@
     "name_ar": "كارلسروه",
     "slug": "karlsruher-sc",
     "url": "https://khedmetak-eg.github.io/livekora/team/karlsruher-sc/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/karlsruher-sc.png"
    },
    "played": 16,
    "won": 3,

@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "energie-cottbus",
  "name": "Energie Cottbus",
  "name_ar": "إنرجي كوتبوس",
  "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/",
- "crest": null,
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/energie-cottbus.png",
  "league": {
   "id": "BL2",
   "name_ar": "دوري الدرجة الثانية الألماني",
@@ -37,7 +37,7 @@
     "name_ar": "هولشتاين كيل",
     "slug": "holstein-kiel",
     "url": "https://khedmetak-eg.github.io/livekora/team/holstein-kiel/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/holstein-kiel.png"
    },
    "home": true,
    "goals_for": 1,
@@ -51,7 +51,7 @@
     "name_ar": "دينامو دريسدن",
     "slug": "dynamo-dresden",
     "url": "https://khedmetak-eg.github.io/livekora/team/dynamo-dresden/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/dynamo-dresden.png"
    },
    "home": false,
    "goals_for": 0,
@@ -65,7 +65,7 @@
     "name_ar": "أوسنابروك",
     "slug": "vfl-osnabruck",
     "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfl-osnabruck.png"
    },
    "home": true,
    "goals_for": 2,
@@ -79,7 +79,7 @@
     "name_ar": "ماغديبورغ",
     "slug": "1-fc-magdeburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-magdeburg.png"
    },
    "home": false,
    "goals_for": 1,
@@ -93,7 +93,7 @@
     "name_ar": "هيرتا برلين",
     "slug": "hertha-bsc",
     "url": "https://khedmetak-eg.github.io/livekora/team/hertha-bsc/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hertha-bsc.png"
    },
    "home": true,
    "goals_for": 0,
@@ -107,7 +107,7 @@
     "name_ar": "أينتراخت براونشفايغ",
     "slug": "eintracht-braunschweig",
     "url": "https://khedmetak-eg.github.io/livekora/team/eintracht-braunschweig/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/eintracht-braunschweig.png"
    },
    "home": false,
    "goals_for": 0,
@@ -126,14 +126,14 @@
     "name_ar": "كايزرسلاوترن",
     "slug": "1-fc-kaiserslautern",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-kaiserslautern.png"
    },
    "away": {
     "name": "Energie Cottbus",
     "name_ar": "إنرجي كوتبوس",
     "slug": "energie-cottbus",
     "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/energie-cottbus.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/1-fc-kaiserslautern-energie-cottbus-2027-01-17/"
   },
@@ -147,14 +147,14 @@
     "name_ar": "هانوفر 96",
     "slug": "hannover-96",
     "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hannover-96.png"
    },
    "away": {
     "name": "Energie Cottbus",
     "name_ar": "إنرجي كوتبوس",
     "slug": "energie-cottbus",
     "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/energie-cottbus.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/hannover-96-energie-cottbus-2027-01-23/"
   },
@@ -168,14 +168,14 @@
     "name_ar": "إنرجي كوتبوس",
     "slug": "energie-cottbus",
     "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/energie-cottbus.png"
    },
    "away": {
     "name": "DSC Arminia Bielefeld",
     "name_ar": "أرمينيا بيليفيلد",
     "slug": "dsc-arminia-bielefeld",
     "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/dsc-arminia-bielefeld.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/energie-cottbus-dsc-arminia-bielefeld-2027-01-30/"
   },
@@ -189,14 +189,14 @@
     "name_ar": "غرويتر فورت",
     "slug": "spvgg-greuther-furth",
     "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/spvgg-greuther-furth.png"
    },
    "away": {
     "name": "Energie Cottbus",
     "name_ar": "إنرجي كوتبوس",
     "slug": "energie-cottbus",
     "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/energie-cottbus.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/spvgg-greuther-furth-energie-cottbus-2027-02-07/"
   },
@@ -210,14 +210,14 @@
     "name_ar": "إنرجي كوتبوس",
     "slug": "energie-cottbus",
     "url": "https://khedmetak-eg.github.io/livekora/team/energie-cottbus/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/energie-cottbus.png"
    },
    "away": {
     "name": "VfL Wolfsburg",
     "name_ar": "فولفسبورغ",
     "slug": "vfl-wolfsburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfl-wolfsburg.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/energie-cottbus-vfl-wolfsburg-2027-02-13/"
   }

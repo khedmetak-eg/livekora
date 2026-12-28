@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "sv-meppen",
  "name": "SV Meppen",
  "name_ar": "ميبين",
  "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
- "crest": null,
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-meppen.png",
  "league": {
   "id": "BL3",
   "name_ar": "دوري الدرجة الثالثة الألماني",
@@ -37,7 +37,7 @@
     "name_ar": "إنغولشتات",
     "slug": "fc-ingolstadt-04",
     "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-ingolstadt-04.png"
    },
    "home": true,
    "goals_for": 0,
@@ -51,7 +51,7 @@
     "name_ar": "بروسيا مونستر",
     "slug": "preu-en-munster",
     "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preu-en-munster.png"
    },
    "home": false,
    "goals_for": 1,
@@ -65,7 +65,7 @@
     "name_ar": "روت فايس إيسن",
     "slug": "rot-weiss-essen",
     "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rot-weiss-essen.png"
    },
    "home": true,
    "goals_for": 0,
@@ -79,7 +79,7 @@
     "name_ar": "فيهن فيسبادن",
     "slug": "sv-wehen-wiesbaden",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-wehen-wiesbaden.png"
    },
    "home": false,
    "goals_for": 1,
@@ -107,7 +107,7 @@
     "name_ar": "يان ريغنسبورغ",
     "slug": "jahn-regensburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/jahn-regensburg.png"
    },
    "home": true,
    "goals_for": 2,
@@ -126,14 +126,14 @@
     "name_ar": "فالدوف مانهايم",
     "slug": "sv-waldhof-mannheim",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-waldhof-mannheim/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-waldhof-mannheim.png"
    },
    "away": {
     "name": "SV Meppen",
     "name_ar": "ميبين",
     "slug": "sv-meppen",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-meppen.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sv-waldhof-mannheim-sv-meppen-2027-01-16/"
   },
@@ -147,14 +147,14 @@
     "name_ar": "ميبين",
     "slug": "sv-meppen",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-meppen.png"
    },
    "away": {
     "name": "MSV Duisburg",
     "name_ar": "دويسبورغ",
     "slug": "msv-duisburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/msv-duisburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/msv-duisburg.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sv-meppen-msv-duisburg-2027-01-24/"
   },
@@ -168,14 +168,14 @@
     "name_ar": "زوننهوف غروساسباخ",
     "slug": "sg-sonnenhof-gro-aspach",
     "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sg-sonnenhof-gro-aspach.png"
    },
    "away": {
     "name": "SV Meppen",
     "name_ar": "ميبين",
     "slug": "sv-meppen",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-meppen.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sg-sonnenhof-gro-aspach-sv-meppen-2027-01-30/"
   },
@@ -189,14 +189,14 @@
     "name_ar": "ميبين",
     "slug": "sv-meppen",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-meppen.png"
    },
    "away": {
     "name": "Alemannia Aachen",
     "name_ar": "ألمانيا آخن",
     "slug": "alemannia-aachen",
     "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alemannia-aachen.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sv-meppen-alemannia-aachen-2027-02-06/"
   },
@@ -210,14 +210,14 @@
     "name_ar": "ساربروكن",
     "slug": "1-fc-saarbrucken",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-saarbrucken.png"
    },
    "away": {
     "name": "SV Meppen",
     "name_ar": "ميبين",
     "slug": "sv-meppen",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-meppen.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/1-fc-saarbrucken-sv-meppen-2027-02-13/"
   }

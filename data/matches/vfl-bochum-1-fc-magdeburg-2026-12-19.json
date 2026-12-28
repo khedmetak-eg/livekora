@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "vfl-bochum-1-fc-magdeburg-2026-12-19",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "بوخوم",
   "slug": "vfl-bochum",
   "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfl-bochum.png"
  },
  "away": {
   "name": "1. FC Magdeburg",
   "name_ar": "ماغديبورغ",
   "slug": "1-fc-magdeburg",
   "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-magdeburg/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-magdeburg.png"
  },
  "date": "2026-12-19",
  "kickoff": "21:30",

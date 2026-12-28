@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "1-fc-saarbrucken",
  "name": "1. FC Saarbrücken",
  "name_ar": "ساربروكن",
  "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/",
- "crest": null,
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-saarbrucken.png",
  "league": {
   "id": "BL3",
   "name_ar": "دوري الدرجة الثالثة الألماني",
@@ -37,7 +37,7 @@
     "name_ar": "شتوتغارت 2",
     "slug": "vfb-stuttgart-ii",
     "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfb-stuttgart-ii.png"
    },
    "home": false,
    "goals_for": 2,
@@ -51,7 +51,7 @@
     "name_ar": "فورتسبورغر كيكرز",
     "slug": "wurzburger-kickers",
     "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wurzburger-kickers.png"
    },
    "home": true,
    "goals_for": 3,
@@ -65,7 +65,7 @@
     "name_ar": "هوفنهايم 2",
     "slug": "tsg-1899-hoffenheim-ii",
     "url": "https://khedmetak-eg.github.io/livekora/team/tsg-1899-hoffenheim-ii/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tsg-1899-hoffenheim-ii.png"
    },
    "home": false,
    "goals_for": 1,
@@ -79,7 +79,7 @@
     "name_ar": "ألمانيا آخن",
     "slug": "alemannia-aachen",
     "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alemannia-aachen.png"
    },
    "home": true,
    "goals_for": 0,
@@ -93,7 +93,7 @@
     "name_ar": "فيهن فيسبادن",
     "slug": "sv-wehen-wiesbaden",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-wehen-wiesbaden/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-wehen-wiesbaden.png"
    },
    "home": true,
    "goals_for": 2,
@@ -107,7 +107,7 @@
     "name_ar": "فيكتوريا كولن",
     "slug": "viktoria-koln",
     "url": "https://khedmetak-eg.github.io/livekora/team/viktoria-koln/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/viktoria-koln.png"
    },
    "home": false,
    "goals_for": 3,
@@ -126,14 +126,14 @@
     "name_ar": "ساربروكن",
     "slug": "1-fc-saarbrucken",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-saarbrucken.png"
    },
    "away": {
     "name": "SC Verl",
     "name_ar": "فيرل",
     "slug": "sc-verl",
     "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sc-verl.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/1-fc-saarbrucken-sc-verl-2027-01-16/"
   },
@@ -147,14 +147,14 @@
     "name_ar": "روت فايس إيسن",
     "slug": "rot-weiss-essen",
     "url": "https://khedmetak-eg.github.io/livekora/team/rot-weiss-essen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rot-weiss-essen.png"
    },
    "away": {
     "name": "1. FC Saarbrücken",
     "name_ar": "ساربروكن",
     "slug": "1-fc-saarbrucken",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-saarbrucken.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/rot-weiss-essen-1-fc-saarbrucken-2027-01-22/"
   },
@@ -168,14 +168,14 @@
     "name_ar": "ساربروكن",
     "slug": "1-fc-saarbrucken",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-saarbrucken.png"
    },
    "away": {
     "name": "Jahn Regensburg",
     "name_ar": "يان ريغنسبورغ",
     "slug": "jahn-regensburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/jahn-regensburg.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/1-fc-saarbrucken-jahn-regensburg-2027-01-30/"
   },
@@ -189,14 +189,14 @@
     "name_ar": "هانزا روستوك",
     "slug": "hansa-rostock",
     "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hansa-rostock.png"
    },
    "away": {
     "name": "1. FC Saarbrücken",
     "name_ar": "ساربروكن",
     "slug": "1-fc-saarbrucken",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-saarbrucken.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/hansa-rostock-1-fc-saarbrucken-2027-02-06/"
   },
@@ -210,14 +210,14 @@
     "name_ar": "ساربروكن",
     "slug": "1-fc-saarbrucken",
     "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-saarbrucken/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-saarbrucken.png"
    },
    "away": {
     "name": "SV Meppen",
     "name_ar": "ميبين",
     "slug": "sv-meppen",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-meppen.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/1-fc-saarbrucken-sv-meppen-2027-02-13/"
   }

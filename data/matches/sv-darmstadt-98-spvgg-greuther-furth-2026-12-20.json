@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "sv-darmstadt-98-spvgg-greuther-furth-2026-12-20",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "دارمشتات 98",
   "slug": "sv-darmstadt-98",
   "url": "https://khedmetak-eg.github.io/livekora/team/sv-darmstadt-98/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-darmstadt-98.png"
  },
  "away": {
   "name": "SpVgg Greuther Fürth",
   "name_ar": "غرويتر فورت",
   "slug": "spvgg-greuther-furth",
   "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/spvgg-greuther-furth.png"
  },
  "date": "2026-12-20",
  "kickoff": "14:30",

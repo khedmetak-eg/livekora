@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "hannover-96-1-fc-kaiserslautern-2026-12-20",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "هانوفر 96",
   "slug": "hannover-96",
   "url": "https://khedmetak-eg.github.io/livekora/team/hannover-96/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hannover-96.png"
  },
  "away": {
   "name": "1. FC Kaiserslautern",
   "name_ar": "كايزرسلاوترن",
   "slug": "1-fc-kaiserslautern",
   "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-kaiserslautern/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-kaiserslautern.png"
  },
  "date": "2026-12-20",
  "kickoff": "14:30",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "vfl-wolfsburg-dsc-arminia-bielefeld-2026-12-19",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "فولفسبورغ",
   "slug": "vfl-wolfsburg",
   "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfl-wolfsburg.png"
  },
  "away": {
   "name": "DSC Arminia Bielefeld",
   "name_ar": "أرمينيا بيليفيلد",
   "slug": "dsc-arminia-bielefeld",
   "url": "https://khedmetak-eg.github.io/livekora/team/dsc-arminia-bielefeld/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/dsc-arminia-bielefeld.png"
  },
  "date": "2026-12-19",
  "kickoff": "14:00",

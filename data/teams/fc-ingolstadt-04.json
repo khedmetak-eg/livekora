@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T10:29:40.665Z",
+ "generated_at": "2026-12-28T10:33:06.169Z",
  "season": "2026/27",
  "slug": "fc-ingolstadt-04",
  "name": "FC Ingolstadt 04",
  "name_ar": "إنغولشتات",
  "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
- "crest": null,
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-ingolstadt-04.png",
  "league": {
   "id": "BL3",
   "name_ar": "دوري الدرجة الثالثة الألماني",
@@ -37,7 +37,7 @@
     "name_ar": "ميبين",
     "slug": "sv-meppen",
     "url": "https://khedmetak-eg.github.io/livekora/team/sv-meppen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sv-meppen.png"
    },
    "home": false,
    "goals_for": 2,
@@ -65,7 +65,7 @@
     "name_ar": "فيرل",
     "slug": "sc-verl",
     "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sc-verl.png"
    },
    "home": false,
    "goals_for": 1,
@@ -79,7 +79,7 @@
     "name_ar": "يان ريغنسبورغ",
     "slug": "jahn-regensburg",
     "url": "https://khedmetak-eg.github.io/livekora/team/jahn-regensburg/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/jahn-regensburg.png"
    },
    "home": true,
    "goals_for": 1,
@@ -93,7 +93,7 @@
     "name_ar": "شتوتغارت 2",
     "slug": "vfb-stuttgart-ii",
     "url": "https://khedmetak-eg.github.io/livekora/team/vfb-stuttgart-ii/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfb-stuttgart-ii.png"
    },
    "home": false,
    "goals_for": 0,
@@ -107,7 +107,7 @@
     "name_ar": "فورتونا دوسلدورف",
     "slug": "fortuna-dusseldorf",
     "url": "https://khedmetak-eg.github.io/livekora/team/fortuna-dusseldorf/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fortuna-dusseldorf.png"
    },
    "home": true,
    "goals_for": 3,
@@ -126,14 +126,14 @@
     "name_ar": "إنغولشتات",
     "slug": "fc-ingolstadt-04",
     "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-ingolstadt-04.png"
    },
    "away": {
     "name": "Hansa Rostock",
     "name_ar": "هانزا روستوك",
     "slug": "hansa-rostock",
     "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hansa-rostock.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/fc-ingolstadt-04-hansa-rostock-2027-01-16/"
   },
@@ -147,14 +147,14 @@
     "name_ar": "فورتسبورغر كيكرز",
     "slug": "wurzburger-kickers",
     "url": "https://khedmetak-eg.github.io/livekora/team/wurzburger-kickers/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wurzburger-kickers.png"
    },
    "away": {
     "name": "FC Ingolstadt 04",
     "name_ar": "إنغولشتات",
     "slug": "fc-ingolstadt-04",
     "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-ingolstadt-04.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/wurzburger-kickers-fc-ingolstadt-04-2027-01-24/"
   },
@@ -168,14 +168,14 @@
     "name_ar": "إنغولشتات",
     "slug": "fc-ingolstadt-04",
     "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-ingolstadt-04.png"
    },
    "away": {
     "name": "Preußen Münster",
     "name_ar": "بروسيا مونستر",
     "slug": "preu-en-munster",
     "url": "https://khedmetak-eg.github.io/livekora/team/preu-en-munster/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preu-en-munster.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/fc-ingolstadt-04-preu-en-munster-2027-01-30/"
   },
@@ -189,14 +189,14 @@
     "name_ar": "إنغولشتات",
     "slug": "fc-ingolstadt-04",
     "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-ingolstadt-04.png"
    },
    "away": {
     "name": "SG Sonnenhof Großaspach",
     "name_ar": "زوننهوف غروساسباخ",
     "slug": "sg-sonnenhof-gro-aspach",
     "url": "https://khedmetak-eg.github.io/livekora/team/sg-sonnenhof-gro-aspach/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sg-sonnenhof-gro-aspach.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/fc-ingolstadt-04-sg-sonnenhof-gro-aspach-2027-02-06/"
   },
@@ -210,14 +210,14 @@
     "name_ar": "ألمانيا آخن",
     "slug": "alemannia-aachen",
     "url": "https://khedmetak-eg.github.io/livekora/team/alemannia-aachen/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alemannia-aachen.png"
    },
    "away": {
     "name": "FC Ingolstadt 04",
     "name_ar": "إنغولشتات",
     "slug": "fc-ingolstadt-04",
     "url": "https://khedmetak-eg.github.io/livekora/team/fc-ingolstadt-04/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-ingolstadt-04.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/alemannia-aachen-fc-ingolstadt-04-2027-02-13/"
   }
