@@ -661,7 +661,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   function checkUrl(v){
     if (!v) return '';
     var u;
-    try { u = new URL(v); } catch(e){ return 'الرابط مش صحيح — اكتبه كامل زي https://example.com/page'; }
+    try { u = new URL(v); } catch(e){ return 'الرابط مش صحيح — اكتبه كامل، يعني يبدأ بـ https://'; }
     if (u.protocol !== 'http:' && u.protocol !== 'https:') return 'الرابط لازم يبدأ بـ https:// فقط';
     if (/\.(m3u8|mpd|m4s|ts)(\?|$|#)/i.test(v)) return 'ده ملف بث (m3u8/mpd) مش صفحة. الخانة دي للصفحة الرسمية اللي المشاهد يتفرج عليها على القناة، مش للبث نفسه.';
     if (/(^|\.)omxx\.net$/.test(u.hostname.toLowerCase())) return 'ده سيرفر بث مش صفحة رسمية. حط صفحة القناة أو المنصة الرسمية.';
