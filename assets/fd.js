@@ -260,10 +260,12 @@
     var html = '<div class="section-head"><h2>هدافو الدوري</h2></div><div class="card card-pad"><div class="scorers-list">';
     L.scorers.slice(0, 6).forEach(function (s, i) {
       var src = crest(s.slug);
+      // اسم النادي بالعربي من خريطة الفرق؛ لو مش موجود ما نكتبش الاسم الإنجليزي
+      var tAr = (D.teams[s.slug] && D.teams[s.slug].name_ar) || '';
       html += '<div class="scorers-row"><span class="r">' + (i + 1) + '</span>'
         + (src ? '<img class="crest crest-sm" src="' + src + '" alt="" loading="lazy">' : '')
         + '<span class="n">' + esc(s.player) + '</span>'
-        + '<span class="muted small">' + esc(s.team) + '</span>'
+        + (tAr ? '<span class="muted small">' + esc(tAr) + '</span>' : '')
         + '<span class="g">' + s.goals + '</span></div>';
     });
     html += '</div><div class="fd-note">أرقام الهدافين من football-data.org</div></div>';

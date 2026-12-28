@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  DIVISIONS, DIV_BY_CODE, teamAr, slugify, loadDivision, loadFixtures,
+  DIVISIONS, DIV_BY_CODE, teamAr, TEAMS_AR, slugify, loadDivision, loadFixtures,
   computeStandings, arDate, arLongDate, arDayName, zoneFor, kickoffCairo, kickoffUtc, fmtTime12,
 } from './lib/data.mjs';
 import { page, header, footer, matchRow, standingsTable, monogram, teamLink, formDots, matchSlug, SITE, esc, setInlineCss, setCrestResolver, ASSET_V } from './lib/render.mjs';
@@ -957,6 +957,37 @@ for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
     url: `${SITE.url}/match/${matchSlug(m)}/`,
   }, null, 1));
 }
+
+// fd.js paints the scorers block in the browser, so the Arabic club name has to
+// travel with the team data it already reads: add name_ar to data/fd.json.
+try {
+  const fdPath = path.join(DIST, 'data/fd.json');
+  const fd = JSON.parse(fs.readFileSync(fdPath, 'utf8'));
+  let fdChanged = false;
+  // feed short names differ from the map keys (Leeds United, Alaves, Angers SCO,
+  // Barca...): normalise before looking up, plus an explicit alias for the few that
+  // share no letters with their map key. Unmapped stays null on purpose.
+  const strip = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const AR = new Map();
+  for (const [k, v] of Object.entries(TEAMS_AR)) { AR.set(strip(k), v); AR.set(strip(k).toLowerCase(), v); }
+  const ALIAS = { 'barca': 'Barcelona', 'az': 'AZ Alkmaar', 'amadora': 'Estrela', 'braga': 'Sp Braga', 'espanyol': 'Espanol', 'sporting': 'Sp Lisbon', 'sporting cp': 'Sp Lisbon', 'sl benfica': 'Benfica', 'leeds united': 'Leeds', 'psg': 'Paris SG', 'psv': 'PSV Eindhoven', 'stade rennais': 'Rennes', 'wolverhampton': 'Wolves' };
+  const drop = /\b(fc|cf|sco|sad|sc|ac|fk|sk|club|1907|1905|1904|1906|1903|1899|05|04)\b/gi;
+  const look = name => {
+    const base = strip(name).trim();
+    const cands = [base, base.toLowerCase(), base.replace(drop, ' ').replace(/\s+/g, ' ').trim(), (ALIAS[base.toLowerCase()] || '')];
+    for (const c of cands) {
+      if (!c) continue;
+      const hit = AR.get(c) || AR.get(strip(c)) || AR.get(c.toLowerCase());
+      if (hit) return hit;
+    }
+    return null;
+  };
+  for (const t of Object.values(fd.teams || {})) {
+    const ar = look(t.short) || look(t.apiName) || null;
+    if (ar && t.name_ar !== ar) { t.name_ar = ar; fdChanged = true; }
+  }
+  if (fdChanged) fs.writeFileSync(fdPath, JSON.stringify(fd, null, 1));
+} catch (e) { console.log('fd.json name_ar: skipped (' + e.message + ')'); }
 
 // Older match JSON files are not rebuilt on every run (their page may no longer be
 // generated), so bring them back in step with the current team map and crest files:
