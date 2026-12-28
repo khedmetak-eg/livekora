@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:09:47.067Z",
+ "generated_at": "2026-12-28T10:29:40.665Z",
  "season": "2026/27",
  "slug": "arsenal",
  "name": "Arsenal",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "fulham-arsenal-2026-12-30",
+   "date": "2026-12-30",
+   "kickoff": "21:30",
+   "kickoff_display": "9:30 م",
+   "home": {
+    "name": "Fulham",
+    "name_ar": "فولهام",
+    "slug": "fulham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
+   },
+   "away": {
+    "name": "Arsenal",
+    "name_ar": "أرسنال",
+    "slug": "arsenal",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/fulham-arsenal-2026-12-30/"
+  }
+ ]
 }

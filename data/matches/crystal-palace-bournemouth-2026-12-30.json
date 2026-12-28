@@ -1,0 +1,39 @@
+{
+ "generated_at": "2026-12-28T10:29:40.665Z",
+ "season": "2026/27",
+ "slug": "crystal-palace-bournemouth-2026-12-30",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Crystal Palace",
+  "name_ar": "كريستال بالاس",
+  "slug": "crystal-palace",
+  "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
+ },
+ "away": {
+  "name": "Bournemouth",
+  "name_ar": "بورنموث",
+  "slug": "bournemouth",
+  "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
+ },
+ "date": "2026-12-30",
+ "kickoff": "21:30",
+ "kickoff_display": "9:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2026-12-30T19:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-bournemouth-2026-12-30/"
+}

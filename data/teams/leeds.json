@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:09:47.067Z",
+ "generated_at": "2026-12-28T10:29:40.665Z",
  "season": "2026/27",
  "slug": "leeds",
  "name": "Leeds",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "hull-leeds-2026-12-29",
+   "date": "2026-12-29",
+   "kickoff": "21:30",
+   "kickoff_display": "9:30 م",
+   "home": {
+    "name": "Hull",
+    "name_ar": "هال سيتي",
+    "slug": "hull",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
+   },
+   "away": {
+    "name": "Leeds",
+    "name_ar": "ليدز يونايتد",
+    "slug": "leeds",
+    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/hull-leeds-2026-12-29/"
+  }
+ ]
 }

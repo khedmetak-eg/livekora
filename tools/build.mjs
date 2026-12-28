@@ -118,6 +118,62 @@ for (const f of fixtures) {
 }
 if (fastFilled) console.error('results filled from scores table: ' + fastFilled);
 
+// ---- fixtures still to be played, from the football-data.org feed ---------
+// fixtures.csv (football-data.co.uk) lags the calendar: this week it carries no Premier
+// League fixture after 27 Dec although the round resumes on 29 Dec, which left /live/
+// with nothing to show. The pipeline's feed carries an exact UTC instant per fixture, so
+// anything not yet played comes from there. One conversion, from the instant to Cairo:
+// never a wall clock read out of some other zone.
+const FD_DIV = { PL: 'E0', PD: 'SP1', BL1: 'D1', SA: 'I1', FL1: 'F1' };
+// the feed names clubs in English, often with a suffix the Arabic table does not carry
+const AR_ALIAS = {
+  'Hull City': 'Hull', 'Leeds United': 'Leeds', 'Brighton Hove': 'Brighton', 'Brighton & Hove Albion': 'Brighton',
+  'Coventry City': 'Coventry', 'Ipswich Town': 'Ipswich', 'Newcastle United': 'Newcastle',
+  'Nottingham Forest': "Nott'm Forest", 'Nottingham': "Nott'm Forest", 'Manchester City': 'Man City', 'Manchester United': 'Man United',
+  'Tottenham Hotspur': 'Tottenham', 'Wolverhampton Wanderers': 'Wolves', 'West Ham United': 'West Ham',
+  'AFC Bournemouth': 'Bournemouth', 'West Bromwich Albion': 'West Brom', 'Bayer 04 Leverkusen': 'Leverkusen',
+  'Paris Saint-Germain': 'Paris SG', 'Paris Saint Germain': 'Paris SG', 'Bayern München': 'Bayern Munich',
+  'Borussia Mönchengladbach': "M'gladbach", 'Eintracht Frankfurt': 'Ein Frankfurt', '1. FC Köln': 'FC Koln',
+  'Athletic Club': 'Ath Bilbao', 'Atlético de Madrid': 'Ath Madrid', 'Real Betis': 'Betis',
+  'Real Sociedad': 'Sociedad', 'Deportivo Alavés': 'Alaves', 'Celta de Vigo': 'Celta',
+  'Sporting Clube de Portugal': 'Sp Lisbon', 'Sporting CP': 'Sp Lisbon', 'SC Braga': 'Sp Braga',
+  'Vitória de Guimarães': 'Guimaraes', 'Estrela da Amadora': 'Estrela',
+};
+const cairoHhmm = iso => new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(iso));
+const cairoYmd = iso => new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date(iso));
+let feedAdded = 0;
+{
+  let fdm = {}, fdTeams = {};
+  try { fdm = JSON.parse(fs.readFileSync(path.join(DIST, 'data/fd-matches.json'), 'utf8')).matches || {}; } catch (e) { fdm = {}; }
+  try { fdTeams = JSON.parse(fs.readFileSync(path.join(DIST, 'data/fd.json'), 'utf8')).teams || {}; } catch (e) { fdTeams = {}; }
+  const have = new Set(fixtures.map(matchSlug));
+  for (const [slug, v] of Object.entries(fdm)) {
+    const div = FD_DIV[v.comp];
+    if (!div || !v.utcDate || have.has(slug)) continue;
+    if (v.status && v.status !== 'SCHEDULED' && v.status !== 'TIMED') continue;
+    const league = leagueByDiv[div];
+    if (!league) continue;
+    const date = cairoYmd(v.utcDate);
+    if (date < TODAY) continue;
+    // names: both halves of the slug must be teams the feed knows, otherwise skip the fixture
+    const body = slug.slice(0, -11);
+    const homeSlug = Object.keys(fdTeams).find(t => body.startsWith(t + '-') && fdTeams[body.slice(t.length + 1)]);
+    if (!homeSlug) continue;
+    const awaySlug = body.slice(homeSlug.length + 1);
+    const nm = s => (fdTeams[s] && (fdTeams[s].short || fdTeams[s].apiName)) || '';
+    const home = nm(homeSlug), away = nm(awaySlug);
+    if (!home || !away) continue;
+    const arHome = AR_ALIAS[home] || home, arAway = AR_ALIAS[away] || away;
+    fixtures.push({
+      div, date, time: '', timeCairo: cairoHhmm(v.utcDate), utcInstant: v.utcDate,
+      home: arHome, away: arAway, hg: null, ag: null, played: false, referee: '', fromFeed: true, league,
+    });
+    have.add(slug);
+    feedAdded++;
+  }
+  if (feedAdded) console.error('upcoming fixtures added from the feed: ' + feedAdded);
+}
+
 const upcoming = fixtures.filter(f => !f.played && f.date >= TODAY);
 // matches from the OpenLigaDB competitions: full season schedule, so upcoming comes from them
 const openPending = leagues.filter(l => l.open).flatMap(l => l.matches.filter(m => !m.played).map(m => ({ ...m, league: l })));
@@ -165,11 +221,18 @@ const watchBlock = (m, compact) => {
   return `<span class="watch-slot" data-match="${slug}">${label}</span>`;
 };
 
-const liveRow = m => `<div class="live-row" data-match="${matchSlug(m)}" data-league="${m.div}" data-league-name="${esc(m.league.ar)}" data-date="${m.date}" data-time="${m.timeCairo || m.time || ''}">
-  <div class="lr-top"><a class="match-league" href="/league/${m.league.slug}/">${esc(m.league.ar)}</a><span>·</span><span>${arDate(m.date)}${(m.timeCairo || m.time) ? ' · ' + fmtTime12(m.timeCairo || m.time) : ''}</span></div>
-  <div class="lr-teams"><a href="/match/${matchSlug(m)}/">${esc(teamAr(m.home))} × ${esc(teamAr(m.away))}</a></div>
+const liveRow = m => {
+  const slug = matchSlug(m);
+  const ko = m.timeCairo || m.time || '';
+  const teams = `${esc(teamAr(m.home))} × ${esc(teamAr(m.away))}`;
+  // link the match page only when this build actually wrote one
+  const teamsHtml = generated.has(slug) ? `<a href="/match/${slug}/">${teams}</a>` : `<span>${teams}</span>`;
+  return `<div class="live-row" data-match="${slug}" data-league="${m.div}" data-league-name="${esc(m.league.ar)}" data-date="${m.date}" data-time="${ko}">
+  <div class="lr-top"><a class="match-league" href="/league/${m.league.slug}/">${esc(m.league.ar)}</a><span>·</span><span>${arDate(m.date)}${ko ? ' · ' + fmtTime12(ko) : ''}</span></div>
+  <div class="lr-teams">${teamsHtml}</div>
   <div class="lr-foot">${watchBlock(m)}</div>
 </div>`;
+};
 
 const articles = buildArticles(leagues, TODAY);
 const news = buildNews(leagues, TODAY, todayMatches);
@@ -525,7 +588,7 @@ let matchInfo = {};
 try { matchInfo = JSON.parse(fs.readFileSync('data/open/matchinfo.json', 'utf8')); } catch (e) { matchInfo = {}; }
 if (!Object.keys(matchInfo).length) {
   try {
-    const fd = JSON.parse(fs.readFileSync('data/fd-matches.json', 'utf8'));
+    const fd = JSON.parse(fs.readFileSync(path.join(DIST, 'data/fd-matches.json'), 'utf8'));
     for (const [slug, v] of Object.entries(fd.matches || {})) {
       matchInfo[slug] = { referee: v.ref || '', matchday: v.md || null, stage: v.stage || '', kickoff: '' };
     }
@@ -554,7 +617,7 @@ function matchPage(m) {
 
   // Only rows we actually have data for. No blanks, no filler.
   const channel = channelFor(matchSlug(m));
-  const kickoffIso = kickoffUtc(m.date, m.time, m.div);
+  const kickoffIso = m.utcInstant || kickoffUtc(m.date, m.time, m.div);
   const factRows = [
     channel ? ['القناة الناقلة', esc(channel)] : null,
     refereeFor(m) ? ['الحكم', esc(refereeFor(m))] : null,
@@ -770,6 +833,40 @@ write('live/index.html', page({
 
 
 // ---------------------------------------------------------------- data endpoints
+// ---------------------------------------------------------------- kickoff guard
+// One fixture, one kickoff time. Every page that shows a match must show the same
+// Cairo time for it; if two pages ever disagree the build fails instead of shipping
+// a site that tells a reader two different times for the same match.
+function assertKickoffs() {
+  const live = fs.readFileSync(path.join(DIST, 'live/index.html'), 'utf8');
+  const matches = fs.readFileSync(path.join(DIST, 'matches/index.html'), 'utf8');
+  const seen = new Map();   // slug -> [{page, text}]
+  const add = (slug, page, text) => {
+    if (!slug || !text) return;
+    if (!seen.has(slug)) seen.set(slug, []);
+    seen.get(slug).push({ page, text: String(text).trim() });
+  };
+  for (const m of live.matchAll(/<div class="live-row"[^>]*data-match="([^"]+)"[^>]*data-time="([^"]*)"/g)) {
+    add(m[1], '/live/', fmtTime12(m[2]));
+  }
+  for (const a of matches.matchAll(/<a[^>]*href="[^"]*\/match\/([^/"]+)\/"[^>]*>([\s\S]*?)<\/a>/g)) {
+    const ko = /<span class="kickoff">([^<]*)<\/span>/.exec(a[2]);
+    if (ko) add(a[1], '/matches/', ko[1]);
+  }
+  const bad = [];
+  for (const [slug, list] of seen) {
+    const texts = new Set(list.map(x => x.text));
+    if (texts.size > 1) bad.push({ slug, list });
+  }
+  if (bad.length) {
+    for (const b of bad) console.error('KICKOFF DISAGREES ' + b.slug + ': ' + b.list.map(x => x.page + '=' + x.text).join(' vs '));
+    throw new Error('kickoff times disagree between pages (' + bad.length + ' fixture(s))');
+  }
+  const compared = [...seen.values()].filter(l => l.length > 1).length;
+  console.error('kickoff guard: ' + seen.size + ' fixtures indexed, ' + compared + ' shown on more than one page, all agreeing');
+}
+assertKickoffs();
+
 const GEN_AT = new Date().toISOString();
 const SEASON = '2026/27';
 // Crests are optional: only 156 of the 212 clubs have a badge file (the ones football-data.org
@@ -839,7 +936,7 @@ for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
     league: l ? { id: l.div, name_ar: l.ar, slug: l.slug } : null,
     home: teamObj(m.home), away: teamObj(m.away),
     date: m.date, kickoff: m.timeCairo || m.time || '', kickoff_display: fmtTime12(m.timeCairo || m.time),
-    kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), kickoff_iso: kickoffUtc(m.date, m.time, m.div),
+    kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), kickoff_iso: m.utcInstant || kickoffUtc(m.date, m.time, m.div),
     status: matchStatus(m),
     referee: refereeFor(m) || null, matchday: matchdayFor(m), channel: channelFor(matchSlug(m)) || null,
     score: m.played ? { home: m.hg, away: m.ag } : null,

@@ -1,0 +1,39 @@
+{
+ "generated_at": "2026-12-28T10:29:40.665Z",
+ "season": "2026/27",
+ "slug": "man-united-sunderland-2026-12-30",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Man United",
+  "name_ar": "مانشستر يونايتد",
+  "slug": "man-united",
+  "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
+ },
+ "away": {
+  "name": "Sunderland",
+  "name_ar": "سندرلاند",
+  "slug": "sunderland",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
+ },
+ "date": "2026-12-30",
+ "kickoff": "21:30",
+ "kickoff_display": "9:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2026-12-30T19:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/man-united-sunderland-2026-12-30/"
+}

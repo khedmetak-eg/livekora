@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:09:47.067Z",
+ "generated_at": "2026-12-28T10:29:40.665Z",
  "season": "2026/27",
  "slug": "everton",
  "name": "Everton",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "everton-man-city-2026-12-29",
+   "date": "2026-12-29",
+   "kickoff": "22:15",
+   "kickoff_display": "10:15 م",
+   "home": {
+    "name": "Everton",
+    "name_ar": "إيفرتون",
+    "slug": "everton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
+   },
+   "away": {
+    "name": "Man City",
+    "name_ar": "مانشستر سيتي",
+    "slug": "man-city",
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-city/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-city.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/everton-man-city-2026-12-29/"
+  }
+ ]
 }

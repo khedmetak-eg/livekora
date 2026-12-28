@@ -1,0 +1,39 @@
+{
+ "generated_at": "2026-12-28T10:29:40.665Z",
+ "season": "2026/27",
+ "slug": "ipswich-chelsea-2026-12-30",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Ipswich",
+  "name_ar": "إبسويتش تاون",
+  "slug": "ipswich",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
+ },
+ "away": {
+  "name": "Chelsea",
+  "name_ar": "تشيلسي",
+  "slug": "chelsea",
+  "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
+ },
+ "date": "2026-12-30",
+ "kickoff": "22:15",
+ "kickoff_display": "10:15 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2026-12-30T20:15:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/ipswich-chelsea-2026-12-30/"
+}
