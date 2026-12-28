@@ -234,10 +234,16 @@ const rightsFor = div => RIGHTS[div] || '';
 
 // ملعب كل نادي: من خريطة مجمّعة مسبقاً (ويكي بيانات، خاصية P115)، مش استعلام وقت البناء.
 // بننشر الملف زي ما هو في data/ عشان التطبيق يقرأ منه.
+// الملف بيتقرأ من جوه المستودع (DIST) الأول، لأن البناء في CI بيشتغل من مكان تاني
 let VENUES = {};
-try { VENUES = JSON.parse(fs.readFileSync('data/venues-wikidata.json', 'utf8')).venues || {}; } catch (e) { VENUES = {}; }
+for (const cand of [path.join(DIST, 'data/venues-wikidata.json'), 'data/venues-wikidata.json']) {
+  try { const v = JSON.parse(fs.readFileSync(cand, 'utf8')).venues || {}; if (Object.keys(v).length) { VENUES = v; break; } } catch (e) {}
+}
 const venueFor = slug => (VENUES[slug] && String(VENUES[slug]).trim()) || '';
-try { writeRaw('data/venues-wikidata.json', JSON.stringify({ source: 'wikidata', property: 'P115 home venue', venues: VENUES }, null, 1)); } catch (e) {}
+// ما نكتبش ملف فاضي فوق النسخة اللي في المستودع
+if (Object.keys(VENUES).length) {
+  try { writeRaw('data/venues-wikidata.json', JSON.stringify({ source: 'wikidata', property: 'P115 home venue', venues: VENUES }, null, 1)); } catch (e) {}
+}
 
 // القناة الناقلة تظهر كاسم فقط — مفيش أي رابط مشاهدة أو بث على الموقع
 const watchBlock = (m, compact) => {
