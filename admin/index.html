@@ -1087,8 +1087,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     $('forgot-btn').disabled = true;
     setMsg($('forgot-msg'), 'ببعت اللينك…', true);
     authFetch('/recover', { method: 'POST', body: JSON.stringify({
-        email: email,
-        redirect_to: location.origin + location.pathname
+        email: email
       }) })
       .then(function(){
         $('forgot-btn').disabled = false;
