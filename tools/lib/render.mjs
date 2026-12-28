@@ -221,6 +221,17 @@ ${footer()}
 ${bottomNav(active)}
 <script>window.LK_BASE=${JSON.stringify(process.env.BASE || "")}</script>
 <script>
+/* A recovery link carries its token in the hash, and the auth service can drop the visitor on any
+   page of the site. Forward that token to the admin page, hash intact, once. The admin page is
+   skipped so it can never bounce back to itself, and a page without a token does nothing. */
+(function () {
+  var h = location.hash || '';
+  if (h.indexOf('access_token=') < 0) return;
+  if (/\/admin\/?$/.test(location.pathname)) return;
+  location.replace((window.LK_BASE || '') + '/admin/' + h);
+})();
+</script>
+<script>
 /* Today is whatever the visitor's clock says in Cairo, never the day the page was built.
    The build bakes three days around its own "today"; this keeps the labels honest when the
    build is hours (or a day) old, and hides days that fall outside the visitor's window. */

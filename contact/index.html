@@ -431,6 +431,17 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 <nav class="bottom-nav"><a href="/livekora/" class=""><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>الرئيسية</span></a><a href="/livekora/matches/" class=""><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.2l3.1 2.3-1.2 3.7h-3.8L9 9.5z" fill="currentColor"/></svg><span>المباريات</span></a><a href="/livekora/leagues/" class=""><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.8"/></svg><span>الدوريات</span></a><a href="/livekora/live/" class=""><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 10.5l5-3v9l-5-3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>بث</span></a><a href="/livekora/news/" class=""><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 9h6M7 12h10M7 15h10" stroke="currentColor" stroke-width="1.7"/></svg><span>أخبار</span></a></nav>
 <script>window.LK_BASE="/livekora"</script>
 <script>
+/* A recovery link carries its token in the hash, and the auth service can drop the visitor on any
+   page of the site. Forward that token to the admin page, hash intact, once. The admin page is
+   skipped so it can never bounce back to itself, and a page without a token does nothing. */
+(function () {
+  var h = location.hash || '';
+  if (h.indexOf('access_token=') < 0) return;
+  if (//admin/?$/.test(location.pathname)) return;
+  location.replace((window.LK_BASE || '') + '/admin/' + h);
+})();
+</script>
+<script>
 /* Today is whatever the visitor's clock says in Cairo, never the day the page was built.
    The build bakes three days around its own "today"; this keeps the labels honest when the
    build is hours (or a day) old, and hides days that fall outside the visitor's window. */

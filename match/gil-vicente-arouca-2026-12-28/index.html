@@ -404,7 +404,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     <div class="countdown" data-kickoff="2026-12-28T18:45:00.000Z" style="margin-top:10px;font-size:15px;font-weight:600;color:var(--ink-2)"><span class="cd-label">تبدأ بعد</span> <span class="cd-value" data-cd style="unicode-bidi:isolate;font-variant-numeric:tabular-nums"></span></div>
   </div>
 
-  <div class="card card-pad" style="margin-top:14px"><div class="facts"><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الملعب</span><span style="font-weight:600">Estádio Cidade de Barcelos</span></div><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الحكم</span><span style="font-weight:600">João Gonçalves</span></div><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الجولة</span><span style="font-weight:600">16</span></div></div></div>
+  <div class="card card-pad" style="margin-top:14px"><div class="facts"><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الملعب</span><span style="font-weight:600">Estádio Cidade de Barcelos</span></div><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الجولة</span><span style="font-weight:600">16</span></div></div></div>
 
   
 
@@ -492,6 +492,17 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 </footer>
 <nav class="bottom-nav"><a href="/livekora/" class=""><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>الرئيسية</span></a><a href="/livekora/matches/" class="on"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.2l3.1 2.3-1.2 3.7h-3.8L9 9.5z" fill="currentColor"/></svg><span>المباريات</span></a><a href="/livekora/leagues/" class=""><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.8"/></svg><span>الدوريات</span></a><a href="/livekora/live/" class=""><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 10.5l5-3v9l-5-3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>بث</span></a><a href="/livekora/news/" class=""><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 9h6M7 12h10M7 15h10" stroke="currentColor" stroke-width="1.7"/></svg><span>أخبار</span></a></nav>
 <script>window.LK_BASE="/livekora"</script>
+<script>
+/* A recovery link carries its token in the hash, and the auth service can drop the visitor on any
+   page of the site. Forward that token to the admin page, hash intact, once. The admin page is
+   skipped so it can never bounce back to itself, and a page without a token does nothing. */
+(function () {
+  var h = location.hash || '';
+  if (h.indexOf('access_token=') < 0) return;
+  if (//admin/?$/.test(location.pathname)) return;
+  location.replace((window.LK_BASE || '') + '/admin/' + h);
+})();
+</script>
 <script>
 /* Today is whatever the visitor's clock says in Cairo, never the day the page was built.
    The build bakes three days around its own "today"; this keeps the labels honest when the

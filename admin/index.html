@@ -1109,6 +1109,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     authFetch('/user', { method: 'PUT', token: RECOVER.token, body: JSON.stringify({ password: p1 }) })
       .then(function(){
         var sess = { access_token: RECOVER.token, refresh_token: RECOVER.refresh || '' };
+        RECOVER.token = null; RECOVER.refresh = null;
         store(sess);
         try { history.replaceState(null, '', location.pathname); } catch(e) { location.hash = ''; }
         $('recover-card').hidden = true; $('recover-save').disabled = false;
@@ -1151,7 +1152,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   });
 
   state.rules = loadRules();
-  validSession().then(function(s){ if (s) afterAuth(); else showLogin(''); });
+  validSession().then(function(s){ if (RECOVER.token) return; if (s) afterAuth(); else showLogin(''); });
 })();
 </script>
 
