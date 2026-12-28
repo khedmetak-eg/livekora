@@ -1086,7 +1086,10 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     if (!email) { setMsg($('forgot-msg'), 'اكتب بريدك فوق الأول، وبعدها اضغط نسيت كلمة المرور.', false); return; }
     $('forgot-btn').disabled = true;
     setMsg($('forgot-msg'), 'ببعت اللينك…', true);
-    authFetch('/recover', { method: 'POST', body: JSON.stringify({ email: email }) })
+    authFetch('/recover', { method: 'POST', body: JSON.stringify({
+        email: email,
+        redirect_to: location.origin + location.pathname
+      }) })
       .then(function(){
         $('forgot-btn').disabled = false;
         setMsg($('forgot-msg'), 'بعتنالك لينك على ' + email + ' — افتح بريدك واضغط اللينك، وهو هيرجّعك هنا لتعيين كلمة مرور جديدة.', true);
