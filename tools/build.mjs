@@ -217,13 +217,15 @@ try { broadcasts = JSON.parse(fs.readFileSync('data/broadcasts.json', 'utf8')); 
 const BIG5 = ['E0', 'SP1', 'I1', 'D1', 'F1'];
 const liveMatches = upcoming.filter(f => BIG5.includes(f.div)).sort((a, b) => a.date.localeCompare(b.date) || (a.timeCairo || a.time || '').localeCompare(b.timeCairo || b.time || ''));
 
+// القناة الناقلة تظهر كاسم فقط — مفيش أي رابط مشاهدة أو بث على الموقع
 const watchBlock = (m, compact) => {
   const slug = matchSlug(m);
   const b = (broadcasts.matches || {})[slug];
-  const label = b && b.url
-    ? `<a class="watch-on" href="${esc(b.url)}" target="_blank" rel="noopener nofollow">شاهد رسمي${b.channel ? ' · ' + esc(b.channel) : ''}</a>`
+  const ch = b && b.channel ? String(b.channel).trim() : '';
+  const label = ch
+    ? `<span class="watch">القناة الناقلة: ${esc(ch)}</span>`
     : `<span class="watch">سيتم الإعلان عن القناة</span>`;
-  return `<span class="watch-slot" data-match="${slug}">${label}</span>`;
+  return `<span class="watch-slot" data-match="${slug}" data-channel="${esc(ch)}">${label}</span>`;
 };
 
 const liveRow = m => {
@@ -655,7 +657,7 @@ function matchPage(m) {
 
   ${factRows.length ? `<div class="card card-pad" style="margin-top:14px"><div class="facts">${factRows.map(([k, v]) => `<div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">${k}</span><span style="font-weight:600">${v}</span></div>`).join('')}</div></div>` : ''}
 
-  ${BIG5.includes(m.div) && !played ? `<div class="card card-pad" style="margin-top:14px;text-align:center"><div class="muted small" style="margin-bottom:4px">المشاهدة الرسمية</div>${watchBlock(m)}</div>` : ''}
+  ${BIG5.includes(m.div) && !played ? `<div class="card card-pad" style="margin-top:14px;text-align:center"><div class="muted small" style="margin-bottom:4px">القناة الناقلة</div>${watchBlock(m)}</div>` : ''}
 
   <section class="section">
     <div class="stat-grid">${sideBox(hs, m.home)}${sideBox(as, m.away)}</div>
@@ -822,17 +824,17 @@ write('404.html', page({ title: 'الصفحة غير موجودة', desc: 'ال�
 // ---------------------------------------------------------------- live page
 const liveBody = `<div class="wrap">
   <h1 style="font-size:24px;margin-bottom:6px">بث مباشر</h1>
-  <p class="muted" style="max-width:64ch">مباريات الدوريات الخمسة الكبرى القادمة، ومع كل مباراة رابط المشاهدة الرسمي من القناة أو المنصة التي تملك حقوق العرض. لا نعرض بثاً غير مرخّص ولا مشغّلات فيديو — فقط رابط رسمي.</p>
+  <p class="muted" style="max-width:64ch">مباريات الدوريات الخمسة الكبرى القادمة، ومع كل مباراة اسم القناة الناقلة فقط. لا نعرض بثاً ولا مشغّلات فيديو ولا روابط مشاهدة.</p>
   <div class="section"></div>
   <div class="card">
     ${liveMatches.length ? liveMatches.map(liveRow).join('') : '<div class="card-pad muted">لا توجد مباريات قادمة مسجلة حالياً في الدوريات الخمسة الكبرى.</div>'}
   </div>
-  <p class="muted small" style="margin-top:14px">تُحدَّث الروابط يدوياً من إدارة الموقع. المباراة التي لم يُحدَّد لها ناقل تظهر برسالة «سيتم الإعلان عن القناة».</p>
+  <p class="muted small" style="margin-top:14px">تُحدَّث أسماء القنوات يدوياً من إدارة الموقع. المباراة التي لم يُحدَّد لها ناقل تظهر برسالة «سيتم الإعلان عن القناة».</p>
 </div>`;
 
 write('live/index.html', page({
-  title: 'بث مباشر — روابط المشاهدة الرسمية',
-  desc: 'مباريات الدوريات الخمسة الكبرى القادمة وروابط المشاهدة الرسمية لكل مباراة.',
+  title: 'بث مباشر — القنوات الناقلة',
+  desc: 'مباريات الدوريات الخمسة الكبرى القادمة واسم القناة الناقلة لكل مباراة.',
   path: '/live/', active: '/live/', body: liveBody,
 }));
 

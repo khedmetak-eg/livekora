@@ -146,20 +146,14 @@
         var def = leagueDefault[leagueSlugFor(el)];
         if (def) channel = String(def).trim();
       }
-      var url = (b && typeof b.url === 'string' && !badLink(b.url)) ? b.url : '';
-      if (!url && channel) {
-        var rule = lib[normChannel(channel)];
-        if (rule && typeof rule.url === 'string' && !badLink(rule.url)) url = rule.url;
-      }
-      if (!url) return;
-      var a = document.createElement('a');
-      a.className = 'watch-on';
-      a.href = url;
-      a.target = '_blank';
-      a.rel = 'noopener nofollow';
-      a.textContent = channel ? ('شاهد على ' + channel) : 'شاهد رسمي';
+      if (!channel) channel = el.getAttribute('data-channel') || '';
+      // القناة تظهر كاسم فقط: مفيش رابط مشاهدة ولا بث على الموقع خالص
+      if (!channel) return;
       el.textContent = '';
-      el.appendChild(a);
+      var span = document.createElement('span');
+      span.className = 'watch';
+      span.textContent = 'القناة الناقلة: ' + channel;
+      el.appendChild(span);
     });
   }
 
