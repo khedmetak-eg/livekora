@@ -378,8 +378,9 @@ begin
         aslug := (select slug from public.fd_team_names where name_norm = public.fd_norm(f[5]));
         if hslug is null or aslug is null then continue; end if;
         slugkey := hslug || '-' || aslug || '-' || to_char(d, 'YYYY-MM-DD');
-        insert into public.fd_match_info (slug, referee, referee_source, kickoff, updated_at)
-        values (slugkey, ref, 'football-data.co.uk', d::timestamptz, now())
+        -- fixtures.csv carries no kickoff time, so publish the referee only
+        insert into public.fd_match_info (slug, referee, referee_source, updated_at)
+        values (slugkey, ref, 'football-data.co.uk', now())
         on conflict (slug) do update
           set referee = excluded.referee, referee_source = 'football-data.co.uk', updated_at = now()
           where public.fd_match_info.referee is null;
@@ -402,5 +403,9 @@ begin
 
   return 'scores ' || n || ', csv refs ' || k;
 end $fn$;
+
+-- clear the midnight kickoffs written by the first version of the csv path
+update public.fd_match_info set kickoff = null
+ where referee_source = 'football-data.co.uk' and kickoff = date_trunc('day', kickoff);
 
 select public.fd_tick() as tick;
