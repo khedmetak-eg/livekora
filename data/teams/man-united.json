@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:52:47.466Z",
+ "generated_at": "2026-12-28T01:18:56.051Z",
  "season": "2026/27",
  "slug": "man-united",
  "name": "Man United",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "man-united-nottm-forest-2026-12-27",
-   "date": "2026-12-27",
-   "kickoff": "18:30",
-   "kickoff_display": "6:30 م",
-   "home": {
-    "name": "Man United",
-    "name_ar": "مانشستر يونايتد",
-    "slug": "man-united",
-    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
-   },
-   "away": {
-    "name": "Nott'm Forest",
-    "name_ar": "نوتنغهام فورست",
-    "slug": "nottm-forest",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/man-united-nottm-forest-2026-12-27/"
-  }
- ]
+ "next": []
 }

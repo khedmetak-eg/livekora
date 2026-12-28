@@ -10,12 +10,14 @@ const OLD = /<script src="\/livekora\/assets\/fd\.js[^"]*" defer><\/script>/g;
 let changed = 0;
 let seen = 0;
 
-function walk(dir) {
+const OWNED = ['admin', 'news'];
+function walk(dir, top) {
   for (const name of fs.readdirSync(dir)) {
-    if (name === '.git' || name === 'node_modules' || name === 'admin') continue;
+    if (name === '.git' || name === 'node_modules') continue;
+    if (top && !OWNED.includes(name)) continue;
     const full = path.join(dir, name);
     const st = fs.statSync(full);
-    if (st.isDirectory()) walk(full);
+    if (st.isDirectory()) walk(full, false);
     else if (name.endsWith('.html')) {
       seen++;
       let html = fs.readFileSync(full, 'utf8');
@@ -35,5 +37,5 @@ function walk(dir) {
   }
 }
 
-walk(ROOT);
+walk(ROOT, true);
 console.log(`pages: ${seen}, updated: ${changed}, version: ${V}`);

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:52:47.466Z",
+ "generated_at": "2026-12-28T01:18:56.051Z",
  "season": "2026/27",
  "slug": "crystal-palace",
  "name": "Crystal Palace",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "crystal-palace-arsenal-2026-12-27",
-   "date": "2026-12-27",
-   "kickoff": "21:00",
-   "kickoff_display": "9:00 م",
-   "home": {
-    "name": "Crystal Palace",
-    "name_ar": "كريستال بالاس",
-    "slug": "crystal-palace",
-    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
-   },
-   "away": {
-    "name": "Arsenal",
-    "name_ar": "أرسنال",
-    "slug": "arsenal",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-arsenal-2026-12-27/"
-  }
- ]
+ "next": []
 }

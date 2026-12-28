@@ -1,0 +1,38 @@
+{
+ "generated_at": "2026-12-28T01:18:56.051Z",
+ "season": "2026/27",
+ "slug": "fulham-brighton-2026-12-26",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Fulham",
+  "name_ar": "فولهام",
+  "slug": "fulham",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
+ },
+ "away": {
+  "name": "Brighton",
+  "name_ar": "برايتون",
+  "slug": "brighton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+ },
+ "date": "2026-12-26",
+ "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
+ "kickoff_local": "15:00",
+ "kickoff_local_display": "3:00 م",
+ "status": "finished",
+ "score": {
+  "home": 0,
+  "away": 4
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/fulham-brighton-2026-12-26/"
+}

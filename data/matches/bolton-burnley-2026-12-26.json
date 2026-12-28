@@ -1,0 +1,38 @@
+{
+ "generated_at": "2026-12-28T01:18:56.051Z",
+ "season": "2026/27",
+ "slug": "bolton-burnley-2026-12-26",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Bolton",
+  "name_ar": "بولتون",
+  "slug": "bolton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/bolton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bolton.png"
+ },
+ "away": {
+  "name": "Burnley",
+  "name_ar": "بيرنلي",
+  "slug": "burnley",
+  "url": "https://khedmetak-eg.github.io/livekora/team/burnley/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
+ },
+ "date": "2026-12-26",
+ "kickoff": "14:30",
+ "kickoff_display": "2:30 م",
+ "kickoff_local": "12:30",
+ "kickoff_local_display": "12:30 م",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 1
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/bolton-burnley-2026-12-26/"
+}

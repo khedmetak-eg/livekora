@@ -1,0 +1,38 @@
+{
+ "generated_at": "2026-12-28T01:18:56.051Z",
+ "season": "2026/27",
+ "slug": "newcastle-man-city-2026-12-26",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Newcastle",
+  "name_ar": "نيوكاسل يونايتد",
+  "slug": "newcastle",
+  "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/newcastle.png"
+ },
+ "away": {
+  "name": "Man City",
+  "name_ar": "مانشستر سيتي",
+  "slug": "man-city",
+  "url": "https://khedmetak-eg.github.io/livekora/team/man-city/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-city.png"
+ },
+ "date": "2026-12-26",
+ "kickoff": "22:00",
+ "kickoff_display": "10:00 م",
+ "kickoff_local": "20:00",
+ "kickoff_local_display": "8:00 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 2
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/newcastle-man-city-2026-12-26/"
+}

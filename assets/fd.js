@@ -11,7 +11,9 @@
     '.crest-xs{width:16px;height:16px}' +
     '.crest-lg{width:44px;height:44px}' +
     '.mh-team .crest-lg{width:52px;height:52px}' +
-    '.kickoff.is-score{font-weight:700;letter-spacing:.02em}' +
+    '.kickoff.is-score,.lr-score{font-weight:700;display:inline-flex;align-items:center;gap:5px;direction:rtl}' +
+    '.kickoff.is-score i,.lr-score i{font-style:normal;font-weight:400;color:#8a8f84}' +
+    '.kickoff.is-score b,.lr-score b{unicode-bidi:isolate;font-weight:700}' +
     '.kickoff.is-live{color:#c62828}' +
     '.scorers-list{display:flex;flex-direction:column;gap:2px}' +
     '.scorers-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #eceee8}' +
@@ -121,6 +123,28 @@
     }
   }
 
+  // home number, dash, away number as separate elements: in the RTL flow the
+  // home number lands next to the home team, so no bidi reordering can swap them
+  // home number and away number as separate isolated elements inside the RTL
+  // flow, so the home number always sits next to the home team
+  function paintScore(el, m, prefix) {
+    el.textContent = '';
+    if (prefix) el.appendChild(document.createTextNode(prefix));
+    var h = document.createElement('b');
+    h.setAttribute('dir', 'ltr');
+    h.className = 'sc-home';
+    h.textContent = m.home;
+    var d = document.createElement('i');
+    d.textContent = '-';
+    var a = document.createElement('b');
+    a.setAttribute('dir', 'ltr');
+    a.className = 'sc-away';
+    a.textContent = m.away;
+    el.appendChild(h);
+    el.appendChild(d);
+    el.appendChild(a);
+  }
+
   function fmtScore(m) {
     if (!m || m.home === null || m.away === null || m.home === undefined) return null;
     return m.home + ' - ' + m.away;
@@ -145,7 +169,7 @@
       var ko = a.querySelector('.kickoff');
       var s = fmtScore(m);
       if (!s || !ko) continue;
-      if (ko.textContent.trim() !== s) { ko.textContent = s; changed = true; }
+      if (ko.getAttribute('data-sc') !== s) { paintScore(ko, m); ko.setAttribute('data-sc', s); changed = true; }
       ko.classList.add('is-score');
       if (LIVE[m.status]) ko.classList.add('is-live');
       var chip = a.querySelector('.chip-live');
@@ -170,19 +194,28 @@
     var m = slug && D.matches ? D.matches[slug] : null;
     if (!m) return false;
     var s = fmtScore(m);
-    if (!s) return false;
-    var b = num.querySelectorAll('b');
-    if (b.length < 2) return false;
+    if (!s || !isStarted(m)) return false;
     var changed = false;
-    if (b[0].textContent.trim() !== String(m.home)) { b[0].textContent = m.home; changed = true; }
-    if (b[1].textContent.trim() !== String(m.away)) { b[1].textContent = m.away; changed = true; }
+    var b = num.querySelectorAll('b');
+    if (b.length >= 2) {
+      if (b[0].textContent.trim() !== String(m.home)) { b[0].textContent = m.home; changed = true; }
+      if (b[1].textContent.trim() !== String(m.away)) { b[1].textContent = m.away; changed = true; }
+    } else {
+      num.innerHTML = '<b>' + m.home + '</b><i>-</i><b>' + m.away + '</b>';
+      changed = true;
+    }
+    var vs = document.querySelector('.mh-vs');
+    if (vs) {
+      var label = LIVE[m.status] ? 'مباشر' : (DONE[m.status] ? 'انتهت' : '');
+      if (label && vs.textContent.trim() !== label) { vs.textContent = label; changed = true; }
+    }
     var hero = document.querySelector('.match-hero');
     if (LIVE[m.status] && hero && !hero.querySelector('.chip-live-now')) {
       var chip = document.createElement('span');
       chip.className = 'chip chip-live chip-live-now';
-      chip.textContent = m.minute ? 'مباشر · ' + m.minute + "'" : 'مباشر';
+      chip.textContent = 'مباشر';
       var meta = hero.querySelector('.mh-league');
-      if (meta) meta.appendChild(document.createTextNode(' · ')), meta.appendChild(chip);
+      if (meta) meta.appendChild(chip);
     }
     return changed;
   }
@@ -206,7 +239,8 @@
         badge.style.marginInlineStart = '8px';
         teams.appendChild(badge);
       }
-      badge.textContent = ' · ' + s;
+      badge.setAttribute('data-sc', s);
+      paintScore(badge, m, ' · ');
     }
   }
 
@@ -289,13 +323,13 @@
   function stampNote() {
     if (document.getElementById('fd-stamp')) return;
     if (!document.querySelector('a.match[data-home], .live-row')) return;
-    var t = D.updated ? cairoTime(D.updated) : null;
+    var t = D.checked ? cairoTime(D.checked) : null;
     var n = document.createElement('div');
     n.id = 'fd-stamp';
     n.className = 'fd-note';
     n.style.textAlign = 'center';
     n.style.margin = '18px auto 6px';
-    n.textContent = 'النتايج من football-data.org' + (t ? ' — آخر تحديث ' + t + ' بتوقيت القاهرة' : '');
+    n.textContent = 'النتايج من football-data.org' + (t ? ' — آخر فحص للمصدر ' + t + ' بتوقيت القاهرة' : '');
     var main = document.querySelector('main') || document.body;
     main.appendChild(n);
   }
@@ -320,13 +354,20 @@
     }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
 
+  function sbStatus() {
+    return fetch(SB_URL + '/rest/v1/fd_state?id=eq.1&select=fired_at', {
+      cache: 'no-store',
+      headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY }
+    }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  }
+
   function get(path) {
     return fetch(BASE + path, { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; });
   }
 
-  Promise.all([get('/data/fd.json'), get('/data/fd-matches.json'), sbScores()]).then(function (res) {
+  Promise.all([get('/data/fd.json'), get('/data/fd-matches.json'), sbScores(), sbStatus()]).then(function (res) {
     var base = res[0] || {};
     var live = res[1] || {};
     var sb = res[2];
@@ -351,7 +392,8 @@
       names: base.names || {},
       leagues: base.leagues || {},
       matches: matches,
-      updated: updated
+      updated: updated,
+      checked: (res[3] && res[3][0] && res[3][0].fired_at) || null
     };
     if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 1500 });
     else setTimeout(run, 60);

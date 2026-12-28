@@ -377,7 +377,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 .news-pointer-go { margin-inline-start: auto; font-size: 22px; color: var(--green-d); }
 </style>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"صراع الهبوط: من يقف في المنطقة الحمراء في الدوريات الخمسة الكبرى؟","datePublished":"2026-12-27","inLanguage":"ar","author":{"@type":"Organization","name":"لايف كورة"},"publisher":{"@type":"Organization","name":"لايف كورة"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"صراع الهبوط: من يقف في المنطقة الحمراء في الدوريات الخمسة الكبرى؟","datePublished":"2026-12-28","inLanguage":"ar","author":{"@type":"Organization","name":"لايف كورة"},"publisher":{"@type":"Organization","name":"لايف كورة"}}</script>
 </head>
 <body class="" >
 <header class="site-head">
@@ -392,7 +392,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     <nav class="crumbs muted small" style="margin-bottom:10px"><a href="/livekora/">الرئيسية</a> / <a href="/livekora/articles/">مقالات</a></nav>
     <span class="eyebrow">تحليل</span>
     <h1>صراع الهبوط: من يقف في المنطقة الحمراء في الدوريات الخمسة الكبرى؟</h1>
-    <div class="post-meta">27 ديسمبر 2026 · بقلم فريق لايف كورة</div>
+    <div class="post-meta">28 ديسمبر 2026 · بقلم فريق لايف كورة</div>
     
 <p>صراع الهبوط هو الجزء الأصعب في أي موسم، وأحياناً أكثر إثارة من صراع اللقب. في هذا التقرير ننظر إلى مؤخرة جداول الدوريات الخمسة الكبرى: من يقف في المنطقة الحمراء الآن، وكم نقطة تفصله عن الأمان.</p>
 
@@ -452,7 +452,79 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 </footer>
 <nav class="bottom-nav"><a href="/livekora/" class=""><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>الرئيسية</span></a><a href="/livekora/matches/" class=""><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.2l3.1 2.3-1.2 3.7h-3.8L9 9.5z" fill="currentColor"/></svg><span>المباريات</span></a><a href="/livekora/live/" class=""><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 10.5l5-3v9l-5-3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>بث</span></a><a href="/livekora/news/" class=""><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 9h6M7 12h10M7 15h10" stroke="currentColor" stroke-width="1.7"/></svg><span>أخبار</span></a><a href="/livekora/leagues/" class=""><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.8"/></svg><span>الدوريات</span></a><a href="/livekora/articles/" class="on"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.7"/></svg><span>مقالات</span></a></nav>
 <script>window.LK_BASE="/livekora"</script>
+<script>
+/* Today is whatever the visitor's clock says in Cairo, never the day the page was built.
+   The build bakes three days around its own "today"; this keeps the labels honest when the
+   build is hours (or a day) old, and hides days that fall outside the visitor's window. */
+(function () {
+  var TZ = 'Africa/Cairo';
+  var MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  function isoToday() {
+    var p = new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+    var o = {}; for (var i = 0; i < p.length; i++) o[p[i].type] = p[i].value;
+    return o.year + '-' + o.month + '-' + o.day;
+  }
+  function shift(iso, n) {
+    var d = new Date(iso + 'T12:00:00Z');
+    d.setUTCDate(d.getUTCDate() + n);
+    return d.toISOString().slice(0, 10);
+  }
+  function ar(iso) {
+    var a = iso.split('-');
+    return (+a[2]) + ' ' + MONTHS[(+a[1]) - 1] + ' ' + a[0];
+  }
+  function label(iso, today) {
+    if (iso === today) return 'اليوم';
+    if (iso === shift(today, -1)) return 'أمس';
+    if (iso === shift(today, 1)) return 'غداً';
+    return ar(iso);
+  }
+  function hide(el, on) { if (el) el.style.display = on ? 'none' : ''; }
+
+  var today = isoToday();
+  var window3 = [shift(today, -1), today, shift(today, 1)];
+
+  var sections = [].slice.call(document.querySelectorAll('[data-day]'));
+  var visible = [];
+  sections.forEach(function (sec) {
+    var d = sec.getAttribute('data-day');
+    var keep = window3.indexOf(d) > -1;
+    hide(sec, !keep);
+    if (keep) {
+      visible.push(sec);
+      var h = sec.querySelector('[data-day-label]');
+      if (h) h.textContent = label(d, today);
+    }
+  });
+  // nothing for the visitor's window (build is older than the data): show the newest day, labelled honestly
+  if (!visible.length && sections.length) {
+    var newest = sections.slice().sort(function (a, b) {
+      return a.getAttribute('data-day') < b.getAttribute('data-day') ? 1 : -1;
+    })[0];
+    hide(newest, false);
+    var hh = newest.querySelector('[data-day-label]');
+    if (hh) hh.textContent = ar(newest.getAttribute('data-day'));
+  }
+
+  var heading = document.querySelector('[data-today-heading]');
+  if (heading) heading.textContent = ar(today);
+
+  var lists = [].slice.call(document.querySelectorAll('[data-today-only]'));
+  lists.forEach(function (box) {
+    var rows = [].slice.call(box.querySelectorAll('.match[data-date]'));
+    var any = false;
+    rows.forEach(function (row) {
+      var keep = row.getAttribute('data-date') === today;
+      row.style.display = keep ? '' : 'none';
+      if (keep) any = true;
+    });
+    var stale = box.parentNode ? box.parentNode.querySelector('[data-today-stale]') : null;
+    if (stale) stale.hidden = any || !rows.length;
+    if (rows.length && !any) hide(box, true);
+  });
+})();
+</script>
 <script src="/livekora/assets/app.js?v=20261227j" defer></script>
-<script src="/livekora/assets/fd.js?v=20261227k" defer></script>
+<script src="/livekora/assets/fd.js?v=20261228r" defer></script>
 </body>
 </html>

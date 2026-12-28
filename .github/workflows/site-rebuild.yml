@@ -1,0 +1,49 @@
+name: site rebuild
+on:
+  schedule:
+    - cron: '7 * * * *'      # hourly: fixtures, tables and "today" stay current
+    - cron: '12 22 * * *'    # 00:12 Cairo (UTC+2), right after the day rolls over
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: site-rebuild
+  cancel-in-progress: false
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: build/dist
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: stage builder
+        run: |
+          # the checkout lives in build/dist, so the builder source is inside it
+          cp -r build/dist/tools/lib build/lib
+          cp -r build/dist/tools/static build/static
+          cp build/dist/tools/build.mjs build/build.mjs
+          cp build/dist/tools/fetch-data.mjs build/fetch-data.mjs
+      - name: fetch sources
+        working-directory: build
+        run: node fetch-data.mjs
+      - name: build pages and data
+        working-directory: build
+        env:
+          BASE: /livekora
+        run: node build.mjs
+      - name: commit if changed
+        working-directory: build/dist
+        run: |
+          if git diff --quiet; then echo "no change"; exit 0; fi
+          git config user.name "livekora-bot"
+          git config user.email "bot@livekora.local"
+          git add -A
+          git commit -m "rebuild $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase --autostash
+          done
+          exit 1

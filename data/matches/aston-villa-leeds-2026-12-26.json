@@ -1,0 +1,38 @@
+{
+ "generated_at": "2026-12-28T01:18:56.051Z",
+ "season": "2026/27",
+ "slug": "aston-villa-leeds-2026-12-26",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Aston Villa",
+  "name_ar": "أستون فيلا",
+  "slug": "aston-villa",
+  "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
+ },
+ "away": {
+  "name": "Leeds",
+  "name_ar": "ليدز يونايتد",
+  "slug": "leeds",
+  "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
+ },
+ "date": "2026-12-26",
+ "kickoff": "14:30",
+ "kickoff_display": "2:30 م",
+ "kickoff_local": "12:30",
+ "kickoff_local_display": "12:30 م",
+ "status": "finished",
+ "score": {
+  "home": 2,
+  "away": 0
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/aston-villa-leeds-2026-12-26/"
+}

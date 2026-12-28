@@ -1,0 +1,38 @@
+{
+ "generated_at": "2026-12-28T01:18:56.051Z",
+ "season": "2026/27",
+ "slug": "stoke-wrexham-2026-12-26",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Stoke",
+  "name_ar": "ستوك سيتي",
+  "slug": "stoke",
+  "url": "https://khedmetak-eg.github.io/livekora/team/stoke/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/stoke.png"
+ },
+ "away": {
+  "name": "Wrexham",
+  "name_ar": "ريكسهام",
+  "slug": "wrexham",
+  "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wrexham.png"
+ },
+ "date": "2026-12-26",
+ "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
+ "kickoff_local": "15:00",
+ "kickoff_local_display": "3:00 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 2
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/stoke-wrexham-2026-12-26/"
+}

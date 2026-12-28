@@ -1,0 +1,38 @@
+{
+ "generated_at": "2026-12-28T01:18:56.051Z",
+ "season": "2026/27",
+ "slug": "sheffield-united-middlesbrough-2026-12-26",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Sheffield United",
+  "name_ar": "شيفيلد يونايتد",
+  "slug": "sheffield-united",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png"
+ },
+ "away": {
+  "name": "Middlesbrough",
+  "name_ar": "ميدلسبره",
+  "slug": "middlesbrough",
+  "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/middlesbrough.png"
+ },
+ "date": "2026-12-26",
+ "kickoff": "14:30",
+ "kickoff_display": "2:30 م",
+ "kickoff_local": "12:30",
+ "kickoff_local_display": "12:30 م",
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 0
+ },
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/sheffield-united-middlesbrough-2026-12-26/"
+}
