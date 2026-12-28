@@ -201,7 +201,7 @@
 
   // 4) site settings: name, tagline, contact line, live-section switch
   function applySettings() {
-    return fetch(SB_URL + '/rest/v1/settings?select=site_name,tagline,contact_line,live_enabled&id=eq.site', {
+    return fetch(SB_URL + '/rest/v1/settings?select=site_name,tagline,contact_line,live_enabled,lineups_enabled&id=eq.site', {
       cache: 'no-store',
       headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY }
     }).then(function (r) {
@@ -225,6 +225,13 @@
             el.setAttribute('data-lk-contact', '1');
             el.textContent = s.contact_line;
           }
+        });
+      }
+      // The lineup kill switch: one flag, read here on every page load, removes the
+      // block everywhere without a rebuild. Off means off, whatever the JSON holds.
+      if (s.lineups_enabled === false) {
+        Array.prototype.forEach.call(document.querySelectorAll('[data-lineups]'), function (el) {
+          if (el.parentNode) el.parentNode.removeChild(el);
         });
       }
       if (s.live_enabled === false) {

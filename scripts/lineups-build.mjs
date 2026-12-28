@@ -59,6 +59,19 @@ function score(a, b) {
   return hit / Math.max(A.length, B.length);
 }
 
+// The kill switch: when the flag is off, this script stops refreshing the file at
+// all, so the data drains out of the next publish instead of being served again.
+const SB = 'https://kcflbapeptqeqfbpttcd.supabase.co';
+const SB_KEY = 'sb_publishable_BMoO80qwoOzTt18sOSxB3w_zaXuZ_yX';
+try {
+  const r = await fetch(`${SB}/rest/v1/settings?select=lineups_enabled&id=eq.site`, { headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY } });
+  const rows = await r.json();
+  if (rows && rows[0] && rows[0].lineups_enabled === false) {
+    console.log('lineups switch is off: nothing fetched, file left alone');
+    process.exit(0);
+  }
+} catch (e) { console.error('switch check failed, continuing:', e.message); }
+
 const fd = JSON.parse(fs.readFileSync(path.join(DATA, 'fd-matches.json'), 'utf8')).matches || {};
 const teams = JSON.parse(fs.readFileSync(path.join(DATA, 'fd.json'), 'utf8')).teams || {};
 const now = Date.now();

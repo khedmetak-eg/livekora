@@ -378,6 +378,22 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 .news-pointer { display: flex; align-items: center; gap: 14px; }
 .news-pointer:hover { border-color: #cfe0d3; }
 .news-pointer-go { margin-inline-start: auto; font-size: 22px; color: var(--green-d); }
+
+/* ---- lineups (data/lineups.json) ---- */
+.lu-title{font-size:16px;margin-bottom:10px}
+.lu-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lu-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:2px}
+.lu-form{font-size:13px;color:var(--muted,#6b7280);font-variant-numeric:tabular-nums}
+.lu-tag{font-size:11px;font-weight:700;color:#8a5300;background:#fff3d6;border:1px solid #f0d9a8;border-radius:999px;padding:1px 7px}
+.lu-coach{margin:0 0 8px}
+.lu-row{display:flex;gap:8px;align-items:baseline;padding:2px 0;font-size:14px}
+.lu-num{min-width:22px;text-align:center;color:var(--muted,#6b7280);font-variant-numeric:tabular-nums}
+.lu-name{flex:1}
+.lu-cap{color:var(--muted,#6b7280);font-size:12px}
+.lu-subhead{margin:10px 0 2px}
+.lu-subs .lu-row{font-size:13px;opacity:.85}
+.lu-credit{margin-top:12px}
+@media(max-width:640px){.lu-grid{grid-template-columns:1fr;gap:16px}}
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsEvent","name":"ماريتيمو × براغا","startDate":"2026-12-28T20:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","sport":"Football","competitor":[{"@type":"SportsTeam","name":"ماريتيمو"},{"@type":"SportsTeam","name":"براغا"}],"superEvent":{"@type":"SportsEvent","name":"الدوري البرتغالي"}}</script>
@@ -404,7 +420,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
     <div class="countdown" data-kickoff="2026-12-28T18:00:00.000Z" style="margin-top:10px;font-size:15px;font-weight:600;color:var(--ink-2)"><span class="cd-label">تبدأ بعد</span> <span class="cd-value" data-cd style="unicode-bidi:isolate;font-variant-numeric:tabular-nums"></span></div>
   </div>
 
-  <div class="card card-pad" style="margin-top:14px"><div class="facts"><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الملعب</span><span style="font-weight:600">Estádio do Marítimo</span></div><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الحكم</span><span style="font-weight:600">Miguel Fonseca</span></div><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الجولة</span><span style="font-weight:600">16</span></div></div></div>
+  <div class="card card-pad" style="margin-top:14px"><div class="facts"><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الملعب</span><span style="font-weight:600">Estádio do Marítimo</span></div><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الجولة</span><span style="font-weight:600">16</span></div></div></div>
 
   
 
@@ -417,6 +433,22 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   <div class="section"><p>مباراة في الدوري البرتغالي تجمع ماريتيمو وبراغا يوم الاثنين 28 ديسمبر 2026 الساعة 8:00 م بتوقيت القاهرة. ماريتيمو في المركز 17 برصيد 9 نقطة، وبراغا في المركز 5 برصيد 24 نقطة.</p></div>
 
   
+
+  <section class="section card card-pad" data-lineups>
+    <h2 class="lu-title">التشكيل</h2>
+    <div class="lu-grid"><div class="lu-side">
+    <div class="lu-head"><b>ماريتيمو</b><span class="lu-form">4-2-3-1</span></div>
+    <div class="small muted lu-coach">المدرب: João Pereira</div>
+    <div class="lu-list"><div class="lu-row"><span class="lu-num">1</span><span class="lu-name">Goncalo Tabuaco</span></div><div class="lu-row"><span class="lu-num">2</span><span class="lu-name">Igor Julião</span></div><div class="lu-row"><span class="lu-num">4</span><span class="lu-name">Rafael Fernandes</span></div><div class="lu-row"><span class="lu-num">44</span><span class="lu-name">Romain Correia</span><span class="lu-cap">(ك)</span></div><div class="lu-row"><span class="lu-num">23</span><span class="lu-name">Paulo Henrique</span></div><div class="lu-row"><span class="lu-num">8</span><span class="lu-name">Maxime Dominguez</span></div><div class="lu-row"><span class="lu-num">18</span><span class="lu-name">Vladan Danilović</span></div><div class="lu-row"><span class="lu-num">11</span><span class="lu-name">Simo Bouzaidi</span></div><div class="lu-row"><span class="lu-num">10</span><span class="lu-name">Martín Tejón</span></div><div class="lu-row"><span class="lu-num">27</span><span class="lu-name">Samuel Bamba</span></div><div class="lu-row"><span class="lu-num">17</span><span class="lu-name">Adrián Butzke</span></div></div>
+    <div class="lu-subhead small muted">البدلاء</div><div class="lu-list lu-subs"><div class="lu-row"><span class="lu-num">14</span><span class="lu-name">Raphael Guzzo</span></div><div class="lu-row"><span class="lu-num">90</span><span class="lu-name">Maurice Boakye</span></div><div class="lu-row"><span class="lu-num">3</span><span class="lu-name">Nathanael Ogbeta</span></div><div class="lu-row"><span class="lu-num">15</span><span class="lu-name">Tomás Tavares</span></div><div class="lu-row"><span class="lu-num">12</span><span class="lu-name">Mons Bassouamina</span></div><div class="lu-row"><span class="lu-num">13</span><span class="lu-name">Alfonso Pastor</span></div><div class="lu-row"><span class="lu-num">30</span><span class="lu-name">Francisco Vieites</span></div><div class="lu-row"><span class="lu-num">22</span><span class="lu-name">Gábor Szalai</span></div><div class="lu-row"><span class="lu-num">5</span><span class="lu-name">Nilton Varela</span></div><div class="lu-row"><span class="lu-num">66</span><span class="lu-name">Israel Isaac Ayuma</span></div><div class="lu-row"><span class="lu-num">6</span><span class="lu-name">Rodrigo Andrade</span></div><div class="lu-row"><span class="lu-num">35</span><span class="lu-name">Bryan Limbombe</span></div></div>
+  </div><div class="lu-side">
+    <div class="lu-head"><b>براغا</b><span class="lu-form">4-2-3-1</span></div>
+    <div class="small muted lu-coach">المدرب: Franclim Carvalho</div>
+    <div class="lu-list"><div class="lu-row"><span class="lu-num">31</span><span class="lu-name">Bernardo Fontes</span></div><div class="lu-row"><span class="lu-num">2</span><span class="lu-name">Víctor Gómez</span></div><div class="lu-row"><span class="lu-num">22</span><span class="lu-name">Sergio Barcia</span></div><div class="lu-row"><span class="lu-num">44</span><span class="lu-name">Adrian Bajrami</span></div><div class="lu-row"><span class="lu-num">7</span><span class="lu-name">Diogo Travassos</span></div><div class="lu-row"><span class="lu-num">8</span><span class="lu-name">João Moutinho</span></div><div class="lu-row"><span class="lu-num">29</span><span class="lu-name">Jean-Baptiste Gorby</span></div><div class="lu-row"><span class="lu-num">11</span><span class="lu-name">Gabriel Silva</span></div><div class="lu-row"><span class="lu-num">21</span><span class="lu-name">Ricardo Horta</span><span class="lu-cap">(ك)</span></div><div class="lu-row"><span class="lu-num">77</span><span class="lu-name">Gabri Martínez</span></div><div class="lu-row"><span class="lu-num">10</span><span class="lu-name">Pau Víctor</span></div></div>
+    <div class="lu-subhead small muted">البدلاء</div><div class="lu-list lu-subs"><div class="lu-row"><span class="lu-num">34</span><span class="lu-name">Demir Tıknaz</span></div><div class="lu-row"><span class="lu-num">20</span><span class="lu-name">Mario Dorgeles</span></div><div class="lu-row"><span class="lu-num">9</span><span class="lu-name">Fran Navarro</span></div><div class="lu-row"><span class="lu-num">98</span><span class="lu-name">Flinto Costa</span></div><div class="lu-row"><span class="lu-num">50</span><span class="lu-name">Diego Rodrigues</span></div><div class="lu-row"><span class="lu-num">12</span><span class="lu-name">Tiago Sá</span></div><div class="lu-row"><span class="lu-num">96</span><span class="lu-name">Afonso Sousa</span></div><div class="lu-row"><span class="lu-num">26</span><span class="lu-name">Bright Arrey-Mbi</span></div><div class="lu-row"><span class="lu-num">6</span><span class="lu-name">Carvalho</span></div><div class="lu-row"><span class="lu-num">14</span><span class="lu-name">Gustaf Lagerbielke</span></div><div class="lu-row"><span class="lu-num">23</span><span class="lu-name">Denis Huseinbašić</span></div><div class="lu-row"><span class="lu-num">17</span><span class="lu-name">Jovan Milošević</span></div></div>
+  </div></div>
+    <div class="small muted lu-credit">تم سحب المصدر: PitchAPI</div>
+  </section>
 
   <script>
   (function () {
@@ -575,7 +607,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   });
 })();
 </script>
-<script src="/livekora/assets/app.js?v=20261227k" defer></script>
+<script src="/livekora/assets/app.js?v=20261228a" defer></script>
 <script src="/livekora/assets/fd.js?v=20261228s" defer></script>
 </body>
 </html>

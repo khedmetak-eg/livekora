@@ -635,6 +635,32 @@ const infoFor = m => matchInfo[matchSlug(m)] || {};
 const refereeFor = m => (infoFor(m).referee || m.referee || '').trim();
 const matchdayFor = m => infoFor(m).matchday || m.matchday || null;
 
+// ---------------------------------------------------------------- lineups
+// Written by scripts/lineups-build.mjs. Only a match that has a sheet in the file
+// gets a block: no sheet, no section, no heading, nothing to fill in later.
+let LINEUPS = {};
+try { LINEUPS = JSON.parse(fs.readFileSync(path.join(DIST, 'data/lineups.json'), 'utf8')).matches || {}; } catch (e) { LINEUPS = {}; }
+function lineupSide(side, name) {
+  if (!side) return '';
+  const tag = side.confirmed ? '' : '<span class="lu-tag">متوقع</span>';
+  const rows = list => list.map(p => `<div class="lu-row"><span class="lu-num">${esc(p.shirt || '')}</span><span class="lu-name">${esc(p.name)}</span>${p.captain ? '<span class="lu-cap">(ك)</span>' : ''}</div>`).join('');
+  return `<div class="lu-side">
+    <div class="lu-head"><b>${esc(name)}</b>${tag}${side.formation ? `<span class="lu-form">${esc(side.formation)}</span>` : ''}</div>
+    ${side.coach ? `<div class="small muted lu-coach">المدرب: ${esc(side.coach)}</div>` : ''}
+    <div class="lu-list">${rows(side.starters || [])}</div>
+    ${side.subs && side.subs.length ? `<div class="lu-subhead small muted">البدلاء</div><div class="lu-list lu-subs">${rows(side.subs)}</div>` : ''}
+  </div>`;
+}
+function lineupBlock(m) {
+  const lu = LINEUPS[matchSlug(m)];
+  if (!lu || (!lu.home && !lu.away)) return '';
+  return `<section class="section card card-pad" data-lineups>
+    <h2 class="lu-title">التشكيل</h2>
+    <div class="lu-grid">${lineupSide(lu.home, teamAr(m.home))}${lineupSide(lu.away, teamAr(m.away))}</div>
+    <div class="small muted lu-credit">تم سحب المصدر: PitchAPI</div>
+  </section>`;
+}
+
 // ---------------------------------------------------------------- match pages
 function matchPage(m) {
   const l = m.league;
@@ -698,6 +724,8 @@ function matchPage(m) {
 
   ${statRows.length ? `<div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
     <div class="small muted">${statRows.join(' · ')}</div></div>` : ''}
+
+  ${lineupBlock(m)}
 
   <script>
   (function () {

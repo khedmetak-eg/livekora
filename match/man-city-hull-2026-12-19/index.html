@@ -378,6 +378,22 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 .news-pointer { display: flex; align-items: center; gap: 14px; }
 .news-pointer:hover { border-color: #cfe0d3; }
 .news-pointer-go { margin-inline-start: auto; font-size: 22px; color: var(--green-d); }
+
+/* ---- lineups (data/lineups.json) ---- */
+.lu-title{font-size:16px;margin-bottom:10px}
+.lu-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lu-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:2px}
+.lu-form{font-size:13px;color:var(--muted,#6b7280);font-variant-numeric:tabular-nums}
+.lu-tag{font-size:11px;font-weight:700;color:#8a5300;background:#fff3d6;border:1px solid #f0d9a8;border-radius:999px;padding:1px 7px}
+.lu-coach{margin:0 0 8px}
+.lu-row{display:flex;gap:8px;align-items:baseline;padding:2px 0;font-size:14px}
+.lu-num{min-width:22px;text-align:center;color:var(--muted,#6b7280);font-variant-numeric:tabular-nums}
+.lu-name{flex:1}
+.lu-cap{color:var(--muted,#6b7280);font-size:12px}
+.lu-subhead{margin:10px 0 2px}
+.lu-subs .lu-row{font-size:13px;opacity:.85}
+.lu-credit{margin-top:12px}
+@media(max-width:640px){.lu-grid{grid-template-columns:1fr;gap:16px}}
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsEvent","name":"مانشستر سيتي × هال سيتي","startDate":"2026-12-19T17:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","sport":"Football","competitor":[{"@type":"SportsTeam","name":"مانشستر سيتي"},{"@type":"SportsTeam","name":"هال سيتي"}],"superEvent":{"@type":"SportsEvent","name":"الدوري الإنجليزي الممتاز"}}</script>
@@ -418,6 +434,8 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
 
   <div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
     <div class="small muted">الأهداف المتوقعة: 2.19 مقابل 0.42 · التسديدات: 25 مقابل 6 · على المرمى: 5 مقابل 4 · الركنيات: 5 مقابل 4 · الأخطاء: 11 مقابل 8 · البطاقات الصفراء: 1 مقابل 4 · البطاقات الحمراء: 0 مقابل 0</div></div>
+
+  
 
   <script>
   (function () {
@@ -576,7 +594,7 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   });
 })();
 </script>
-<script src="/livekora/assets/app.js?v=20261227k" defer></script>
+<script src="/livekora/assets/app.js?v=20261228a" defer></script>
 <script src="/livekora/assets/fd.js?v=20261228s" defer></script>
 </body>
 </html>
