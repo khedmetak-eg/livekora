@@ -41,7 +41,7 @@ export function buildNews(leagues, today, todaysMatches) {
       body: `<p>آخر ما لُعب في ${esc(l.ar)}: ${span}، ${round.length} مباراة سُجّل فيها ${goals} هدفاً${notable ? '، و' + notable : ''}.</p>
         <ul>${round.slice(-4).map(scoreLine).join('')}</ul>
         <p>النتائج أبقت ${esc(leader.ar)} في القمة برصيد ${leader.pts} نقطة من ${leader.p} مباراة، أمام ${esc(second.ar)} (${second.pts} نقطة). والجدول الكامل والمباريات القادمة على <a href="/league/${l.slug}/">صفحة ${esc(l.ar)}</a>.</p>`,
-      sourceName: 'بيانات النتائج: football-data.co.uk',
+      sourceName: 'بيانات النتائج الرسمية للمسابقة',
       sourceUrl: 'https://www.football-data.co.uk/',
       date: lastDate,
     });
@@ -57,7 +57,7 @@ export function buildNews(leagues, today, todaysMatches) {
       body: `<p>تُلعب اليوم ${arLongDate(today)} ${list.length} مباراة في الدوريات التي يغطيها الموقع، وأبرزها:</p>
         <ul>${list.map(m => `<li>${esc(teamAr(m.home))} × ${esc(teamAr(m.away))}${(m.timeCairo || m.time) ? ' — ' + fmtTime12(m.timeCairo || m.time) : ''} <span class="muted">(${esc(m.league ? m.league.ar : '')})</span></li>`).join('')}</ul>
         <p>المواعيد بتوقيت القاهرة، وتُحدَّث النتائج بعد نهاية كل مباراة. تابعها مباشرة من <a href="/matches/">صفحة المباريات</a>.</p>`,
-      sourceName: 'جدول المباريات: football-data.co.uk',
+      sourceName: 'جدول المباريات الرسمي للمسابقة',
       sourceUrl: 'https://www.football-data.co.uk/fixtures.csv',
       date: today,
     });
@@ -75,7 +75,7 @@ export function buildNews(leagues, today, todaysMatches) {
     title: 'من يقف في قاع الجداول؟ قراءة سريعة في الدوريات الخمسة',
     body: `<p>مع اقتراب منتصف الموسم، هذه أندية المؤخرة في الدوريات الخمسة الكبرى حسب آخر تحديث للجداول:</p><ul>${bottom}</ul>
       <p>الفارق بين البقاء والهبوط لا يُقاس بالمركز وحده: عدد المباريات المتبقية ومعدل النقاط وفارق الأهداف كلها تدخل الحساب في الجولات الأخيرة.</p>`,
-    sourceName: 'جداول محسوبة من نتائج الموسم: football-data.co.uk',
+    sourceName: 'جداول محسوبة من نتائج الموسم',
     sourceUrl: 'https://www.football-data.co.uk/',
     date: today,
   });

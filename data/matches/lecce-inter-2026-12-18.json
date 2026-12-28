@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:56:11.618Z",
+ "generated_at": "2026-12-28T16:45:04.445Z",
  "season": "2026/27",
  "slug": "lecce-inter-2026-12-18",
  "league": {
@@ -30,7 +30,7 @@
  "status": "finished",
  "referee": null,
  "matchday": null,
- "channel": null,
+ "channel": "STARZPLAY",
  "score": {
   "home": 1,
   "away": 5
@@ -69,6 +69,10 @@
    "away": 0
   }
  },
- "watch": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
  "url": "https://khedmetak-eg.github.io/livekora/match/lecce-inter-2026-12-18/"
 }

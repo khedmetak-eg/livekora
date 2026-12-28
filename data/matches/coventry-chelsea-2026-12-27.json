@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:56:11.618Z",
+ "generated_at": "2026-12-28T16:45:04.445Z",
  "season": "2026/27",
  "slug": "coventry-chelsea-2026-12-27",
  "league": {
@@ -37,6 +37,10 @@
  },
  "halftime": null,
  "stats": null,
- "watch": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
  "url": "https://khedmetak-eg.github.io/livekora/match/coventry-chelsea-2026-12-27/"
 }

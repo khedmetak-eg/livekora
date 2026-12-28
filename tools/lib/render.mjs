@@ -151,8 +151,10 @@ export function bottomNav(active) {
     '/articles/': '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.7"/></svg>',
   };
   const short = { '/': 'الرئيسية', '/matches/': 'المباريات', '/live/': 'بث', '/news/': 'أخبار', '/leagues/': 'الدوريات', '/articles/': 'مقالات' };
-  return `<nav class="bottom-nav">${NAV.map(([href, label]) =>
-    `<a href="${href}" class="${active === href ? 'on' : ''}">${icons[href]}<span>${short[href] || label}</span></a>`).join('')}</nav>`;
+  // خمسة أزرار بس على الموبايل، كل واحد في متناول الإبهام
+  const tabs = ['/', '/matches/', '/leagues/', '/live/', '/news/'];
+  return `<nav class="bottom-nav">${tabs.map(href =>
+    `<a href="${href}" class="${active === href ? 'on' : ''}">${icons[href]}<span>${short[href]}</span></a>`).join('')}</nav>`;
 }
 
 export function footer() {
@@ -176,6 +178,7 @@ export function footer() {
       <a href="/contact/">اتصل بنا</a>
       <a href="/privacy/">سياسة الخصوصية</a>
       <a href="/terms/">شروط الاستخدام</a>
+      <a href="/admin/">لوحة التحكم</a>
     </div>
   </div>
   <div class="wrap foot-bottom">

@@ -271,15 +271,18 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   .today-pill { display: none; }
   body { padding-bottom: 64px; }
   .bottom-nav {
-    display: grid; grid-template-columns: repeat(6, 1fr);
-    position: fixed; bottom: 0; inset-inline-start: 116px; inset-inline-end: 0; z-index: 60;
-    background: rgba(255,255,255,.96); backdrop-filter: blur(10px);
+    display: grid; grid-template-columns: repeat(5, 1fr);
+    position: fixed; bottom: 0; inset-inline: 0; z-index: 60;
+    height: 56px; padding-bottom: env(safe-area-inset-bottom, 0);
+    background: rgba(255,255,255,.97); backdrop-filter: blur(10px);
     border-top: 1px solid var(--line);
   }
   .bottom-nav a {
-    display: grid; justify-items: center; gap: 2px; padding: 8px 0 7px;
-    font-size: 9.5px; color: var(--muted);
+    display: grid; justify-items: center; align-content: center; gap: 3px;
+    padding: 6px 2px; font-size: 10px; line-height: 1; color: var(--muted);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
   }
+  .bottom-nav a span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
   .bottom-nav svg { width: 20px; height: 20px; }
   .bottom-nav a.on { color: var(--green-d); font-weight: 600; }
   .hide-sm { display: none; }

@@ -331,7 +331,7 @@
     n.className = 'fd-note';
     n.style.textAlign = 'center';
     n.style.margin = '18px auto 6px';
-    n.textContent = 'النتايج من football-data.org' + (t ? ' — آخر فحص للمصدر ' + t + ' بتوقيت القاهرة' : '');
+    n.textContent = 'آخر تحديث للنتائج' + (t ? ' ' + t + ' بتوقيت القاهرة' : '');
     var main = document.querySelector('main') || document.body;
     main.appendChild(n);
   }

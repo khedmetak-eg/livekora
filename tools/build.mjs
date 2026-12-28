@@ -217,11 +217,27 @@ try { broadcasts = JSON.parse(fs.readFileSync('data/broadcasts.json', 'utf8')); 
 const BIG5 = ['E0', 'SP1', 'I1', 'D1', 'F1'];
 const liveMatches = upcoming.filter(f => BIG5.includes(f.div)).sort((a, b) => a.date.localeCompare(b.date) || (a.timeCairo || a.time || '').localeCompare(b.timeCairo || b.time || ''));
 
+// مين بيملك حقوق البث في مصر والشرق الأوسط، لكل مسابقة (مش لكل مباراة،
+// لأن ده اللي معروف فعلاً). بنكتب اسم مالك الحقوق مش رقم القناة.
+const RIGHTS = {
+  E0: 'beIN SPORTS',      // البريميرليغ
+  SP1: 'beIN SPORTS',     // الليغا
+  F1: 'beIN SPORTS',      // الدوري الفرنسي
+  I1: 'STARZPLAY',        // الكالتشيو
+  D1: 'MBC',              // البوندسليغا: MBC Action مجاناً لثلاث مباريات والشاهد للباقي
+  // كؤوس أوروبا وأفريقيا: المالك في الشرق الأوسط هو beIN، والصفوف جاهزة
+  // لأول ما تدخل مباريات الكؤوس في البيانات
+  UCL: 'beIN SPORTS', UEL: 'beIN SPORTS', UECL: 'beIN SPORTS',
+  AFCON: 'beIN SPORTS', AFC: 'beIN SPORTS',
+};
+const rightsFor = div => RIGHTS[div] || '';
+
 // القناة الناقلة تظهر كاسم فقط — مفيش أي رابط مشاهدة أو بث على الموقع
 const watchBlock = (m, compact) => {
   const slug = matchSlug(m);
   const b = (broadcasts.matches || {})[slug];
-  const ch = b && b.channel ? String(b.channel).trim() : '';
+  const manual = b && b.channel ? String(b.channel).trim() : '';
+  const ch = manual || rightsFor(m.div);
   const label = ch
     ? `<span class="watch">القناة الناقلة: ${esc(ch)}</span>`
     : `<span class="watch">سيتم الإعلان عن القناة</span>`;
@@ -247,7 +263,7 @@ const newsCard = (n, i) => `<article class="card card-pad news-item" id="${n.id}
   <div class="news-kicker">${esc(n.league)} · ${arDate(n.date)}</div>
   <h2 class="news-title">${n.title}</h2>
   <div class="news-body">${n.body}</div>
-  <div class="news-source">المصدر: <a href="${n.sourceUrl}" target="_blank" rel="noopener nofollow">${esc(n.sourceName)}</a></div>
+  <div class="news-source">${esc(n.sourceName)}</div>
 </article>`;
 
 
@@ -587,7 +603,7 @@ for (const l of leagues) {
 // ---------------------------------------------------------------- match extras
 let broadcastsMap = {};
 try { broadcastsMap = JSON.parse(fs.readFileSync('data/open/broadcasts.json', 'utf8')); } catch (e) { broadcastsMap = {}; }
-const channelFor = slug => (broadcastsMap[slug] && broadcastsMap[slug].channel) || '';
+const channelFor = (slug, div) => (broadcastsMap[slug] && broadcastsMap[slug].channel) || rightsFor(div) || '';
 // referee + matchday from the pipeline's table; the season CSV only carries English referees
 // Primary: the pipeline's table (fetched at build time). Fallback: data/fd-matches.json,
 // which the data agent's build writes with ref / refNat / md / stage per fixture.
@@ -623,7 +639,7 @@ function matchPage(m) {
     <div class="small muted">${r.p} مباراة · ${r.w} فوز · ${r.gf} هدفاً</div></div>` : '';
 
   // Only rows we actually have data for. No blanks, no filler.
-  const channel = channelFor(matchSlug(m));
+  const channel = channelFor(matchSlug(m), m.div);
   const kickoffIso = m.utcInstant || kickoffUtc(m.date, m.time, m.div);
   const factRows = [
     channel ? ['القناة الناقلة', esc(channel)] : null,
@@ -763,7 +779,7 @@ const aboutBody = `<div class="wrap"><div class="prose">
   <h2>ما لا نعرضه</h2>
   <p>لا يعرض الموقع أي بث مباشر، ولا أي فيديو أو صورة متحركة للمباريات. كل المحتوى المرئي هنا أرقام ونصوص. أسماء الأندية وشعاراتها مملوكة لأصحابها، وتُستخدم هنا لأغراض التعريف فقط.</p>
   <h2>مصادر البيانات</h2>
-  <p>بيانات النتائج والجداول تُجمع من مصادر بيانات كرة قدم عامة (football-data.co.uk) وتُحسب جداول الترتيب منها آلياً: النقاط، فارق الأهداف، الترتيب، والنتائج الأخيرة. تُحدَّث الصفحات دورياً، وقد تظهر النتائج بتأخير بعد نهاية المباريات.</p>
+  <p>بيانات النتائج والجداول تُجمع من مصادر بيانات كرة قدم عامة وتُحسب جداول الترتيب منها آلياً: النقاط، فارق الأهداف، الترتيب، والنتائج الأخيرة. تُحدَّث الصفحات دورياً، وقد تظهر النتائج بتأخير بعد نهاية المباريات.</p>
   <h2>من نحن</h2>
   <p>الموقع يديره فريق صغير في مصر، ويعمل بالعربية فقط. للتواصل: <a href="/contact/">صفحة الاتصال</a>.</p>
 </div></div>`;
@@ -932,7 +948,10 @@ writeRaw('data/fixtures.json', JSON.stringify({
 
 const watchOf = (m) => {
   const b = (broadcasts.matches || {})[matchSlug(m)];
-  return b && b.url ? { channel: b.channel || '', url: b.url } : null;
+  const manual = b && b.channel ? String(b.channel).trim() : '';
+  const ch = manual || rightsFor(m.div);
+  if (!ch && !(b && b.url)) return null;
+  return { channel: ch, url: (b && b.url) || null, source: manual ? 'manual' : (ch ? 'competition' : null) };
 };
 
 for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
@@ -945,7 +964,7 @@ for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
     date: m.date, kickoff: m.timeCairo || m.time || '', kickoff_display: fmtTime12(m.timeCairo || m.time),
     kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), kickoff_iso: m.utcInstant || kickoffUtc(m.date, m.time, m.div),
     status: matchStatus(m),
-    referee: refereeFor(m) || null, matchday: matchdayFor(m), channel: channelFor(matchSlug(m)) || null,
+    referee: refereeFor(m) || null, matchday: matchdayFor(m), channel: channelFor(matchSlug(m), m.div) || null,
     score: m.played ? { home: m.hg, away: m.ag } : null,
     halftime: (m.hthg != null && m.htag != null) ? { home: m.hthg, away: m.htag } : null,
     stats: (m.hs != null || m.hxg != null) ? {

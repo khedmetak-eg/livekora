@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:56:11.618Z",
+ "generated_at": "2026-12-28T16:45:04.445Z",
  "season": "2026/27",
  "slug": "tottenham-bournemouth-2026-12-26",
  "league": {
@@ -30,13 +30,17 @@
  "status": "finished",
  "referee": "S Barrott",
  "matchday": null,
- "channel": null,
+ "channel": "beIN SPORTS",
  "score": {
   "home": 1,
   "away": 0
  },
  "halftime": null,
  "stats": null,
- "watch": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
  "url": "https://khedmetak-eg.github.io/livekora/match/tottenham-bournemouth-2026-12-26/"
 }
