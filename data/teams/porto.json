@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:55:56.663Z",
+ "generated_at": "2026-12-28T22:46:46.034Z",
  "season": "2026/27",
  "slug": "porto",
  "name": "Porto",
@@ -115,27 +115,5 @@
    "result": "W"
   }
  ],
- "next": [
-  {
-   "slug": "porto-nacional-2026-12-28",
-   "date": "2026-12-28",
-   "kickoff": "22:45",
-   "kickoff_display": "10:45 م",
-   "home": {
-    "name": "Porto",
-    "name_ar": "بورتو",
-    "slug": "porto",
-    "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/porto.png"
-   },
-   "away": {
-    "name": "Nacional",
-    "name_ar": "ناسيونال",
-    "slug": "nacional",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/porto-nacional-2026-12-28/"
-  }
- ]
+ "next": []
 }
