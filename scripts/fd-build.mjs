@@ -166,6 +166,10 @@ async function buildMatches(slugs) {
       home: m.score.fullTime.home,
       away: m.score.fullTime.away,
       ht: m.score.halfTime.home === null ? null : [m.score.halfTime.home, m.score.halfTime.away],
+      ref: (m.referees && m.referees[0] && m.referees[0].name) || null,
+      refNat: (m.referees && m.referees[0] && m.referees[0].nationality) || null,
+      md: m.matchday || null,
+      stage: m.stage || null,
     };
   }
   return out;
