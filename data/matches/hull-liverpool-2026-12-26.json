@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:12:58.687Z",
+ "generated_at": "2026-12-28T01:14:00.623Z",
  "season": "2026/27",
  "slug": "hull-liverpool-2026-12-26",
  "league": {
@@ -26,8 +26,11 @@
  "kickoff_display": "7:30 م",
  "kickoff_local": "17:30",
  "kickoff_local_display": "5:30 م",
- "status": "pending",
- "score": null,
+ "status": "finished",
+ "score": {
+  "home": 1,
+  "away": 1
+ },
  "halftime": null,
  "stats": null,
  "watch": null,

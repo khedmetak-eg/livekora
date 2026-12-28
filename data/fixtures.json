@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:12:58.687Z",
+ "generated_at": "2026-12-28T01:14:00.623Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -255,8 +255,11 @@
      "kickoff_display": "2:30 م",
      "kickoff_local": "12:30",
      "kickoff_local_display": "12:30 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/aston-villa-leeds-2026-12-26/"
     },
     {
@@ -282,8 +285,11 @@
      "kickoff_display": "2:30 م",
      "kickoff_local": "12:30",
      "kickoff_local_display": "12:30 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 1
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/bolton-burnley-2026-12-26/"
     },
     {
@@ -309,8 +315,11 @@
      "kickoff_display": "2:30 م",
      "kickoff_local": "12:30",
      "kickoff_local_display": "12:30 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/sheffield-united-middlesbrough-2026-12-26/"
     },
     {
@@ -336,8 +345,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 2
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/everton-sunderland-2026-12-26/"
     },
     {
@@ -363,8 +375,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 4
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/fulham-brighton-2026-12-26/"
     },
     {
@@ -390,8 +405,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/ipswich-brentford-2026-12-26/"
     },
     {
@@ -417,8 +435,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/tottenham-bournemouth-2026-12-26/"
     },
     {
@@ -444,8 +465,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 2
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/blackburn-birmingham-2026-12-26/"
     },
     {
@@ -471,8 +495,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 1
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/cardiff-millwall-2026-12-26/"
     },
     {
@@ -498,8 +525,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 1
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/charlton-southampton-2026-12-26/"
     },
     {
@@ -525,8 +555,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/lincoln-west-brom-2026-12-26/"
     },
     {
@@ -552,8 +585,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 4,
+      "away": 4
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/portsmouth-watford-2026-12-26/"
     },
     {
@@ -579,8 +615,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 1
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/preston-derby-2026-12-26/"
     },
     {
@@ -606,8 +645,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 1
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/qpr-bristol-city-2026-12-26/"
     },
     {
@@ -633,8 +675,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 2
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/stoke-wrexham-2026-12-26/"
     },
     {
@@ -660,8 +705,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 1
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/west-ham-norwich-2026-12-26/"
     },
     {
@@ -687,8 +735,11 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 2
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/wolves-swansea-2026-12-26/"
     },
     {
@@ -714,8 +765,11 @@
      "kickoff_display": "7:30 م",
      "kickoff_local": "17:30",
      "kickoff_local_display": "5:30 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 1
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/hull-liverpool-2026-12-26/"
     },
     {
@@ -741,8 +795,11 @@
      "kickoff_display": "10:00 م",
      "kickoff_local": "20:00",
      "kickoff_local_display": "8:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 2
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/newcastle-man-city-2026-12-26/"
     }
    ]
@@ -773,8 +830,11 @@
      "kickoff_display": "4:00 م",
      "kickoff_local": "14:00",
      "kickoff_local_display": "2:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 3
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/coventry-chelsea-2026-12-27/"
     },
     {
@@ -800,8 +860,11 @@
      "kickoff_display": "5:30 م",
      "kickoff_local": "15:30",
      "kickoff_local_display": "3:30 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 4,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/santa-clara-estrela-2026-12-27/"
     },
     {
@@ -827,8 +890,11 @@
      "kickoff_display": "6:30 م",
      "kickoff_local": "16:30",
      "kickoff_local_display": "4:30 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 2,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/man-united-nottm-forest-2026-12-27/"
     },
     {
@@ -854,8 +920,11 @@
      "kickoff_display": "9:00 م",
      "kickoff_local": "19:00",
      "kickoff_local_display": "7:00 م",
-     "status": "pending",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 1,
+      "away": 1
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-arsenal-2026-12-27/"
     }
    ]
