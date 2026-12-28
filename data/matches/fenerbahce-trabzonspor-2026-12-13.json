@@ -12,14 +12,14 @@
   "name_ar": "فنربخشة",
   "slug": "fenerbahce",
   "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fenerbahce.png"
  },
  "away": {
   "name": "Trabzonspor",
   "name_ar": "طرابزون سبور",
   "slug": "trabzonspor",
   "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/trabzonspor.png"
  },
  "date": "2026-12-13",
  "kickoff": "15:00",

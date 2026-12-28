@@ -12,14 +12,14 @@
   "name_ar": "أوسنابروك",
   "slug": "vfl-osnabruck",
   "url": "https://khedmetak-eg.github.io/livekora/team/vfl-osnabruck/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfl-osnabruck.png"
  },
  "away": {
   "name": "FC St. Pauli",
   "name_ar": "سانت باولي",
   "slug": "fc-st-pauli",
   "url": "https://khedmetak-eg.github.io/livekora/team/fc-st-pauli/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fc-st-pauli.png"
  },
  "date": "2026-12-13",
  "kickoff": "14:30",

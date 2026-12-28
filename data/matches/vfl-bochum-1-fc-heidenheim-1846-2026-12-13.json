@@ -12,14 +12,14 @@
   "name_ar": "بوخوم",
   "slug": "vfl-bochum",
   "url": "https://khedmetak-eg.github.io/livekora/team/vfl-bochum/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfl-bochum.png"
  },
  "away": {
   "name": "1. FC Heidenheim 1846",
   "name_ar": "هايدنهايم",
   "slug": "1-fc-heidenheim-1846",
   "url": "https://khedmetak-eg.github.io/livekora/team/1-fc-heidenheim-1846/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/1-fc-heidenheim-1846.png"
  },
  "date": "2026-12-13",
  "kickoff": "14:30",

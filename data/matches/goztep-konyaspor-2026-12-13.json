@@ -12,14 +12,14 @@
   "name_ar": "غوزتبه",
   "slug": "goztep",
   "url": "https://khedmetak-eg.github.io/livekora/team/goztep/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/goztep.png"
  },
  "away": {
   "name": "Konyaspor",
   "name_ar": "قونية سبور",
   "slug": "konyaspor",
   "url": "https://khedmetak-eg.github.io/livekora/team/konyaspor/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/konyaspor.png"
  },
  "date": "2026-12-13",
  "kickoff": "12:00",

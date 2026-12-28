@@ -958,6 +958,26 @@ for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
   }, null, 1));
 }
 
+// Older match JSON files are not rebuilt on every run (their page may no longer be
+// generated), so bring them back in step with the current team map and crest files:
+// a stale file would otherwise serve an old Arabic name or a null crest to the app.
+for (const f of fs.readdirSync(path.join(DIST, 'data/matches'))) {
+  if (!f.endsWith('.json')) continue;
+  const rel = `data/matches/${f}`;
+  let d;
+  try { d = JSON.parse(fs.readFileSync(path.join(DIST, rel), 'utf8')); } catch { continue; }
+  let changed = false;
+  for (const side of ['home', 'away']) {
+    const t = d[side];
+    if (!t || !t.name) continue;
+    const ar = teamAr(t.name);
+    if (ar && t.name_ar !== ar) { t.name_ar = ar; changed = true; }
+    const c = crestUrl(t.slug || slugify(t.name));
+    if ((t.crest || null) !== c) { t.crest = c; changed = true; }
+  }
+  if (changed) writeRaw(rel, JSON.stringify(d, null, 1));
+}
+
 for (const l of leagues) {
   for (const r of l.standings) {
     const teamUp = upcomingFor(l).filter(f => f.home === r.name || f.away === r.name).slice(0, 5);

@@ -12,14 +12,14 @@
   "name_ar": "غرويتر فورت",
   "slug": "spvgg-greuther-furth",
   "url": "https://khedmetak-eg.github.io/livekora/team/spvgg-greuther-furth/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/spvgg-greuther-furth.png"
  },
  "away": {
   "name": "VfL Wolfsburg",
   "name_ar": "فولفسبورغ",
   "slug": "vfl-wolfsburg",
   "url": "https://khedmetak-eg.github.io/livekora/team/vfl-wolfsburg/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vfl-wolfsburg.png"
  },
  "date": "2026-12-13",
  "kickoff": "14:30",

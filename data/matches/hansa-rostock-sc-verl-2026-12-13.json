@@ -12,14 +12,14 @@
   "name_ar": "هانزا روستوك",
   "slug": "hansa-rostock",
   "url": "https://khedmetak-eg.github.io/livekora/team/hansa-rostock/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hansa-rostock.png"
  },
  "away": {
   "name": "SC Verl",
   "name_ar": "فيرل",
   "slug": "sc-verl",
   "url": "https://khedmetak-eg.github.io/livekora/team/sc-verl/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sc-verl.png"
  },
  "date": "2026-12-13",
  "kickoff": "20:30",

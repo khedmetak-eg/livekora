@@ -9,17 +9,17 @@
  },
  "home": {
   "name": "Rizespor",
-  "name_ar": "ريزا سبور",
+  "name_ar": "ريزة سبور",
   "slug": "rizespor",
   "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rizespor.png"
  },
  "away": {
   "name": "Buyuksehyr",
   "name_ar": "باشاك شهير",
   "slug": "buyuksehyr",
   "url": "https://khedmetak-eg.github.io/livekora/team/buyuksehyr/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/buyuksehyr.png"
  },
  "date": "2026-12-13",
  "kickoff": "12:00",

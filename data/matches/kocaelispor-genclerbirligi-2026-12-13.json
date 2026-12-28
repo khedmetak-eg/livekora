@@ -12,14 +12,14 @@
   "name_ar": "كوجالي سبور",
   "slug": "kocaelispor",
   "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/kocaelispor.png"
  },
  "away": {
   "name": "Genclerbirligi",
-  "name_ar": "غنجر بيرليغي",
+  "name_ar": "غنتشلربيرليغي",
   "slug": "genclerbirligi",
   "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genclerbirligi.png"
  },
  "date": "2026-12-13",
  "kickoff": "09:30",

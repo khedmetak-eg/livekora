@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:43:12.326Z",
+ "generated_at": "2026-12-28T11:16:46.900Z",
  "season": "2026/27",
  "slug": "besiktas",
  "name": "Besiktas",
@@ -34,7 +34,7 @@
    "date": "2026-12-20",
    "opponent": {
     "name": "Rizespor",
-    "name_ar": "ريزا سبور",
+    "name_ar": "ريزة سبور",
     "slug": "rizespor",
     "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rizespor.png"
@@ -104,7 +104,7 @@
    "date": "2026-11-08",
    "opponent": {
     "name": "Genclerbirligi",
-    "name_ar": "غنجر بيرليغي",
+    "name_ar": "غنتشلربيرليغي",
     "slug": "genclerbirligi",
     "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genclerbirligi.png"

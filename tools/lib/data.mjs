@@ -40,7 +40,7 @@ export const TEAMS_AR = {
   'Ein Frankfurt': 'أينتراخت فرانكفورت', 'Elversberg': 'إلفرسبيرغ', 'FC Koln': 'كولن', 'Freiburg': 'فرايبورغ',
   'Hamburg': 'هامبورغ', 'Hoffenheim': 'هوفنهايم', 'Leverkusen': 'باير ليفركوزن', "M'gladbach": 'بوروسيا مونشنغلادباخ',
   'Mainz': 'ماينز', 'Paderborn': 'بادربورن', 'RB Leipzig': 'لايبزيغ', 'Schalke 04': 'شالكه', 'Stuttgart': 'شتوتغارت',
-  'Union Berlin': 'أونيون برلين', 'Werder Bremen': 'فيردر بريمن',
+  'Union Berlin': 'يونيون برلين', 'Werder Bremen': 'فيردر بريمن',
   // Italy
   'Atalanta': 'أتالانتا', 'Bologna': 'بولونيا', 'Cagliari': 'كالياري', 'Como': 'كومو', 'Fiorentina': 'فيورنتينا',
   'Frosinone': 'فروزينوني', 'Genoa': 'جنوى', 'Inter': 'إنتر ميلان', 'Juventus': 'يوفنتوس', 'Lazio': 'لاتسيو',
@@ -65,8 +65,8 @@ export const TEAMS_AR = {
   // Turkey
   'Alanyaspor': 'ألانيا سبور', 'Amedspor': 'أمد سبور', 'Besiktas': 'بشكتاش', 'Buyuksehyr': 'باشاك شهير',
   'Corum': 'تشوروم سبور', 'Erzurumspor': 'أرضروم سبور', 'Eyupspor': 'إيوب سبور', 'Fenerbahce': 'فنربخشة',
-  'Galatasaray': 'غلطة سراي', 'Gaziantep': 'غازي عنتاب', 'Genclerbirligi': 'غنجر بيرليغي', 'Goztep': 'غوزتبه',
-  'Kasimpasa': 'قاسم باشا', 'Kocaelispor': 'كوجالي سبور', 'Konyaspor': 'قونية سبور', 'Rizespor': 'ريزا سبور',
+  'Galatasaray': 'غلطة سراي', 'Gaziantep': 'غازي عنتاب', 'Genclerbirligi': 'غنتشلربيرليغي', 'Goztep': 'غوزتبه',
+  'Kasimpasa': 'قاسم باشا', 'Kocaelispor': 'كوجالي سبور', 'Konyaspor': 'قونية سبور', 'Rizespor': 'ريزة سبور',
   'Samsunspor': 'سامسون سبور', 'Trabzonspor': 'طرابزون سبور',
   // Germany — 2. Bundesliga
   '1. FC Heidenheim 1846': 'هايدنهايم', '1. FC Kaiserslautern': 'كايزرسلاوترن', '1. FC Magdeburg': 'ماغديبورغ',
@@ -78,7 +78,7 @@ export const TEAMS_AR = {
   // Germany — 3. Liga
   '1. FC Saarbrücken': 'ساربروكن', 'Alemannia Aachen': 'ألمانيا آخن', 'FC Ingolstadt 04': 'إنغولشتات',
   'Fortuna Düsseldorf': 'فورتونا دوسلدورف', 'Fortuna Köln': 'فورتونا كولن', 'Hansa Rostock': 'هانزا روستوك',
-  'Jahn Regensburg': 'يان ريغنسبورغ', 'MSV Duisburg': 'دويسبورغ', 'Preußen Münster': 'بروسيا مونستر',
+  'Jahn Regensburg': 'يان ريغنسبورغ', 'MSV Duisburg': 'دويسبورغ', 'Preußen Münster': 'برويسن مونستر',
   'Rot-Weiss Essen': 'روت فايس إيسن', 'SC Verl': 'فيرل', 'SG Sonnenhof Großaspach': 'زوننهوف غروساسباخ',
   'SV Meppen': 'ميبين', 'SV Waldhof Mannheim': 'فالدوف مانهايم', 'SV Wehen Wiesbaden': 'فيهن فيسبادن',
   'TSG 1899 Hoffenheim II': 'هوفنهايم 2', 'TSV Havelse': 'هافيلزه', 'VfB Stuttgart II': 'شتوتغارت 2',
@@ -87,7 +87,7 @@ export const TEAMS_AR = {
   'FC Bayern München': 'بايرن ميونخ', 'Borussia Dortmund': 'بوروسيا دورتموند', 'RB Leipzig': 'لايبزيغ',
   'Bayer 04 Leverkusen': 'باير ليفركوزن', 'Borussia Mönchengladbach': 'بوروسيا مونشنغلادباخ', 'Eintracht Frankfurt': 'أينتراخت فرانكفورت',
   'FC Augsburg': 'أوغسبورغ', 'SC Freiburg': 'فرايبورغ', 'SV Werder Bremen': 'فيردر بريمن', 'VfB Stuttgart': 'شتوتغارت',
-  '1. FC Köln': 'كولن', '1. FC Union Berlin': 'أونيون برلين', '1. FSV Mainz 05': 'ماينز', 'FC Schalke 04': 'شالكه',
+  '1. FC Köln': 'كولن', '1. FC Union Berlin': 'يونيون برلين', '1. FSV Mainz 05': 'ماينز', 'FC Schalke 04': 'شالكه',
   'Hamburger SV': 'هامبورغ', 'SC Paderborn 07': 'بادربورن', 'SV 07 Elversberg': 'إلفرسبيرغ', 'TSG Hoffenheim': 'هوفنهايم',
   'TSV 1860 München': 'ميونخ 1860', 'Erzgebirge Aue': 'إرتسغبيرغه أوه',
 };
