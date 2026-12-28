@@ -4,13 +4,18 @@ import {
   DIVISIONS, DIV_BY_CODE, teamAr, slugify, loadDivision, loadFixtures,
   computeStandings, arDate, arLongDate, arDayName, zoneFor, kickoffCairo, kickoffUtc, fmtTime12,
 } from './lib/data.mjs';
-import { page, header, footer, matchRow, standingsTable, monogram, teamLink, formDots, matchSlug, SITE, esc, setInlineCss, ASSET_V } from './lib/render.mjs';
+import { page, header, footer, matchRow, standingsTable, monogram, teamLink, formDots, matchSlug, SITE, esc, setInlineCss, setCrestResolver, ASSET_V } from './lib/render.mjs';
 import { buildArticles } from './lib/articles.mjs';
 import { buildNews } from './lib/news.mjs';
 import { loadOpenLeague, loadOpenCup } from './lib/opendata.mjs';
 
 const DIST = 'dist';
 const BASE = process.env.BASE || '';
+// a team badge is printed only when its file is really in the build
+setCrestResolver(name => {
+  const slug = slugify(name);
+  return fs.existsSync(path.join(DIST, 'assets/crests', slug + '.png')) ? `/assets/crests/${slug}.png` : null;
+});
 const FONTS_CSS = fs.readFileSync('static/fonts/fonts.css', 'utf8');
 if (BASE) SITE.url = 'https://khedmetak-eg.github.io' + BASE;
 setInlineCss((FONTS_CSS + '\n' + fs.readFileSync('static/style.css', 'utf8')).replace(/url\(\//g, 'url(' + BASE + '/'));

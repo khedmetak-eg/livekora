@@ -40,12 +40,22 @@ function colorFor(name) {
   return COLORS[h % COLORS.length];
 }
 
+// A crest file that exists is rendered into the page itself, so the badge does not
+// depend on a script running after load. Teams without a file keep the letter.
+let crestResolver = () => null;
+export function setCrestResolver(fn) { crestResolver = fn; }
+
 export function monogram(team, cls = '') {
   const ar = teamAr(team);
   let rest = ar.startsWith('ال') && ar.length > 4 ? ar.slice(2) : ar;
   if ('اأإآ'.includes(rest[0]) && rest.length > 1) rest = rest.slice(1);
   const letter = rest[0] || ar[0];
   const c = colorFor(team);
+  const src = crestResolver(team);
+  if (src) {
+    const size = cls === 'mono-lg' ? ' crest-lg' : cls === 'mono-sm' ? ' crest-sm' : cls === 'mono-xs' ? ' crest-xs' : '';
+    return `<span class="mono ${cls}" style="--mc:${c};background:transparent;border:0;width:auto;height:auto" aria-hidden="true"><img class="crest${size}" src="${esc(src)}" alt="" loading="lazy" decoding="async"></span>`;
+  }
   return `<span class="mono ${cls}" style="--mc:${c}" aria-hidden="true">${esc(letter)}</span>`;
 }
 
