@@ -519,8 +519,19 @@ let broadcastsMap = {};
 try { broadcastsMap = JSON.parse(fs.readFileSync('data/open/broadcasts.json', 'utf8')); } catch (e) { broadcastsMap = {}; }
 const channelFor = slug => (broadcastsMap[slug] && broadcastsMap[slug].channel) || '';
 // referee + matchday from the pipeline's table; the season CSV only carries English referees
+// Primary: the pipeline's table (fetched at build time). Fallback: data/fd-matches.json,
+// which the data agent's build writes with ref / refNat / md / stage per fixture.
 let matchInfo = {};
 try { matchInfo = JSON.parse(fs.readFileSync('data/open/matchinfo.json', 'utf8')); } catch (e) { matchInfo = {}; }
+if (!Object.keys(matchInfo).length) {
+  try {
+    const fd = JSON.parse(fs.readFileSync('data/fd-matches.json', 'utf8'));
+    for (const [slug, v] of Object.entries(fd.matches || {})) {
+      matchInfo[slug] = { referee: v.ref || '', matchday: v.md || null, stage: v.stage || '', kickoff: '' };
+    }
+    console.error('match info: table unavailable, using data/fd-matches.json fallback (' + Object.keys(matchInfo).length + ')');
+  } catch (e) { /* nothing to fall back to */ }
+}
 const infoFor = m => matchInfo[matchSlug(m)] || {};
 const refereeFor = m => (infoFor(m).referee || m.referee || '').trim();
 const matchdayFor = m => infoFor(m).matchday || m.matchday || null;
