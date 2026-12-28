@@ -657,7 +657,7 @@ function matchPage(m) {
 
   ${factRows.length ? `<div class="card card-pad" style="margin-top:14px"><div class="facts">${factRows.map(([k, v]) => `<div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">${k}</span><span style="font-weight:600">${v}</span></div>`).join('')}</div></div>` : ''}
 
-  ${BIG5.includes(m.div) && !played ? `<div class="card card-pad" style="margin-top:14px;text-align:center"><div class="muted small" style="margin-bottom:4px">القناة الناقلة</div>${watchBlock(m)}</div>` : ''}
+  ${BIG5.includes(m.div) && !played ? `<div class="card card-pad" style="margin-top:14px;text-align:center">${watchBlock(m)}</div>` : ''}
 
   <section class="section">
     <div class="stat-grid">${sideBox(hs, m.home)}${sideBox(as, m.away)}</div>
