@@ -13,6 +13,10 @@
     '.mh-team .crest-lg{width:52px;height:52px}' +
     '.kickoff.is-score,.lr-score,.fd-score{font-weight:700;letter-spacing:.02em;display:inline-block;direction:ltr;unicode-bidi:isolate}' +
     '.mh-num{direction:ltr;unicode-bidi:isolate}' +
+    '.mh-score{direction:ltr}' +
+    '.mh-team{direction:rtl}' +
+    '.match-teams{direction:ltr}' +
+    '.match-teams .side{direction:rtl}' +
     '.mh-num b{unicode-bidi:isolate}' +
     '.kickoff.is-live{color:#c62828}' +
     '.scorers-list{display:flex;flex-direction:column;gap:2px}' +
