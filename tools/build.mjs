@@ -1,0 +1,870 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {
+  DIVISIONS, DIV_BY_CODE, teamAr, slugify, loadDivision, loadFixtures,
+  computeStandings, arDate, arLongDate, arDayName, zoneFor, kickoffCairo, fmtTime12,
+} from './lib/data.mjs';
+import { page, header, footer, matchRow, standingsTable, monogram, teamLink, formDots, matchSlug, SITE, esc, setInlineCss, ASSET_V } from './lib/render.mjs';
+import { buildArticles } from './lib/articles.mjs';
+import { buildNews } from './lib/news.mjs';
+import { loadOpenLeague, loadOpenCup } from './lib/opendata.mjs';
+
+const DIST = 'dist';
+const BASE = process.env.BASE || '';
+const FONTS_CSS = fs.readFileSync('static/fonts/fonts.css', 'utf8');
+if (BASE) SITE.url = 'https://khedmetak-eg.github.io' + BASE;
+setInlineCss((FONTS_CSS + '\n' + fs.readFileSync('static/style.css', 'utf8')).replace(/url\(\//g, 'url(' + BASE + '/'));
+const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date());
+
+function isoAdd(iso, days) {
+  const d = new Date(iso + 'T12:00:00Z');
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0, 10);
+}
+
+function write(rel, html) {
+  if (isProtected(rel)) return;
+  const p = path.join(DIST, rel);
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  if (BASE) html = html.replace(/(href|src)="\/(?!\/)/g, `$1="${BASE}/`);
+  fs.writeFileSync(p, html);
+}
+// Files owned by other agents. This build must never create or overwrite them,
+// not through a template, not through a copy, not through a future refactor.
+const PROTECTED = new Set([
+  'admin/index.html',
+  'admin/library/index.html',
+  'assets/app.js',
+  'assets/fd.js',
+  'assets/library.js',
+  'news/index.html',
+]);
+function isProtected(rel) {
+  const r = String(rel).replace(/^\/+/, '');
+  return PROTECTED.has(r) || r.startsWith('admin/');
+}
+
+function writeRaw(rel, text) {
+  if (isProtected(rel)) return;
+  const p = path.join(DIST, rel);
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.writeFileSync(p, text);
+}
+function copy(src, rel) {
+  if (isProtected(rel)) return;
+  const p = path.join(DIST, rel);
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.copyFileSync(src, p);
+}
+
+// ---------------------------------------------------------------- data
+const leagues = DIVISIONS.map(d => {
+  const matches = loadDivision(d.div).map(m => ({ ...m, timeCairo: kickoffCairo(m.date, m.time, d.div) }));
+  const standings = computeStandings(matches);
+  const byTeam = new Map(standings.map(r => [r.name, r]));
+  return { ...d, matches, standings, byTeam };
+}).filter(l => l.matches.length);
+
+// ---- OpenLigaDB competitions (free, ODbL): German 2. Bundesliga and 3. Liga
+const OPEN_LEAGUES = [
+  {
+    div: 'BL2', slug: 'germany-bundesliga-2', ar: 'دوري الدرجة الثانية الألماني', short: 'بوندسليغا 2',
+    en: '2. Bundesliga', country: 'ألمانيا', countryEn: 'Germany', season: '2026/27',
+    file: 'data/open/bl2.json', source: 'OpenLigaDB',
+  },
+  {
+    div: 'BL3', slug: 'germany-3-liga', ar: 'دوري الدرجة الثالثة الألماني', short: 'ليغا 3',
+    en: '3. Liga', country: 'ألمانيا', countryEn: 'Germany', season: '2026/27',
+    file: 'data/open/bl3.json', source: 'OpenLigaDB',
+  },
+];
+for (const o of OPEN_LEAGUES) {
+  let matches = [];
+  try { matches = loadOpenLeague(o.div, o.file); } catch (e) { matches = []; }
+  if (!matches.length) continue;
+  const standings = computeStandings(matches);
+  leagues.push({
+    ...o, matches, standings,
+    byTeam: new Map(standings.map(r => [r.name, r])),
+    open: true,
+  });
+}
+
+const leagueByDiv = Object.fromEntries(leagues.map(l => [l.div, l]));
+
+// fixtures from fixtures.csv, enriched with results where already played
+const playedKey = new Map();
+for (const l of leagues) for (const m of l.matches) if (m.played) playedKey.set(`${m.div}|${m.date}|${m.home}|${m.away}`, m);
+
+const fixtures = loadFixtures()
+  .filter(f => leagueByDiv[f.div])
+  .map(f => {
+    const p = playedKey.get(`${f.div}|${f.date}|${f.home}|${f.away}`);
+    const league = leagueByDiv[f.div];
+    const base = p ? { ...f, ...p, league } : { ...f, league, played: false, hg: null, ag: null };
+    return { ...base, timeCairo: kickoffCairo(base.date, base.time, base.div) };
+  })
+  .sort((a, b) => a.date.localeCompare(b.date) || (a.timeCairo || a.time || '').localeCompare(b.timeCairo || b.time || ''));
+
+const upcoming = fixtures.filter(f => !f.played && f.date >= TODAY);
+// matches from the OpenLigaDB competitions: full season schedule, so upcoming comes from them
+const openPending = leagues.filter(l => l.open).flatMap(l => l.matches.filter(m => !m.played).map(m => ({ ...m, league: l })));
+const upcomingFor = l => (l.open ? openPending.filter(m => m.date >= TODAY) : upcoming.filter(f => f.div === l.div));
+const upcomingAll = upcoming.concat(openPending.filter(m => m.date >= TODAY));
+
+// match pages: upcoming + results in the last 14 days
+const pageDates = new Set();
+for (let i = 0; i <= 14; i++) pageDates.add(isoAdd(TODAY, -i));
+const generated = new Set();
+for (const f of upcoming) generated.add(matchSlug(f));
+for (const l of leagues) for (const m of l.matches) if (m.played && pageDates.has(m.date)) generated.add(matchSlug(m));
+
+const resultsAll = leagues.flatMap(l => l.matches.filter(m => m.played).map(m => ({ ...m, league: l })))
+  .sort((a, b) => b.date.localeCompare(a.date));
+const latestResults = resultsAll.slice(0, 12);
+
+const todayMatches = [
+  ...resultsAll.filter(m => m.date === TODAY),
+  ...upcomingAll.filter(f => f.date === TODAY),
+];
+
+let broadcasts = { matches: {} };
+try { broadcasts = JSON.parse(fs.readFileSync('data/broadcasts.json', 'utf8')); } catch (e) {}
+const BIG5 = ['E0', 'SP1', 'I1', 'D1', 'F1'];
+const liveMatches = upcoming.filter(f => BIG5.includes(f.div)).sort((a, b) => a.date.localeCompare(b.date) || (a.timeCairo || a.time || '').localeCompare(b.timeCairo || b.time || ''));
+
+const watchBlock = (m, compact) => {
+  const slug = matchSlug(m);
+  const b = (broadcasts.matches || {})[slug];
+  const label = b && b.url
+    ? `<a class="watch-on" href="${esc(b.url)}" target="_blank" rel="noopener nofollow">شاهد رسمي${b.channel ? ' · ' + esc(b.channel) : ''}</a>`
+    : `<span class="watch">سيتم الإعلان عن القناة</span>`;
+  return `<span class="watch-slot" data-match="${slug}">${label}</span>`;
+};
+
+const liveRow = m => `<div class="live-row" data-match="${matchSlug(m)}" data-league="${m.div}" data-league-name="${esc(m.league.ar)}" data-date="${m.date}" data-time="${m.timeCairo || m.time || ''}">
+  <div class="lr-top"><a class="match-league" href="/league/${m.league.slug}/">${esc(m.league.ar)}</a><span>·</span><span>${arDate(m.date)}${(m.timeCairo || m.time) ? ' · ' + fmtTime12(m.timeCairo || m.time) : ''}</span></div>
+  <div class="lr-teams"><a href="/match/${matchSlug(m)}/">${esc(teamAr(m.home))} × ${esc(teamAr(m.away))}</a></div>
+  <div class="lr-foot">${watchBlock(m)}</div>
+</div>`;
+
+const articles = buildArticles(leagues, TODAY);
+const news = buildNews(leagues, TODAY, todayMatches);
+const newsCard = (n, i) => `<article class="card card-pad news-item" id="${n.id}">
+  <div class="news-kicker">${esc(n.league)} · ${arDate(n.date)}</div>
+  <h2 class="news-title">${n.title}</h2>
+  <div class="news-body">${n.body}</div>
+  <div class="news-source">المصدر: <a href="${n.sourceUrl}" target="_blank" rel="noopener nofollow">${esc(n.sourceName)}</a></div>
+</article>`;
+
+
+const heroLeague = leagueByDiv['E0'] || leagues[0];
+const totalTeams = leagues.reduce((s, l) => s + l.standings.length, 0);
+
+// ---------------------------------------------------------------- shared bits
+const zoneLegend = `<div class="zone-legend">
+  <span><i style="background:#0f7a3d"></i>دوري الأبطال</span>
+  <span><i style="background:#2f7fbf"></i>الدوري الأوروبي</span>
+  <span><i style="background:#7a5cd6"></i>دوري المؤتمر</span>
+  <span><i style="background:#c62828"></i>هبوط</span>
+</div>`;
+
+const leagueCard = l => {
+  const top = l.standings.slice(0, 3).map((r, i) =>
+    `<div class="lg-row"><span class="lg-pos">${i + 1}</span><span>${esc(r.ar)}</span><b>${r.pts}</b></div>`).join('');
+  return `<a class="card league-card" href="/league/${l.slug}/">
+  <div class="lg-top">
+    <span class="lg-badge">${esc(l.country.slice(0, 2))}</span>
+    <div><h3>${esc(l.ar)}</h3><div class="lg-meta">${esc(l.country)} · موسم ${l.season} · ${l.standings.length} فريقاً</div></div>
+  </div>
+  <div class="lg-table">${top}</div>
+</a>`;
+};
+
+const matchListHtml = (list) => list.length
+  ? `<div class="card match-list">${list.map(m => matchRow(m, { today: TODAY, league: m.league?.ar, leagueSlug: m.league?.slug, linked: generated.has(matchSlug(m)) })).join('')}</div>`
+  : `<div class="card card-pad muted">لا توجد مباريات مبرمجة في هذا اليوم.</div>`;
+
+const articleCard = a => `<a class="card article-card" href="/articles/${a.slug}/">
+  <span class="eyebrow">${esc(a.tag)}</span>
+  <h3>${esc(a.title)}</h3>
+  <p>${esc(a.excerpt)}</p>
+  <div class="a-meta">${arDate(a.date)}</div>
+</a>`;
+
+// ---------------------------------------------------------------- home
+const homeBody = `
+<div class="wrap">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>مباريات اليوم، النتائج، وجداول الدوريات — بالعربية</h1>
+      <p>لايف كورة يتابع لك الدوريات الأوروبية الكبرى: نتائج المباريات، ترتيب الفرق، والمباريات القادمة، مع تحليلات مكتوبة أصلاً بالعربية. لا بث ولا فيديو — أرقام ومحتوى فقط.</p>
+      <div class="hero-stats">
+        <span class="stat-pill"><b>${todayMatches.length}</b> مباراة اليوم</span>
+        <span class="stat-pill"><b>${leagues.length}</b> دوريات</span>
+        <span class="stat-pill"><b>${totalTeams}</b> فريقاً</span>
+        <span class="stat-pill">موسم 2026/27</span>
+      </div>
+    </div>
+    <div class="card card-pad">
+      <div class="section-head" style="margin-bottom:8px"><h2 style="font-size:15px">صدارة ${esc(heroLeague.ar)}</h2>
+        <a class="more" href="/league/${heroLeague.slug}/">الجدول</a></div>
+      <div class="lg-table">${heroLeague.standings.slice(0, 5).map((r, i) =>
+        `<div class="lg-row"><span class="lg-pos">${i + 1}</span>${monogram(r.name, 'mono-xs')}<span>${esc(r.ar)}</span><b>${r.pts}</b></div>`).join('')}</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>مباريات اليوم</h2><span class="muted small" data-today-heading>${arLongDate(TODAY)}</span>
+      <a class="more" href="/matches/">كل المباريات</a></div>
+    <div data-today-only>${matchListHtml(todayMatches)}</div>
+    <div class="card card-pad muted" data-today-stale hidden>لم تُحدَّث مباريات اليوم بعد. القائمة تُحدَّث كل ساعة، وتظهر هنا بعد التحديث القادم.</div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>آخر النتائج</h2><a class="more" href="/matches/">المزيد</a></div>
+    ${matchListHtml(latestResults.slice(0, 8))}
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>الدوريات</h2><a class="more" href="/leagues/">كل الدوريات</a></div>
+    <div class="league-grid">${leagues.slice(0, 6).map(leagueCard).join('')}</div>
+  </section>
+
+  <section class="section">
+    <a class="card card-pad news-pointer" href="/news/">
+      <div>
+        <div class="news-kicker">أخبار</div>
+        <h2 style="font-size:17px;margin:2px 0 4px">آخر أخبار الدوريات</h2>
+        <p class="muted small" style="margin:0">موجزات نتائج الجولات وجداول الترتيب، مع ذكر المصدر في كل خبر.</p>
+      </div>
+      <span class="news-pointer-go" aria-hidden="true">←</span>
+    </a>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>مقالات</h2><a class="more" href="/articles/">كل المقالات</a></div>
+    <div class="article-list">${articles.map(articleCard).join('')}</div>
+  </section>
+</div>`;
+
+write('index.html', page({
+  title: '', desc: SITE.desc, path: '/', active: '/', body: homeBody,
+  jsonLd: {
+    '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url,
+    inLanguage: 'ar', description: SITE.desc,
+    potentialAction: { '@type': 'SearchAction', target: SITE.url + '/matches/', 'query-input': 'required name=query' },
+  },
+}));
+
+// ---------------------------------------------------------------- matches
+const pendingAll = fixtures.filter(f => !f.played).concat(openPending);
+const dayBlocks = [isoAdd(TODAY, -1), TODAY, isoAdd(TODAY, 1)].map(date => {
+  const list = [
+    ...resultsAll.filter(m => m.date === date),
+    ...pendingAll.filter(f => f.date === date),
+  ];
+  const label = date === TODAY ? 'اليوم' : date === isoAdd(TODAY, -1) ? 'أمس' : 'غداً';
+  return `<section class="section" data-day="${date}">
+    <div class="section-head"><h2 data-day-label>${label}</h2><span class="muted small">${arLongDate(date)}</span></div>
+    ${matchListHtml(list)}
+  </section>`;
+}).join('');
+
+const matchesBody = `<div class="wrap">
+  <div class="section-head"><h1 style="font-size:24px">مباريات اليوم والنتائج</h1></div>
+  <p class="muted" style="max-width:60ch">مباريات اليوم وأمس وغداً في الدوريات التي نغطيها، مع النتيجة أو موعد انطلاق المباراة. تُحدَّث النتائج بعد نهاية المباريات.</p>
+  ${dayBlocks}
+</div>`;
+
+write('matches/index.html', page({
+  title: 'مباريات اليوم والنتائج',
+  desc: `مباريات اليوم ${arLongDate(TODAY)} ونتائج أمس ومباريات الغد في الدوريات الأوروبية الكبرى، بتوقيت القاهرة.`,
+  path: '/matches/', active: '/matches/', body: matchesBody,
+}));
+
+// ---------------------------------------------------------------- cups (OpenLigaDB)
+const CUP_ROUNDS_AR = {
+  '1. Runde': 'الدور الأول', '2. Runde': 'الدور الثاني', 'Achtelfinale': 'دور الـ16',
+  'Viertelfinale': 'ربع النهائي', 'Halbfinale': 'نصف النهائي', 'Finale': 'النهائي',
+};
+const CUPS = [
+  {
+    slug: 'dfb-pokal', file: 'data/open/dfb.json', ar: 'كأس ألمانيا', en: 'DFB-Pokal',
+    intro: 'كأس ألمانيا تقام بنظام خروج المغلوب من مباراة واحدة، ويشارك فيها أندية الدرجتين الأولى والثانية مع أندية الهواة المتأهلة من كؤوس الولايات. من هنا تخرج مفاجآت كل موسم.',
+  },
+  {
+    slug: 'german-supercup', file: 'data/open/BLSupercup.json', ar: 'كأس السوبر الألماني', en: 'DFL-Supercup',
+    intro: 'مباراة واحدة تجمع بطل الدوري ببطل الكأس قبل انطلاق الموسم، وتُحسم في مباراة واحدة على ملعب أحد الطرفين.',
+  },
+];
+const cupPages = [];
+for (const c of CUPS) {
+  let cup;
+  try { cup = loadOpenCup(c.file); } catch (e) { continue; }
+  if (!cup.matches.length) continue;
+  const played = cup.matches.filter(m => m.played).length;
+  const sections = cup.rounds.map(r => {
+    const rows = r.matches.map(m => `<tr>
+        <td class="muted small" style="white-space:nowrap">${arDate(m.dateCairo)} · ${fmtTime12(m.timeCairo)}</td>
+        <td class="team-cell">${esc(teamAr(m.home))} × ${esc(teamAr(m.away))}</td>
+        <td style="text-align:center">${m.played ? `<b>${m.hg} - ${m.ag}</b>` : '<span class="muted">—</span>'}</td>
+      </tr>`).join('');
+    return `<section class="section">
+    <div class="section-head"><h2>${esc(CUP_ROUNDS_AR[r.name] || r.name)}</h2><span class="muted small">${r.matches.length} مباراة</span></div>
+    <div class="table-wrap"><table class="standings" style="min-width:0">
+      <thead><tr><th>التاريخ</th><th class="team-cell">المباراة</th><th>النتيجة</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+  </section>`;
+  }).join('');
+  const body = `<div class="wrap">
+  <nav class="crumbs muted small" style="margin-bottom:10px"><a href="/">الرئيسية</a> / <a href="/leagues/">الدوريات</a> / ${esc(c.ar)}</nav>
+  <div class="section-head" style="align-items:flex-start"><div>
+    <h1 style="font-size:24px">${esc(c.ar)} <span class="muted" style="font-size:15px;font-weight:500">${esc(c.en)} · 2026/27</span></h1>
+    <div class="muted small">ألمانيا · ${cup.matches.length} مباراة · ${played} نتيجة · المواعيد بتوقيت القاهرة</div>
+  </div></div>
+  <p style="max-width:70ch;color:var(--ink-2)">${esc(c.intro)}</p>
+  <p class="muted small">البيانات من OpenLigaDB بترخيص ODbL.</p>
+  ${sections}
+</div>`;
+  write(`cup/${c.slug}/index.html`, page({
+    title: `${c.ar} — ${c.en} 2026/27`,
+    desc: `${c.ar} ${c.en} موسم 2026/27: المواعيد والنتائج بالعربية وبتوقيت القاهرة، دوراً بدور.`,
+    path: `/cup/${c.slug}/`, active: '/leagues/', body,
+  }));
+  cupPages.push({ slug: c.slug, ar: c.ar, en: c.en, count: cup.matches.length, played, rounds: cup.rounds.length });
+}
+
+// ---------------------------------------------------------------- leagues index
+const leaguesBody = `<div class="wrap">
+  <h1 style="font-size:24px;margin-bottom:6px">الدوريات</h1>
+  <p class="muted" style="max-width:62ch">جداول الترتيب الكاملة، المباريات القادمة، والنتائج الأخيرة لكل دوري. اضغط على أي دوري لعرض الجدول كاملاً.</p>
+  <div class="section"></div>
+  <div class="league-grid">${leagues.map(leagueCard).join('')}</div>
+  ${cupPages.length ? `<div class="section"></div>
+  <div class="section-head"><h2>الكؤوس</h2></div>
+  <div class="league-grid">${cupPages.map(c => `<a class="card league-card" href="/cup/${c.slug}/">
+    <div class="lg-top"><span class="lg-badge">أل</span>
+      <div><h3>${esc(c.ar)}</h3><div class="lg-meta">${esc(c.en)} · موسم 2026/27 · ${c.count} مباراة</div></div>
+    </div>
+    <div class="lg-table"><div class="lg-row"><span>الأدوار</span><b>${c.rounds}</b></div><div class="lg-row"><span>نتائج مسجلة</span><b>${c.played}</b></div></div>
+  </a>`).join('')}</div>` : ''}
+</div>`;
+write('leagues/index.html', page({
+  title: 'جداول ترتيب الدوريات', desc: 'جداول ترتيب الدوريات الإنجليزية والإسبانية والإيطالية والألمانية والفرنسية والبرتغالية والهولندية موسم 2026/27.',
+  path: '/leagues/', active: '/leagues/', body: leaguesBody,
+}));
+
+// ---------------------------------------------------------------- league pages
+const LEAGUE_INTRO = {
+  E0: 'الدوري الإنجليزي الممتاز هو الأكثر متابعة في العالم العربي: 20 فريقاً يلعبون 38 جولة، والفارق بين اللقب والهبوط يُحسم غالباً بفارق أهداف. الجدول هنا محدّث بعد كل جولة، ومعه المباريات القادمة ونتائج الجولات الماضية.',
+  SP1: 'الدوري الإسباني يعتمد على الاستحواذ والتمرير القصير، وفيه واحد من أقوى ثنائيات القمة في أوروبا. 20 فريقاً و38 جولة، وثلاثة مراكز هبوط تجعل النصف الثاني من الجدول مشتعلاً حتى الجولة الأخيرة.',
+  I1: 'الدوري الإيطالي مدرسة في التكتيك والدفاع المنظم، لكنه في السنوات الأخيرة أصبح أكثر هجومية. 20 فريقاً و38 جولة، والمنافسة على المراكز الأوروبية فيه لا تقل حدة عن المنافسة على اللقب.',
+  D1: 'الدوري الألماني معروف بالمدرجات الممتلئة والأهداف الكثيرة والاعتماد على اللاعب الشاب. 18 فريقاً و34 جولة، ما يعني أن كل مباراة تعني الكثير في جدول قصير لا يترك مجالاً للتعويض المتأخر.',
+  F1: 'الدوري الفرنسي أصبح مصنعاً للمواهب: لاعبون صغار ينتقلون منه إلى أندية أوروبا الكبرى كل صيف. 18 فريقاً و34 جولة، مع ملحق هبوط يمنح المركز السادس عشر فرصة أخيرة للبقاء.',
+  P1: 'الدوري البرتغالي من أفضل دوريات العالم في تصدير المواهب، وفيه ثلاثة أندية تتنافس تقليدياً على اللقب. 18 فريقاً و34 جولة، والمنافسة على المراكز الأوروبية قوية في كل موسم.',
+  N1: 'الدوري الهولندي مدرسة الهجوم والأداء الجماعي، وأنديته معتادة على الظهور الأوروبي. 18 فريقاً و34 جولة، وفيه مباريات كثيرة الأهداف تجعله من أمتع الدوريات للمتابعة.',
+  BL2: 'دوري الدرجة الثانية الألماني بوابة الصعود إلى البوندسليغا: 18 فريقاً و34 جولة، وأول فريقين يصعدان مباشرة بينما يلعب الثالث ملحقاً. مبارياته معروفة بالجماهير الغفيرة والأجواء القريبة من المدرجات.',
+  BL3: 'دوري الدرجة الثالثة الألماني: 20 فريقاً و38 جولة، وفيه فرق جماهيرية كبيرة تحاول العودة إلى الدرجة الثانية. الصعود مباشر للاثنين الأولين مع ملحق للثالث، والهبوط يبتلع ثلاثة فرق.',
+  E1: 'دوري البطولة الإنجليزي هو أقسى دوري في إنجلترا: 24 فريقاً و46 مباراة في الموسم، وصعود إلى البريميرليغ يساوي مئات الملايين. الجدول هنا محدّث، مع النتائج والمباريات القادمة.',
+};
+
+for (const l of leagues) {
+  const up = upcomingFor(l).slice(0, 10);
+  const recent = l.matches.filter(m => m.played).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 10)
+    .map(m => ({ ...m, league: l }));
+  const body = `<div class="wrap">
+  <nav class="crumbs muted small" style="margin-bottom:10px"><a href="/">الرئيسية</a> / <a href="/leagues/">الدوريات</a> / ${esc(l.ar)}</nav>
+  <div class="section-head" style="align-items:flex-start">
+    <div>
+      <h1 style="font-size:24px">${esc(l.ar)} <span class="muted" style="font-size:15px;font-weight:500">${l.season}</span></h1>
+      <div class="muted small">${esc(l.country)} · ${l.standings.length} فريقاً · ${l.matches.filter(m => m.played).length} مباراة لعبت</div>
+    </div>
+  </div>
+  <p style="max-width:70ch;color:var(--ink-2)">${esc(LEAGUE_INTRO[l.div] || '')}</p>
+
+  <section class="section">
+    <div class="section-head"><h2>جدول الترتيب</h2><span class="muted small" id="live-note">البيانات محدّثة</span></div>
+    <div class="card">${zoneLegend}${standingsTable(l.standings, l.div)}</div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>المباريات القادمة</h2></div>
+    ${up.length ? matchListHtml(up) : `<div class="card card-pad muted">مصدر بيانات هذا الدوري لا يوفر مواعيد المباريات القادمة، لكن النتائج وجدول الترتيب محدّثان بعد كل جولة.</div>`}
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>آخر النتائج</h2></div>
+    ${matchListHtml(recent)}
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>أندية الدوري</h2></div>
+    <div class="card card-pad" style="display:flex;flex-wrap:wrap;gap:8px">
+      ${l.standings.map(r => `<a class="stat-pill" href="/team/${slugify(r.name)}/">${esc(r.ar)}</a>`).join('')}
+    </div>
+  </section>
+</div>`;
+
+  write(`league/${l.slug}/index.html`, page({
+    title: `${l.ar} ${l.season} — جدول الترتيب والمباريات`,
+    desc: `جدول ترتيب ${l.ar} موسم ${l.season} كاملاً، المباريات القادمة، وآخر النتائج. ${l.standings[0] ? l.standings[0].ar + ' في الصدارة برصيد ' + l.standings[0].pts + ' نقطة.' : ''}`,
+    path: `/league/${l.slug}/`, active: '/leagues/', body, bodyAttrs: `data-div="${l.div}"`,
+    jsonLd: {
+      '@context': 'https://schema.org', '@type': 'SportsOrganization',
+      name: l.ar, sport: 'Football', url: SITE.url + `/league/${l.slug}/`,
+    },
+  }));
+}
+
+// ---------------------------------------------------------------- team pages
+for (const l of leagues) {
+  for (const r of l.standings) {
+    const slug = slugify(r.name);
+    const teamUp = upcomingFor(l).filter(f => f.home === r.name || f.away === r.name).slice(0, 5);
+    const recent = r.results.slice(-6).reverse();
+    const ppg = r.p ? (r.pts / r.p).toFixed(2) : '0.00';
+    const intro = `${esc(r.ar)} يحتل المركز ${r.rank} في ${esc(l.ar)} برصيد ${r.pts} نقطة من ${r.p} مباراة، بمعدل ${ppg} نقطة في المباراة. سجّل ${r.gf} هدفاً واستقبل ${r.ga} (فارق ${r.gd > 0 ? '+' : ''}${r.gd})، وحقّق ${r.w} فوزاً و${r.d} تعادلاً و${r.l} خسارة.`;
+
+    const resultsTable = recent.length ? `<div class="table-wrap"><table class="standings" style="min-width:0">
+      <thead><tr><th>التاريخ</th><th class="team-cell">الخصم</th><th>النتيجة</th><th>الملعب</th></tr></thead>
+      <tbody>${recent.map(x => `<tr><td>${arDate(x.date)}</td>
+        <td class="team-cell"><a href="/team/${slugify(x.opp)}/">${esc(x.oppAr)}</a></td>
+        <td>${x.gf} - ${x.ga}</td><td class="muted">${x.home ? 'على أرضه' : 'خارج الأرض'}</td></tr>`).join('')}</tbody></table></div>`
+      : '<div class="card card-pad muted">لا توجد نتائج مسجلة بعد.</div>';
+
+    const body = `<div class="wrap">
+  <nav class="crumbs muted small" style="margin-bottom:10px"><a href="/">الرئيسية</a> / <a href="/league/${l.slug}/">${esc(l.ar)}</a> / ${esc(r.ar)}</nav>
+  <div class="card team-head">
+    ${monogram(r.name, 'mono-lg')}
+    <div>
+      <h1>${esc(r.ar)}</h1>
+      <div class="sub"><a href="/league/${l.slug}/">${esc(l.ar)}</a> · المركز ${r.rank} من ${l.standings.length}</div>
+    </div>
+    <div style="margin-inline-start:auto">${formDots(r.form5)}</div>
+  </div>
+
+  <section class="section">
+    <div class="stat-grid">
+      <div class="stat"><div class="k">النقاط</div><div class="v">${r.pts}</div></div>
+      <div class="stat"><div class="k">مباريات</div><div class="v">${r.p}</div></div>
+      <div class="stat"><div class="k">فوز / تعادل / خسارة</div><div class="v">${r.w} / ${r.d} / ${r.l}</div></div>
+      <div class="stat"><div class="k">له / عليه</div><div class="v">${r.gf} / ${r.ga}</div></div>
+    </div>
+  </section>
+
+  <p style="max-width:70ch">${intro}</p>
+
+  <section class="section">
+    <div class="section-head"><h2>المباريات القادمة</h2></div>
+    ${matchListHtml(teamUp)}
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>آخر النتائج</h2></div>
+    <div class="card">${resultsTable}</div>
+  </section>
+</div>`;
+
+    write(`team/${slug}/index.html`, page({
+      title: `${r.ar} — المركز ${r.rank} في ${l.ar}`,
+      desc: `${r.ar}: ${r.pts} نقطة من ${r.p} مباراة في ${l.ar} ${l.season}، المركز ${r.rank}. النتائج الأخيرة والمباريات القادمة.`,
+      path: `/team/${slug}/`, active: '/leagues/', body,
+    }));
+  }
+}
+
+// ---------------------------------------------------------------- match pages
+function matchPage(m) {
+  const l = m.league;
+  const hs = l.byTeam.get(m.home), as = l.byTeam.get(m.away);
+  const played = m.played;
+  const title = played
+    ? `${teamAr(m.home)} ${m.hg} - ${m.ag} ${teamAr(m.away)}`
+    : `${teamAr(m.home)} × ${teamAr(m.away)} — ${arDate(m.date)}`;
+
+  const summary = played
+    ? `<p>${m.hg === m.ag ? 'انتهت المباراة بالتعادل' : 'فاز ' + (m.hg > m.ag ? esc(teamAr(m.home)) : esc(teamAr(m.away)))} ${m.hg === m.ag ? esc(`${m.hg} - ${m.ag}`) : 'بنتيجة ' + Math.max(m.hg, m.ag) + ' - ' + Math.min(m.hg, m.ag)} في مباراة ${esc(l.ar)} أقيمت يوم ${arLongDate(m.date)}${m.hthg !== null && m.htag !== null ? '، وكان الشوط الأول قد انتهى ' + m.hthg + ' - ' + m.htag : ''}.</p>`
+    : `<p>مباراة في ${esc(l.ar)} تجمع ${esc(teamAr(m.home))} و${esc(teamAr(m.away))} يوم ${arLongDate(m.date)}${(m.timeCairo || m.time) ? ' الساعة ' + fmtTime12(m.timeCairo || m.time) : ''} بتوقيت القاهرة.${hs ? ' ' + esc(teamAr(m.home)) + ' في المركز ' + hs.rank + ' برصيد ' + hs.pts + ' نقطة،' : ''}${as ? ' و' + esc(teamAr(m.away)) + ' في المركز ' + as.rank + ' برصيد ' + as.pts + ' نقطة.' : ''}</p>`;
+
+  const sideBox = (r, name) => r ? `<div class="stat"><div class="k">${esc(r.ar)}</div><div class="v">${r.rank}<span class="muted" style="font-size:13px;font-weight:500"> · ${r.pts} نقطة</span></div>
+    <div class="small muted">${r.p} مباراة · ${r.w} فوز · ${r.gf} هدفاً</div></div>` : '';
+
+  const body = `<div class="wrap">
+  <nav class="crumbs muted small" style="margin-bottom:10px"><a href="/">الرئيسية</a> / <a href="/league/${l.slug}/">${esc(l.ar)}</a> / المباراة</nav>
+  <div class="card match-hero">
+    <div class="mh-league"><a href="/league/${l.slug}/">${esc(l.ar)}</a> · ${arDate(m.date)}</div>
+    <div class="mh-score">
+      <div class="mh-team"><a href="/team/${slugify(m.home)}/">${monogram(m.home, 'mono-lg')}<span>${esc(teamAr(m.home))}</span></a></div>
+      <div>${played ? `<div class="mh-num"><b>${m.hg}</b><i>-</i><b>${m.ag}</b></div>` : `<div class="mh-num" style="font-size:22px">${fmtTime12(m.timeCairo || m.time) || '—'}</div><div class="mh-vs">${m.date === TODAY ? 'اليوم' : 'لم تبدأ'}</div>`}</div>
+      <div class="mh-team"><a href="/team/${slugify(m.away)}/">${monogram(m.away, 'mono-lg')}<span>${esc(teamAr(m.away))}</span></a></div>
+    </div>
+    <div class="mh-when">${arLongDate(m.date)}${(m.timeCairo || m.time) ? ' · ' + fmtTime12(m.timeCairo || m.time) + ' بتوقيت القاهرة' : ''}</div>
+  </div>
+
+  ${BIG5.includes(m.div) && !played ? `<div class="card card-pad" style="margin-top:14px;text-align:center"><div class="muted small" style="margin-bottom:4px">المشاهدة الرسمية</div>${watchBlock(m)}</div>` : ''}
+
+  <section class="section">
+    <div class="stat-grid">${sideBox(hs, m.home)}${sideBox(as, m.away)}</div>
+  </section>
+
+  <div class="section">${summary}</div>
+
+  ${played ? `<div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
+    <div class="small muted">${m.hs !== null && m.as !== null ? 'التسديدات: ' + m.hs + ' - ' + m.as + ' · ' : ''}${m.hst !== null && m.ast !== null ? 'على المرمى: ' + m.hst + ' - ' + m.ast + ' · ' : ''}${m.hc !== null && m.ac !== null ? 'الركنيات: ' + m.hc + ' - ' + m.ac : ''}</div></div>` : ''}
+
+  <section class="section">
+    <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>
+    <div class="grid grid-2">
+      ${[hs, as].filter(Boolean).map(r => `<div class="card card-pad">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">${monogram(r.name, 'mono-xs')}<b>${esc(r.ar)}</b>${formDots(r.form5)}</div>
+        ${r.results.slice(-5).reverse().map(x => `<div class="fr-row"><span class="fr-res fr-${x.res.toLowerCase()}">${x.res === 'W' ? 'ف' : x.res === 'D' ? 'ت' : 'خ'}</span>
+          <span class="tn">${esc(x.oppAr)}</span><b dir="ltr">${x.gf} - ${x.ga}</b><span class="muted small">${x.home ? 'أرضه' : 'خارج'}</span></div>`).join('')}
+      </div>`).join('')}
+    </div>
+  </section>
+
+  <div class="section"><a class="today-pill" href="/league/${l.slug}/">جدول ${esc(l.short || l.ar)} كاملاً</a></div>
+</div>`;
+
+  write(`match/${matchSlug(m)}/index.html`, page({
+    title, desc: summary.replace(/<[^>]+>/g, '').slice(0, 155), path: `/match/${matchSlug(m)}/`, active: '/matches/', body,
+    jsonLd: {
+      '@context': 'https://schema.org', '@type': 'SportsEvent',
+      name: `${teamAr(m.home)} × ${teamAr(m.away)}`,
+      startDate: `${m.date}T${m.timeCairo || m.time || '00:00'}:00+02:00`,
+      eventStatus: 'https://schema.org/EventScheduled',
+      sport: 'Football',
+      competitor: [{ '@type': 'SportsTeam', name: teamAr(m.home) }, { '@type': 'SportsTeam', name: teamAr(m.away) }],
+      superEvent: { '@type': 'SportsEvent', name: l.ar },
+    },
+  }));
+}
+
+for (const f of upcoming) matchPage(f);
+for (const l of leagues) for (const m of l.matches) if (m.played && pageDates.has(m.date)) matchPage({ ...m, league: l });
+
+// ---------------------------------------------------------------- articles
+const articlesIndexBody = `<div class="wrap">
+  <h1 style="font-size:24px;margin-bottom:6px">مقالات</h1>
+  <p class="muted" style="max-width:62ch">تحليلات وأدلة مكتوبة بالعربية اعتماداً على أرقام الموسم الحالي.</p>
+  <div class="section"></div>
+  <div class="article-list">${articles.map(articleCard).join('')}</div>
+</div>`;
+write('articles/index.html', page({
+  title: 'مقالات وتحليلات', desc: 'تحليلات دوريات كرة القدم الأوروبية بالعربية: قراءة الجداول، صراع الهبوط، وأدلة المتابعة.',
+  path: '/articles/', active: '/articles/', body: articlesIndexBody,
+}));
+
+for (const a of articles) {
+  const body = `<div class="wrap"><article class="post">
+    <nav class="crumbs muted small" style="margin-bottom:10px"><a href="/">الرئيسية</a> / <a href="/articles/">مقالات</a></nav>
+    <span class="eyebrow">${esc(a.tag)}</span>
+    <h1>${esc(a.title)}</h1>
+    <div class="post-meta">${arDate(a.date)} · بقلم فريق لايف كورة</div>
+    ${a.body}
+  </article></div>`;
+  write(`articles/${a.slug}/index.html`, page({
+    title: a.title, desc: a.desc, path: `/articles/${a.slug}/`, active: '/articles/', body,
+    jsonLd: {
+      '@context': 'https://schema.org', '@type': 'Article', headline: a.title,
+      datePublished: a.date, inLanguage: 'ar', author: { '@type': 'Organization', name: SITE.name },
+      publisher: { '@type': 'Organization', name: SITE.name },
+    },
+  }));
+}
+
+// ---------------------------------------------------------------- static pages
+const aboutBody = `<div class="wrap"><div class="prose">
+  <h1>عن لايف كورة</h1>
+  <p>لايف كورة موقع عربي مستقل لمتابعة كرة القدم الأوروبية: نتائج المباريات، جداول الترتيب، المباريات القادمة، ومقالات تحليلية مكتوبة بالعربية.</p>
+  <h2>ماذا نعرض؟</h2>
+  <ul>
+    <li>جداول ترتيب كاملة لثمانية دوريات: الإنجليزي الممتاز، البطولة الإنجليزي، الإسباني، الإيطالي، الألماني، الفرنسي، البرتغالي، والهولندي.</li>
+    <li>نتائج المباريات الماضية والمباريات القادمة، بتوقيت القاهرة.</li>
+    <li>صفحة لكل فريق فيها مركزه ونقاطه ونتائجه الأخيرة ومبارياته القادمة.</li>
+    <li>مقالات تحليلية تعتمد على أرقام الموسم نفسه.</li>
+  </ul>
+  <h2>ما لا نعرضه</h2>
+  <p>لا يعرض الموقع أي بث مباشر، ولا أي فيديو أو صورة متحركة للمباريات. كل المحتوى المرئي هنا أرقام ونصوص. أسماء الأندية وشعاراتها مملوكة لأصحابها، وتُستخدم هنا لأغراض التعريف فقط.</p>
+  <h2>مصادر البيانات</h2>
+  <p>بيانات النتائج والجداول تُجمع من مصادر بيانات كرة قدم عامة (football-data.co.uk) وتُحسب جداول الترتيب منها آلياً: النقاط، فارق الأهداف، الترتيب، والنتائج الأخيرة. تُحدَّث الصفحات دورياً، وقد تظهر النتائج بتأخير بعد نهاية المباريات.</p>
+  <h2>من نحن</h2>
+  <p>الموقع يديره فريق صغير في مصر، ويعمل بالعربية فقط. للتواصل: <a href="/contact/">صفحة الاتصال</a>.</p>
+</div></div>`;
+write('about/index.html', page({ title: 'من نحن', desc: 'لايف كورة: موقع عربي لمتابعة نتائج وجداول الدوريات الأوروبية، بدون بث أو فيديو.', path: '/about/', body: aboutBody }));
+
+const privacyBody = `<div class="wrap"><div class="prose">
+  <h1>سياسة الخصوصية</h1>
+  <p>آخر تحديث: ${arDate(TODAY)}</p>
+  <p>توضح هذه الصفحة ما نجمعه من بيانات عند زيارتك لموقع لايف كورة وكيف نستخدمه.</p>
+  <h2>البيانات التي نجمعها</h2>
+  <p>لا نطلب منك تسجيل حساب، ولا نطلب بريدك الإلكتروني لاستخدام الموقع. نجمع بيانات تقنية عامة عبر أدوات التحليل: الصفحات التي تزورها، نوع الجهاز والمتصفح، والبلد التقريبي. هذه البيانات مجمّعة ولا تُستخدم للتعرف عليك شخصياً.</p>
+  <h2>ملفات تعريف الارتباط (Cookies)</h2>
+  <p>يستخدم الموقع ملفات تعريف ارتباط ضرورية لتشغيل الصفحات. وعند تفعيل الإعلانات، قد يستخدم مزودو الإعلانات، بما في ذلك Google، ملفات تعريف ارتباط لعرض إعلانات مناسبة لك.</p>
+  <h2>إعلانات Google</h2>
+  <p>قد يستخدم مزودو الطرف الثالث، ومنهم Google، ملفات تعريف ارتباط لعرض إعلانات بناءً على زياراتك السابقة لهذا الموقع أو مواقع أخرى. يُمكّنك Google من تعطيل استخدام ملفات تعريف الارتباط للإعلانات الشخصية من خلال <a href="https://www.google.com/settings/ads" rel="nofollow noopener" target="_blank">إعدادات إعلانات Google</a>. يمكنك أيضاً تعطيل ملفات تعريف الارتباط الخاصة بمزودي الطرف الثالث عبر <a href="https://www.aboutads.info/choices/" rel="nofollow noopener" target="_blank">aboutads.info</a>.</p>
+  <h2>روابط لمواقع أخرى</h2>
+  <p>قد تحتوي صفحاتنا على روابط لمواقع خارجية. لسنا مسؤولين عن سياسات الخصوصية أو المحتوى في تلك المواقع.</p>
+  <h2>حقوقك</h2>
+  <p>يمكنك مراسلتنا في أي وقت لطلب معلومات عن البيانات المتعلقة بزيارتك أو للاعتراض على استخدامها: <a href="/contact/">صفحة الاتصال</a>.</p>
+</div></div>`;
+write('privacy/index.html', page({ title: 'سياسة الخصوصية', desc: 'سياسة الخصوصية في لايف كورة: البيانات التي نجمعها، ملفات تعريف الارتباط، وإعلانات Google.', path: '/privacy/', body: privacyBody }));
+
+const termsBody = `<div class="wrap"><div class="prose">
+  <h1>شروط الاستخدام</h1>
+  <p>آخر تحديث: ${arDate(TODAY)}</p>
+  <p>باستخدامك موقع لايف كورة فإنك توافق على الشروط التالية.</p>
+  <h2>طبيعة المحتوى</h2>
+  <p>المحتوى المعروض للأغراض المعلوماتية فقط: نتائج، جداول، ومقالات. نبذل جهداً ليكون كل رقم صحيحاً، لكننا لا نضمن دقة البيانات في كل لحظة، وقد تختلف النتائج الرسمية عنها هنا. المرجع دائماً هو الجهة المنظمة للمسابقة.</p>
+  <h2>الملكية الفكرية</h2>
+  <p>المقالات والنصوص المنشورة هنا مكتوبة لموقع لايف كورة. أسماء الأندية والمسابقات وشعاراتها مملوكة لأصحابها. لا يجوز نسخ محتوى الموقع ونشره على موقع آخر دون إشارة واضحة إلى المصدر.</p>
+  <h2>البث والفيديو</h2>
+  <p>الموقع لا يوفر بثاً مباشراً ولا فيديو لأي مباراة، ولا روابط لمحتوى غير مرخّص. أي روابط خارجية تُعرض هي روابط لصفحات معلوماتية فقط.</p>
+  <h2>حدود المسؤولية</h2>
+  <p>لا يتحمل الموقع مسؤولية أي قرار يُتخذ بناءً على البيانات المعروضة، بما في ذلك القرارات المتعلقة بالمراهنات أو التوقعات الرياضية. الموقع لا يقدم نصائح مالية ولا يشجع على المراهنة.</p>
+  <h2>التغييرات</h2>
+  <p>قد نحدّث هذه الشروط من وقت لآخر، ويسري التحديث من تاريخ نشره على هذه الصفحة.</p>
+</div></div>`;
+write('terms/index.html', page({ title: 'شروط الاستخدام', desc: 'شروط استخدام موقع لايف كورة.', path: '/terms/', body: termsBody }));
+
+const contactBody = `<div class="wrap"><div class="prose">
+  <h1>اتصل بنا</h1>
+  <p>لأي استفسار، تصحيح رقم أو نتيجة، أو ملاحظة على مقال، راسلنا على البريد التالي:</p>
+  <p style="font-size:18px"><a href="mailto:${SITE.email}">${SITE.email}</a></p>
+  <p>نقرأ الرسائل ونرد على ما يحتاج رداً، عادةً في غضون يومين عمل.</p>
+  <h2>تصحيح بيانات</h2>
+  <p>إذا لاحظت نتيجة أو ترتيباً غير صحيح، أرسل لنا رابط الصفحة واسم المباراة، وسنراجعها مع مصدر البيانات لدينا.</p>
+</div></div>`;
+write('contact/index.html', page({ title: 'اتصل بنا', desc: 'التواصل مع فريق لايف كورة وتصحيح البيانات.', path: '/contact/', body: contactBody }));
+
+const notFoundBody = `<div class="wrap"><div class="prose">
+  <h1>الصفحة غير موجودة</h1>
+  <p>الرابط الذي فتحته غير متاح. جرّب من هنا:</p>
+  <ul><li><a href="/">الرئيسية</a></li><li><a href="/matches/">مباريات اليوم</a></li><li><a href="/leagues/">الدوريات</a></li></ul>
+</div></div>`;
+write('404.html', page({ title: 'الصفحة غير موجودة', desc: 'الصفحة المطلوبة غير متاحة.', path: '/404.html', body: notFoundBody }));
+
+// ---------------------------------------------------------------- news
+// ---------------------------------------------------------------- live page
+const liveBody = `<div class="wrap">
+  <h1 style="font-size:24px;margin-bottom:6px">بث مباشر</h1>
+  <p class="muted" style="max-width:64ch">مباريات الدوريات الخمسة الكبرى القادمة، ومع كل مباراة رابط المشاهدة الرسمي من القناة أو المنصة التي تملك حقوق العرض. لا نعرض بثاً غير مرخّص ولا مشغّلات فيديو — فقط رابط رسمي.</p>
+  <div class="section"></div>
+  <div class="card">
+    ${liveMatches.length ? liveMatches.map(liveRow).join('') : '<div class="card-pad muted">لا توجد مباريات قادمة مسجلة حالياً في الدوريات الخمسة الكبرى.</div>'}
+  </div>
+  <p class="muted small" style="margin-top:14px">تُحدَّث الروابط يدوياً من إدارة الموقع. المباراة التي لم يُحدَّد لها ناقل تظهر برسالة «سيتم الإعلان عن القناة».</p>
+</div>`;
+
+write('live/index.html', page({
+  title: 'بث مباشر — روابط المشاهدة الرسمية',
+  desc: 'مباريات الدوريات الخمسة الكبرى القادمة وروابط المشاهدة الرسمية لكل مباراة.',
+  path: '/live/', active: '/live/', body: liveBody,
+}));
+
+
+// ---------------------------------------------------------------- data endpoints
+const GEN_AT = new Date().toISOString();
+const SEASON = '2026/27';
+// Crests are optional: only 156 of the 212 clubs have a badge file (the ones football-data.org
+// publishes). Emit an explicit null for the rest so an app never builds a path to a missing image
+// and falls back to the letter monogram instead.
+const crestFile = slug => path.join(DIST, 'assets/crests', slug + '.png');
+const hasCrest = slug => { try { return fs.existsSync(crestFile(slug)); } catch (e) { return false; } };
+const crestUrl = slug => hasCrest(slug) ? `${SITE.url}/assets/crests/${slug}.png` : null;
+const teamObj = (name) => {
+  const slug = slugify(name);
+  return { name, name_ar: teamAr(name), slug, url: `${SITE.url}/team/${slug}/`, crest: crestUrl(slug) };
+};
+const matchStatus = m => m.played ? 'finished' : (m.date === TODAY ? 'today' : (m.date > TODAY ? 'scheduled' : 'pending'));
+
+writeRaw('data/leagues.json', JSON.stringify({
+  generated_at: GEN_AT, season: SEASON,
+  leagues: leagues.map(l => ({ id: l.div, name_ar: l.ar, name_en: l.en, slug: l.slug, country: l.country, teams: l.standings.length, url: `${SITE.url}/league/${l.slug}/` })),
+}, null, 1));
+
+for (const l of leagues) {
+  writeRaw(`data/standings/${l.slug}.json`, JSON.stringify({
+    generated_at: GEN_AT, season: SEASON,
+    league: { id: l.div, name_ar: l.ar, slug: l.slug, url: `${SITE.url}/league/${l.slug}/` },
+    table: l.standings.map(r => ({
+      rank: r.rank, team: teamObj(r.name), played: r.p, won: r.w, drawn: r.d, lost: r.l,
+      goals_for: r.gf, goals_against: r.ga, goal_diff: r.gd, points: r.pts, form: r.form5,
+    })),
+  }, null, 1));
+}
+
+const WIN_FROM = isoAdd(TODAY, -7), WIN_TO = isoAdd(TODAY, 14);
+const byDate = {};
+for (const m of [...resultsAll, ...upcoming]) {
+  if (m.date < WIN_FROM || m.date > WIN_TO) continue;
+  (byDate[m.date] = byDate[m.date] || []).push(m);
+}
+const dateKeys = Object.keys(byDate).sort();
+writeRaw('data/fixtures.json', JSON.stringify({
+  generated_at: GEN_AT, season: SEASON, timezone: 'Africa/Cairo', timezone_note: 'kickoff is Cairo time; kickoff_local is the stadium local time', today: TODAY,
+  window: { from: WIN_FROM, to: WIN_TO },
+  days: dateKeys.map(d => ({
+    date: d,
+    matches: byDate[d]
+      .sort((a, b) => (a.timeCairo || a.time || '').localeCompare(b.timeCairo || b.time || ''))
+      .map(m => ({
+        slug: matchSlug(m), league_slug: m.league ? m.league.slug : (DIV_BY_CODE[m.div] || {}).slug || '',
+        league_name: m.league ? m.league.ar : (DIV_BY_CODE[m.div] || {}).ar || '',
+        home: teamObj(m.home), away: teamObj(m.away),
+        date: m.date, kickoff: m.timeCairo || m.time || '', kickoff_display: fmtTime12(m.timeCairo || m.time),
+        kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), status: matchStatus(m),
+        score: m.played ? { home: m.hg, away: m.ag } : null,
+        url: `${SITE.url}/match/${matchSlug(m)}/`,
+      })),
+  })),
+}, null, 1));
+
+const watchOf = (m) => {
+  const b = (broadcasts.matches || {})[matchSlug(m)];
+  return b && b.url ? { channel: b.channel || '', url: b.url } : null;
+};
+
+for (const m of [...resultsAll, ...upcoming]) {
+  if (!generated.has(matchSlug(m))) continue;
+  const l = m.league;
+  writeRaw(`data/matches/${matchSlug(m)}.json`, JSON.stringify({
+    generated_at: GEN_AT, season: SEASON, slug: matchSlug(m),
+    league: l ? { id: l.div, name_ar: l.ar, slug: l.slug } : null,
+    home: teamObj(m.home), away: teamObj(m.away),
+    date: m.date, kickoff: m.timeCairo || m.time || '', kickoff_display: fmtTime12(m.timeCairo || m.time),
+    kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), status: matchStatus(m),
+    score: m.played ? { home: m.hg, away: m.ag } : null,
+    halftime: (m.hthg !== null && m.hthg !== undefined && m.htag !== null) ? { home: m.hthg, away: m.htag } : null,
+    stats: (m.hs !== null && m.hs !== undefined) ? { shots: { home: m.hs, away: m.as }, on_target: { home: m.hst, away: m.ast }, corners: { home: m.hc, away: m.ac } } : null,
+    watch: watchOf(m),
+    url: `${SITE.url}/match/${matchSlug(m)}/`,
+  }, null, 1));
+}
+
+for (const l of leagues) {
+  for (const r of l.standings) {
+    const teamUp = upcomingFor(l).filter(f => f.home === r.name || f.away === r.name).slice(0, 5);
+    const recent = r.results.slice(-6).reverse();
+    writeRaw(`data/teams/${slugify(r.name)}.json`, JSON.stringify({
+      generated_at: GEN_AT, season: SEASON, slug: slugify(r.name),
+      name: r.name, name_ar: r.ar, url: `${SITE.url}/team/${slugify(r.name)}/`, crest: crestUrl(slugify(r.name)),
+      league: { id: l.div, name_ar: l.ar, slug: l.slug },
+      standing: { rank: r.rank, points: r.pts, played: r.p, won: r.w, drawn: r.d, lost: r.l, goals_for: r.gf, goals_against: r.ga, goal_diff: r.gd, form: r.form5 },
+      recent: recent.map(x => ({ date: x.date, opponent: teamObj(x.opp), home: x.home, goals_for: x.gf, goals_against: x.ga, result: x.res })),
+      next: teamUp.map(f => ({ slug: matchSlug(f), date: f.date, kickoff: f.timeCairo || f.time || '', kickoff_display: fmtTime12(f.timeCairo || f.time), home: teamObj(f.home), away: teamObj(f.away), url: `${SITE.url}/match/${matchSlug(f)}/` })),
+    }, null, 1));
+  }
+}
+
+// news.json mirrors whatever the live /news/ page shows, in page order
+function stripTags(html) {
+  return html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+}
+let newsItems = null;
+try {
+  const newsHtml = fs.readFileSync(path.join(DIST, 'news/index.html'), 'utf8');
+  const blocks = newsHtml.split('<article class="card card-pad news-item"').slice(1);
+  newsItems = blocks.map(b => {
+    const id = (b.match(/id="([^"]+)"/) || [])[1] || '';
+    const kicker = stripTags((b.match(/class="news-kicker">([\s\S]*?)<\/div>/) || [])[1] || '');
+    const title = stripTags((b.match(/class="news-title">([\s\S]*?)<\/h2>/) || [])[1] || '');
+    const body = stripTags((b.match(/class="news-body">([\s\S]*?)<\/div>\s*<div class="news-source"/) || [])[1] || '');
+    const src = (b.match(/class="news-source">[\s\S]*?<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/) || []);
+    const dateMatch = kicker.match(/(\d{4})$/);
+    return {
+      id, title, kicker,
+      league: kicker.split('·')[0].trim(),
+      date: dateMatch ? dateMatch[1] : null,
+      source: { name: stripTags(src[2] || ''), url: src[1] || '' },
+      body_text: body,
+      url: `${SITE.url}/news/#${id}`,
+    };
+  }).filter(x => x.id && x.title);
+} catch (e) { newsItems = null; }
+
+writeRaw('data/news.json', JSON.stringify({
+  generated_at: GEN_AT, season: SEASON,
+  source: newsItems ? 'page' : 'generated',
+  note: 'نفس ترتيب صفحة /news/ كما هي منشورة. الأخبار المخزنة في قاعدة البيانات تُقرأ من الموقع مباشرة، وهذه نسخة ثابتة للقراءة السريعة.',
+  items: newsItems || news.map(n => ({
+    id: n.id, title: n.title, league: n.league, date: n.date,
+    source: { name: n.sourceName, url: n.sourceUrl },
+    body_text: stripTags(n.body),
+    url: `${SITE.url}/news/#${n.id}`,
+  })),
+}, null, 1));
+
+// ---------------------------------------------------------------- assets & files
+copy('static/style.css', 'assets/style.css');
+for (const f of fs.readdirSync('static/fonts').filter(f => f.endsWith('.woff2'))) copy('static/fonts/' + f, 'assets/fonts/' + f);
+
+fs.writeFileSync(path.join(DIST, 'favicon.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0f7a3d"/><circle cx="32" cy="32" r="18" fill="none" stroke="#fff" stroke-width="3"/><path d="M32 19l9 6.5-3.5 10.5h-11L23 25.5z" fill="#fff"/><path d="M32 9v10M12 25l11 3M52 25l-11 3M18 55l8-8M46 55l-8-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>`);
+
+fs.writeFileSync(path.join(DIST, 'ads.txt'), `# لايف كورة\n# بعد الموافقة على AdSense، ضع سطر الناشر هنا بالشكل التالي (مع استبدال pub-XXXX بمعرّفك):\n# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0\n`);
+
+fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE.url}/sitemap.xml\n`);
+
+const urls = ['/', '/matches/', '/live/', '/news/', '/leagues/', '/articles/', '/about/', '/privacy/', '/terms/', '/contact/']
+  .concat(leagues.map(l => `/league/${l.slug}/`))
+  .concat(leagues.flatMap(l => l.standings.map(r => `/team/${slugify(r.name)}/`)))
+  .concat([...generated].map(s => `/match/${s}/`))
+  .concat(cupPages.map(c => `/cup/${c.slug}/`))
+  .concat(articles.map(a => `/articles/${a.slug}/`));
+
+fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map(u => `<url><loc>${SITE.url}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n')}
+</urlset>`);
+
+const toml = ['[build]', '  publish = "."', '', '[functions]', '  directory = "netlify/functions"', ''];
+for (const l of leagues) {
+  toml.push('[[redirects]]', `  from = "/api/${l.div}.csv"`, `  to = "https://www.football-data.co.uk/mmz4281/2627/${l.div}.csv"`, '  status = 200', '  force = true', '');
+}
+toml.push('[[redirects]]', '  from = "/api/fixtures.csv"', '  to = "https://www.football-data.co.uk/fixtures.csv"', '  status = 200', '  force = true', '');
+toml.push('[[redirects]]', '  from = "/*"', '  to = "/404.html"', '  status = 404', '');
+fs.writeFileSync(path.join(DIST, 'netlify.toml'), toml.join('\n'));
+
+fs.writeFileSync(path.join(DIST, '_headers'), `/data/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+`);
+
+console.log(JSON.stringify({
+  today: TODAY, leagues: leagues.length, teams: totalTeams,
+  matches: leagues.reduce((s, l) => s + l.matches.length, 0),
+  matchPages: generated.size, articlePages: articles.length, urls: urls.length,
+  assetTokens: ASSET_V, tokenCensus: (() => {
+    const c = { app: {}, fd: {} };
+    const walk = (dir, depth) => {
+      let entries = [];
+      try { entries = fs.readdirSync(dir, { withFileTypes: true }); } catch (e) { return; }
+      for (const e of entries) {
+        if (e.name === '.git') continue;
+        const full = path.join(dir, e.name);
+        if (e.isDirectory() && depth < 3) walk(full, depth + 1);
+        else if (e.name.endsWith('.html')) {
+          let t = ''; try { t = fs.readFileSync(full, 'utf8'); } catch (err) { continue; }
+          const a = /assets\/app\.js\?v=([^"'&\s]+)/.exec(t); if (a) c.app[a[1]] = (c.app[a[1]] || 0) + 1;
+          const f = /assets\/fd\.js\?v=([^"'&\s]+)/.exec(t); if (f) c.fd[f[1]] = (c.fd[f[1]] || 0) + 1;
+        }
+      }
+    };
+    walk(DIST, 0);
+    return c;
+  })(),
+  todayMatches: todayMatches.length, upcoming: upcoming.length,
+}));
