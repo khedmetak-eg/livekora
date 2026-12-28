@@ -123,6 +123,14 @@ for (const f of fixtures) {
 }
 if (fastFilled) console.error('results filled from scores table: ' + fastFilled);
 
+// Live state comes from the scores table, fetched at build time into data/open/scores.json.
+// A match in play is published as live with its current score instead of collapsing to
+// "today" with no score: without this the build has no way to say a match has started.
+const LIVE = fastScores || {};
+const liveOf = (m) => LIVE[matchSlug(m)] || null;
+const isLive = (m) => { const l = liveOf(m); return !!(l && (l.status === 'IN_PLAY' || l.status === 'PAUSED')); };
+const liveScore = (m) => { const l = liveOf(m); return (l && typeof l.home === 'number' && typeof l.away === 'number') ? { home: l.home, away: l.away } : null; };
+
 // ---- fixtures still to be played, from the football-data.org feed ---------
 // fixtures.csv (football-data.co.uk) lags the calendar: this week it carries no Premier
 // League fixture after 27 Dec although the round resumes on 29 Dec, which left /live/
@@ -192,7 +200,7 @@ const generated = new Set();
 for (const f of upcoming) generated.add(matchSlug(f));
 // yesterday's and the day before's fixtures whose result has not landed yet still deserve a page
 for (const f of fixtures) if (!f.played && f.date >= isoAdd(TODAY, -2)) generated.add(matchSlug(f));
-for (const l of leagues) for (const m of l.matches) if (m.played && pageDates.has(m.date)) generated.add(matchSlug(m));
+for (const l of leagues) for (const m of l.matches) if ((m.played || isLive(m)) && pageDates.has(m.date)) generated.add(matchSlug(m));
 
 const pendingRecent = fixtures.filter(f => !f.played && f.date >= isoAdd(TODAY, -2) && f.date < TODAY);
 const resultsAll = leagues.flatMap(l => l.matches.filter(m => m.played).map(m => ({ ...m, league: l })))
@@ -666,13 +674,17 @@ function matchPage(m) {
   const l = m.league;
   const hs = l.byTeam.get(m.home), as = l.byTeam.get(m.away);
   const played = m.played;
+  const live = isLive(m);
+  const lsc = liveScore(m);
   const title = played
     ? `${teamAr(m.home)} ${m.hg} مقابل ${m.ag} ${teamAr(m.away)}`
-    : `${teamAr(m.home)} × ${teamAr(m.away)} — ${arDate(m.date)}`;
+    : (live && lsc ? `${teamAr(m.home)} ${lsc.home} مقابل ${lsc.away} ${teamAr(m.away)} — مباشر` : `${teamAr(m.home)} × ${teamAr(m.away)} — ${arDate(m.date)}`);
 
   const summary = played
     ? `<p>${m.hg === m.ag ? 'انتهت المباراة بالتعادل' : 'فاز ' + (m.hg > m.ag ? esc(teamAr(m.home)) : esc(teamAr(m.away)))} ${m.hg === m.ag ? esc(`${m.hg} مقابل ${m.ag}`) : 'بنتيجة ' + Math.max(m.hg, m.ag) + ' مقابل ' + Math.min(m.hg, m.ag)} في مباراة ${esc(l.ar)} أقيمت يوم ${arLongDate(m.date)}${m.hthg != null && m.htag != null ? '، وكان الشوط الأول قد انتهى ' + m.hthg + ' مقابل ' + m.htag : ''}.</p>`
-    : `<p>مباراة في ${esc(l.ar)} تجمع ${esc(teamAr(m.home))} و${esc(teamAr(m.away))} يوم ${arLongDate(m.date)}${(m.timeCairo || m.time) ? ' الساعة ' + fmtTime12(m.timeCairo || m.time) : ''} بتوقيت القاهرة.${hs ? ' ' + esc(teamAr(m.home)) + ' في المركز ' + hs.rank + ' برصيد ' + hs.pts + ' نقطة،' : ''}${as ? ' و' + esc(teamAr(m.away)) + ' في المركز ' + as.rank + ' برصيد ' + as.pts + ' نقطة.' : ''}</p>`;
+    : (live && lsc
+      ? `<p>المباراة جارية الآن في ${esc(l.ar)}: ${esc(teamAr(m.home))} ${lsc.home} مقابل ${lsc.away} ${esc(teamAr(m.away))}، انطلقت الساعة ${fmtTime12(m.timeCairo || m.time)} بتوقيت القاهرة. النتيجة تتغيّر مع كل هدف، وهذه الصفحة تُحدَّث مع التحديث القادم.</p>`
+      : `<p>مباراة في ${esc(l.ar)} تجمع ${esc(teamAr(m.home))} و${esc(teamAr(m.away))} يوم ${arLongDate(m.date)}${(m.timeCairo || m.time) ? ' الساعة ' + fmtTime12(m.timeCairo || m.time) : ''} بتوقيت القاهرة.${hs ? ' ' + esc(teamAr(m.home)) + ' في المركز ' + hs.rank + ' برصيد ' + hs.pts + ' نقطة،' : ''}${as ? ' و' + esc(teamAr(m.away)) + ' في المركز ' + as.rank + ' برصيد ' + as.pts + ' نقطة.' : ''}</p>`);
 
   const sideBox = (r, name) => r ? `<div class="stat"><div class="k">${esc(r.ar)}</div><div class="v">${r.rank}<span class="muted" style="font-size:13px;font-weight:500"> · ${r.pts} نقطة</span></div>
     <div class="small muted">${r.p} مباراة · ${r.w} فوز · ${r.gf} هدفاً</div></div>` : '';
@@ -705,11 +717,11 @@ function matchPage(m) {
     <div class="mh-league"><a href="/league/${l.slug}/">${esc(l.ar)}</a> · ${arDate(m.date)}</div>
     <div class="mh-score">
       <div class="mh-team"><a href="/team/${slugify(m.home)}/">${monogram(m.home, 'mono-lg')}<span>${esc(teamAr(m.home))}</span></a></div>
-      <div>${played ? `<div class="mh-num" style="unicode-bidi:isolate"><b dir="ltr">${m.hg}</b><i>-</i><b dir="ltr">${m.ag}</b></div>` : `<div class="mh-num" style="font-size:22px">${fmtTime12(m.timeCairo || m.time) || '—'}</div><div class="mh-vs">${m.date === TODAY ? 'اليوم' : (m.date < TODAY ? 'النتيجة لم تُحدَّث بعد' : 'لم تبدأ')}</div>`}</div>
+      <div>${played ? `<div class="mh-num" style="unicode-bidi:isolate"><b dir="ltr">${m.hg}</b><i>-</i><b dir="ltr">${m.ag}</b></div>` : (live && lsc ? `<div class="mh-num" style="unicode-bidi:isolate"><b dir="ltr">${lsc.home}</b><i>-</i><b dir="ltr">${lsc.away}</b></div><div class="mh-vs" style="color:#c0392b;font-weight:700">مباشر الآن</div>` : `<div class="mh-num" style="font-size:22px">${fmtTime12(m.timeCairo || m.time) || '—'}</div><div class="mh-vs">${m.date === TODAY ? 'اليوم' : (m.date < TODAY ? 'النتيجة لم تُحدَّث بعد' : 'لم تبدأ')}</div>`)}</div>
       <div class="mh-team"><a href="/team/${slugify(m.away)}/">${monogram(m.away, 'mono-lg')}<span>${esc(teamAr(m.away))}</span></a></div>
     </div>
     <div class="mh-when">${arLongDate(m.date)}${(m.timeCairo || m.time) ? ' · ' + fmtTime12(m.timeCairo || m.time) + ' بتوقيت القاهرة' : ''}</div>
-    ${!played && kickoffIso ? `<div class="countdown" data-kickoff="${kickoffIso}" style="margin-top:10px;font-size:15px;font-weight:600;color:var(--ink-2)"><span class="cd-label">تبدأ بعد</span> <span class="cd-value" data-cd style="unicode-bidi:isolate;font-variant-numeric:tabular-nums"></span></div>` : ''}
+    ${!played && !live && kickoffIso ? `<div class="countdown" data-kickoff="${kickoffIso}" style="margin-top:10px;font-size:15px;font-weight:600;color:var(--ink-2)"><span class="cd-label">تبدأ بعد</span> <span class="cd-value" data-cd style="unicode-bidi:isolate;font-variant-numeric:tabular-nums"></span></div>` : ''}
   </div>
 
   ${factRows.length ? `<div class="card card-pad" style="margin-top:14px"><div class="facts">${factRows.map(([k, v]) => `<div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">${k}</span><span style="font-weight:600">${v}</span></div>`).join('')}</div></div>` : ''}
@@ -776,7 +788,7 @@ function matchPage(m) {
 for (const f of upcoming) matchPage(f);
 for (const f of pendingRecent) matchPage(f);
 for (const f of fastPlayed) matchPage(f);
-for (const l of leagues) for (const m of l.matches) if (m.played && pageDates.has(m.date)) matchPage({ ...m, league: l });
+for (const l of leagues) for (const m of l.matches) if ((m.played || isLive(m)) && pageDates.has(m.date)) matchPage({ ...m, league: l });
 
 // ---------------------------------------------------------------- articles
 const articlesIndexBody = `<div class="wrap">
@@ -945,7 +957,7 @@ const teamObj = (name) => {
   const slug = slugify(name);
   return { name, name_ar: teamAr(name), slug, url: `${SITE.url}/team/${slug}/`, crest: crestUrl(slug) };
 };
-const matchStatus = m => m.played ? 'finished' : (m.date === TODAY ? 'today' : (m.date > TODAY ? 'scheduled' : 'pending'));
+const matchStatus = m => isLive(m) ? 'live' : m.played ? 'finished' : (m.date === TODAY ? 'today' : (m.date > TODAY ? 'scheduled' : 'pending'));
 
 writeRaw('data/leagues.json', JSON.stringify({
   generated_at: GEN_AT, season: SEASON,
@@ -983,7 +995,7 @@ writeRaw('data/fixtures.json', JSON.stringify({
         home: teamObj(m.home), away: teamObj(m.away),
         date: m.date, kickoff: m.timeCairo || m.time || '', kickoff_display: fmtTime12(m.timeCairo || m.time),
         kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), status: matchStatus(m),
-        score: m.played ? { home: m.hg, away: m.ag } : null,
+        score: m.played ? { home: m.hg, away: m.ag } : (isLive(m) ? liveScore(m) : null),
         url: `${SITE.url}/match/${matchSlug(m)}/`,
       })),
   })),
@@ -1009,7 +1021,7 @@ for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
     status: matchStatus(m),
     referee: refereeFor(m) || null, matchday: matchdayFor(m), channel: channelFor(matchSlug(m), m.div) || null,
     venue: venueFor(slugify(m.home)) || null,
-    score: m.played ? { home: m.hg, away: m.ag } : null,
+    score: m.played ? { home: m.hg, away: m.ag } : (isLive(m) ? liveScore(m) : null),
     halftime: (m.hthg != null && m.htag != null) ? { home: m.hthg, away: m.htag } : null,
     stats: (m.hs != null || m.hxg != null) ? {
       xg: (m.hxg != null) ? { home: m.hxg, away: m.axg } : null,
