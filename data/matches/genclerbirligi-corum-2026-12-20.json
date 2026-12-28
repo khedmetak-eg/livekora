@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:38:31.084Z",
+ "generated_at": "2026-12-28T10:43:12.326Z",
  "season": "2026/27",
  "slug": "genclerbirligi-corum-2026-12-20",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "غنجر بيرليغي",
   "slug": "genclerbirligi",
   "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genclerbirligi.png"
  },
  "away": {
   "name": "Corum",
   "name_ar": "تشوروم سبور",
   "slug": "corum",
   "url": "https://khedmetak-eg.github.io/livekora/team/corum/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/corum.png"
  },
  "date": "2026-12-20",
  "kickoff": "09:30",

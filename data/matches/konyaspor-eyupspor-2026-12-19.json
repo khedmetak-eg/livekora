@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:38:31.084Z",
+ "generated_at": "2026-12-28T10:43:12.326Z",
  "season": "2026/27",
  "slug": "konyaspor-eyupspor-2026-12-19",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "قونية سبور",
   "slug": "konyaspor",
   "url": "https://khedmetak-eg.github.io/livekora/team/konyaspor/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/konyaspor.png"
  },
  "away": {
   "name": "Eyupspor",
   "name_ar": "إيوب سبور",
   "slug": "eyupspor",
   "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/eyupspor.png"
  },
  "date": "2026-12-19",
  "kickoff": "09:30",

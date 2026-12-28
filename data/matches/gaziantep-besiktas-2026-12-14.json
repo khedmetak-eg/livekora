@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:38:31.084Z",
+ "generated_at": "2026-12-28T10:43:12.326Z",
  "season": "2026/27",
  "slug": "gaziantep-besiktas-2026-12-14",
  "league": {
@@ -12,14 +12,14 @@
   "name_ar": "غازي عنتاب",
   "slug": "gaziantep",
   "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/gaziantep.png"
  },
  "away": {
   "name": "Besiktas",
   "name_ar": "بشكتاش",
   "slug": "besiktas",
   "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/",
-  "crest": null
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/besiktas.png"
  },
  "date": "2026-12-14",
  "kickoff": "16:00",

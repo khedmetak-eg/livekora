@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T10:38:31.084Z",
+ "generated_at": "2026-12-28T10:43:12.326Z",
  "season": "2026/27",
  "slug": "galatasaray",
  "name": "Galatasaray",
  "name_ar": "غلطة سراي",
  "url": "https://khedmetak-eg.github.io/livekora/team/galatasaray/",
- "crest": null,
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/galatasaray.png",
  "league": {
   "id": "T1",
   "name_ar": "الدوري التركي",
@@ -37,7 +37,7 @@
     "name_ar": "ألانيا سبور",
     "slug": "alanyaspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/alanyaspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alanyaspor.png"
    },
    "home": true,
    "goals_for": 1,
@@ -51,7 +51,7 @@
     "name_ar": "إيوب سبور",
     "slug": "eyupspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/eyupspor.png"
    },
    "home": false,
    "goals_for": 4,
@@ -65,7 +65,7 @@
     "name_ar": "ريزا سبور",
     "slug": "rizespor",
     "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rizespor.png"
    },
    "home": true,
    "goals_for": 3,
@@ -79,7 +79,7 @@
     "name_ar": "بشكتاش",
     "slug": "besiktas",
     "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/besiktas.png"
    },
    "home": false,
    "goals_for": 1,
@@ -93,7 +93,7 @@
     "name_ar": "سامسون سبور",
     "slug": "samsunspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/samsunspor.png"
    },
    "home": true,
    "goals_for": 2,
@@ -107,7 +107,7 @@
     "name_ar": "أمد سبور",
     "slug": "amedspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/amedspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/amedspor.png"
    },
    "home": true,
    "goals_for": 4,

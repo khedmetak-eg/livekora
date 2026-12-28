@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:38:31.084Z",
+ "generated_at": "2026-12-28T10:43:12.326Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -21,14 +21,14 @@
       "name_ar": "طرابزون سبور",
       "slug": "trabzonspor",
       "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/",
-      "crest": null
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/trabzonspor.png"
      },
      "away": {
       "name": "Kocaelispor",
       "name_ar": "كوجالي سبور",
       "slug": "kocaelispor",
       "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/",
-      "crest": null
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/kocaelispor.png"
      },
      "date": "2026-12-21",
      "kickoff": "16:00",

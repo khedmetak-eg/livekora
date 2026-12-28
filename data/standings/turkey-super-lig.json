@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:38:31.084Z",
+ "generated_at": "2026-12-28T10:43:12.326Z",
  "season": "2026/27",
  "league": {
   "id": "T1",
@@ -15,7 +15,7 @@
     "name_ar": "غلطة سراي",
     "slug": "galatasaray",
     "url": "https://khedmetak-eg.github.io/livekora/team/galatasaray/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/galatasaray.png"
    },
    "played": 16,
    "won": 12,
@@ -40,7 +40,7 @@
     "name_ar": "بشكتاش",
     "slug": "besiktas",
     "url": "https://khedmetak-eg.github.io/livekora/team/besiktas/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/besiktas.png"
    },
    "played": 16,
    "won": 11,
@@ -65,7 +65,7 @@
     "name_ar": "طرابزون سبور",
     "slug": "trabzonspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/trabzonspor.png"
    },
    "played": 16,
    "won": 11,
@@ -90,7 +90,7 @@
     "name_ar": "أمد سبور",
     "slug": "amedspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/amedspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/amedspor.png"
    },
    "played": 16,
    "won": 10,
@@ -115,7 +115,7 @@
     "name_ar": "كوجالي سبور",
     "slug": "kocaelispor",
     "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/kocaelispor.png"
    },
    "played": 16,
    "won": 9,
@@ -140,7 +140,7 @@
     "name_ar": "فنربخشة",
     "slug": "fenerbahce",
     "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fenerbahce.png"
    },
    "played": 16,
    "won": 8,
@@ -165,7 +165,7 @@
     "name_ar": "قاسم باشا",
     "slug": "kasimpasa",
     "url": "https://khedmetak-eg.github.io/livekora/team/kasimpasa/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/kasimpasa.png"
    },
    "played": 16,
    "won": 7,
@@ -190,7 +190,7 @@
     "name_ar": "باشاك شهير",
     "slug": "buyuksehyr",
     "url": "https://khedmetak-eg.github.io/livekora/team/buyuksehyr/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/buyuksehyr.png"
    },
    "played": 16,
    "won": 7,
@@ -215,7 +215,7 @@
     "name_ar": "ريزا سبور",
     "slug": "rizespor",
     "url": "https://khedmetak-eg.github.io/livekora/team/rizespor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rizespor.png"
    },
    "played": 16,
    "won": 7,
@@ -240,7 +240,7 @@
     "name_ar": "غوزتبه",
     "slug": "goztep",
     "url": "https://khedmetak-eg.github.io/livekora/team/goztep/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/goztep.png"
    },
    "played": 16,
    "won": 6,
@@ -265,7 +265,7 @@
     "name_ar": "غنجر بيرليغي",
     "slug": "genclerbirligi",
     "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genclerbirligi.png"
    },
    "played": 16,
    "won": 5,
@@ -290,7 +290,7 @@
     "name_ar": "قونية سبور",
     "slug": "konyaspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/konyaspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/konyaspor.png"
    },
    "played": 16,
    "won": 5,
@@ -315,7 +315,7 @@
     "name_ar": "تشوروم سبور",
     "slug": "corum",
     "url": "https://khedmetak-eg.github.io/livekora/team/corum/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/corum.png"
    },
    "played": 16,
    "won": 5,
@@ -340,7 +340,7 @@
     "name_ar": "أرضروم سبور",
     "slug": "erzurumspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/erzurumspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/erzurumspor.png"
    },
    "played": 16,
    "won": 4,
@@ -365,7 +365,7 @@
     "name_ar": "ألانيا سبور",
     "slug": "alanyaspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/alanyaspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alanyaspor.png"
    },
    "played": 16,
    "won": 3,
@@ -390,7 +390,7 @@
     "name_ar": "سامسون سبور",
     "slug": "samsunspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/samsunspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/samsunspor.png"
    },
    "played": 16,
    "won": 4,
@@ -415,7 +415,7 @@
     "name_ar": "غازي عنتاب",
     "slug": "gaziantep",
     "url": "https://khedmetak-eg.github.io/livekora/team/gaziantep/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/gaziantep.png"
    },
    "played": 16,
    "won": 2,
@@ -440,7 +440,7 @@
     "name_ar": "إيوب سبور",
     "slug": "eyupspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/eyupspor.png"
    },
    "played": 16,
    "won": 1,

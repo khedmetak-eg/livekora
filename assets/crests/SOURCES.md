@@ -39,3 +39,26 @@
 - vfl-osnabruck — https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/VfL_Osnabrueck_Logo_2021%E2%80%93.svg/960px-VfL_Osnabrueck_Logo_2021%E2%80%93.svg.png
 - vfl-wolfsburg — https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/960px-VfL_Wolfsburg_logo_2026.svg.png
 - viktoria-koln — https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/FC_Viktoria_K%C3%B6ln_1904_Logo.svg/960px-FC_Viktoria_K%C3%B6ln_1904_Logo.svg.png
+
+## الشعارات التركية (Süper Lig)
+
+من TheSportsDB (واجهة برمجة مجانية، مفتاح الاختبار العام)، ملفات الشعارات الرسمية للفرق.
+
+- alanyaspor — https://r2.thesportsdb.com/images/media/team/badge/8r4d531792772765.png
+- amedspor — https://r2.thesportsdb.com/images/media/team/badge/4fqdgh1783788571.png
+- besiktas — https://r2.thesportsdb.com/images/media/team/badge/svo05k1776827439.png
+- buyuksehyr — https://r2.thesportsdb.com/images/media/team/badge/895mqt1685993958.png
+- corum — https://r2.thesportsdb.com/images/media/team/badge/ivoq4l1679510278.png
+- erzurumspor — https://r2.thesportsdb.com/images/media/team/badge/7sepx01783701613.png
+- eyupspor — https://r2.thesportsdb.com/images/media/team/badge/7fb0ub1626445710.png
+- fenerbahce — https://r2.thesportsdb.com/images/media/team/badge/twxxvs1448199691.png
+- galatasaray — https://r2.thesportsdb.com/images/media/team/badge/io7jk21767941298.png
+- gaziantep — https://r2.thesportsdb.com/images/media/team/badge/54j6ik1579458093.png
+- genclerbirligi — https://r2.thesportsdb.com/images/media/team/badge/5hnd1c1639569938.png
+- goztep — https://r2.thesportsdb.com/images/media/team/badge/9jwk7o1513952059.png
+- kasimpasa — https://r2.thesportsdb.com/images/media/team/badge/uryxtp1448203236.png
+- kocaelispor — https://r2.thesportsdb.com/images/media/team/badge/oqs2h11792772341.png
+- konyaspor — https://r2.thesportsdb.com/images/media/team/badge/rxwptr1448203413.png
+- rizespor — https://r2.thesportsdb.com/images/media/team/badge/t7senr1657195719.png
+- samsunspor — https://r2.thesportsdb.com/images/media/team/badge/vz05y71679456608.png
+- trabzonspor — https://r2.thesportsdb.com/images/media/team/badge/96s34o1776827629.png

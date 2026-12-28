@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T10:38:31.084Z",
+ "generated_at": "2026-12-28T10:43:12.326Z",
  "season": "2026/27",
  "slug": "kocaelispor",
  "name": "Kocaelispor",
  "name_ar": "كوجالي سبور",
  "url": "https://khedmetak-eg.github.io/livekora/team/kocaelispor/",
- "crest": null,
+ "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/kocaelispor.png",
  "league": {
   "id": "T1",
   "name_ar": "الدوري التركي",
@@ -37,7 +37,7 @@
     "name_ar": "طرابزون سبور",
     "slug": "trabzonspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/trabzonspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/trabzonspor.png"
    },
    "home": false,
    "goals_for": 1,
@@ -51,7 +51,7 @@
     "name_ar": "غنجر بيرليغي",
     "slug": "genclerbirligi",
     "url": "https://khedmetak-eg.github.io/livekora/team/genclerbirligi/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genclerbirligi.png"
    },
    "home": true,
    "goals_for": 2,
@@ -65,7 +65,7 @@
     "name_ar": "أرضروم سبور",
     "slug": "erzurumspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/erzurumspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/erzurumspor.png"
    },
    "home": false,
    "goals_for": 2,
@@ -79,7 +79,7 @@
     "name_ar": "تشوروم سبور",
     "slug": "corum",
     "url": "https://khedmetak-eg.github.io/livekora/team/corum/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/corum.png"
    },
    "home": false,
    "goals_for": 1,
@@ -93,7 +93,7 @@
     "name_ar": "فنربخشة",
     "slug": "fenerbahce",
     "url": "https://khedmetak-eg.github.io/livekora/team/fenerbahce/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fenerbahce.png"
    },
    "home": true,
    "goals_for": 2,
@@ -107,7 +107,7 @@
     "name_ar": "إيوب سبور",
     "slug": "eyupspor",
     "url": "https://khedmetak-eg.github.io/livekora/team/eyupspor/",
-    "crest": null
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/eyupspor.png"
    },
    "home": false,
    "goals_for": 2,
