@@ -21,10 +21,11 @@ jobs:
           node-version: '20'
       - name: stage builder
         run: |
-          cp -r tools/lib build/lib
-          cp -r tools/static build/static
-          cp tools/build.mjs build/build.mjs
-          cp tools/fetch-data.mjs build/fetch-data.mjs
+          # the checkout lives in build/dist, so the builder source is inside it
+          cp -r build/dist/tools/lib build/lib
+          cp -r build/dist/tools/static build/static
+          cp build/dist/tools/build.mjs build/build.mjs
+          cp build/dist/tools/fetch-data.mjs build/fetch-data.mjs
       - name: fetch sources
         working-directory: build
         run: node fetch-data.mjs
