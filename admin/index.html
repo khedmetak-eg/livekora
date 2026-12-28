@@ -416,6 +416,19 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       <input id="password" class="lk-in" type="password" dir="ltr" autocomplete="current-password"></label>
     <p id="login-msg" class="small lk-err" style="min-height:18px;margin:0 0 8px"></p>
     <button id="login-btn" class="lk-btn" type="button">دخول</button>
+    <button id="forgot-btn" class="lk-ghost" type="button" style="margin-top:10px;width:100%">نسيت كلمة المرور</button>
+    <p id="forgot-msg" class="small" style="min-height:18px;margin:8px 0 0"></p>
+  </div>
+
+  <div id="recover-card" class="card card-pad" style="max-width:420px" hidden>
+    <h2 style="font-size:18px;margin-bottom:10px">تعيين كلمة مرور جديدة</h2>
+    <p class="small muted" style="margin:0 0 10px">اكتب كلمة المرور الجديدة مرتين، وبعد الحفظ هتدخل على اللوحة على طول.</p>
+    <label class="small" style="display:block">كلمة المرور الجديدة
+      <input id="new-password" class="lk-in" type="password" dir="ltr" autocomplete="new-password"></label>
+    <label class="small" style="display:block">تأكيد كلمة المرور
+      <input id="new-password2" class="lk-in" type="password" dir="ltr" autocomplete="new-password"></label>
+    <p id="recover-msg" class="small lk-err" style="min-height:18px;margin:0 0 8px"></p>
+    <button id="recover-save" class="lk-btn" type="button">حفظ ودخول</button>
   </div>
 
   <div id="panel" hidden>
@@ -1055,6 +1068,64 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
         setMsg($('login-msg'), m, false);
       });
   });
+  /* ---------- استرجاع كلمة المرور ---------- */
+  var RECOVER = { token: null, refresh: null };
+  function readRecoveryFromUrl(){
+    var src = (location.hash || '').replace(/^#/, '') || (location.search || '').replace(/^\?/, '');
+    if (!src) return null;
+    var q = {}; src.split('&').forEach(function(kv){ var i = kv.indexOf('='); if (i > 0) q[decodeURIComponent(kv.slice(0,i))] = decodeURIComponent(kv.slice(i+1).replace(/\+/g, ' ')); });
+    if (q.access_token && (!q.type || q.type === 'recovery')) return q;
+    return null;
+  }
+  function showRecover(){
+    $('login-card').hidden = true; $('panel').hidden = true; $('recover-card').hidden = false;
+    setMsg($('recover-msg'), '', true);
+  }
+  $('forgot-btn').addEventListener('click', function(){
+    var email = ($('email').value || '').trim();
+    if (!email) { setMsg($('forgot-msg'), 'اكتب بريدك فوق الأول، وبعدها اضغط نسيت كلمة المرور.', false); return; }
+    $('forgot-btn').disabled = true;
+    setMsg($('forgot-msg'), 'ببعت اللينك…', true);
+    authFetch('/recover', { method: 'POST', body: JSON.stringify({ email: email }) })
+      .then(function(){
+        $('forgot-btn').disabled = false;
+        setMsg($('forgot-msg'), 'بعتنالك لينك على ' + email + ' — افتح بريدك واضغط اللينك، وهو هيرجّعك هنا لتعيين كلمة مرور جديدة.', true);
+      })
+      .catch(function(e){
+        $('forgot-btn').disabled = false;
+        setMsg($('forgot-msg'), 'مش قادر أبعت اللينك دلوقتي — جرّب تاني بعد شوية.', false);
+      });
+  });
+  $('recover-save').addEventListener('click', function(){
+    var p1 = $('new-password').value, p2 = $('new-password2').value;
+    if (!RECOVER.token) { setMsg($('recover-msg'), 'اللينك مش صالح — اطلب لينك جديد من صفحة الدخول.', false); return; }
+    if (p1.length < 8) { setMsg($('recover-msg'), 'كلمة المرور لازم 8 حروف أو أرقام على الأقل.', false); return; }
+    if (p1 !== p2) { setMsg($('recover-msg'), 'الكلمتين مش زي بعض.', false); return; }
+    $('recover-save').disabled = true;
+    setMsg($('recover-msg'), 'بحفظ…', true);
+    authFetch('/user', { method: 'PUT', token: RECOVER.token, body: JSON.stringify({ password: p1 }) })
+      .then(function(){
+        var sess = { access_token: RECOVER.token, refresh_token: RECOVER.refresh || '' };
+        store(sess);
+        try { history.replaceState(null, '', location.pathname); } catch(e) { location.hash = ''; }
+        $('recover-card').hidden = true; $('recover-save').disabled = false;
+        $('new-password').value = ''; $('new-password2').value = '';
+        afterAuth();
+      })
+      .catch(function(e){
+        $('recover-save').disabled = false;
+        var m = e.message || '';
+        setMsg($('recover-msg'), /expired|invalid/i.test(m) ? 'اللينك انتهت صلاحيته — اطلب لينك جديد.' : 'مش قادر أحفظ كلمة المرور — جرّب تاني.', false);
+      });
+  });
+  (function(){
+    var rec = readRecoveryFromUrl();
+    if (rec && rec.access_token) {
+      RECOVER.token = rec.access_token; RECOVER.refresh = rec.refresh_token || null;
+      showRecover();
+    }
+  })();
+
   $('password').addEventListener('keydown', function(e){ if (e.key === 'Enter') $('login-btn').click(); });
   $('logout-btn').addEventListener('click', function(){
     dropSess(); state.s = null; state.rows = []; state.news = []; state.hidden = {};
