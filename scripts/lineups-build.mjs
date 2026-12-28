@@ -1,0 +1,149 @@
+// Pulls lineups for our published fixtures from the football data API and writes
+// data/lineups.json, the file the match pages and the app read. One request per
+// league per run, plus one per fixture that is inside the lineup window.
+//
+//   PITCHAPI_KEY=... node scripts/lineups-build.mjs [--dry]
+//
+// Window: a lineup is worth fetching from 48 hours before kickoff. Nothing is
+// written for a fixture outside it, so the file never carries a stale sheet.
+// The API's own confirmed flag and lineup_type are stored exactly as they arrive:
+// the renderer decides what to show, this script only records.
+
+import fs from 'node:fs';
+import path from 'node:path';
+
+const KEY = process.env.PITCHAPI_KEY;
+if (!KEY) {
+  console.error('PITCHAPI_KEY missing');
+  process.exit(1);
+}
+const API = 'https://api.pitchapi.dev/v1';
+const DRY = process.argv.includes('--dry');
+const ROOT = process.cwd();
+const DATA = path.join(ROOT, 'data');
+const OUT = path.join(DATA, 'lineups.json');
+const WINDOW_MS = 48 * 3600 * 1000;
+
+// our competition code -> [league name as the API lists it, country code]
+const LEAGUES = {
+  PL: ['Premier League', 'ENG'],
+  ELC: ['Championship', 'ENG'],
+  PD: ['LaLiga', 'ESP'],
+  SA: ['Serie A', 'ITA'],
+  BL1: ['Bundesliga', 'GER'],
+  FL1: ['Ligue 1', 'FRA'],
+  DED: ['Eredivisie', 'NED'],
+  PPL: ['Liga Portugal', 'POR'],
+};
+
+async function api(p) {
+  const res = await fetch(API + p, { headers: { 'X-API-KEY': KEY }, signal: AbortSignal.timeout(20000) });
+  if (!res.ok) throw new Error(`${p} -> ${res.status}`);
+  return res.json();
+}
+
+const norm = (s) => String(s || '')
+  .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  .toLowerCase()
+  .replace(/\b(fc|cf|sc|ac|cd|ud|sv|vfb|vfl|tsg|as|ss|ssc|rc|rcd|club|de|futebol|football|calcio|atletico|athletic)\b/g, ' ')
+  .replace(/[^a-z0-9 ]+/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim();
+
+function score(a, b) {
+  const A = norm(a).split(' ').filter(Boolean);
+  const B = norm(b).split(' ').filter(Boolean);
+  if (!A.length || !B.length) return 0;
+  let hit = 0;
+  for (const w of A) if (B.includes(w) || B.some((x) => x.startsWith(w) || w.startsWith(x))) hit++;
+  return hit / Math.max(A.length, B.length);
+}
+
+const fd = JSON.parse(fs.readFileSync(path.join(DATA, 'fd-matches.json'), 'utf8')).matches || {};
+const teams = JSON.parse(fs.readFileSync(path.join(DATA, 'fd.json'), 'utf8')).teams || {};
+const now = Date.now();
+const upcoming = [];
+for (const [slug, m] of Object.entries(fd)) {
+  const t = Date.parse(m.utcDate || '');
+  if (!t || t < now - 3 * 3600 * 1000) continue; // keep a little after kickoff: the sheet stays useful
+  if (t - now > WINDOW_MS) continue;             // too early: no lineup exists worth fetching
+  const bits = slug.replace(/-\d{4}-\d{2}-\d{2}$/, '').split('-');
+  let home = null, away = null;
+  for (let i = 1; i < bits.length; i++) {
+    const h = bits.slice(0, i).join('-'), a = bits.slice(i).join('-');
+    if (teams[h] && teams[a]) { home = h; away = a; break; }
+  }
+  if (!home) continue;
+  upcoming.push({ slug, m, home, away, t });
+}
+
+const leagues = (await api('/leagues')).data.leagues;
+const leagueId = {};
+for (const [code, [name, country]] of Object.entries(LEAGUES)) {
+  const hit = leagues.find((l) => l.name === name && l.country_code === country);
+  if (hit) leagueId[code] = hit.id;
+  else report0.push(`${code}: league ${name}/${country} not found`);
+}
+
+const byLeague = {};
+const report0 = [];
+for (const f of upcoming) (byLeague[f.m.comp] = byLeague[f.m.comp] || []).push(f);
+
+// Their schedule publishes a fixture on the day it is played: the season list for a
+// league stops at the last played match, and the day feed is empty until then. So the
+// day feed is the primary source and the league list is the fallback.
+const dayCache = {};
+async function dayMatches(day) {
+  if (dayCache[day]) return dayCache[day];
+  try { dayCache[day] = ((await api(`/date/${day}`)).data || {}).matches || []; }
+  catch (e) { report0.push(`${day}: day feed ${e.message}`); dayCache[day] = []; }
+  return dayCache[day];
+}
+
+const out = { updated: new Date().toISOString(), matches: {} };
+const report = [];
+for (const [code, fixtures] of Object.entries(byLeague)) {
+  const id = leagueId[code];
+  if (!id) { report.push(`${code}: no league id`); continue; }
+  let season;
+  try { season = (await api(`/leagues/${id}/matches`)).data.matches || []; }
+  catch (e) { report.push(`${code}: league fetch ${e.message}`); continue; }
+  for (const f of fixtures) {
+    const hs = teams[f.home].short || teams[f.home].apiName || f.home;
+    const as = teams[f.away].short || teams[f.away].apiName || f.away;
+    const day = f.m.utcDate.slice(0, 10);
+    let best = null, bestScore = 0;
+    const pool = (await dayMatches(day)).concat(season);
+    for (const s of pool) {
+      if ((s.date || '').slice(0, 10) !== day) continue;
+      const sc = Math.min(score(hs, s.home_team?.name), score(as, s.away_team?.name));
+      if (sc > bestScore) { bestScore = sc; best = s; }
+    }
+    if (!best || bestScore < 0.5) { report.push(`${f.slug}: no match id (best ${bestScore.toFixed(2)})`); continue; }
+    let lu;
+    try { lu = (await api(`/matches/${best.id}/lineups`)).data; }
+    catch (e) { report.push(`${f.slug}: lineups ${e.message}`); continue; }
+    const side = (s) => {
+      if (!s || !Array.isArray(s.starters) || !s.starters.length) return null;
+      return {
+        formation: s.formation || null,
+        confirmed: s.confirmed === true,
+        lineup_type: s.lineup_type || null,
+        coach: (s.coach && s.coach.name) || null,
+        starters: s.starters.map((p) => ({ name: p.name, shirt: p.shirt_number || null, position: p.position_id, captain: !!p.is_captain })),
+        subs: (s.subs || []).map((p) => ({ name: p.name, shirt: p.shirt_number || null, position: p.position_id })),
+      };
+    };
+    const home = side(lu.home), away = side(lu.away);
+    if (!home && !away) { report.push(`${f.slug}: empty sheet`); continue; }
+    out.matches[f.slug] = { match_id: best.id, kickoff: f.m.utcDate, home, away };
+    report.push(`${f.slug}: ok (${bestScore.toFixed(2)}) home ${home ? (home.confirmed ? 'confirmed' : home.lineup_type || 'unconfirmed') : '-'} away ${away ? (away.confirmed ? 'confirmed' : away.lineup_type || 'unconfirmed') : '-'}`);
+  }
+}
+
+console.log(report0.concat(report).join('\n'));
+console.log(`fixtures in window: ${upcoming.length}, written: ${Object.keys(out.matches).length}`);
+if (!DRY) {
+  fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
+  console.log('wrote', OUT);
+}

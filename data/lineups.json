@@ -1,0 +1,281 @@
+{
+ "updated": "2026-12-28T20:01:16.924Z",
+ "matches": {
+  "maritimo-sp-braga-2026-12-28": {
+   "match_id": "m_0oevgs",
+   "kickoff": "2026-12-28T18:00:00Z",
+   "home": {
+    "formation": "4-2-3-1",
+    "confirmed": true,
+    "lineup_type": null,
+    "coach": "João Pereira",
+    "starters": [
+     {
+      "name": "Goncalo Tabuaco",
+      "shirt": "1",
+      "position": 11,
+      "captain": false
+     },
+     {
+      "name": "Igor Julião",
+      "shirt": "2",
+      "position": 32,
+      "captain": false
+     },
+     {
+      "name": "Rafael Fernandes",
+      "shirt": "4",
+      "position": 34,
+      "captain": false
+     },
+     {
+      "name": "Romain Correia",
+      "shirt": "44",
+      "position": 36,
+      "captain": true
+     },
+     {
+      "name": "Paulo Henrique",
+      "shirt": "23",
+      "position": 38,
+      "captain": false
+     },
+     {
+      "name": "Maxime Dominguez",
+      "shirt": "8",
+      "position": 64,
+      "captain": false
+     },
+     {
+      "name": "Vladan Danilović",
+      "shirt": "18",
+      "position": 66,
+      "captain": false
+     },
+     {
+      "name": "Simo Bouzaidi",
+      "shirt": "11",
+      "position": 83,
+      "captain": false
+     },
+     {
+      "name": "Martín Tejón",
+      "shirt": "10",
+      "position": 85,
+      "captain": false
+     },
+     {
+      "name": "Samuel Bamba",
+      "shirt": "27",
+      "position": 87,
+      "captain": false
+     },
+     {
+      "name": "Adrián Butzke",
+      "shirt": "17",
+      "position": 115,
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "name": "Raphael Guzzo",
+      "shirt": "14",
+      "position": 2
+     },
+     {
+      "name": "Maurice Boakye",
+      "shirt": "90",
+      "position": 3
+     },
+     {
+      "name": "Nathanael Ogbeta",
+      "shirt": "3",
+      "position": 1
+     },
+     {
+      "name": "Tomás Tavares",
+      "shirt": "15",
+      "position": 1
+     },
+     {
+      "name": "Mons Bassouamina",
+      "shirt": "12",
+      "position": 3
+     },
+     {
+      "name": "Alfonso Pastor",
+      "shirt": "13",
+      "position": 0
+     },
+     {
+      "name": "Francisco Vieites",
+      "shirt": "30",
+      "position": 0
+     },
+     {
+      "name": "Gábor Szalai",
+      "shirt": "22",
+      "position": 1
+     },
+     {
+      "name": "Nilton Varela",
+      "shirt": "5",
+      "position": 1
+     },
+     {
+      "name": "Israel Isaac Ayuma",
+      "shirt": "66",
+      "position": 2
+     },
+     {
+      "name": "Rodrigo Andrade",
+      "shirt": "6",
+      "position": 2
+     },
+     {
+      "name": "Bryan Limbombe",
+      "shirt": "35",
+      "position": 3
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "confirmed": true,
+    "lineup_type": null,
+    "coach": "Franclim Carvalho",
+    "starters": [
+     {
+      "name": "Bernardo Fontes",
+      "shirt": "31",
+      "position": 11,
+      "captain": false
+     },
+     {
+      "name": "Víctor Gómez",
+      "shirt": "2",
+      "position": 32,
+      "captain": false
+     },
+     {
+      "name": "Sergio Barcia",
+      "shirt": "22",
+      "position": 34,
+      "captain": false
+     },
+     {
+      "name": "Adrian Bajrami",
+      "shirt": "44",
+      "position": 36,
+      "captain": false
+     },
+     {
+      "name": "Diogo Travassos",
+      "shirt": "7",
+      "position": 38,
+      "captain": false
+     },
+     {
+      "name": "João Moutinho",
+      "shirt": "8",
+      "position": 64,
+      "captain": false
+     },
+     {
+      "name": "Jean-Baptiste Gorby",
+      "shirt": "29",
+      "position": 66,
+      "captain": false
+     },
+     {
+      "name": "Gabriel Silva",
+      "shirt": "11",
+      "position": 83,
+      "captain": false
+     },
+     {
+      "name": "Ricardo Horta",
+      "shirt": "21",
+      "position": 85,
+      "captain": true
+     },
+     {
+      "name": "Gabri Martínez",
+      "shirt": "77",
+      "position": 87,
+      "captain": false
+     },
+     {
+      "name": "Pau Víctor",
+      "shirt": "10",
+      "position": 115,
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "name": "Demir Tıknaz",
+      "shirt": "34",
+      "position": 2
+     },
+     {
+      "name": "Mario Dorgeles",
+      "shirt": "20",
+      "position": 2
+     },
+     {
+      "name": "Fran Navarro",
+      "shirt": "9",
+      "position": 3
+     },
+     {
+      "name": "Flinto Costa",
+      "shirt": "98",
+      "position": 3
+     },
+     {
+      "name": "Diego Rodrigues",
+      "shirt": "50",
+      "position": 2
+     },
+     {
+      "name": "Tiago Sá",
+      "shirt": "12",
+      "position": 0
+     },
+     {
+      "name": "Afonso Sousa",
+      "shirt": "96",
+      "position": 1
+     },
+     {
+      "name": "Bright Arrey-Mbi",
+      "shirt": "26",
+      "position": 1
+     },
+     {
+      "name": "Carvalho",
+      "shirt": "6",
+      "position": 1
+     },
+     {
+      "name": "Gustaf Lagerbielke",
+      "shirt": "14",
+      "position": 1
+     },
+     {
+      "name": "Denis Huseinbašić",
+      "shirt": "23",
+      "position": 2
+     },
+     {
+      "name": "Jovan Milošević",
+      "shirt": "17",
+      "position": 3
+     }
+    ]
+   }
+  }
+ }
+}
