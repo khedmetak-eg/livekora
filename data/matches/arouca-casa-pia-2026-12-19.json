@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "arouca-casa-pia-2026-12-19",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "10:30 م",
  "kickoff_local": "20:30",
  "kickoff_local_display": "8:30 م",
+ "kickoff_iso": "2026-12-19T20:30:00.000Z",
  "status": "finished",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 1,
   "away": 1
@@ -36,6 +40,10 @@
   "away": 1
  },
  "stats": {
+  "xg": {
+   "home": 1.87,
+   "away": 1.91
+  },
   "shots": {
    "home": 23,
    "away": 13
@@ -47,6 +55,18 @@
   "corners": {
    "home": 9,
    "away": 3
+  },
+  "fouls": {
+   "home": 17,
+   "away": 11
+  },
+  "yellow": {
+   "home": 0,
+   "away": 3
+  },
+  "red": {
+   "home": 0,
+   "away": 0
   }
  },
  "watch": null,

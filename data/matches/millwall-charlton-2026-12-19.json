@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "millwall-charlton-2026-12-19",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "2:30 م",
  "kickoff_local": "12:30",
  "kickoff_local_display": "12:30 م",
+ "kickoff_iso": "2026-12-19T12:30:00.000Z",
  "status": "finished",
+ "referee": "A Kitchen",
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 1,
   "away": 1
@@ -36,6 +40,10 @@
   "away": 1
  },
  "stats": {
+  "xg": {
+   "home": 3.25,
+   "away": 0.89
+  },
   "shots": {
    "home": 30,
    "away": 4
@@ -47,6 +55,18 @@
   "corners": {
    "home": 14,
    "away": 2
+  },
+  "fouls": {
+   "home": 5,
+   "away": 11
+  },
+  "yellow": {
+   "home": 1,
+   "away": 5
+  },
+  "red": {
+   "home": 0,
+   "away": 1
   }
  },
  "watch": null,

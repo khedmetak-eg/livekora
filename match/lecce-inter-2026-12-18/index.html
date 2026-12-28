@@ -398,7 +398,10 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       <div class="mh-team"><a href="/livekora/team/inter/"><span class="mono mono-lg" style="--mc:#a35a00" aria-hidden="true">ن</span><span>إنتر ميلان</span></a></div>
     </div>
     <div class="mh-when">الجمعة 18 ديسمبر 2026 · 8:45 م بتوقيت القاهرة</div>
+    
   </div>
+
+  
 
   
 
@@ -411,7 +414,25 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   <div class="section"><p>فاز إنتر ميلان بنتيجة 5 مقابل 1 في مباراة الدوري الإيطالي أقيمت يوم الجمعة 18 ديسمبر 2026، وكان الشوط الأول قد انتهى 0 مقابل 3.</p></div>
 
   <div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
-    <div class="small muted">التسديدات: 18 مقابل 8 · على المرمى: 8 مقابل 7 · الركنيات: 8 مقابل 1</div></div>
+    <div class="small muted">الأهداف المتوقعة: 1.71 مقابل 1.77 · التسديدات: 18 مقابل 8 · على المرمى: 8 مقابل 7 · الركنيات: 8 مقابل 1 · الأخطاء: 14 مقابل 8 · البطاقات الصفراء: 0 مقابل 0 · البطاقات الحمراء: 0 مقابل 0</div></div>
+
+  <script>
+  (function () {
+    var el = document.querySelector('[data-kickoff]');
+    if (!el) return;
+    var at = Date.parse(el.getAttribute('data-kickoff'));
+    var out = el.querySelector('[data-cd]');
+    if (!out || !at) return;
+    function tick() {
+      var ms = at - Date.now();
+      if (!(ms > 0)) { el.style.display = 'none'; return; }
+      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      out.textContent = (d ? d + ' يوم ' : '') + h + ' س ' + m + ' د ' + sec + ' ث';
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  </script>
 
   <section class="section">
     <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>

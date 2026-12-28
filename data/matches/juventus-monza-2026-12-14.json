@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "juventus-monza-2026-12-14",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "8:45 م",
  "kickoff_local": "19:45",
  "kickoff_local_display": "7:45 م",
+ "kickoff_iso": "2026-12-14T18:45:00.000Z",
  "status": "finished",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 1,
   "away": 2
@@ -36,6 +40,10 @@
   "away": 0
  },
  "stats": {
+  "xg": {
+   "home": 1.49,
+   "away": 0.16
+  },
   "shots": {
    "home": 13,
    "away": 5
@@ -47,6 +55,18 @@
   "corners": {
    "home": 3,
    "away": 2
+  },
+  "fouls": {
+   "home": 7,
+   "away": 9
+  },
+  "yellow": {
+   "home": 1,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
   }
  },
  "watch": null,

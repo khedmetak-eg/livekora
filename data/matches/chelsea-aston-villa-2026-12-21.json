@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "chelsea-aston-villa-2026-12-21",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "10:00 م",
  "kickoff_local": "20:00",
  "kickoff_local_display": "8:00 م",
+ "kickoff_iso": "2026-12-21T20:00:00.000Z",
  "status": "finished",
+ "referee": "J Brooks",
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 0,
   "away": 2
@@ -36,6 +40,10 @@
   "away": 2
  },
  "stats": {
+  "xg": {
+   "home": 1.12,
+   "away": 1.56
+  },
   "shots": {
    "home": 19,
    "away": 8
@@ -47,6 +55,18 @@
   "corners": {
    "home": 8,
    "away": 0
+  },
+  "fouls": {
+   "home": 12,
+   "away": 24
+  },
+  "yellow": {
+   "home": 2,
+   "away": 5
+  },
+  "red": {
+   "home": 0,
+   "away": 1
   }
  },
  "watch": null,

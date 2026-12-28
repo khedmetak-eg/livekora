@@ -398,7 +398,10 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       <div class="mh-team"><a href="/livekora/team/preston/"><span class="mono mono-lg" style="--mc:#1b3a6b" aria-hidden="true">ب</span><span>بريستون</span></a></div>
     </div>
     <div class="mh-when">السبت 19 ديسمبر 2026 · 2:30 م بتوقيت القاهرة</div>
+    
   </div>
+
+  <div class="card card-pad" style="margin-top:14px"><div class="facts"><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الحكم</span><span style="font-weight:600">T Robinson</span></div></div></div>
 
   
 
@@ -411,7 +414,25 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   <div class="section"><p>انتهت المباراة بالتعادل 1 مقابل 1 في مباراة دوري البطولة الإنجليزي أقيمت يوم السبت 19 ديسمبر 2026، وكان الشوط الأول قد انتهى 1 مقابل 0.</p></div>
 
   <div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
-    <div class="small muted">التسديدات: 13 مقابل 5 · على المرمى: 5 مقابل 4 · الركنيات: 6 مقابل 5</div></div>
+    <div class="small muted">الأهداف المتوقعة: 1.14 مقابل 0.98 · التسديدات: 13 مقابل 5 · على المرمى: 5 مقابل 4 · الركنيات: 6 مقابل 5 · الأخطاء: 16 مقابل 20 · البطاقات الصفراء: 2 مقابل 4 · البطاقات الحمراء: 0 مقابل 0</div></div>
+
+  <script>
+  (function () {
+    var el = document.querySelector('[data-kickoff]');
+    if (!el) return;
+    var at = Date.parse(el.getAttribute('data-kickoff'));
+    var out = el.querySelector('[data-cd]');
+    if (!out || !at) return;
+    function tick() {
+      var ms = at - Date.now();
+      if (!(ms > 0)) { el.style.display = 'none'; return; }
+      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      out.textContent = (d ? d + ' يوم ' : '') + h + ' س ' + m + ' د ' + sec + ' ث';
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  </script>
 
   <section class="section">
     <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>

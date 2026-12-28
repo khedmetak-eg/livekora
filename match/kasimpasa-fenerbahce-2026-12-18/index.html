@@ -398,7 +398,10 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       <div class="mh-team"><a href="/livekora/team/fenerbahce/"><span class="mono mono-lg" style="--mc:#2c3e50" aria-hidden="true">ف</span><span>فنربخشة</span></a></div>
     </div>
     <div class="mh-when">الجمعة 18 ديسمبر 2026 · 4:00 م بتوقيت القاهرة</div>
+    
   </div>
+
+  
 
   
 
@@ -411,7 +414,25 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   <div class="section"><p>انتهت المباراة بالتعادل 0 مقابل 0 في مباراة الدوري التركي أقيمت يوم الجمعة 18 ديسمبر 2026، وكان الشوط الأول قد انتهى 0 مقابل 0.</p></div>
 
   <div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
-    <div class="small muted">التسديدات: 9 مقابل 21 · على المرمى: 3 مقابل 3 · الركنيات: 5 مقابل 12</div></div>
+    <div class="small muted">الأهداف المتوقعة: 1.2 مقابل 2.05 · التسديدات: 9 مقابل 21 · على المرمى: 3 مقابل 3 · الركنيات: 5 مقابل 12 · الأخطاء: 11 مقابل 15 · البطاقات الصفراء: 4 مقابل 1 · البطاقات الحمراء: 0 مقابل 0</div></div>
+
+  <script>
+  (function () {
+    var el = document.querySelector('[data-kickoff]');
+    if (!el) return;
+    var at = Date.parse(el.getAttribute('data-kickoff'));
+    var out = el.querySelector('[data-cd]');
+    if (!out || !at) return;
+    function tick() {
+      var ms = at - Date.now();
+      if (!(ms > 0)) { el.style.display = 'none'; return; }
+      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      out.textContent = (d ? d + ' يوم ' : '') + h + ' س ' + m + ' د ' + sec + ' ث';
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  </script>
 
   <section class="section">
     <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>

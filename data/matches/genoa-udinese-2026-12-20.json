@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "genoa-udinese-2026-12-20",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "6:00 م",
  "kickoff_local": "17:00",
  "kickoff_local_display": "5:00 م",
+ "kickoff_iso": "2026-12-20T16:00:00.000Z",
  "status": "finished",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 0,
   "away": 2
@@ -36,6 +40,10 @@
   "away": 0
  },
  "stats": {
+  "xg": {
+   "home": 0.27,
+   "away": 1.75
+  },
   "shots": {
    "home": 9,
    "away": 13
@@ -47,6 +55,18 @@
   "corners": {
    "home": 3,
    "away": 4
+  },
+  "fouls": {
+   "home": 15,
+   "away": 12
+  },
+  "yellow": {
+   "home": 1,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
   }
  },
  "watch": null,

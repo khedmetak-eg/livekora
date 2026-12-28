@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "freiburg-stuttgart-2026-12-20",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "3:30 م",
  "kickoff_local": "14:30",
  "kickoff_local_display": "2:30 م",
+ "kickoff_iso": "2026-12-20T13:30:00.000Z",
  "status": "finished",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 2,
   "away": 1
@@ -36,6 +40,10 @@
   "away": 0
  },
  "stats": {
+  "xg": {
+   "home": 2.29,
+   "away": 1.46
+  },
   "shots": {
    "home": 20,
    "away": 14
@@ -47,6 +55,18 @@
   "corners": {
    "home": 5,
    "away": 9
+  },
+  "fouls": {
+   "home": 6,
+   "away": 5
+  },
+  "yellow": {
+   "home": 0,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 1
   }
  },
  "watch": null,

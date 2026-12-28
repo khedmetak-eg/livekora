@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "wolves-swansea-2026-12-26",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "5:00 م",
  "kickoff_local": "15:00",
  "kickoff_local_display": "3:00 م",
+ "kickoff_iso": "2026-12-26T15:00:00.000Z",
  "status": "finished",
+ "referee": "L Smith",
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 2,
   "away": 2

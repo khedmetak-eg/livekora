@@ -398,7 +398,10 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       <div class="mh-team"><a href="/livekora/team/chelsea/"><span class="mono mono-lg" style="--mc:#2c3e50" aria-hidden="true">ت</span><span>تشيلسي</span></a></div>
     </div>
     <div class="mh-when">الأحد 27 ديسمبر 2026 · 4:00 م بتوقيت القاهرة</div>
+    
   </div>
+
+  <div class="card card-pad" style="margin-top:14px"><div class="facts"><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">القناة الناقلة</span><span style="font-weight:600">beIN SPORTS 1</span></div><div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">الحكم</span><span style="font-weight:600">F Hallam</span></div></div></div>
 
   
 
@@ -411,6 +414,24 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   <div class="section"><p>فاز تشيلسي بنتيجة 3 مقابل 1 في مباراة الدوري الإنجليزي الممتاز أقيمت يوم الأحد 27 ديسمبر 2026.</p></div>
 
   
+
+  <script>
+  (function () {
+    var el = document.querySelector('[data-kickoff]');
+    if (!el) return;
+    var at = Date.parse(el.getAttribute('data-kickoff'));
+    var out = el.querySelector('[data-cd]');
+    if (!out || !at) return;
+    function tick() {
+      var ms = at - Date.now();
+      if (!(ms > 0)) { el.style.display = 'none'; return; }
+      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      out.textContent = (d ? d + ' يوم ' : '') + h + ' س ' + m + ' د ' + sec + ' ث';
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  </script>
 
   <section class="section">
     <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>

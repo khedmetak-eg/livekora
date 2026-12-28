@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "sunderland-crystal-palace-2026-12-20",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "4:00 م",
  "kickoff_local": "14:00",
  "kickoff_local_display": "2:00 م",
+ "kickoff_iso": "2026-12-20T14:00:00.000Z",
  "status": "finished",
+ "referee": "A Madley",
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 2,
   "away": 2
@@ -36,6 +40,10 @@
   "away": 2
  },
  "stats": {
+  "xg": {
+   "home": 1.19,
+   "away": 0.86
+  },
   "shots": {
    "home": 16,
    "away": 7
@@ -47,6 +55,18 @@
   "corners": {
    "home": 7,
    "away": 2
+  },
+  "fouls": {
+   "home": 14,
+   "away": 14
+  },
+  "yellow": {
+   "home": 2,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
   }
  },
  "watch": null,

@@ -136,11 +136,13 @@ export function loadDivision(code) {
     const ag = r.FTAG === '' ? null : Number(r.FTAG);
     return {
       div: code, date, time: r.Time || '', home: r.HomeTeam, away: r.AwayTeam,
+      referee: (r.Referee || '').trim(),
       hg, ag, played: hg !== null && ag !== null,
       hthg: r.HTHG === '' ? null : Number(r.HTHG), htag: r.HTAG === '' ? null : Number(r.HTAG),
       hs: r.HS ? Number(r.HS) : null, as: r.AS ? Number(r.AS) : null,
       hst: r.HST ? Number(r.HST) : null, ast: r.AST ? Number(r.AST) : null,
       hc: r.HC ? Number(r.HC) : null, ac: r.AC ? Number(r.AC) : null,
+      hf: r.HF ? Number(r.HF) : null, af: r.AF ? Number(r.AF) : null,
       hy: r.HY ? Number(r.HY) : null, ay: r.AY ? Number(r.AY) : null,
       hr: r.HR ? Number(r.HR) : null, ar: r.AR ? Number(r.AR) : null,
       hxg: r.HxG ? Number(r.HxG) : null, axg: r.AxG ? Number(r.AxG) : null,
@@ -157,6 +159,7 @@ export function loadFixtures() {
     return {
       div: r.Div, date: `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`,
       time: r.Time || '', home: r.HomeTeam, away: r.AwayTeam, hg: null, ag: null, played: false,
+      referee: (r.Referee || '').trim(),
     };
   }).filter(Boolean);
 }
@@ -228,6 +231,13 @@ export function kickoffCairo(dateStr, timeStr, div) {
   const tz = TZ_BY_DIV[div] || TZ_DEFAULT;
   const utc = zonedWallToUtc(dateStr, timeStr, tz);
   return new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Cairo', hour: '2-digit', minute: '2-digit', hour12: false }).format(utc);
+}
+
+// exact kickoff instant, for the browser countdown
+export function kickoffUtc(dateStr, timeStr, div) {
+  if (!timeStr) return '';
+  const tz = TZ_BY_DIV[div] || TZ_DEFAULT;
+  return zonedWallToUtc(dateStr, timeStr, tz).toISOString();
 }
 
 // 24h "HH:MM" (Cairo) -> 12h Arabic meridiem, western digits to match the rest of the page

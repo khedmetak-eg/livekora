@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "brighton-ipswich-2026-12-20",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "4:00 م",
  "kickoff_local": "14:00",
  "kickoff_local_display": "2:00 م",
+ "kickoff_iso": "2026-12-20T14:00:00.000Z",
  "status": "finished",
+ "referee": "A Herczeg",
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 4,
   "away": 0
@@ -36,6 +40,10 @@
   "away": 0
  },
  "stats": {
+  "xg": {
+   "home": 3.25,
+   "away": 1.11
+  },
   "shots": {
    "home": 26,
    "away": 6
@@ -47,6 +55,18 @@
   "corners": {
    "home": 12,
    "away": 1
+  },
+  "fouls": {
+   "home": 4,
+   "away": 6
+  },
+  "yellow": {
+   "home": 1,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
   }
  },
  "watch": null,

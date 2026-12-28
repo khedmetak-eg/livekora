@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   DIVISIONS, DIV_BY_CODE, teamAr, slugify, loadDivision, loadFixtures,
-  computeStandings, arDate, arLongDate, arDayName, zoneFor, kickoffCairo, fmtTime12,
+  computeStandings, arDate, arLongDate, arDayName, zoneFor, kickoffCairo, kickoffUtc, fmtTime12,
 } from './lib/data.mjs';
 import { page, header, footer, matchRow, standingsTable, monogram, teamLink, formDots, matchSlug, SITE, esc, setInlineCss, ASSET_V } from './lib/render.mjs';
 import { buildArticles } from './lib/articles.mjs';
@@ -514,6 +514,11 @@ for (const l of leagues) {
   }
 }
 
+// ---------------------------------------------------------------- match extras
+let broadcastsMap = {};
+try { broadcastsMap = JSON.parse(fs.readFileSync('data/open/broadcasts.json', 'utf8')); } catch (e) { broadcastsMap = {}; }
+const channelFor = slug => (broadcastsMap[slug] && broadcastsMap[slug].channel) || '';
+
 // ---------------------------------------------------------------- match pages
 function matchPage(m) {
   const l = m.league;
@@ -530,6 +535,26 @@ function matchPage(m) {
   const sideBox = (r, name) => r ? `<div class="stat"><div class="k">${esc(r.ar)}</div><div class="v">${r.rank}<span class="muted" style="font-size:13px;font-weight:500"> · ${r.pts} نقطة</span></div>
     <div class="small muted">${r.p} مباراة · ${r.w} فوز · ${r.gf} هدفاً</div></div>` : '';
 
+  // Only rows we actually have data for. No blanks, no filler.
+  const channel = channelFor(matchSlug(m));
+  const kickoffIso = kickoffUtc(m.date, m.time, m.div);
+  const factRows = [
+    channel ? ['القناة الناقلة', esc(channel)] : null,
+    m.referee ? ['الحكم', esc(m.referee)] : null,
+    m.matchday ? ['الجولة', esc(String(m.matchday))] : null,
+  ].filter(Boolean);
+
+  const pair = (label, a, b) => (a != null && b != null) ? `${label}: ${a} مقابل ${b}` : null;
+  const statRows = [
+    pair('الأهداف المتوقعة', m.hxg, m.axg),
+    pair('التسديدات', m.hs, m.as),
+    pair('على المرمى', m.hst, m.ast),
+    pair('الركنيات', m.hc, m.ac),
+    pair('الأخطاء', m.hf, m.af),
+    pair('البطاقات الصفراء', m.hy, m.ay),
+    pair('البطاقات الحمراء', m.hr, m.ar),
+  ].filter(Boolean);
+
   const body = `<div class="wrap">
   <nav class="crumbs muted small" style="margin-bottom:10px"><a href="/">الرئيسية</a> / <a href="/league/${l.slug}/">${esc(l.ar)}</a> / المباراة</nav>
   <div class="card match-hero">
@@ -540,7 +565,10 @@ function matchPage(m) {
       <div class="mh-team"><a href="/team/${slugify(m.away)}/">${monogram(m.away, 'mono-lg')}<span>${esc(teamAr(m.away))}</span></a></div>
     </div>
     <div class="mh-when">${arLongDate(m.date)}${(m.timeCairo || m.time) ? ' · ' + fmtTime12(m.timeCairo || m.time) + ' بتوقيت القاهرة' : ''}</div>
+    ${!played && kickoffIso ? `<div class="countdown" data-kickoff="${kickoffIso}" style="margin-top:10px;font-size:15px;font-weight:600;color:var(--ink-2)"><span class="cd-label">تبدأ بعد</span> <span class="cd-value" data-cd dir="ltr" style="unicode-bidi:isolate;font-variant-numeric:tabular-nums"></span></div>` : ''}
   </div>
+
+  ${factRows.length ? `<div class="card card-pad" style="margin-top:14px"><div class="facts">${factRows.map(([k, v]) => `<div class="fact-row" style="display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea"><span class="muted small" style="min-width:96px">${k}</span><span style="font-weight:600">${v}</span></div>`).join('')}</div></div>` : ''}
 
   ${BIG5.includes(m.div) && !played ? `<div class="card card-pad" style="margin-top:14px;text-align:center"><div class="muted small" style="margin-bottom:4px">المشاهدة الرسمية</div>${watchBlock(m)}</div>` : ''}
 
@@ -550,8 +578,26 @@ function matchPage(m) {
 
   <div class="section">${summary}</div>
 
-  ${played && (m.hs != null || m.hst != null || m.hc != null) ? `<div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
-    <div class="small muted">${m.hs != null && m.as != null ? 'التسديدات: ' + m.hs + ' مقابل ' + m.as + ' · ' : ''}${m.hst != null && m.ast != null ? 'على المرمى: ' + m.hst + ' مقابل ' + m.ast + ' · ' : ''}${m.hc != null && m.ac != null ? 'الركنيات: ' + m.hc + ' مقابل ' + m.ac : ''}</div></div>` : ''}
+  ${statRows.length ? `<div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
+    <div class="small muted">${statRows.join(' · ')}</div></div>` : ''}
+
+  <script>
+  (function () {
+    var el = document.querySelector('[data-kickoff]');
+    if (!el) return;
+    var at = Date.parse(el.getAttribute('data-kickoff'));
+    var out = el.querySelector('[data-cd]');
+    if (!out || !at) return;
+    function tick() {
+      var ms = at - Date.now();
+      if (!(ms > 0)) { el.style.display = 'none'; return; }
+      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      out.textContent = (d ? d + ' يوم ' : '') + h + ' س ' + m + ' د ' + sec + ' ث';
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  </script>
 
   <section class="section">
     <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>
@@ -776,10 +822,18 @@ for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
     league: l ? { id: l.div, name_ar: l.ar, slug: l.slug } : null,
     home: teamObj(m.home), away: teamObj(m.away),
     date: m.date, kickoff: m.timeCairo || m.time || '', kickoff_display: fmtTime12(m.timeCairo || m.time),
-    kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), status: matchStatus(m),
+    kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), kickoff_iso: kickoffUtc(m.date, m.time, m.div),
+    status: matchStatus(m),
+    referee: m.referee || null, matchday: m.matchday || null, channel: channelFor(matchSlug(m)) || null,
     score: m.played ? { home: m.hg, away: m.ag } : null,
     halftime: (m.hthg != null && m.htag != null) ? { home: m.hthg, away: m.htag } : null,
-    stats: (m.hs != null && m.hst != null) ? { shots: { home: m.hs, away: m.as }, on_target: { home: m.hst, away: m.ast }, corners: { home: m.hc, away: m.ac } } : null,
+    stats: (m.hs != null || m.hxg != null) ? {
+      xg: (m.hxg != null) ? { home: m.hxg, away: m.axg } : null,
+      shots: { home: m.hs, away: m.as }, on_target: { home: m.hst, away: m.ast }, corners: { home: m.hc, away: m.ac },
+      fouls: (m.hf != null) ? { home: m.hf, away: m.af } : null,
+      yellow: (m.hy != null) ? { home: m.hy, away: m.ay } : null,
+      red: (m.hr != null) ? { home: m.hr, away: m.ar } : null,
+    } : null,
     watch: watchOf(m),
     url: `${SITE.url}/match/${matchSlug(m)}/`,
   }, null, 1));

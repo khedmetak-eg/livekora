@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "benfica-sp-braga-2026-12-14",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "10:15 م",
  "kickoff_local": "20:15",
  "kickoff_local_display": "8:15 م",
+ "kickoff_iso": "2026-12-14T20:15:00.000Z",
  "status": "finished",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 3,
   "away": 2
@@ -36,6 +40,10 @@
   "away": 0
  },
  "stats": {
+  "xg": {
+   "home": 4.32,
+   "away": 0.45
+  },
   "shots": {
    "home": 27,
    "away": 12
@@ -47,6 +55,18 @@
   "corners": {
    "home": 8,
    "away": 4
+  },
+  "fouls": {
+   "home": 9,
+   "away": 12
+  },
+  "yellow": {
+   "home": 2,
+   "away": 4
+  },
+  "red": {
+   "home": 0,
+   "away": 0
   }
  },
  "watch": null,

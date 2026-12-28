@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "rio-ave-benfica-2026-12-21",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "8:45 م",
  "kickoff_local": "18:45",
  "kickoff_local_display": "6:45 م",
+ "kickoff_iso": "2026-12-21T18:45:00.000Z",
  "status": "finished",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 2,
   "away": 5
@@ -36,6 +40,10 @@
   "away": 2
  },
  "stats": {
+  "xg": {
+   "home": 0.51,
+   "away": 3.79
+  },
   "shots": {
    "home": 8,
    "away": 15
@@ -47,6 +55,18 @@
   "corners": {
    "home": 4,
    "away": 4
+  },
+  "fouls": {
+   "home": 8,
+   "away": 8
+  },
+  "yellow": {
+   "home": 0,
+   "away": 0
+  },
+  "red": {
+   "home": 0,
+   "away": 0
   }
  },
  "watch": null,

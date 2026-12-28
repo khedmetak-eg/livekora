@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "sv-meppen-fc-ingolstadt-04-2026-12-19",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "5:30 م",
  "kickoff_local": "16:30",
  "kickoff_local_display": "4:30 م",
+ "kickoff_iso": "2026-12-19T15:30:00.000Z",
  "status": "finished",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 0,
   "away": 2

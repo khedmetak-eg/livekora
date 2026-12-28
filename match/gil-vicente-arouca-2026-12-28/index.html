@@ -398,7 +398,10 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       <div class="mh-team"><a href="/livekora/team/arouca/"><span class="mono mono-lg" style="--mc:#1d4d2b" aria-hidden="true">ر</span><span>أروكا</span></a></div>
     </div>
     <div class="mh-when">الاثنين 28 ديسمبر 2026 · 8:45 م بتوقيت القاهرة</div>
+    <div class="countdown" data-kickoff="2026-12-28T18:45:00.000Z" style="margin-top:10px;font-size:15px;font-weight:600;color:var(--ink-2)"><span class="cd-label">تبدأ بعد</span> <span class="cd-value" data-cd dir="ltr" style="unicode-bidi:isolate;font-variant-numeric:tabular-nums"></span></div>
   </div>
+
+  
 
   
 
@@ -411,6 +414,24 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   <div class="section"><p>مباراة في الدوري البرتغالي تجمع جيل فيسنتي وأروكا يوم الاثنين 28 ديسمبر 2026 الساعة 8:45 م بتوقيت القاهرة. جيل فيسنتي في المركز 6 برصيد 24 نقطة، وأروكا في المركز 7 برصيد 23 نقطة.</p></div>
 
   
+
+  <script>
+  (function () {
+    var el = document.querySelector('[data-kickoff]');
+    if (!el) return;
+    var at = Date.parse(el.getAttribute('data-kickoff'));
+    var out = el.querySelector('[data-cd]');
+    if (!out || !at) return;
+    function tick() {
+      var ms = at - Date.now();
+      if (!(ms > 0)) { el.style.display = 'none'; return; }
+      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      out.textContent = (d ? d + ' يوم ' : '') + h + ' س ' + m + ' د ' + sec + ' ث';
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  </script>
 
   <section class="section">
     <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>

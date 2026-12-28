@@ -92,5 +92,23 @@ try {
   report.failed.push('state: ' + e.message);
 }
 
+
+// Channel per match, set by the admin. Name only: the library URLs are stream links and
+// this site does not publish or play streams.
+try {
+  const r = await fetch(`${SB_URL}/rest/v1/broadcasts?select=slug,channel,league`, {
+    headers: { apikey: SB_KEY, authorization: `Bearer ${SB_KEY}` },
+    signal: AbortSignal.timeout(30000),
+  });
+  if (!r.ok) throw new Error(String(r.status));
+  const rows = await r.json();
+  const map = {};
+  for (const row of rows) if (row && row.slug && row.channel) map[row.slug] = { channel: row.channel, league: row.league || '' };
+  fs.writeFileSync('data/open/broadcasts.json', JSON.stringify(map));
+  report.broadcasts = Object.keys(map).length;
+} catch (e) {
+  report.failed.push('broadcasts: ' + e.message);
+}
+
 console.log(JSON.stringify(report));
 if (report.failed.length) process.exitCode = 1;

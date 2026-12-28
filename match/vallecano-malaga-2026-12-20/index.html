@@ -398,7 +398,10 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       <div class="mh-team"><a href="/livekora/team/malaga/"><span class="mono mono-lg" style="--mc:#2c3e50" aria-hidden="true">م</span><span>مالقا</span></a></div>
     </div>
     <div class="mh-when">الأحد 20 ديسمبر 2026 · 2:00 م بتوقيت القاهرة</div>
+    
   </div>
+
+  
 
   
 
@@ -411,7 +414,25 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   <div class="section"><p>فاز رايو فاييكانو بنتيجة 3 مقابل 2 في مباراة الدوري الإسباني أقيمت يوم الأحد 20 ديسمبر 2026، وكان الشوط الأول قد انتهى 1 مقابل 1.</p></div>
 
   <div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
-    <div class="small muted">التسديدات: 17 مقابل 17 · على المرمى: 8 مقابل 4 · الركنيات: 12 مقابل 7</div></div>
+    <div class="small muted">الأهداف المتوقعة: 1.52 مقابل 2.16 · التسديدات: 17 مقابل 17 · على المرمى: 8 مقابل 4 · الركنيات: 12 مقابل 7 · الأخطاء: 6 مقابل 7 · البطاقات الصفراء: 3 مقابل 2 · البطاقات الحمراء: 0 مقابل 0</div></div>
+
+  <script>
+  (function () {
+    var el = document.querySelector('[data-kickoff]');
+    if (!el) return;
+    var at = Date.parse(el.getAttribute('data-kickoff'));
+    var out = el.querySelector('[data-cd]');
+    if (!out || !at) return;
+    function tick() {
+      var ms = at - Date.now();
+      if (!(ms > 0)) { el.style.display = 'none'; return; }
+      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      out.textContent = (d ? d + ' يوم ' : '') + h + ' س ' + m + ' د ' + sec + ' ث';
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  </script>
 
   <section class="section">
     <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "alverca-gil-vicente-2026-12-19",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "8:00 م",
  "kickoff_local": "18:00",
  "kickoff_local_display": "6:00 م",
+ "kickoff_iso": "2026-12-19T18:00:00.000Z",
  "status": "finished",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
  "score": {
   "home": 0,
   "away": 1
@@ -36,6 +40,10 @@
   "away": 0
  },
  "stats": {
+  "xg": {
+   "home": 0.99,
+   "away": 0.55
+  },
   "shots": {
    "home": 15,
    "away": 10
@@ -47,6 +55,18 @@
   "corners": {
    "home": 5,
    "away": 6
+  },
+  "fouls": {
+   "home": 17,
+   "away": 14
+  },
+  "yellow": {
+   "home": 2,
+   "away": 1
+  },
+  "red": {
+   "home": 0,
+   "away": 0
   }
  },
  "watch": null,

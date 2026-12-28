@@ -398,7 +398,10 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       <div class="mh-team"><a href="/livekora/team/bologna/"><span class="mono mono-lg" style="--mc:#7a3b12" aria-hidden="true">ب</span><span>بولونيا</span></a></div>
     </div>
     <div class="mh-when">الأحد 20 ديسمبر 2026 · 12:30 م بتوقيت القاهرة</div>
+    
   </div>
+
+  
 
   
 
@@ -411,7 +414,25 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   <div class="section"><p>فاز بولونيا بنتيجة 3 مقابل 1 في مباراة الدوري الإيطالي أقيمت يوم الأحد 20 ديسمبر 2026، وكان الشوط الأول قد انتهى 1 مقابل 0.</p></div>
 
   <div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
-    <div class="small muted">التسديدات: 13 مقابل 12 · على المرمى: 7 مقابل 7 · الركنيات: 5 مقابل 5</div></div>
+    <div class="small muted">الأهداف المتوقعة: 0.97 مقابل 1.84 · التسديدات: 13 مقابل 12 · على المرمى: 7 مقابل 7 · الركنيات: 5 مقابل 5 · الأخطاء: 13 مقابل 13 · البطاقات الصفراء: 4 مقابل 4 · البطاقات الحمراء: 1 مقابل 0</div></div>
+
+  <script>
+  (function () {
+    var el = document.querySelector('[data-kickoff]');
+    if (!el) return;
+    var at = Date.parse(el.getAttribute('data-kickoff'));
+    var out = el.querySelector('[data-cd]');
+    if (!out || !at) return;
+    function tick() {
+      var ms = at - Date.now();
+      if (!(ms > 0)) { el.style.display = 'none'; return; }
+      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      out.textContent = (d ? d + ' يوم ' : '') + h + ' س ' + m + ' د ' + sec + ' ث';
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  </script>
 
   <section class="section">
     <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:12:44.192Z",
+ "generated_at": "2026-12-28T06:39:02.072Z",
  "season": "2026/27",
  "slug": "maritimo-sp-braga-2026-12-28",
  "league": {
@@ -26,7 +26,11 @@
  "kickoff_display": "8:00 م",
  "kickoff_local": "18:00",
  "kickoff_local_display": "6:00 م",
+ "kickoff_iso": "2026-12-28T18:00:00.000Z",
  "status": "today",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
  "score": null,
  "halftime": null,
  "stats": null,

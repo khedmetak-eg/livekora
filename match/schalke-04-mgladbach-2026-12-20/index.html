@@ -398,7 +398,10 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
       <div class="mh-team"><a href="/livekora/team/mgladbach/"><span class="mono mono-lg" style="--mc:#4a4a1f" aria-hidden="true">ب</span><span>بوروسيا مونشنغلادباخ</span></a></div>
     </div>
     <div class="mh-when">الأحد 20 ديسمبر 2026 · 7:30 م بتوقيت القاهرة</div>
+    
   </div>
+
+  
 
   
 
@@ -411,7 +414,25 @@ tr.zone-rel .rank { box-shadow: inset 3px 0 0 var(--live); }
   <div class="section"><p>فاز شالكه بنتيجة 2 مقابل 1 في مباراة الدوري الألماني أقيمت يوم الأحد 20 ديسمبر 2026، وكان الشوط الأول قد انتهى 1 مقابل 0.</p></div>
 
   <div class="section card card-pad"><h2 style="font-size:16px;margin-bottom:8px">أرقام المباراة</h2>
-    <div class="small muted">التسديدات: 12 مقابل 22 · على المرمى: 4 مقابل 6 · الركنيات: 6 مقابل 8</div></div>
+    <div class="small muted">الأهداف المتوقعة: 1.39 مقابل 2.46 · التسديدات: 12 مقابل 22 · على المرمى: 4 مقابل 6 · الركنيات: 6 مقابل 8 · الأخطاء: 11 مقابل 13 · البطاقات الصفراء: 2 مقابل 2 · البطاقات الحمراء: 0 مقابل 0</div></div>
+
+  <script>
+  (function () {
+    var el = document.querySelector('[data-kickoff]');
+    if (!el) return;
+    var at = Date.parse(el.getAttribute('data-kickoff'));
+    var out = el.querySelector('[data-cd]');
+    if (!out || !at) return;
+    function tick() {
+      var ms = at - Date.now();
+      if (!(ms > 0)) { el.style.display = 'none'; return; }
+      var s = Math.floor(ms / 1000), d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      out.textContent = (d ? d + ' يوم ' : '') + h + ' س ' + m + ' د ' + sec + ' ث';
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  </script>
 
   <section class="section">
     <div class="section-head"><h2>آخر مباريات الفريقين</h2></div>
