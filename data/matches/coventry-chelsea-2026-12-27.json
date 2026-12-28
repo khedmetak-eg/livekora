@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:39:02.072Z",
+ "generated_at": "2026-12-28T06:40:01.741Z",
  "season": "2026/27",
  "slug": "coventry-chelsea-2026-12-27",
  "league": {
@@ -28,8 +28,8 @@
  "kickoff_local_display": "2:00 م",
  "kickoff_iso": "2026-12-27T14:00:00.000Z",
  "status": "finished",
- "referee": "F Hallam",
- "matchday": null,
+ "referee": "Farai Hallam",
+ "matchday": 17,
  "channel": "beIN SPORTS 1",
  "score": {
   "home": 1,

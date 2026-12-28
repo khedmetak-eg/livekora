@@ -110,5 +110,25 @@ try {
   report.failed.push('broadcasts: ' + e.message);
 }
 
+
+// Referee and matchday per fixture, published by the data agent's pipeline.
+try {
+  const r = await fetch(`${SB_URL}/rest/v1/fd_match_info?select=slug,referee,matchday,stage,kickoff`, {
+    headers: { apikey: SB_KEY, authorization: `Bearer ${SB_KEY}` },
+    signal: AbortSignal.timeout(30000),
+  });
+  if (!r.ok) throw new Error(String(r.status));
+  const rows = await r.json();
+  const map = {};
+  for (const row of rows) {
+    if (!row || !row.slug) continue;
+    map[row.slug] = { referee: row.referee || '', matchday: row.matchday || null, stage: row.stage || '', kickoff: row.kickoff || '' };
+  }
+  fs.writeFileSync('data/open/matchinfo.json', JSON.stringify(map));
+  report.matchInfo = Object.keys(map).length;
+} catch (e) {
+  report.failed.push('matchinfo: ' + e.message);
+}
+
 console.log(JSON.stringify(report));
 if (report.failed.length) process.exitCode = 1;

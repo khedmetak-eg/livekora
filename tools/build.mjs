@@ -518,6 +518,12 @@ for (const l of leagues) {
 let broadcastsMap = {};
 try { broadcastsMap = JSON.parse(fs.readFileSync('data/open/broadcasts.json', 'utf8')); } catch (e) { broadcastsMap = {}; }
 const channelFor = slug => (broadcastsMap[slug] && broadcastsMap[slug].channel) || '';
+// referee + matchday from the pipeline's table; the season CSV only carries English referees
+let matchInfo = {};
+try { matchInfo = JSON.parse(fs.readFileSync('data/open/matchinfo.json', 'utf8')); } catch (e) { matchInfo = {}; }
+const infoFor = m => matchInfo[matchSlug(m)] || {};
+const refereeFor = m => (infoFor(m).referee || m.referee || '').trim();
+const matchdayFor = m => infoFor(m).matchday || m.matchday || null;
 
 // ---------------------------------------------------------------- match pages
 function matchPage(m) {
@@ -540,8 +546,8 @@ function matchPage(m) {
   const kickoffIso = kickoffUtc(m.date, m.time, m.div);
   const factRows = [
     channel ? ['القناة الناقلة', esc(channel)] : null,
-    m.referee ? ['الحكم', esc(m.referee)] : null,
-    m.matchday ? ['الجولة', esc(String(m.matchday))] : null,
+    refereeFor(m) ? ['الحكم', esc(refereeFor(m))] : null,
+    matchdayFor(m) ? ['الجولة', esc(String(matchdayFor(m)))] : null,
   ].filter(Boolean);
 
   const pair = (label, a, b) => (a != null && b != null) ? `${label}: ${a} مقابل ${b}` : null;
@@ -824,7 +830,7 @@ for (const m of [...resultsAll, ...upcoming, ...pendingRecent]) {
     date: m.date, kickoff: m.timeCairo || m.time || '', kickoff_display: fmtTime12(m.timeCairo || m.time),
     kickoff_local: m.time || '', kickoff_local_display: fmtTime12(m.time), kickoff_iso: kickoffUtc(m.date, m.time, m.div),
     status: matchStatus(m),
-    referee: m.referee || null, matchday: m.matchday || null, channel: channelFor(matchSlug(m)) || null,
+    referee: refereeFor(m) || null, matchday: matchdayFor(m), channel: channelFor(matchSlug(m)) || null,
     score: m.played ? { home: m.hg, away: m.ag } : null,
     halftime: (m.hthg != null && m.htag != null) ? { home: m.hthg, away: m.htag } : null,
     stats: (m.hs != null || m.hxg != null) ? {
