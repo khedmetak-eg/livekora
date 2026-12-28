@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:05:42.813Z",
+ "generated_at": "2026-12-28T01:12:58.687Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -226,6 +226,637 @@
       "away": 1
      },
      "url": "https://khedmetak-eg.github.io/livekora/match/sp-lisbon-estoril-2026-12-22/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "matches": [
+    {
+     "slug": "aston-villa-leeds-2026-12-26",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Aston Villa",
+      "name_ar": "أستون فيلا",
+      "slug": "aston-villa",
+      "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
+     },
+     "away": {
+      "name": "Leeds",
+      "name_ar": "ليدز يونايتد",
+      "slug": "leeds",
+      "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "14:30",
+     "kickoff_display": "2:30 م",
+     "kickoff_local": "12:30",
+     "kickoff_local_display": "12:30 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/aston-villa-leeds-2026-12-26/"
+    },
+    {
+     "slug": "bolton-burnley-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "Bolton",
+      "name_ar": "بولتون",
+      "slug": "bolton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/bolton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bolton.png"
+     },
+     "away": {
+      "name": "Burnley",
+      "name_ar": "بيرنلي",
+      "slug": "burnley",
+      "url": "https://khedmetak-eg.github.io/livekora/team/burnley/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "14:30",
+     "kickoff_display": "2:30 م",
+     "kickoff_local": "12:30",
+     "kickoff_local_display": "12:30 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/bolton-burnley-2026-12-26/"
+    },
+    {
+     "slug": "sheffield-united-middlesbrough-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "Sheffield United",
+      "name_ar": "شيفيلد يونايتد",
+      "slug": "sheffield-united",
+      "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png"
+     },
+     "away": {
+      "name": "Middlesbrough",
+      "name_ar": "ميدلسبره",
+      "slug": "middlesbrough",
+      "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/middlesbrough.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "14:30",
+     "kickoff_display": "2:30 م",
+     "kickoff_local": "12:30",
+     "kickoff_local_display": "12:30 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/sheffield-united-middlesbrough-2026-12-26/"
+    },
+    {
+     "slug": "everton-sunderland-2026-12-26",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Everton",
+      "name_ar": "إيفرتون",
+      "slug": "everton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
+     },
+     "away": {
+      "name": "Sunderland",
+      "name_ar": "سندرلاند",
+      "slug": "sunderland",
+      "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/everton-sunderland-2026-12-26/"
+    },
+    {
+     "slug": "fulham-brighton-2026-12-26",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Fulham",
+      "name_ar": "فولهام",
+      "slug": "fulham",
+      "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
+     },
+     "away": {
+      "name": "Brighton",
+      "name_ar": "برايتون",
+      "slug": "brighton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/fulham-brighton-2026-12-26/"
+    },
+    {
+     "slug": "ipswich-brentford-2026-12-26",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Ipswich",
+      "name_ar": "إبسويتش تاون",
+      "slug": "ipswich",
+      "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
+     },
+     "away": {
+      "name": "Brentford",
+      "name_ar": "برينتفورد",
+      "slug": "brentford",
+      "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/ipswich-brentford-2026-12-26/"
+    },
+    {
+     "slug": "tottenham-bournemouth-2026-12-26",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Tottenham",
+      "name_ar": "توتنهام",
+      "slug": "tottenham",
+      "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
+     },
+     "away": {
+      "name": "Bournemouth",
+      "name_ar": "بورنموث",
+      "slug": "bournemouth",
+      "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/tottenham-bournemouth-2026-12-26/"
+    },
+    {
+     "slug": "blackburn-birmingham-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "Blackburn",
+      "name_ar": "بلاكبيرن روفرز",
+      "slug": "blackburn",
+      "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/blackburn.png"
+     },
+     "away": {
+      "name": "Birmingham",
+      "name_ar": "برمنغهام",
+      "slug": "birmingham",
+      "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/birmingham.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/blackburn-birmingham-2026-12-26/"
+    },
+    {
+     "slug": "cardiff-millwall-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "Cardiff",
+      "name_ar": "كارديف سيتي",
+      "slug": "cardiff",
+      "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cardiff.png"
+     },
+     "away": {
+      "name": "Millwall",
+      "name_ar": "ميلوول",
+      "slug": "millwall",
+      "url": "https://khedmetak-eg.github.io/livekora/team/millwall/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/millwall.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/cardiff-millwall-2026-12-26/"
+    },
+    {
+     "slug": "charlton-southampton-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "Charlton",
+      "name_ar": "تشارلتون",
+      "slug": "charlton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/charlton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/charlton.png"
+     },
+     "away": {
+      "name": "Southampton",
+      "name_ar": "ساوثهامبتون",
+      "slug": "southampton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/southampton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/southampton.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/charlton-southampton-2026-12-26/"
+    },
+    {
+     "slug": "lincoln-west-brom-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "Lincoln",
+      "name_ar": "لينكولن",
+      "slug": "lincoln",
+      "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lincoln.png"
+     },
+     "away": {
+      "name": "West Brom",
+      "name_ar": "وست بروميتش",
+      "slug": "west-brom",
+      "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-brom.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/lincoln-west-brom-2026-12-26/"
+    },
+    {
+     "slug": "portsmouth-watford-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "Portsmouth",
+      "name_ar": "بورتسموث",
+      "slug": "portsmouth",
+      "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/portsmouth.png"
+     },
+     "away": {
+      "name": "Watford",
+      "name_ar": "واتفورد",
+      "slug": "watford",
+      "url": "https://khedmetak-eg.github.io/livekora/team/watford/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/watford.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/portsmouth-watford-2026-12-26/"
+    },
+    {
+     "slug": "preston-derby-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "Preston",
+      "name_ar": "بريستون",
+      "slug": "preston",
+      "url": "https://khedmetak-eg.github.io/livekora/team/preston/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preston.png"
+     },
+     "away": {
+      "name": "Derby",
+      "name_ar": "ديربي كاونتي",
+      "slug": "derby",
+      "url": "https://khedmetak-eg.github.io/livekora/team/derby/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/derby.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/preston-derby-2026-12-26/"
+    },
+    {
+     "slug": "qpr-bristol-city-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "QPR",
+      "name_ar": "كوينز بارك رينجرز",
+      "slug": "qpr",
+      "url": "https://khedmetak-eg.github.io/livekora/team/qpr/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
+     },
+     "away": {
+      "name": "Bristol City",
+      "name_ar": "بريستول سيتي",
+      "slug": "bristol-city",
+      "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bristol-city.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/qpr-bristol-city-2026-12-26/"
+    },
+    {
+     "slug": "stoke-wrexham-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "Stoke",
+      "name_ar": "ستوك سيتي",
+      "slug": "stoke",
+      "url": "https://khedmetak-eg.github.io/livekora/team/stoke/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/stoke.png"
+     },
+     "away": {
+      "name": "Wrexham",
+      "name_ar": "ريكسهام",
+      "slug": "wrexham",
+      "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wrexham.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/stoke-wrexham-2026-12-26/"
+    },
+    {
+     "slug": "west-ham-norwich-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "West Ham",
+      "name_ar": "وست هام",
+      "slug": "west-ham",
+      "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-ham.png"
+     },
+     "away": {
+      "name": "Norwich",
+      "name_ar": "نورويتش سيتي",
+      "slug": "norwich",
+      "url": "https://khedmetak-eg.github.io/livekora/team/norwich/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/norwich.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/west-ham-norwich-2026-12-26/"
+    },
+    {
+     "slug": "wolves-swansea-2026-12-26",
+     "league_slug": "england-championship",
+     "league_name": "دوري البطولة الإنجليزي",
+     "home": {
+      "name": "Wolves",
+      "name_ar": "وولفرهامبتون",
+      "slug": "wolves",
+      "url": "https://khedmetak-eg.github.io/livekora/team/wolves/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wolves.png"
+     },
+     "away": {
+      "name": "Swansea",
+      "name_ar": "سوانزي سيتي",
+      "slug": "swansea",
+      "url": "https://khedmetak-eg.github.io/livekora/team/swansea/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/swansea.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "15:00",
+     "kickoff_local_display": "3:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/wolves-swansea-2026-12-26/"
+    },
+    {
+     "slug": "hull-liverpool-2026-12-26",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Hull",
+      "name_ar": "هال سيتي",
+      "slug": "hull",
+      "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
+     },
+     "away": {
+      "name": "Liverpool",
+      "name_ar": "ليفربول",
+      "slug": "liverpool",
+      "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "19:30",
+     "kickoff_display": "7:30 م",
+     "kickoff_local": "17:30",
+     "kickoff_local_display": "5:30 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/hull-liverpool-2026-12-26/"
+    },
+    {
+     "slug": "newcastle-man-city-2026-12-26",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Newcastle",
+      "name_ar": "نيوكاسل يونايتد",
+      "slug": "newcastle",
+      "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/newcastle.png"
+     },
+     "away": {
+      "name": "Man City",
+      "name_ar": "مانشستر سيتي",
+      "slug": "man-city",
+      "url": "https://khedmetak-eg.github.io/livekora/team/man-city/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-city.png"
+     },
+     "date": "2026-12-26",
+     "kickoff": "22:00",
+     "kickoff_display": "10:00 م",
+     "kickoff_local": "20:00",
+     "kickoff_local_display": "8:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/newcastle-man-city-2026-12-26/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "matches": [
+    {
+     "slug": "coventry-chelsea-2026-12-27",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Coventry",
+      "name_ar": "كوفنتري سيتي",
+      "slug": "coventry",
+      "url": "https://khedmetak-eg.github.io/livekora/team/coventry/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/coventry.png"
+     },
+     "away": {
+      "name": "Chelsea",
+      "name_ar": "تشيلسي",
+      "slug": "chelsea",
+      "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
+     },
+     "date": "2026-12-27",
+     "kickoff": "16:00",
+     "kickoff_display": "4:00 م",
+     "kickoff_local": "14:00",
+     "kickoff_local_display": "2:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/coventry-chelsea-2026-12-27/"
+    },
+    {
+     "slug": "santa-clara-estrela-2026-12-27",
+     "league_slug": "portugal-primeira-liga",
+     "league_name": "الدوري البرتغالي",
+     "home": {
+      "name": "Santa Clara",
+      "name_ar": "سانتا كلارا",
+      "slug": "santa-clara",
+      "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
+     },
+     "away": {
+      "name": "Estrela",
+      "name_ar": "إستريلا",
+      "slug": "estrela",
+      "url": "https://khedmetak-eg.github.io/livekora/team/estrela/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estrela.png"
+     },
+     "date": "2026-12-27",
+     "kickoff": "17:30",
+     "kickoff_display": "5:30 م",
+     "kickoff_local": "15:30",
+     "kickoff_local_display": "3:30 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/santa-clara-estrela-2026-12-27/"
+    },
+    {
+     "slug": "man-united-nottm-forest-2026-12-27",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Man United",
+      "name_ar": "مانشستر يونايتد",
+      "slug": "man-united",
+      "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
+     },
+     "away": {
+      "name": "Nott'm Forest",
+      "name_ar": "نوتنغهام فورست",
+      "slug": "nottm-forest",
+      "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
+     },
+     "date": "2026-12-27",
+     "kickoff": "18:30",
+     "kickoff_display": "6:30 م",
+     "kickoff_local": "16:30",
+     "kickoff_local_display": "4:30 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/man-united-nottm-forest-2026-12-27/"
+    },
+    {
+     "slug": "crystal-palace-arsenal-2026-12-27",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Crystal Palace",
+      "name_ar": "كريستال بالاس",
+      "slug": "crystal-palace",
+      "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
+     },
+     "away": {
+      "name": "Arsenal",
+      "name_ar": "أرسنال",
+      "slug": "arsenal",
+      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
+     },
+     "date": "2026-12-27",
+     "kickoff": "21:00",
+     "kickoff_display": "9:00 م",
+     "kickoff_local": "19:00",
+     "kickoff_local_display": "7:00 م",
+     "status": "pending",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-arsenal-2026-12-27/"
     }
    ]
   },

@@ -1,0 +1,35 @@
+{
+ "generated_at": "2026-12-28T01:12:58.687Z",
+ "season": "2026/27",
+ "slug": "ipswich-brentford-2026-12-26",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Ipswich",
+  "name_ar": "إبسويتش تاون",
+  "slug": "ipswich",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
+ },
+ "away": {
+  "name": "Brentford",
+  "name_ar": "برينتفورد",
+  "slug": "brentford",
+  "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
+ },
+ "date": "2026-12-26",
+ "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
+ "kickoff_local": "15:00",
+ "kickoff_local_display": "3:00 م",
+ "status": "pending",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/ipswich-brentford-2026-12-26/"
+}
