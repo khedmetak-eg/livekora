@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:01:16.924Z",
+ "updated": "2026-12-28T20:31:05.709Z",
  "matches": {
   "maritimo-sp-braga-2026-12-28": {
    "match_id": "m_0oevgs",
@@ -11,132 +11,189 @@
     "coach": "João Pereira",
     "starters": [
      {
+      "id": "p_4bDDbd",
       "name": "Goncalo Tabuaco",
       "shirt": "1",
       "position": 11,
-      "captain": false
+      "captain": false,
+      "x": 0.1,
+      "y": 0.5
      },
      {
+      "id": "p_0ltc1C",
       "name": "Igor Julião",
       "shirt": "2",
       "position": 32,
-      "captain": false
+      "captain": false,
+      "x": 0.29,
+      "y": 0.88
      },
      {
+      "id": "p_3nLcTt",
       "name": "Rafael Fernandes",
       "shirt": "4",
       "position": 34,
-      "captain": false
+      "captain": false,
+      "x": 0.29,
+      "y": 0.63
      },
      {
+      "id": "p_3LG72C",
       "name": "Romain Correia",
       "shirt": "44",
       "position": 36,
-      "captain": true
+      "captain": true,
+      "x": 0.29,
+      "y": 0.38
      },
      {
+      "id": "p_2SFqDa",
       "name": "Paulo Henrique",
       "shirt": "23",
       "position": 38,
-      "captain": false
+      "captain": false,
+      "x": 0.29,
+      "y": 0.13
      },
      {
+      "id": "p_0GNCk3",
       "name": "Maxime Dominguez",
       "shirt": "8",
       "position": 64,
-      "captain": false
+      "captain": false,
+      "x": 0.49,
+      "y": 0.7
      },
      {
+      "id": "p_4GEQe0",
       "name": "Vladan Danilović",
       "shirt": "18",
       "position": 66,
-      "captain": false
+      "captain": false,
+      "x": 0.49,
+      "y": 0.3
      },
      {
+      "id": "p_3B9M3Y",
       "name": "Simo Bouzaidi",
       "shirt": "11",
       "position": 83,
-      "captain": false
+      "captain": false,
+      "x": 0.68,
+      "y": 0.84
      },
      {
+      "id": "p_2cSySH",
       "name": "Martín Tejón",
       "shirt": "10",
       "position": 85,
-      "captain": false
+      "captain": false,
+      "x": 0.68,
+      "y": 0.5
      },
      {
+      "id": "p_43nER9",
       "name": "Samuel Bamba",
       "shirt": "27",
       "position": 87,
-      "captain": false
+      "captain": false,
+      "x": 0.68,
+      "y": 0.16
      },
      {
+      "id": "p_0sO3u6",
       "name": "Adrián Butzke",
       "shirt": "17",
       "position": 115,
-      "captain": false
+      "captain": false,
+      "x": 0.87,
+      "y": 0.5
      }
     ],
     "subs": [
      {
+      "id": "p_3db61n",
       "name": "Raphael Guzzo",
       "shirt": "14",
-      "position": 2
+      "position": 2,
+      "captain": false
      },
      {
+      "id": "p_2VVCzw",
       "name": "Maurice Boakye",
       "shirt": "90",
-      "position": 3
+      "position": 3,
+      "captain": false
      },
      {
+      "id": "p_3XjHI4",
       "name": "Nathanael Ogbeta",
       "shirt": "3",
-      "position": 1
+      "position": 1,
+      "captain": false
      },
      {
+      "id": "p_02x3uq",
       "name": "Tomás Tavares",
       "shirt": "15",
-      "position": 1
+      "position": 1,
+      "captain": false
      },
      {
+      "id": "p_3kmBV9",
       "name": "Mons Bassouamina",
       "shirt": "12",
-      "position": 3
+      "position": 3,
+      "captain": false
      },
      {
+      "id": "p_0uS2XE",
       "name": "Alfonso Pastor",
       "shirt": "13",
-      "position": 0
+      "position": 0,
+      "captain": false
      },
      {
+      "id": "p_436TdG",
       "name": "Francisco Vieites",
       "shirt": "30",
-      "position": 0
+      "position": 0,
+      "captain": false
      },
      {
+      "id": "p_3NlXa1",
       "name": "Gábor Szalai",
       "shirt": "22",
-      "position": 1
+      "position": 1,
+      "captain": false
      },
      {
+      "id": "p_4e965e",
       "name": "Nilton Varela",
       "shirt": "5",
-      "position": 1
+      "position": 1,
+      "captain": false
      },
      {
+      "id": "p_4967ff",
       "name": "Israel Isaac Ayuma",
       "shirt": "66",
-      "position": 2
+      "position": 2,
+      "captain": false
      },
      {
+      "id": "p_2T7GoF",
       "name": "Rodrigo Andrade",
       "shirt": "6",
-      "position": 2
+      "position": 2,
+      "captain": false
      },
      {
+      "id": "p_2FBo5h",
       "name": "Bryan Limbombe",
       "shirt": "35",
-      "position": 3
+      "position": 3,
+      "captain": false
      }
     ]
    },
@@ -147,132 +204,189 @@
     "coach": "Franclim Carvalho",
     "starters": [
      {
+      "id": "p_0r5syT",
       "name": "Bernardo Fontes",
       "shirt": "31",
       "position": 11,
-      "captain": false
+      "captain": false,
+      "x": 0.1,
+      "y": 0.5
      },
      {
+      "id": "p_0GgjIk",
       "name": "Víctor Gómez",
       "shirt": "2",
       "position": 32,
-      "captain": false
+      "captain": false,
+      "x": 0.29,
+      "y": 0.88
      },
      {
+      "id": "p_19nEZs",
       "name": "Sergio Barcia",
       "shirt": "22",
       "position": 34,
-      "captain": false
+      "captain": false,
+      "x": 0.29,
+      "y": 0.63
      },
      {
+      "id": "p_1ay8JS",
       "name": "Adrian Bajrami",
       "shirt": "44",
       "position": 36,
-      "captain": false
+      "captain": false,
+      "x": 0.29,
+      "y": 0.38
      },
      {
+      "id": "p_2JxFD8",
       "name": "Diogo Travassos",
       "shirt": "7",
       "position": 38,
-      "captain": false
+      "captain": false,
+      "x": 0.29,
+      "y": 0.13
      },
      {
+      "id": "p_0yfJIo",
       "name": "João Moutinho",
       "shirt": "8",
       "position": 64,
-      "captain": false
+      "captain": false,
+      "x": 0.49,
+      "y": 0.7
      },
      {
+      "id": "p_2DAzs2",
       "name": "Jean-Baptiste Gorby",
       "shirt": "29",
       "position": 66,
-      "captain": false
+      "captain": false,
+      "x": 0.49,
+      "y": 0.3
      },
      {
+      "id": "p_0bHXyu",
       "name": "Gabriel Silva",
       "shirt": "11",
       "position": 83,
-      "captain": false
+      "captain": false,
+      "x": 0.68,
+      "y": 0.84
      },
      {
+      "id": "p_0UyvSE",
       "name": "Ricardo Horta",
       "shirt": "21",
       "position": 85,
-      "captain": true
+      "captain": true,
+      "x": 0.68,
+      "y": 0.5
      },
      {
+      "id": "p_12Dqd4",
       "name": "Gabri Martínez",
       "shirt": "77",
       "position": 87,
-      "captain": false
+      "captain": false,
+      "x": 0.68,
+      "y": 0.16
      },
      {
+      "id": "p_1aV8Nj",
       "name": "Pau Víctor",
       "shirt": "10",
       "position": 115,
-      "captain": false
+      "captain": false,
+      "x": 0.87,
+      "y": 0.5
      }
     ],
     "subs": [
      {
+      "id": "p_1LOTAx",
       "name": "Demir Tıknaz",
       "shirt": "34",
-      "position": 2
+      "position": 2,
+      "captain": false
      },
      {
+      "id": "p_1KOuUI",
       "name": "Mario Dorgeles",
       "shirt": "20",
-      "position": 2
+      "position": 2,
+      "captain": false
      },
      {
+      "id": "p_4HO1W0",
       "name": "Fran Navarro",
       "shirt": "9",
-      "position": 3
+      "position": 3,
+      "captain": false
      },
      {
+      "id": "p_0IPoSg",
       "name": "Flinto Costa",
       "shirt": "98",
-      "position": 3
+      "position": 3,
+      "captain": false
      },
      {
+      "id": "p_0V3q29",
       "name": "Diego Rodrigues",
       "shirt": "50",
-      "position": 2
+      "position": 2,
+      "captain": false
      },
      {
+      "id": "p_2eFHLv",
       "name": "Tiago Sá",
       "shirt": "12",
-      "position": 0
+      "position": 0,
+      "captain": false
      },
      {
+      "id": "p_0hQkIG",
       "name": "Afonso Sousa",
       "shirt": "96",
-      "position": 1
+      "position": 1,
+      "captain": false
      },
      {
+      "id": "p_16afOl",
       "name": "Bright Arrey-Mbi",
       "shirt": "26",
-      "position": 1
+      "position": 1,
+      "captain": false
      },
      {
+      "id": "p_32dyZc",
       "name": "Carvalho",
       "shirt": "6",
-      "position": 1
+      "position": 1,
+      "captain": false
      },
      {
+      "id": "p_2RcdiU",
       "name": "Gustaf Lagerbielke",
       "shirt": "14",
-      "position": 1
+      "position": 1,
+      "captain": false
      },
      {
+      "id": "p_1vPtpI",
       "name": "Denis Huseinbašić",
       "shirt": "23",
-      "position": 2
+      "position": 2,
+      "captain": false
      },
      {
+      "id": "p_18N5nH",
       "name": "Jovan Milošević",
       "shirt": "17",
-      "position": 3
+      "position": 3,
+      "captain": false
      }
     ]
    }

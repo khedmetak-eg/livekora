@@ -143,8 +143,25 @@ for (const [code, fixtures] of Object.entries(byLeague)) {
         confirmed: s.confirmed === true,
         lineup_type: s.lineup_type || null,
         coach: (s.coach && s.coach.name) || null,
-        starters: s.starters.map((p) => ({ name: p.name, shirt: p.shirt_number || null, position: p.position_id, captain: !!p.is_captain })),
-        subs: (s.subs || []).map((p) => ({ name: p.name, shirt: p.shirt_number || null, position: p.position_id })),
+        // Coordinates are kept so a pitch can be drawn without guessing: x runs 0 (own goal)
+        // to 1 (opponent goal), y runs 0..1 across the pitch. position is the formation slot
+        // for a starter and the role category for a substitute (0 keeper, 1 def, 2 mid, 3 att).
+        starters: s.starters.map((p) => ({
+          id: p.player_id || null,
+          name: p.name,
+          shirt: p.shirt_number || null,
+          position: p.position_id,
+          captain: !!p.is_captain,
+          x: typeof p.pitch_x === 'number' ? Math.round(p.pitch_x * 1000) / 1000 : null,
+          y: typeof p.pitch_y === 'number' ? Math.round(p.pitch_y * 1000) / 1000 : null,
+        })),
+        subs: (s.subs || []).map((p) => ({
+          id: p.player_id || null,
+          name: p.name,
+          shirt: p.shirt_number || null,
+          position: p.position_id,
+          captain: !!p.is_captain,
+        })),
       };
     };
     const home = side(lu.home), away = side(lu.away);
