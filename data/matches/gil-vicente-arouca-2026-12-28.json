@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:45:40.791Z",
+ "generated_at": "2026-12-28T21:44:48.316Z",
  "season": "2026/27",
  "slug": "gil-vicente-arouca-2026-12-28",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "18:45",
  "kickoff_local_display": "6:45 م",
  "kickoff_iso": "2026-12-28T18:45:00.000Z",
- "status": "today",
+ "status": "finished",
  "referee": "João Gonçalves",
  "matchday": 16,
  "channel": null,
  "venue": "Estádio Cidade de Barcelos",
- "score": null,
+ "score": {
+  "home": 1,
+  "away": 1
+ },
  "halftime": null,
  "stats": null,
  "watch": null,

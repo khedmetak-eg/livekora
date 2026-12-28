@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:45:40.791Z",
+ "generated_at": "2026-12-28T21:44:48.316Z",
  "season": "2026/27",
  "slug": "arouca",
  "name": "Arouca",
@@ -115,27 +115,5 @@
    "result": "W"
   }
  ],
- "next": [
-  {
-   "slug": "gil-vicente-arouca-2026-12-28",
-   "date": "2026-12-28",
-   "kickoff": "20:45",
-   "kickoff_display": "8:45 م",
-   "home": {
-    "name": "Gil Vicente",
-    "name_ar": "جيل فيسنتي",
-    "slug": "gil-vicente",
-    "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/gil-vicente.png"
-   },
-   "away": {
-    "name": "Arouca",
-    "name_ar": "أروكا",
-    "slug": "arouca",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arouca.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/gil-vicente-arouca-2026-12-28/"
-  }
- ]
+ "next": []
 }
