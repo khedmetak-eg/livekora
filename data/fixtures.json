@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:16:46.900Z",
+ "generated_at": "2026-12-28T11:26:05.162Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -1019,33 +1019,6 @@
    "date": "2026-12-29",
    "matches": [
     {
-     "slug": "hull-leeds-2026-12-29",
-     "league_slug": "england-premier-league",
-     "league_name": "الدوري الإنجليزي الممتاز",
-     "home": {
-      "name": "Hull",
-      "name_ar": "هال سيتي",
-      "slug": "hull",
-      "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
-     },
-     "away": {
-      "name": "Leeds",
-      "name_ar": "ليدز يونايتد",
-      "slug": "leeds",
-      "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
-     },
-     "date": "2026-12-29",
-     "kickoff": "21:30",
-     "kickoff_display": "9:30 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/hull-leeds-2026-12-29/"
-    },
-    {
      "slug": "tottenham-brighton-2026-12-29",
      "league_slug": "england-premier-league",
      "league_name": "الدوري الإنجليزي الممتاز",
@@ -1071,6 +1044,33 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/tottenham-brighton-2026-12-29/"
+    },
+    {
+     "slug": "hull-leeds-2026-12-29",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Hull",
+      "name_ar": "هال سيتي",
+      "slug": "hull",
+      "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
+     },
+     "away": {
+      "name": "Leeds",
+      "name_ar": "ليدز يونايتد",
+      "slug": "leeds",
+      "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
+     },
+     "date": "2026-12-29",
+     "kickoff": "21:30",
+     "kickoff_display": "9:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/hull-leeds-2026-12-29/"
     },
     {
      "slug": "everton-man-city-2026-12-29",
@@ -1104,33 +1104,6 @@
   {
    "date": "2026-12-30",
    "matches": [
-    {
-     "slug": "fulham-arsenal-2026-12-30",
-     "league_slug": "england-premier-league",
-     "league_name": "الدوري الإنجليزي الممتاز",
-     "home": {
-      "name": "Fulham",
-      "name_ar": "فولهام",
-      "slug": "fulham",
-      "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
-     },
-     "away": {
-      "name": "Arsenal",
-      "name_ar": "أرسنال",
-      "slug": "arsenal",
-      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
-     },
-     "date": "2026-12-30",
-     "kickoff": "21:30",
-     "kickoff_display": "9:30 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/fulham-arsenal-2026-12-30/"
-    },
     {
      "slug": "newcastle-nottm-forest-2026-12-30",
      "league_slug": "england-premier-league",
@@ -1240,31 +1213,31 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/coventry-brentford-2026-12-30/"
     },
     {
-     "slug": "aston-villa-liverpool-2026-12-30",
+     "slug": "fulham-arsenal-2026-12-30",
      "league_slug": "england-premier-league",
      "league_name": "الدوري الإنجليزي الممتاز",
      "home": {
-      "name": "Aston Villa",
-      "name_ar": "أستون فيلا",
-      "slug": "aston-villa",
-      "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
+      "name": "Fulham",
+      "name_ar": "فولهام",
+      "slug": "fulham",
+      "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
      },
      "away": {
-      "name": "Liverpool",
-      "name_ar": "ليفربول",
-      "slug": "liverpool",
-      "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png"
+      "name": "Arsenal",
+      "name_ar": "أرسنال",
+      "slug": "arsenal",
+      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
      },
      "date": "2026-12-30",
-     "kickoff": "22:15",
-     "kickoff_display": "10:15 م",
+     "kickoff": "21:30",
+     "kickoff_display": "9:30 م",
      "kickoff_local": "",
      "kickoff_local_display": "",
      "status": "scheduled",
      "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/aston-villa-liverpool-2026-12-30/"
+     "url": "https://khedmetak-eg.github.io/livekora/match/fulham-arsenal-2026-12-30/"
     },
     {
      "slug": "ipswich-chelsea-2026-12-30",
@@ -1292,6 +1265,33 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/ipswich-chelsea-2026-12-30/"
+    },
+    {
+     "slug": "aston-villa-liverpool-2026-12-30",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Aston Villa",
+      "name_ar": "أستون فيلا",
+      "slug": "aston-villa",
+      "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
+     },
+     "away": {
+      "name": "Liverpool",
+      "name_ar": "ليفربول",
+      "slug": "liverpool",
+      "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png"
+     },
+     "date": "2026-12-30",
+     "kickoff": "22:15",
+     "kickoff_display": "10:15 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/aston-villa-liverpool-2026-12-30/"
     }
    ]
   }
