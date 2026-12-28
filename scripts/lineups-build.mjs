@@ -75,11 +75,24 @@ try {
 const fd = JSON.parse(fs.readFileSync(path.join(DATA, 'fd-matches.json'), 'utf8')).matches || {};
 const teams = JSON.parse(fs.readFileSync(path.join(DATA, 'fd.json'), 'utf8')).teams || {};
 const now = Date.now();
+
+// A played match keeps its lineup. The fetch window only decides what is worth
+// fetching; once a sheet is in the file it stays until the match itself ages out.
+// The horizon matches the match pages: build.mjs publishes a page for results in the
+// last 14 days, so a lineup lives exactly as long as the page that shows it.
+const RETENTION_DAYS = 14;
+const RETENTION_MS = RETENTION_DAYS * 86400000;
+const BACKFILL_MS = 72 * 3600 * 1000;   // one-off catch-up for matches played before this rule
+let prevLineups = {};
+try { prevLineups = JSON.parse(fs.readFileSync(OUT, 'utf8')).matches || {}; } catch (e) { prevLineups = {}; }
+
 const upcoming = [];
 for (const [slug, m] of Object.entries(fd)) {
   const t = Date.parse(m.utcDate || '');
-  if (!t || t < now - 3 * 3600 * 1000) continue; // keep a little after kickoff: the sheet stays useful
-  if (t - now > WINDOW_MS) continue;             // too early: no lineup exists worth fetching
+  if (!t) continue;
+  if (t - now > WINDOW_MS) continue;                            // too early: no lineup exists worth fetching
+  if (t < now - BACKFILL_MS) continue;                          // too old to fetch at all
+  if (t < now - 3 * 3600 * 1000 && prevLineups[slug]) continue; // played, and its sheet is already kept
   const bits = slug.replace(/-\d{4}-\d{2}-\d{2}$/, '').split('-');
   let home = null, away = null;
   for (let i = 1; i < bits.length; i++) {
@@ -89,6 +102,14 @@ for (const [slug, m] of Object.entries(fd)) {
   if (!home) continue;
   upcoming.push({ slug, m, home, away, t });
 }
+
+// Backfill is bounded per run so one rebuild never turns into a hundred calls: the
+// newest played matches go first, and the next run picks up where this one stopped.
+const BACKFILL_PER_RUN = 12;
+const preMatch = upcoming.filter((f) => f.t >= now - 3 * 3600 * 1000);
+const backfill = upcoming.filter((f) => f.t < now - 3 * 3600 * 1000).sort((a, b) => b.t - a.t).slice(0, BACKFILL_PER_RUN);
+upcoming.length = 0;
+upcoming.push(...preMatch, ...backfill);
 
 const leagues = (await api('/leagues')).data.leagues;
 const leagueId = {};
@@ -122,7 +143,7 @@ async function dayMatches(day) {
 // assets/players/<player id>.webp and the lineup file carries the site URL.
 const SITE_ORIGIN = process.env.SITE_ORIGIN || 'https://khedmetak-eg.github.io/livekora';
 const PORTRAIT_DIR = path.join(ROOT, 'assets/players');
-const PORTRAIT_MAX = 800;        // hard cap, whatever the ages say
+const PORTRAIT_MAX = 4000;       // hard cap, whatever the ages say
 const PORTRAIT_KEEP_DAYS = 30;   // a face nobody has needed for this long can go
 const seenPlayers = new Set();
 
@@ -261,14 +282,21 @@ for (const [code, fixtures] of Object.entries(byLeague)) {
   }
 }
 
-console.log(report0.concat(report).join('\n'));
-console.log(`fixtures in window: ${upcoming.length}, written: ${Object.keys(out.matches).length}`);
-if (!DRY) {
-  prunePortraits();
-  fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
-  fs.writeFileSync(CACHE_FILE, JSON.stringify({ updated: out.updated, players: playerCache }, null, 1));
-  console.log('wrote', OUT, '| new player calls:', newPlayerCalls);
+// Carry over the sheets already fetched for matches inside the retention horizon, and
+// drop the ones whose match has aged out. Without this a lineup vanished the moment the
+// fixture left the look-ahead window, which is exactly when a reader opens the match.
+// Portraits are not re-stamped here: their age is what decides what the cache can keep.
+let carried = 0, agedOut = 0;
+for (const [slug, entry] of Object.entries(prevLineups)) {
+  if (out.matches[slug]) continue;
+  const t = Date.parse((entry && entry.kickoff) || '');
+  if (!t || now - t > RETENTION_MS) { agedOut++; continue; }
+  out.matches[slug] = entry;
+  carried++;
 }
+
+console.log(report0.concat(report).join('\n'));
+console.log(`fixtures in window: ${upcoming.length}, written: ${Object.keys(out.matches).length} (carried ${carried}, aged out ${agedOut}, retention ${RETENTION_DAYS}d)`);
 
 // ---------------------------------------------------------------- match events
 // Goals, cards and substitutions for matches that are finished or being played.
@@ -435,10 +463,38 @@ for (const f of recent) {
   eventsReport.push(`${f.slug}: ${entry.status} ${entry.score.home}-${entry.score.away} | ${Object.entries(byType).map(([k, v]) => `${k} ${v}`).join(', ') || 'no events'}`);
 }
 
+let carriedEvents = 0, agedOutEvents = 0;
+for (const [slug, entry] of Object.entries(prevEvents)) {
+  if (eventsOut.matches[slug]) continue;
+  if (!entry || entry.status !== 'finished') continue;   // an unfinished match is refetched, not frozen
+  const t = Date.parse(entry.kickoff || '');
+  if (!t || now - t > RETENTION_MS) { agedOutEvents++; continue; }
+  eventsOut.matches[slug] = entry;
+  carriedEvents++;
+}
+
 console.log('--- match events');
 console.log(eventsReport.join('\n') || 'nothing in the window');
-console.log(`events matches written: ${Object.keys(eventsOut.matches).length}`);
+console.log(`events matches written: ${Object.keys(eventsOut.matches).length} (carried ${carriedEvents}, aged out ${agedOutEvents})`);
+
+// Never publish a URL to a file the cache no longer holds: if the cap or the age rule
+// took a face away, the field goes with it and the app falls back to the shirt number.
+function stripMissingPortraits(node) {
+  if (!node || typeof node !== 'object') return;
+  if (Array.isArray(node)) { for (const v of node) stripMissingPortraits(v); return; }
+  if (typeof node.image_url === 'string') {
+    const id = String(node.id || '').replace(/[^A-Za-z0-9_]/g, '');
+    if (!id || !fs.existsSync(path.join(PORTRAIT_DIR, `${id}.webp`))) delete node.image_url;
+  }
+  for (const v of Object.values(node)) stripMissingPortraits(v);
+}
+
 if (!DRY) {
+  prunePortraits();
+  stripMissingPortraits(out);
+  stripMissingPortraits(eventsOut);
+  fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
   fs.writeFileSync(EVENTS_OUT, JSON.stringify(eventsOut, null, 1));
-  console.log('wrote', EVENTS_OUT);
+  fs.writeFileSync(CACHE_FILE, JSON.stringify({ updated: out.updated, players: playerCache }, null, 1));
+  console.log('wrote', OUT, 'and', EVENTS_OUT, '| new player calls:', newPlayerCalls);
 }
