@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "preston-derby-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 1,
   "away": 1
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 2.05,
+   "away": 1.02
+  },
+  "shots": {
+   "home": 24,
+   "away": 14
+  },
+  "on_target": {
+   "home": 3,
+   "away": 6
+  },
+  "corners": {
+   "home": 6,
+   "away": 2
+  },
+  "fouls": {
+   "home": 5,
+   "away": 14
+  },
+  "yellow": {
+   "home": 0,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/preston-derby-2026-12-26/"
 }

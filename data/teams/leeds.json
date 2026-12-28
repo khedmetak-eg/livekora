@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "leeds",
  "name": "Leeds",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 5,
+  "rank": 6,
   "points": 27,
-  "played": 16,
+  "played": 17,
   "won": 7,
   "drawn": 6,
-  "lost": 3,
+  "lost": 4,
   "goals_for": 22,
-  "goals_against": 12,
-  "goal_diff": 10,
+  "goals_against": 14,
+  "goal_diff": 8,
   "form": [
-   "W",
    "L",
    "W",
    "D",
-   "W"
+   "W",
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Aston Villa",
+    "name_ar": "أستون فيلا",
+    "slug": "aston-villa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": true,
    "goals_for": 3,
    "goals_against": 0,
-   "result": "W"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": {
-    "name": "Chelsea",
-    "name_ar": "تشيلسي",
-    "slug": "chelsea",
-    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
-   },
-   "home": false,
-   "goals_for": 4,
-   "goals_against": 1,
    "result": "W"
   }
  ],

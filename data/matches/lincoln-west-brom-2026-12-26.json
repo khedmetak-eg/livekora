@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "lincoln-west-brom-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 0
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 0.7,
+   "away": 1.15
+  },
+  "shots": {
+   "home": 11,
+   "away": 13
+  },
+  "on_target": {
+   "home": 1,
+   "away": 3
+  },
+  "corners": {
+   "home": 1,
+   "away": 5
+  },
+  "fouls": {
+   "home": 18,
+   "away": 11
+  },
+  "yellow": {
+   "home": 1,
+   "away": 6
+  },
+  "red": {
+   "home": 0,
+   "away": 1
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/lincoln-west-brom-2026-12-26/"
 }

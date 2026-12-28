@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "west-brom",
  "name": "West Brom",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 3,
-  "points": 42,
-  "played": 22,
+  "points": 43,
+  "played": 23,
   "won": 12,
-  "drawn": 6,
+  "drawn": 7,
   "lost": 4,
   "goals_for": 34,
   "goals_against": 20,
   "goal_diff": 14,
   "form": [
    "W",
-   "W",
    "D",
    "L",
-   "W"
+   "W",
+   "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Lincoln",
+    "name_ar": "لينكولن",
+    "slug": "lincoln",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lincoln.png"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
   {
    "date": "2026-12-18",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": true,
    "goals_for": 1,
    "goals_against": 0,
-   "result": "W"
-  },
-  {
-   "date": "2026-11-25",
-   "opponent": {
-    "name": "Bolton",
-    "name_ar": "بولتون",
-    "slug": "bolton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bolton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bolton.png"
-   },
-   "home": false,
-   "goals_for": 3,
-   "goals_against": 1,
    "result": "W"
   }
  ],

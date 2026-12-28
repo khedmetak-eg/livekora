@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "man-united",
  "name": "Man United",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 20,
-  "points": 11,
-  "played": 16,
-  "won": 2,
+  "rank": 17,
+  "points": 14,
+  "played": 17,
+  "won": 3,
   "drawn": 5,
   "lost": 9,
-  "goals_for": 21,
+  "goals_for": 23,
   "goals_against": 35,
-  "goal_diff": -14,
+  "goal_diff": -12,
   "form": [
-   "L",
    "L",
    "W",
    "L",
-   "L"
+   "L",
+   "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-27",
+   "opponent": {
+    "name": "Nott'm Forest",
+    "name_ar": "نوتنغهام فورست",
+    "slug": "nottm-forest",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-20",
    "opponent": {
@@ -96,20 +110,6 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
    },
    "home": true,
-   "goals_for": 0,
-   "goals_against": 4,
-   "result": "L"
-  },
-  {
-   "date": "2026-11-22",
-   "opponent": {
-    "name": "Liverpool",
-    "name_ar": "ليفربول",
-    "slug": "liverpool",
-    "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png"
-   },
-   "home": false,
    "goals_for": 0,
    "goals_against": 4,
    "result": "L"

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "portsmouth-watford-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 4,
   "away": 4
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 3,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 1.33,
+   "away": 2.6
+  },
+  "shots": {
+   "home": 12,
+   "away": 15
+  },
+  "on_target": {
+   "home": 6,
+   "away": 6
+  },
+  "corners": {
+   "home": 4,
+   "away": 4
+  },
+  "fouls": {
+   "home": 11,
+   "away": 14
+  },
+  "yellow": {
+   "home": 2,
+   "away": 5
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/portsmouth-watford-2026-12-26/"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "bristol-city",
  "name": "Bristol City",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 22,
-  "points": 19,
-  "played": 22,
+  "points": 20,
+  "played": 23,
   "won": 5,
-  "drawn": 4,
+  "drawn": 5,
   "lost": 13,
-  "goals_for": 20,
-  "goals_against": 41,
+  "goals_for": 21,
+  "goals_against": 42,
   "goal_diff": -21,
   "form": [
    "L",
    "L",
    "L",
    "L",
-   "L"
+   "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "QPR",
+    "name_ar": "كوينز بارك رينجرز",
+    "slug": "qpr",
+    "url": "https://khedmetak-eg.github.io/livekora/team/qpr/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 0,
    "goals_against": 1,
    "result": "L"
-  },
-  {
-   "date": "2026-11-24",
-   "opponent": {
-    "name": "Wrexham",
-    "name_ar": "ريكسهام",
-    "slug": "wrexham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wrexham.png"
-   },
-   "home": true,
-   "goals_for": 1,
-   "goals_against": 1,
-   "result": "D"
   }
  ],
  "next": []

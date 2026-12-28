@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "watford",
  "name": "Watford",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 20,
-  "points": 20,
-  "played": 22,
+  "points": 21,
+  "played": 23,
   "won": 5,
-  "drawn": 5,
+  "drawn": 6,
   "lost": 12,
-  "goals_for": 22,
-  "goals_against": 38,
+  "goals_for": 26,
+  "goals_against": 42,
   "goal_diff": -16,
   "form": [
-   "D",
    "L",
    "D",
    "L",
-   "W"
+   "W",
+   "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Portsmouth",
+    "name_ar": "بورتسموث",
+    "slug": "portsmouth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/portsmouth.png"
+   },
+   "home": false,
+   "goals_for": 4,
+   "goals_against": 4,
+   "result": "D"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 0,
    "goals_against": 0,
    "result": "D"
-  },
-  {
-   "date": "2026-11-25",
-   "opponent": {
-    "name": "Blackburn",
-    "name_ar": "بلاكبيرن روفرز",
-    "slug": "blackburn",
-    "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/blackburn.png"
-   },
-   "home": true,
-   "goals_for": 0,
-   "goals_against": 1,
-   "result": "L"
   }
  ],
  "next": []

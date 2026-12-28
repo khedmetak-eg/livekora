@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "sheffield-united-middlesbrough-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 1,
   "away": 0
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 0.85,
+   "away": 0.71
+  },
+  "shots": {
+   "home": 7,
+   "away": 10
+  },
+  "on_target": {
+   "home": 3,
+   "away": 0
+  },
+  "corners": {
+   "home": 4,
+   "away": 3
+  },
+  "fouls": {
+   "home": 11,
+   "away": 15
+  },
+  "yellow": {
+   "home": 1,
+   "away": 1
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/sheffield-united-middlesbrough-2026-12-26/"
 }

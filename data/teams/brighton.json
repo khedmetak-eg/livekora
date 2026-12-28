@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "brighton",
  "name": "Brighton",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 3,
-  "points": 30,
-  "played": 16,
-  "won": 9,
+  "points": 33,
+  "played": 17,
+  "won": 10,
   "drawn": 3,
   "lost": 4,
-  "goals_for": 32,
+  "goals_for": 36,
   "goals_against": 11,
-  "goal_diff": 21,
+  "goal_diff": 25,
   "form": [
-   "L",
    "D",
    "D",
+   "W",
    "W",
    "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Fulham",
+    "name_ar": "فولهام",
+    "slug": "fulham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
+   },
+   "home": false,
+   "goals_for": 4,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-20",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": true,
    "goals_for": 0,
    "goals_against": 1,
-   "result": "L"
-  },
-  {
-   "date": "2026-11-22",
-   "opponent": {
-    "name": "Hull",
-    "name_ar": "هال سيتي",
-    "slug": "hull",
-    "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
-   },
-   "home": false,
-   "goals_for": 0,
-   "goals_against": 2,
    "result": "L"
   }
  ],

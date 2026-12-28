@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "newcastle",
  "name": "Newcastle",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 8,
+  "rank": 10,
   "points": 25,
-  "played": 16,
+  "played": 17,
   "won": 7,
   "drawn": 4,
-  "lost": 5,
-  "goals_for": 25,
-  "goals_against": 21,
-  "goal_diff": 4,
+  "lost": 6,
+  "goals_for": 26,
+  "goals_against": 23,
+  "goal_diff": 3,
   "form": [
-   "W",
    "W",
    "L",
    "W",
-   "W"
+   "W",
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Man City",
+    "name_ar": "مانشستر سيتي",
+    "slug": "man-city",
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-city/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-city.png"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 1,
    "goals_against": 0,
    "result": "W"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": {
-    "name": "Arsenal",
-    "name_ar": "أرسنال",
-    "slug": "arsenal",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
-   },
-   "home": true,
-   "goals_for": 2,
-   "goals_against": 2,
-   "result": "D"
   }
  ],
  "next": [

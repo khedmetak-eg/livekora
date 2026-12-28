@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "crystal-palace-arsenal-2026-12-27",
  "league": {
@@ -36,8 +36,40 @@
   "home": 1,
   "away": 1
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 0.55,
+   "away": 1.33
+  },
+  "shots": {
+   "home": 6,
+   "away": 9
+  },
+  "on_target": {
+   "home": 1,
+   "away": 7
+  },
+  "corners": {
+   "home": 1,
+   "away": 9
+  },
+  "fouls": {
+   "home": 14,
+   "away": 13
+  },
+  "yellow": {
+   "home": 2,
+   "away": 3
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

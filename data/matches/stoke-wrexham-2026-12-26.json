@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "stoke-wrexham-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 1,
   "away": 2
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 2
+ },
+ "stats": {
+  "xg": {
+   "home": 2.26,
+   "away": 2.72
+  },
+  "shots": {
+   "home": 21,
+   "away": 10
+  },
+  "on_target": {
+   "home": 6,
+   "away": 4
+  },
+  "corners": {
+   "home": 7,
+   "away": 1
+  },
+  "fouls": {
+   "home": 6,
+   "away": 6
+  },
+  "yellow": {
+   "home": 1,
+   "away": 1
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/stoke-wrexham-2026-12-26/"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "fulham",
  "name": "Fulham",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 17,
+  "rank": 18,
   "points": 13,
-  "played": 16,
+  "played": 17,
   "won": 2,
   "drawn": 7,
-  "lost": 7,
+  "lost": 8,
   "goals_for": 15,
-  "goals_against": 23,
-  "goal_diff": -8,
+  "goals_against": 27,
+  "goal_diff": -12,
   "form": [
+   "D",
+   "D",
    "L",
-   "D",
-   "D",
    "L",
    "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Brighton",
+    "name_ar": "برايتون",
+    "slug": "brighton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 4,
+   "result": "L"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 1,
    "goals_against": 2,
    "result": "L"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": {
-    "name": "Man City",
-    "name_ar": "مانشستر سيتي",
-    "slug": "man-city",
-    "url": "https://khedmetak-eg.github.io/livekora/team/man-city/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-city.png"
-   },
-   "home": false,
-   "goals_for": 1,
-   "goals_against": 1,
-   "result": "D"
   }
  ],
  "next": [

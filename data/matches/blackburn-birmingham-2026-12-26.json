@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "blackburn-birmingham-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 2
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 1.69,
+   "away": 2.23
+  },
+  "shots": {
+   "home": 19,
+   "away": 13
+  },
+  "on_target": {
+   "home": 5,
+   "away": 6
+  },
+  "corners": {
+   "home": 8,
+   "away": 4
+  },
+  "fouls": {
+   "home": 12,
+   "away": 10
+  },
+  "yellow": {
+   "home": 2,
+   "away": 5
+  },
+  "red": {
+   "home": 1,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/blackburn-birmingham-2026-12-26/"
 }

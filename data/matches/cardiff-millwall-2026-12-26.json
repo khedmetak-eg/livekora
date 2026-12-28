@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "cardiff-millwall-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 1
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 1.51,
+   "away": 0.7
+  },
+  "shots": {
+   "home": 16,
+   "away": 11
+  },
+  "on_target": {
+   "home": 6,
+   "away": 6
+  },
+  "corners": {
+   "home": 12,
+   "away": 4
+  },
+  "fouls": {
+   "home": 5,
+   "away": 16
+  },
+  "yellow": {
+   "home": 0,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/cardiff-millwall-2026-12-26/"
 }

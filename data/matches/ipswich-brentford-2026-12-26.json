@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "ipswich-brentford-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 0
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 1.26,
+   "away": 1.05
+  },
+  "shots": {
+   "home": 11,
+   "away": 13
+  },
+  "on_target": {
+   "home": 1,
+   "away": 1
+  },
+  "corners": {
+   "home": 2,
+   "away": 3
+  },
+  "fouls": {
+   "home": 10,
+   "away": 14
+  },
+  "yellow": {
+   "home": 1,
+   "away": 0
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

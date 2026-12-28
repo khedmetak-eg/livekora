@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "coventry-chelsea-2026-12-27",
  "league": {
@@ -36,8 +36,40 @@
   "home": 1,
   "away": 3
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 1.35,
+   "away": 1.99
+  },
+  "shots": {
+   "home": 11,
+   "away": 13
+  },
+  "on_target": {
+   "home": 4,
+   "away": 4
+  },
+  "corners": {
+   "home": 5,
+   "away": 1
+  },
+  "fouls": {
+   "home": 15,
+   "away": 11
+  },
+  "yellow": {
+   "home": 2,
+   "away": 3
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

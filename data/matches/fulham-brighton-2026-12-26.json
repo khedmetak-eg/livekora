@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "fulham-brighton-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 4
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 0.31,
+   "away": 3.49
+  },
+  "shots": {
+   "home": 4,
+   "away": 21
+  },
+  "on_target": {
+   "home": 3,
+   "away": 8
+  },
+  "corners": {
+   "home": 4,
+   "away": 11
+  },
+  "fouls": {
+   "home": 7,
+   "away": 18
+  },
+  "yellow": {
+   "home": 3,
+   "away": 3
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

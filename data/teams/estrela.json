@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "estrela",
  "name": "Estrela",
@@ -14,22 +14,36 @@
  "standing": {
   "rank": 14,
   "points": 15,
-  "played": 15,
+  "played": 16,
   "won": 3,
   "drawn": 6,
-  "lost": 6,
+  "lost": 7,
   "goals_for": 22,
-  "goals_against": 27,
-  "goal_diff": -5,
+  "goals_against": 31,
+  "goal_diff": -9,
   "form": [
-   "L",
    "D",
    "W",
    "L",
-   "D"
+   "D",
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-27",
+   "opponent": {
+    "name": "Santa Clara",
+    "name_ar": "سانتا كلارا",
+    "slug": "santa-clara",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 4,
+   "result": "L"
+  },
   {
    "date": "2026-12-20",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": true,
    "goals_for": 2,
    "goals_against": 3,
-   "result": "L"
-  },
-  {
-   "date": "2026-10-31",
-   "opponent": {
-    "name": "Moreirense",
-    "name_ar": "موريرينسي",
-    "slug": "moreirense",
-    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/moreirense.png"
-   },
-   "home": false,
-   "goals_for": 1,
-   "goals_against": 2,
    "result": "L"
   }
  ],

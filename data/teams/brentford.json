@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "brentford",
  "name": "Brentford",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 6,
-  "points": 25,
-  "played": 16,
+  "rank": 7,
+  "points": 26,
+  "played": 17,
   "won": 6,
-  "drawn": 7,
+  "drawn": 8,
   "lost": 3,
   "goals_for": 29,
   "goals_against": 17,
   "goal_diff": 12,
   "form": [
-   "W",
    "D",
    "D",
    "W",
-   "L"
+   "L",
+   "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Ipswich",
+    "name_ar": "إبسويتش تاون",
+    "slug": "ipswich",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -96,20 +110,6 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
    },
    "home": false,
-   "goals_for": 4,
-   "goals_against": 0,
-   "result": "W"
-  },
-  {
-   "date": "2026-11-23",
-   "opponent": {
-    "name": "Everton",
-    "name_ar": "إيفرتون",
-    "slug": "everton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
-   },
-   "home": true,
    "goals_for": 4,
    "goals_against": 0,
    "result": "W"

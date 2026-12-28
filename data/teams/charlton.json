@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "charlton",
  "name": "Charlton",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 17,
-  "points": 25,
-  "played": 22,
-  "won": 6,
+  "points": 28,
+  "played": 23,
+  "won": 7,
   "drawn": 7,
   "lost": 9,
-  "goals_for": 22,
-  "goals_against": 31,
-  "goal_diff": -9,
+  "goals_for": 24,
+  "goals_against": 32,
+  "goal_diff": -8,
   "form": [
-   "L",
    "W",
    "L",
    "D",
-   "D"
+   "D",
+   "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Southampton",
+    "name_ar": "ساوثهامبتون",
+    "slug": "southampton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/southampton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/southampton.png"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 0,
    "goals_against": 1,
    "result": "L"
-  },
-  {
-   "date": "2026-11-24",
-   "opponent": {
-    "name": "Lincoln",
-    "name_ar": "لينكولن",
-    "slug": "lincoln",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lincoln.png"
-   },
-   "home": true,
-   "goals_for": 4,
-   "goals_against": 0,
-   "result": "W"
   }
  ],
  "next": []

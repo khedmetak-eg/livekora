@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "norwich",
  "name": "Norwich",
@@ -12,24 +12,38 @@
   "slug": "england-championship"
  },
  "standing": {
-  "rank": 9,
-  "points": 32,
-  "played": 22,
+  "rank": 11,
+  "points": 33,
+  "played": 23,
   "won": 9,
-  "drawn": 5,
+  "drawn": 6,
   "lost": 8,
-  "goals_for": 44,
-  "goals_against": 33,
+  "goals_for": 45,
+  "goals_against": 34,
   "goal_diff": 11,
   "form": [
    "D",
    "D",
    "D",
-   "D",
-   "W"
+   "W",
+   "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "West Ham",
+    "name_ar": "وست هام",
+    "slug": "west-ham",
+    "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-ham.png"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -96,20 +110,6 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preston.png"
    },
    "home": false,
-   "goals_for": 1,
-   "goals_against": 1,
-   "result": "D"
-  },
-  {
-   "date": "2026-11-24",
-   "opponent": {
-    "name": "QPR",
-    "name_ar": "كوينز بارك رينجرز",
-    "slug": "qpr",
-    "url": "https://khedmetak-eg.github.io/livekora/team/qpr/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
-   },
-   "home": true,
    "goals_for": 1,
    "goals_against": 1,
    "result": "D"

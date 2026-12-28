@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "aston-villa",
  "name": "Aston Villa",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 7,
-  "points": 25,
-  "played": 16,
-  "won": 6,
+  "rank": 5,
+  "points": 28,
+  "played": 17,
+  "won": 7,
   "drawn": 7,
   "lost": 3,
-  "goals_for": 29,
+  "goals_for": 31,
   "goals_against": 23,
-  "goal_diff": 6,
+  "goal_diff": 8,
   "form": [
-   "D",
    "W",
    "D",
+   "W",
    "W",
    "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Leeds",
+    "name_ar": "ليدز يونايتد",
+    "slug": "leeds",
+    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-21",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": false,
    "goals_for": 2,
    "goals_against": 2,
-   "result": "D"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": {
-    "name": "Sunderland",
-    "name_ar": "سندرلاند",
-    "slug": "sunderland",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
-   },
-   "home": true,
-   "goals_for": 0,
-   "goals_against": 0,
    "result": "D"
   }
  ],

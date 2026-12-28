@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "aston-villa-leeds-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 2,
   "away": 0
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 2,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 1.66,
+   "away": 0.76
+  },
+  "shots": {
+   "home": 19,
+   "away": 9
+  },
+  "on_target": {
+   "home": 6,
+   "away": 4
+  },
+  "corners": {
+   "home": 5,
+   "away": 5
+  },
+  "fouls": {
+   "home": 9,
+   "away": 13
+  },
+  "yellow": {
+   "home": 3,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "qpr-bristol-city-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 1,
   "away": 1
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 2.21,
+   "away": 1.65
+  },
+  "shots": {
+   "home": 14,
+   "away": 21
+  },
+  "on_target": {
+   "home": 3,
+   "away": 7
+  },
+  "corners": {
+   "home": 11,
+   "away": 10
+  },
+  "fouls": {
+   "home": 12,
+   "away": 4
+  },
+  "yellow": {
+   "home": 1,
+   "away": 1
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/qpr-bristol-city-2026-12-26/"
 }

@@ -1,6 +1,417 @@
 {
- "updated": "2026-12-28T22:50:15.680Z",
+ "updated": "2026-12-28T23:45:17.550Z",
  "matches": {
+  "porto-nacional-2026-12-28": {
+   "match_id": "m_4ev6zi",
+   "kickoff": "2026-12-28T20:45:00Z",
+   "home": {
+    "formation": "4-3-3",
+    "confirmed": true,
+    "lineup_type": null,
+    "coach": "Francesco Farioli",
+    "starters": [
+     {
+      "id": "p_2XNtQi",
+      "name": "Diogo Costa",
+      "shirt": "99",
+      "position": 11,
+      "captain": true,
+      "x": 0.1,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2XNtQi.webp"
+     },
+     {
+      "id": "p_0u4Jle",
+      "name": "Alberto Costa",
+      "shirt": "20",
+      "position": 32,
+      "captain": false,
+      "x": 0.36,
+      "y": 0.88,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0u4Jle.webp"
+     },
+     {
+      "id": "p_1t8zRp",
+      "name": "Jan Bednarek",
+      "shirt": "5",
+      "position": 34,
+      "captain": false,
+      "x": 0.36,
+      "y": 0.63,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1t8zRp.webp"
+     },
+     {
+      "id": "p_4SmSrc",
+      "name": "Jakub Kiwior",
+      "shirt": "4",
+      "position": 36,
+      "captain": false,
+      "x": 0.36,
+      "y": 0.38,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4SmSrc.webp"
+     },
+     {
+      "id": "p_2JlvNh",
+      "name": "Zaidu Sanusi",
+      "shirt": "12",
+      "position": 38,
+      "captain": false,
+      "x": 0.36,
+      "y": 0.13,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2JlvNh.webp"
+     },
+     {
+      "id": "p_1P9KxD",
+      "name": "Victor Froholdt",
+      "shirt": "8",
+      "position": 73,
+      "captain": false,
+      "x": 0.61,
+      "y": 0.79,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1P9KxD.webp"
+     },
+     {
+      "id": "p_2izbnu",
+      "name": "Pablo Rosario",
+      "shirt": "13",
+      "position": 75,
+      "captain": false,
+      "x": 0.61,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2izbnu.webp"
+     },
+     {
+      "id": "p_0zuRqZ",
+      "name": "Gabriel Veiga",
+      "shirt": "10",
+      "position": 77,
+      "captain": false,
+      "x": 0.61,
+      "y": 0.21,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0zuRqZ.webp"
+     },
+     {
+      "id": "p_2jjKzx",
+      "name": "Pepê",
+      "shirt": "11",
+      "position": 103,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.79,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2jjKzx.webp"
+     },
+     {
+      "id": "p_3vvuGm",
+      "name": "Samuel Aghehowa",
+      "shirt": "9",
+      "position": 105,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3vvuGm.webp"
+     },
+     {
+      "id": "p_2BsbQf",
+      "name": "Borja Sainz",
+      "shirt": "17",
+      "position": 107,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.21,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2BsbQf.webp"
+     }
+    ],
+    "subs": [
+     {
+      "id": "p_16cOKI",
+      "name": "Martim Fernandes",
+      "shirt": "52",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_16cOKI.webp"
+     },
+     {
+      "id": "p_2UFMMe",
+      "name": "In-Beom Hwang",
+      "shirt": "16",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2UFMMe.webp"
+     },
+     {
+      "id": "p_2QAvAW",
+      "name": "André Silva",
+      "shirt": "19",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2QAvAW.webp"
+     },
+     {
+      "id": "p_1rgD45",
+      "name": "Oskar Pietuszewski",
+      "shirt": "77",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1rgD45.webp"
+     },
+     {
+      "id": "p_02hOxN",
+      "name": "Seko Fofana",
+      "shirt": "42",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_02hOxN.webp"
+     },
+     {
+      "id": "p_2Q3SBP",
+      "name": "Cláudio Ramos",
+      "shirt": "14",
+      "position": 0,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2Q3SBP.webp"
+     },
+     {
+      "id": "p_3Qfijq",
+      "name": "Francisco Moura",
+      "shirt": "74",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3Qfijq.webp"
+     },
+     {
+      "id": "p_1z0536",
+      "name": "Nehuén Pérez",
+      "shirt": "18",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1z0536.webp"
+     },
+     {
+      "id": "p_3m87aY",
+      "name": "Alan Varela",
+      "shirt": "22",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3m87aY.webp"
+     },
+     {
+      "id": "p_1M3xL5",
+      "name": "Gabriel Mec",
+      "shirt": "37",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1M3xL5.webp"
+     },
+     {
+      "id": "p_2xAAfF",
+      "name": "Souza",
+      "shirt": "33",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2xAAfF.webp"
+     },
+     {
+      "id": "p_0N3WbX",
+      "name": "William Gomes",
+      "shirt": "7",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0N3WbX.webp"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-1-4-1",
+    "confirmed": true,
+    "lineup_type": null,
+    "coach": "João Henriques",
+    "starters": [
+     {
+      "id": "p_1SWml1",
+      "name": "Renato Marin",
+      "shirt": "1",
+      "position": 11,
+      "captain": false,
+      "x": 0.1,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1SWml1.webp"
+     },
+     {
+      "id": "p_0OrnZr",
+      "name": "Deivison",
+      "shirt": "88",
+      "position": 32,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.88,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0OrnZr.webp"
+     },
+     {
+      "id": "p_4YPzFP",
+      "name": "Francisco Gonçalves",
+      "shirt": "33",
+      "position": 34,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.63,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4YPzFP.webp"
+     },
+     {
+      "id": "p_1WBt9f",
+      "name": "Zé Vítor",
+      "shirt": "38",
+      "position": 36,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.38,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1WBt9f.webp"
+     },
+     {
+      "id": "p_441nP6",
+      "name": "José Gomes",
+      "shirt": "5",
+      "position": 38,
+      "captain": true,
+      "x": 0.29,
+      "y": 0.13,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_441nP6.webp"
+     },
+     {
+      "id": "p_1oJMC4",
+      "name": "Matheus Dias",
+      "shirt": "6",
+      "position": 65,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1oJMC4.webp"
+     },
+     {
+      "id": "p_3r2jWi",
+      "name": "Markus Gustav Jensen",
+      "shirt": "7",
+      "position": 82,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.88,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3r2jWi.webp"
+     },
+     {
+      "id": "p_3wp55t",
+      "name": "Miguel Baeza",
+      "shirt": "8",
+      "position": 84,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.63,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3wp55t.webp"
+     },
+     {
+      "id": "p_2cXCHH",
+      "name": "Chiheb Labidi",
+      "shirt": "15",
+      "position": 86,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.38,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2cXCHH.webp"
+     },
+     {
+      "id": "p_04qezG",
+      "name": "Min-Kyu Song",
+      "shirt": "12",
+      "position": 88,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.13,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_04qezG.webp"
+     },
+     {
+      "id": "p_3jwrxd",
+      "name": "Njoya Kader",
+      "shirt": "29",
+      "position": 115,
+      "captain": false,
+      "x": 0.89,
+      "y": 0.5
+     }
+    ],
+    "subs": [
+     {
+      "id": "p_4SGeit",
+      "name": "Wesley",
+      "shirt": "52",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4SGeit.webp"
+     },
+     {
+      "id": "p_0bAATC",
+      "name": "Allen Obando",
+      "shirt": "9",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0bAATC.webp"
+     },
+     {
+      "id": "p_0q3jce",
+      "name": "Filipe Soares",
+      "shirt": "22",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0q3jce.webp"
+     },
+     {
+      "id": "p_0QFREm",
+      "name": "Liziero",
+      "shirt": "28",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0QFREm.webp"
+     },
+     {
+      "id": "p_0BC6wL",
+      "name": "William Kokolo",
+      "shirt": "21",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0BC6wL.webp"
+     },
+     {
+      "id": "p_3lqLhf",
+      "name": "João Gonçalves",
+      "shirt": "13",
+      "position": 0,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3lqLhf.webp"
+     },
+     {
+      "id": "p_4CxnP0",
+      "name": "Ulisses Rocha",
+      "shirt": "4",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4CxnP0.webp"
+     },
+     {
+      "id": "p_1MhFvD",
+      "name": "Matchoi",
+      "shirt": "20",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1MhFvD.webp"
+     },
+     {
+      "id": "p_2rhH8f",
+      "name": "Stavros Gavriel",
+      "shirt": "11",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2rhH8f.webp"
+     }
+    ]
+   }
+  },
   "sheffield-united-middlesbrough-2026-12-26": {
    "match_id": "m_15cDyD",
    "kickoff": "2026-12-26T12:30:00Z",

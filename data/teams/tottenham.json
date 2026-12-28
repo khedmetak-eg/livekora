@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "tottenham",
  "name": "Tottenham",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 12,
-  "points": 20,
-  "played": 16,
-  "won": 5,
+  "rank": 11,
+  "points": 23,
+  "played": 17,
+  "won": 6,
   "drawn": 5,
   "lost": 6,
-  "goals_for": 17,
+  "goals_for": 18,
   "goals_against": 17,
-  "goal_diff": 0,
+  "goal_diff": 1,
   "form": [
-   "W",
    "D",
    "D",
    "L",
-   "L"
+   "L",
+   "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Bournemouth",
+    "name_ar": "بورنموث",
+    "slug": "bournemouth",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -96,20 +110,6 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
    },
    "home": false,
-   "goals_for": 2,
-   "goals_against": 0,
-   "result": "W"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": {
-    "name": "Ipswich",
-    "name_ar": "إبسويتش تاون",
-    "slug": "ipswich",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
-   },
-   "home": true,
    "goals_for": 2,
    "goals_against": 0,
    "result": "W"

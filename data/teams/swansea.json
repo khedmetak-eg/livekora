@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "swansea",
  "name": "Swansea",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 7,
-  "points": 35,
-  "played": 22,
+  "points": 36,
+  "played": 23,
   "won": 10,
-  "drawn": 5,
+  "drawn": 6,
   "lost": 7,
-  "goals_for": 35,
-  "goals_against": 28,
+  "goals_for": 37,
+  "goals_against": 30,
   "goal_diff": 7,
   "form": [
    "W",
-   "W",
    "L",
+   "D",
    "D",
    "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Wolves",
+    "name_ar": "وولفرهامبتون",
+    "slug": "wolves",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wolves/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wolves.png"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 3,
    "goals_against": 0,
    "result": "W"
-  },
-  {
-   "date": "2026-11-24",
-   "opponent": {
-    "name": "Middlesbrough",
-    "name_ar": "ميدلسبره",
-    "slug": "middlesbrough",
-    "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/middlesbrough.png"
-   },
-   "home": false,
-   "goals_for": 1,
-   "goals_against": 2,
-   "result": "L"
   }
  ],
  "next": []

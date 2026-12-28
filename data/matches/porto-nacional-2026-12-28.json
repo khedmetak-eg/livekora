@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "porto-nacional-2026-12-28",
  "league": {
@@ -36,8 +36,40 @@
   "home": 3,
   "away": 1
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 2,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 0.96,
+   "away": 0.51
+  },
+  "shots": {
+   "home": 13,
+   "away": 7
+  },
+  "on_target": {
+   "home": 4,
+   "away": 2
+  },
+  "corners": {
+   "home": 8,
+   "away": 2
+  },
+  "fouls": {
+   "home": 8,
+   "away": 7
+  },
+  "yellow": {
+   "home": 0,
+   "away": 1
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/porto-nacional-2026-12-28/"
 }

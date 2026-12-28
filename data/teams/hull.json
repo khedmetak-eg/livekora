@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "hull",
  "name": "Hull",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 9,
-  "points": 24,
-  "played": 16,
+  "points": 25,
+  "played": 17,
   "won": 6,
-  "drawn": 6,
+  "drawn": 7,
   "lost": 4,
-  "goals_for": 22,
-  "goals_against": 16,
+  "goals_for": 23,
+  "goals_against": 17,
   "goal_diff": 6,
   "form": [
-   "W",
    "D",
    "W",
    "W",
-   "L"
+   "L",
+   "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Liverpool",
+    "name_ar": "ليفربول",
+    "slug": "liverpool",
+    "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": false,
    "goals_for": 3,
    "goals_against": 2,
-   "result": "W"
-  },
-  {
-   "date": "2026-11-22",
-   "opponent": {
-    "name": "Brighton",
-    "name_ar": "برايتون",
-    "slug": "brighton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
-   },
-   "home": true,
-   "goals_for": 2,
-   "goals_against": 0,
    "result": "W"
   }
  ],

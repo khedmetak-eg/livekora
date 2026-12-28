@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "gil-vicente",
  "name": "Gil Vicente",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 6,
-  "points": 24,
-  "played": 15,
+  "points": 25,
+  "played": 16,
   "won": 7,
-  "drawn": 3,
+  "drawn": 4,
   "lost": 5,
-  "goals_for": 15,
-  "goals_against": 14,
+  "goals_for": 16,
+  "goals_against": 15,
   "goal_diff": 1,
   "form": [
    "W",
+   "L",
+   "L",
    "W",
-   "L",
-   "L",
-   "W"
+   "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-28",
+   "opponent": {
+    "name": "Arouca",
+    "name_ar": "أروكا",
+    "slug": "arouca",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arouca.png"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 2,
    "goals_against": 1,
    "result": "W"
-  },
-  {
-   "date": "2026-11-02",
-   "opponent": {
-    "name": "Guimaraes",
-    "name_ar": "فيتوريا غيماريش",
-    "slug": "guimaraes",
-    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/guimaraes.png"
-   },
-   "home": true,
-   "goals_for": 0,
-   "goals_against": 0,
-   "result": "D"
   }
  ],
  "next": []

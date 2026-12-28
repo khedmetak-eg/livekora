@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "sheffield-united",
  "name": "Sheffield United",
@@ -12,24 +12,38 @@
   "slug": "england-championship"
  },
  "standing": {
-  "rank": 10,
-  "points": 32,
-  "played": 22,
-  "won": 8,
+  "rank": 9,
+  "points": 35,
+  "played": 23,
+  "won": 9,
   "drawn": 8,
   "lost": 6,
-  "goals_for": 33,
+  "goals_for": 34,
   "goals_against": 26,
-  "goal_diff": 7,
+  "goal_diff": 8,
   "form": [
    "D",
    "D",
-   "D",
    "W",
-   "L"
+   "L",
+   "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Middlesbrough",
+    "name_ar": "ميدلسبره",
+    "slug": "middlesbrough",
+    "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/middlesbrough.png"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-18",
    "opponent": {
@@ -96,20 +110,6 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
    },
    "home": false,
-   "goals_for": 1,
-   "goals_against": 1,
-   "result": "D"
-  },
-  {
-   "date": "2026-11-24",
-   "opponent": {
-    "name": "Southampton",
-    "name_ar": "ساوثهامبتون",
-    "slug": "southampton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/southampton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/southampton.png"
-   },
-   "home": true,
    "goals_for": 1,
    "goals_against": 1,
    "result": "D"

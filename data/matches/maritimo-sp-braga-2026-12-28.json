@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "maritimo-sp-braga-2026-12-28",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 2
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 1.14,
+   "away": 2.23
+  },
+  "shots": {
+   "home": 17,
+   "away": 18
+  },
+  "on_target": {
+   "home": 4,
+   "away": 5
+  },
+  "corners": {
+   "home": 4,
+   "away": 3
+  },
+  "fouls": {
+   "home": 13,
+   "away": 12
+  },
+  "yellow": {
+   "home": 4,
+   "away": 1
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/maritimo-sp-braga-2026-12-28/"
 }

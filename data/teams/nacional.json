@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "nacional",
  "name": "Nacional",
@@ -14,22 +14,36 @@
  "standing": {
   "rank": 11,
   "points": 17,
-  "played": 15,
+  "played": 16,
   "won": 5,
   "drawn": 2,
-  "lost": 8,
-  "goals_for": 15,
-  "goals_against": 25,
-  "goal_diff": -10,
+  "lost": 9,
+  "goals_for": 16,
+  "goals_against": 28,
+  "goal_diff": -12,
   "form": [
-   "W",
    "W",
    "L",
    "W",
-   "D"
+   "D",
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-28",
+   "opponent": {
+    "name": "Porto",
+    "name_ar": "بورتو",
+    "slug": "porto",
+    "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/porto.png"
+   },
+   "home": false,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
   {
    "date": "2026-12-20",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 1,
    "goals_against": 0,
    "result": "W"
-  },
-  {
-   "date": "2026-11-01",
-   "opponent": {
-    "name": "Arouca",
-    "name_ar": "أروكا",
-    "slug": "arouca",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arouca/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arouca.png"
-   },
-   "home": false,
-   "goals_for": 0,
-   "goals_against": 1,
-   "result": "L"
   }
  ],
  "next": []

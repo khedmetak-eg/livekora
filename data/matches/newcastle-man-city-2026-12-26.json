@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "newcastle-man-city-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 1,
   "away": 2
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 1,
+  "away": 2
+ },
+ "stats": {
+  "xg": {
+   "home": 0.97,
+   "away": 2.16
+  },
+  "shots": {
+   "home": 12,
+   "away": 12
+  },
+  "on_target": {
+   "home": 5,
+   "away": 6
+  },
+  "corners": {
+   "home": 6,
+   "away": 4
+  },
+  "fouls": {
+   "home": 14,
+   "away": 15
+  },
+  "yellow": {
+   "home": 0,
+   "away": 1
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

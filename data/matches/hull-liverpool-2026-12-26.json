@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "hull-liverpool-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 1,
   "away": 1
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 1.56,
+   "away": 2.91
+  },
+  "shots": {
+   "home": 11,
+   "away": 21
+  },
+  "on_target": {
+   "home": 3,
+   "away": 7
+  },
+  "corners": {
+   "home": 2,
+   "away": 8
+  },
+  "fouls": {
+   "home": 8,
+   "away": 10
+  },
+  "yellow": {
+   "home": 3,
+   "away": 1
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

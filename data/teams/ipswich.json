@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "ipswich",
  "name": "Ipswich",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 19,
-  "points": 12,
-  "played": 16,
+  "rank": 20,
+  "points": 13,
+  "played": 17,
   "won": 3,
-  "drawn": 3,
+  "drawn": 4,
   "lost": 10,
   "goals_for": 18,
   "goals_against": 35,
   "goal_diff": -17,
   "form": [
-   "D",
    "L",
    "L",
    "L",
-   "L"
+   "L",
+   "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Brentford",
+    "name_ar": "برينتفورد",
+    "slug": "brentford",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 0,
+   "result": "D"
+  },
   {
    "date": "2026-12-20",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 2,
    "goals_against": 2,
    "result": "D"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": {
-    "name": "Tottenham",
-    "name_ar": "توتنهام",
-    "slug": "tottenham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
-   },
-   "home": false,
-   "goals_for": 0,
-   "goals_against": 2,
-   "result": "L"
   }
  ],
  "next": [

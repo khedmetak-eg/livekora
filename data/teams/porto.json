@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "porto",
  "name": "Porto",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 1,
-  "points": 43,
-  "played": 15,
-  "won": 14,
+  "points": 46,
+  "played": 16,
+  "won": 15,
   "drawn": 1,
   "lost": 0,
-  "goals_for": 38,
-  "goals_against": 12,
-  "goal_diff": 26,
+  "goals_for": 41,
+  "goals_against": 13,
+  "goal_diff": 28,
   "form": [
    "W",
-   "W",
    "D",
+   "W",
    "W",
    "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-28",
+   "opponent": {
+    "name": "Nacional",
+    "name_ar": "ناسيونال",
+    "slug": "nacional",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
   {
    "date": "2026-12-21",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": false,
    "goals_for": 2,
    "goals_against": 1,
-   "result": "W"
-  },
-  {
-   "date": "2026-10-31",
-   "opponent": {
-    "name": "Estoril",
-    "name_ar": "إستوريل",
-    "slug": "estoril",
-    "url": "https://khedmetak-eg.github.io/livekora/team/estoril/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estoril.png"
-   },
-   "home": true,
-   "goals_for": 4,
-   "goals_against": 0,
    "result": "W"
   }
  ],

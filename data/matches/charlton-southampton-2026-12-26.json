@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "charlton-southampton-2026-12-26",
  "league": {
@@ -36,8 +36,40 @@
   "home": 2,
   "away": 1
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 1.4,
+   "away": 1.35
+  },
+  "shots": {
+   "home": 14,
+   "away": 21
+  },
+  "on_target": {
+   "home": 7,
+   "away": 7
+  },
+  "corners": {
+   "home": 3,
+   "away": 7
+  },
+  "fouls": {
+   "home": 10,
+   "away": 7
+  },
+  "yellow": {
+   "home": 4,
+   "away": 4
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/charlton-southampton-2026-12-26/"
 }

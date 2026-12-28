@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "bolton",
  "name": "Bolton",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 13,
-  "points": 30,
-  "played": 22,
-  "won": 9,
+  "points": 33,
+  "played": 23,
+  "won": 10,
   "drawn": 3,
   "lost": 10,
-  "goals_for": 34,
-  "goals_against": 40,
-  "goal_diff": -6,
+  "goals_for": 36,
+  "goals_against": 41,
+  "goal_diff": -5,
   "form": [
    "W",
    "W",
    "W",
-   "W",
-   "L"
+   "L",
+   "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "opponent": {
+    "name": "Burnley",
+    "name_ar": "بيرنلي",
+    "slug": "burnley",
+    "url": "https://khedmetak-eg.github.io/livekora/team/burnley/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 1,
+   "result": "W"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 4,
    "goals_against": 2,
    "result": "W"
-  },
-  {
-   "date": "2026-11-25",
-   "opponent": {
-    "name": "West Brom",
-    "name_ar": "وست بروميتش",
-    "slug": "west-brom",
-    "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-brom.png"
-   },
-   "home": true,
-   "goals_for": 1,
-   "goals_against": 3,
-   "result": "L"
   }
  ],
  "next": []

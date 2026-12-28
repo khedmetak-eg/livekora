@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "sp-braga",
  "name": "Sp Braga",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 5,
-  "points": 24,
-  "played": 15,
-  "won": 7,
+  "points": 27,
+  "played": 16,
+  "won": 8,
   "drawn": 3,
   "lost": 5,
-  "goals_for": 22,
+  "goals_for": 24,
   "goals_against": 19,
-  "goal_diff": 3,
+  "goal_diff": 5,
   "form": [
-   "W",
    "D",
    "W",
    "L",
+   "W",
    "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-28",
+   "opponent": {
+    "name": "Maritimo",
+    "name_ar": "ماريتيمو",
+    "slug": "maritimo",
+    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-22",
    "opponent": {
@@ -97,20 +111,6 @@
    },
    "home": false,
    "goals_for": 1,
-   "goals_against": 0,
-   "result": "W"
-  },
-  {
-   "date": "2026-11-01",
-   "opponent": {
-    "name": "Famalicao",
-    "name_ar": "فاماليكاو",
-    "slug": "famalicao",
-    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/famalicao.png"
-   },
-   "home": true,
-   "goals_for": 3,
    "goals_against": 0,
    "result": "W"
   }

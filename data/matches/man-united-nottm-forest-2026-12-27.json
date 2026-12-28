@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "man-united-nottm-forest-2026-12-27",
  "league": {
@@ -36,8 +36,40 @@
   "home": 2,
   "away": 0
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 0.62,
+   "away": 1.07
+  },
+  "shots": {
+   "home": 16,
+   "away": 13
+  },
+  "on_target": {
+   "home": 3,
+   "away": 4
+  },
+  "corners": {
+   "home": 7,
+   "away": 2
+  },
+  "fouls": {
+   "home": 9,
+   "away": 14
+  },
+  "yellow": {
+   "home": 2,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

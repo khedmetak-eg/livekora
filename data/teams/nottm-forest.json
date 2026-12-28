@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "nottm-forest",
  "name": "Nott'm Forest",
@@ -14,22 +14,36 @@
  "standing": {
   "rank": 13,
   "points": 18,
-  "played": 16,
+  "played": 17,
   "won": 4,
   "drawn": 6,
-  "lost": 6,
+  "lost": 7,
   "goals_for": 17,
-  "goals_against": 21,
-  "goal_diff": -4,
+  "goals_against": 23,
+  "goal_diff": -6,
   "form": [
+   "D",
+   "D",
+   "D",
    "W",
-   "D",
-   "D",
-   "D",
-   "W"
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-27",
+   "opponent": {
+    "name": "Man United",
+    "name_ar": "مانشستر يونايتد",
+    "slug": "man-united",
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
   {
    "date": "2026-12-20",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 3,
    "goals_against": 2,
    "result": "W"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": {
-    "name": "Bournemouth",
-    "name_ar": "بورنموث",
-    "slug": "bournemouth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
-   },
-   "home": false,
-   "goals_for": 0,
-   "goals_against": 2,
-   "result": "L"
   }
  ],
  "next": [

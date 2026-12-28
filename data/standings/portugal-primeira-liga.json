@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "league": {
   "id": "P1",
@@ -17,18 +17,18 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/porto/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/porto.png"
    },
-   "played": 15,
-   "won": 14,
+   "played": 16,
+   "won": 15,
    "drawn": 1,
    "lost": 0,
-   "goals_for": 38,
-   "goals_against": 12,
-   "goal_diff": 26,
-   "points": 43,
+   "goals_for": 41,
+   "goals_against": 13,
+   "goal_diff": 28,
+   "points": 46,
    "form": [
     "W",
-    "W",
     "D",
+    "W",
     "W",
     "W"
    ]
@@ -92,20 +92,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
    },
-   "played": 15,
-   "won": 7,
+   "played": 16,
+   "won": 8,
    "drawn": 5,
    "lost": 3,
-   "goals_for": 21,
+   "goals_for": 25,
    "goals_against": 13,
-   "goal_diff": 8,
-   "points": 26,
+   "goal_diff": 12,
+   "points": 29,
    "form": [
-    "L",
     "W",
     "D",
     "L",
-    "D"
+    "D",
+    "W"
    ]
   },
   {
@@ -117,19 +117,19 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
    },
-   "played": 15,
-   "won": 7,
+   "played": 16,
+   "won": 8,
    "drawn": 3,
    "lost": 5,
-   "goals_for": 22,
+   "goals_for": 24,
    "goals_against": 19,
-   "goal_diff": 3,
-   "points": 24,
+   "goal_diff": 5,
+   "points": 27,
    "form": [
-    "W",
     "D",
     "W",
     "L",
+    "W",
     "W"
    ]
   },
@@ -142,20 +142,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/gil-vicente/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/gil-vicente.png"
    },
-   "played": 15,
+   "played": 16,
    "won": 7,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
-   "goals_for": 15,
-   "goals_against": 14,
+   "goals_for": 16,
+   "goals_against": 15,
    "goal_diff": 1,
-   "points": 24,
+   "points": 25,
    "form": [
     "W",
+    "L",
+    "L",
     "W",
-    "L",
-    "L",
-    "W"
+    "D"
    ]
   },
   {
@@ -167,18 +167,18 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/arouca/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arouca.png"
    },
-   "played": 15,
+   "played": 16,
    "won": 6,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 4,
-   "goals_for": 17,
-   "goals_against": 13,
+   "goals_for": 18,
+   "goals_against": 14,
    "goal_diff": 4,
-   "points": 23,
+   "points": 24,
    "form": [
-    "L",
     "D",
     "L",
+    "D",
     "D",
     "D"
    ]
@@ -267,20 +267,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/nacional/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nacional.png"
    },
-   "played": 15,
+   "played": 16,
    "won": 5,
    "drawn": 2,
-   "lost": 8,
-   "goals_for": 15,
-   "goals_against": 25,
-   "goal_diff": -10,
+   "lost": 9,
+   "goals_for": 16,
+   "goals_against": 28,
+   "goal_diff": -12,
    "points": 17,
    "form": [
     "W",
-    "W",
     "L",
     "W",
-    "D"
+    "D",
+    "L"
    ]
   },
   {
@@ -342,20 +342,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/estrela/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estrela.png"
    },
-   "played": 15,
+   "played": 16,
    "won": 3,
    "drawn": 6,
-   "lost": 6,
+   "lost": 7,
    "goals_for": 22,
-   "goals_against": 27,
-   "goal_diff": -5,
+   "goals_against": 31,
+   "goal_diff": -9,
    "points": 15,
    "form": [
-    "L",
     "D",
     "W",
     "L",
-    "D"
+    "D",
+    "L"
    ]
   },
   {
@@ -417,20 +417,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
    },
-   "played": 14,
+   "played": 15,
    "won": 2,
    "drawn": 3,
-   "lost": 9,
+   "lost": 10,
    "goals_for": 14,
-   "goals_against": 29,
-   "goal_diff": -15,
+   "goals_against": 31,
+   "goal_diff": -17,
    "points": 9,
    "form": [
     "L",
     "L",
     "L",
-    "L",
-    "D"
+    "D",
+    "L"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "slug": "coventry",
  "name": "Coventry",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 15,
+  "rank": 16,
   "points": 16,
-  "played": 16,
+  "played": 17,
   "won": 5,
   "drawn": 1,
-  "lost": 10,
-  "goals_for": 17,
-  "goals_against": 34,
-  "goal_diff": -17,
+  "lost": 11,
+  "goals_for": 18,
+  "goals_against": 37,
+  "goal_diff": -19,
   "form": [
-   "L",
    "W",
    "L",
    "L",
-   "D"
+   "D",
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-27",
+   "opponent": {
+    "name": "Chelsea",
+    "name_ar": "تشيلسي",
+    "slug": "chelsea",
+    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 3,
+   "result": "L"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 0,
    "goals_against": 3,
    "result": "L"
-  },
-  {
-   "date": "2026-11-21",
-   "opponent": {
-    "name": "Crystal Palace",
-    "name_ar": "كريستال بالاس",
-    "slug": "crystal-palace",
-    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
-   },
-   "home": true,
-   "goals_for": 3,
-   "goals_against": 2,
-   "result": "W"
   }
  ],
  "next": [

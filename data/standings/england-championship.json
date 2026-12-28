@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:17.632Z",
+ "generated_at": "2026-12-28T23:45:31.666Z",
  "season": "2026/27",
  "league": {
   "id": "E1",
@@ -17,20 +17,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/middlesbrough.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 13,
    "drawn": 6,
-   "lost": 3,
+   "lost": 4,
    "goals_for": 41,
-   "goals_against": 24,
-   "goal_diff": 17,
+   "goals_against": 25,
+   "goal_diff": 16,
    "points": 45,
    "form": [
-    "L",
     "D",
     "W",
     "W",
-    "W"
+    "W",
+    "L"
    ]
   },
   {
@@ -42,20 +42,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/wolves/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wolves.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 12,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 4,
-   "goals_for": 38,
-   "goals_against": 24,
+   "goals_for": 40,
+   "goals_against": 26,
    "goal_diff": 14,
-   "points": 42,
+   "points": 43,
    "form": [
-    "D",
     "W",
     "W",
     "D",
-    "L"
+    "L",
+    "D"
    ]
   },
   {
@@ -67,20 +67,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-brom.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 12,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 4,
    "goals_for": 34,
    "goals_against": 20,
    "goal_diff": 14,
-   "points": 42,
+   "points": 43,
    "form": [
-    "W",
     "W",
     "D",
     "L",
-    "W"
+    "W",
+    "D"
    ]
   },
   {
@@ -92,49 +92,24 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/stoke/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/stoke.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 13,
    "drawn": 3,
-   "lost": 6,
-   "goals_for": 32,
-   "goals_against": 25,
-   "goal_diff": 7,
+   "lost": 7,
+   "goals_for": 33,
+   "goals_against": 27,
+   "goal_diff": 6,
    "points": 42,
    "form": [
-    "L",
     "W",
     "L",
     "W",
-    "D"
+    "D",
+    "L"
    ]
   },
   {
    "rank": 5,
-   "team": {
-    "name": "Southampton",
-    "name_ar": "ساوثهامبتون",
-    "slug": "southampton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/southampton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/southampton.png"
-   },
-   "played": 22,
-   "won": 11,
-   "drawn": 6,
-   "lost": 5,
-   "goals_for": 40,
-   "goals_against": 27,
-   "goal_diff": 13,
-   "points": 39,
-   "form": [
-    "W",
-    "L",
-    "D",
-    "L",
-    "W"
-   ]
-  },
-  {
-   "rank": 6,
    "team": {
     "name": "Birmingham",
     "name_ar": "برمنغهام",
@@ -142,18 +117,43 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/birmingham.png"
    },
-   "played": 22,
-   "won": 10,
+   "played": 23,
+   "won": 11,
    "drawn": 6,
    "lost": 6,
-   "goals_for": 37,
+   "goals_for": 39,
    "goals_against": 26,
-   "goal_diff": 11,
-   "points": 36,
+   "goal_diff": 13,
+   "points": 39,
    "form": [
     "L",
+    "D",
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 6,
+   "team": {
+    "name": "Southampton",
+    "name_ar": "ساوثهامبتون",
+    "slug": "southampton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/southampton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/southampton.png"
+   },
+   "played": 23,
+   "won": 11,
+   "drawn": 6,
+   "lost": 6,
+   "goals_for": 41,
+   "goals_against": 29,
+   "goal_diff": 12,
+   "points": 39,
+   "form": [
     "L",
     "D",
+    "L",
     "W",
     "L"
    ]
@@ -167,18 +167,18 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/swansea/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/swansea.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 10,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 7,
-   "goals_for": 35,
-   "goals_against": 28,
+   "goals_for": 37,
+   "goals_against": 30,
    "goal_diff": 7,
-   "points": 35,
+   "points": 36,
    "form": [
     "W",
-    "W",
     "L",
+    "D",
     "D",
     "D"
    ]
@@ -192,49 +192,24 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-ham.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 9,
-   "drawn": 7,
+   "drawn": 8,
    "lost": 6,
-   "goals_for": 44,
-   "goals_against": 28,
+   "goals_for": 45,
+   "goals_against": 29,
    "goal_diff": 16,
-   "points": 34,
+   "points": 35,
    "form": [
-    "W",
     "D",
     "L",
     "W",
-    "W"
+    "W",
+    "D"
    ]
   },
   {
    "rank": 9,
-   "team": {
-    "name": "Norwich",
-    "name_ar": "نورويتش سيتي",
-    "slug": "norwich",
-    "url": "https://khedmetak-eg.github.io/livekora/team/norwich/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/norwich.png"
-   },
-   "played": 22,
-   "won": 9,
-   "drawn": 5,
-   "lost": 8,
-   "goals_for": 44,
-   "goals_against": 33,
-   "goal_diff": 11,
-   "points": 32,
-   "form": [
-    "D",
-    "D",
-    "D",
-    "D",
-    "W"
-   ]
-  },
-  {
-   "rank": 10,
    "team": {
     "name": "Sheffield United",
     "name_ar": "شيفيلد يونايتد",
@@ -242,49 +217,24 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png"
    },
-   "played": 22,
-   "won": 8,
+   "played": 23,
+   "won": 9,
    "drawn": 8,
    "lost": 6,
-   "goals_for": 33,
+   "goals_for": 34,
    "goals_against": 26,
-   "goal_diff": 7,
-   "points": 32,
+   "goal_diff": 8,
+   "points": 35,
    "form": [
     "D",
     "D",
-    "D",
     "W",
-    "L"
+    "L",
+    "W"
    ]
   },
   {
-   "rank": 11,
-   "team": {
-    "name": "QPR",
-    "name_ar": "كوينز بارك رينجرز",
-    "slug": "qpr",
-    "url": "https://khedmetak-eg.github.io/livekora/team/qpr/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
-   },
-   "played": 22,
-   "won": 8,
-   "drawn": 8,
-   "lost": 6,
-   "goals_for": 31,
-   "goals_against": 26,
-   "goal_diff": 5,
-   "points": 32,
-   "form": [
-    "D",
-    "L",
-    "L",
-    "W",
-    "L"
-   ]
-  },
-  {
-   "rank": 12,
+   "rank": 10,
    "team": {
     "name": "Wrexham",
     "name_ar": "ريكسهام",
@@ -292,20 +242,70 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wrexham.png"
    },
-   "played": 22,
-   "won": 8,
+   "played": 23,
+   "won": 9,
    "drawn": 8,
    "lost": 6,
-   "goals_for": 26,
-   "goals_against": 24,
-   "goal_diff": 2,
-   "points": 32,
+   "goals_for": 28,
+   "goals_against": 25,
+   "goal_diff": 3,
+   "points": 35,
    "form": [
-    "W",
     "D",
     "W",
     "L",
+    "W",
     "W"
+   ]
+  },
+  {
+   "rank": 11,
+   "team": {
+    "name": "Norwich",
+    "name_ar": "نورويتش سيتي",
+    "slug": "norwich",
+    "url": "https://khedmetak-eg.github.io/livekora/team/norwich/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/norwich.png"
+   },
+   "played": 23,
+   "won": 9,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 45,
+   "goals_against": 34,
+   "goal_diff": 11,
+   "points": 33,
+   "form": [
+    "D",
+    "D",
+    "D",
+    "W",
+    "D"
+   ]
+  },
+  {
+   "rank": 12,
+   "team": {
+    "name": "QPR",
+    "name_ar": "كوينز بارك رينجرز",
+    "slug": "qpr",
+    "url": "https://khedmetak-eg.github.io/livekora/team/qpr/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
+   },
+   "played": 23,
+   "won": 8,
+   "drawn": 9,
+   "lost": 6,
+   "goals_for": 32,
+   "goals_against": 27,
+   "goal_diff": 5,
+   "points": 33,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "L",
+    "D"
    ]
   },
   {
@@ -317,20 +317,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/bolton/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bolton.png"
    },
-   "played": 22,
-   "won": 9,
+   "played": 23,
+   "won": 10,
    "drawn": 3,
    "lost": 10,
-   "goals_for": 34,
-   "goals_against": 40,
-   "goal_diff": -6,
-   "points": 30,
+   "goals_for": 36,
+   "goals_against": 41,
+   "goal_diff": -5,
+   "points": 33,
    "form": [
     "W",
     "W",
     "W",
-    "W",
-    "L"
+    "L",
+    "W"
    ]
   },
   {
@@ -342,20 +342,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/portsmouth.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 8,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 9,
-   "goals_for": 23,
-   "goals_against": 24,
+   "goals_for": 27,
+   "goals_against": 28,
    "goal_diff": -1,
-   "points": 29,
+   "points": 30,
    "form": [
-    "L",
     "L",
     "W",
     "L",
-    "L"
+    "L",
+    "D"
    ]
   },
   {
@@ -367,18 +367,18 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/blackburn.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 8,
    "drawn": 5,
-   "lost": 9,
+   "lost": 10,
    "goals_for": 31,
-   "goals_against": 34,
-   "goal_diff": -3,
+   "goals_against": 36,
+   "goal_diff": -5,
    "points": 29,
    "form": [
-    "W",
     "L",
     "D",
+    "L",
     "L",
     "L"
    ]
@@ -392,20 +392,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cardiff.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 7,
    "drawn": 7,
-   "lost": 8,
+   "lost": 9,
    "goals_for": 40,
-   "goals_against": 41,
-   "goal_diff": -1,
+   "goals_against": 42,
+   "goal_diff": -2,
    "points": 28,
    "form": [
-    "L",
     "W",
     "D",
     "W",
-    "W"
+    "W",
+    "L"
    ]
   },
   {
@@ -417,20 +417,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/charlton/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/charlton.png"
    },
-   "played": 22,
-   "won": 6,
+   "played": 23,
+   "won": 7,
    "drawn": 7,
    "lost": 9,
-   "goals_for": 22,
-   "goals_against": 31,
-   "goal_diff": -9,
-   "points": 25,
+   "goals_for": 24,
+   "goals_against": 32,
+   "goal_diff": -8,
+   "points": 28,
    "form": [
-    "L",
     "W",
     "L",
     "D",
-    "D"
+    "D",
+    "W"
    ]
   },
   {
@@ -442,20 +442,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/millwall/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/millwall.png"
    },
-   "played": 22,
-   "won": 6,
+   "played": 23,
+   "won": 7,
    "drawn": 6,
    "lost": 10,
-   "goals_for": 30,
+   "goals_for": 31,
    "goals_against": 36,
-   "goal_diff": -6,
-   "points": 24,
+   "goal_diff": -5,
+   "points": 27,
    "form": [
-    "L",
     "W",
     "D",
     "D",
-    "D"
+    "D",
+    "W"
    ]
   },
   {
@@ -467,18 +467,18 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lincoln.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 5,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 11,
    "goals_for": 22,
    "goals_against": 37,
    "goal_diff": -15,
-   "points": 21,
+   "points": 22,
    "form": [
-    "D",
     "L",
     "W",
+    "D",
     "D",
     "D"
    ]
@@ -492,20 +492,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/watford/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/watford.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 5,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 12,
-   "goals_for": 22,
-   "goals_against": 38,
+   "goals_for": 26,
+   "goals_against": 42,
    "goal_diff": -16,
-   "points": 20,
+   "points": 21,
    "form": [
-    "D",
     "L",
     "D",
     "L",
-    "W"
+    "W",
+    "D"
    ]
   },
   {
@@ -517,19 +517,19 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/derby/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/derby.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 4,
-   "drawn": 7,
+   "drawn": 8,
    "lost": 11,
-   "goals_for": 20,
-   "goals_against": 37,
+   "goals_for": 21,
+   "goals_against": 38,
    "goal_diff": -17,
-   "points": 19,
+   "points": 20,
    "form": [
     "D",
+    "W",
+    "W",
     "D",
-    "W",
-    "W",
     "D"
    ]
   },
@@ -542,20 +542,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bristol-city.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 5,
-   "drawn": 4,
+   "drawn": 5,
    "lost": 13,
-   "goals_for": 20,
-   "goals_against": 41,
+   "goals_for": 21,
+   "goals_against": 42,
    "goal_diff": -21,
-   "points": 19,
+   "points": 20,
    "form": [
     "L",
     "L",
     "L",
     "L",
-    "L"
+    "D"
    ]
   },
   {
@@ -567,20 +567,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/burnley/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 2,
    "drawn": 11,
-   "lost": 9,
-   "goals_for": 30,
-   "goals_against": 43,
-   "goal_diff": -13,
+   "lost": 10,
+   "goals_for": 31,
+   "goals_against": 45,
+   "goal_diff": -14,
    "points": 17,
    "form": [
-    "W",
     "D",
     "D",
     "L",
-    "D"
+    "D",
+    "L"
    ]
   },
   {
@@ -592,19 +592,19 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/preston/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preston.png"
    },
-   "played": 22,
+   "played": 23,
    "won": 3,
-   "drawn": 6,
+   "drawn": 7,
    "lost": 13,
-   "goals_for": 22,
-   "goals_against": 38,
+   "goals_for": 23,
+   "goals_against": 39,
    "goal_diff": -16,
-   "points": 15,
+   "points": 16,
    "form": [
     "D",
+    "L",
+    "L",
     "D",
-    "L",
-    "L",
     "D"
    ]
   }
