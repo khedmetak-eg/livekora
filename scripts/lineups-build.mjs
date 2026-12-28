@@ -113,6 +113,27 @@ async function dayMatches(day) {
   return dayCache[day];
 }
 
+// Player portraits: the lineup payload carries ids only, so the image comes from the
+// player endpoint and is cached by id across runs. A player fetched once is reused for
+// every later match, so a normal run costs a handful of calls. No image, no field.
+const CACHE_FILE = path.join(DATA, 'lineup-players.json');
+let playerCache = {};
+try { playerCache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8')).players || {}; } catch (e) { playerCache = {}; }
+let newPlayerCalls = 0;
+async function portrait(id) {
+  if (!id) return null;
+  if (Object.prototype.hasOwnProperty.call(playerCache, id)) return playerCache[id].image_url || null;
+  try {
+    const d = (await api(`/players/${id}`)).data || {};
+    newPlayerCalls++;
+    playerCache[id] = { name: d.name || null, image_url: d.image_url || null };
+    return playerCache[id].image_url || null;
+  } catch (e) {
+    playerCache[id] = { name: null, image_url: null };
+    return null;
+  }
+}
+
 const out = { updated: new Date().toISOString(), matches: {} };
 const report = [];
 for (const [code, fixtures] of Object.entries(byLeague)) {
@@ -166,6 +187,13 @@ for (const [code, fixtures] of Object.entries(byLeague)) {
     };
     const home = side(lu.home), away = side(lu.away);
     if (!home && !away) { report.push(`${f.slug}: empty sheet`); continue; }
+    for (const sd of [home, away]) {
+      if (!sd) continue;
+      for (const pl of (sd.starters || []).concat(sd.subs || [])) {
+        const img = await portrait(pl.id);
+        if (img) pl.image_url = img;
+      }
+    }
     out.matches[f.slug] = { match_id: best.id, kickoff: f.m.utcDate, home, away };
     report.push(`${f.slug}: ok (${bestScore.toFixed(2)}) home ${home ? (home.confirmed ? 'confirmed' : home.lineup_type || 'unconfirmed') : '-'} away ${away ? (away.confirmed ? 'confirmed' : away.lineup_type || 'unconfirmed') : '-'}`);
   }
@@ -175,5 +203,6 @@ console.log(report0.concat(report).join('\n'));
 console.log(`fixtures in window: ${upcoming.length}, written: ${Object.keys(out.matches).length}`);
 if (!DRY) {
   fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
-  console.log('wrote', OUT);
+  fs.writeFileSync(CACHE_FILE, JSON.stringify({ updated: out.updated, players: playerCache }, null, 1));
+  console.log('wrote', OUT, '| new player calls:', newPlayerCalls);
 }
