@@ -13,7 +13,7 @@
     '.mh-team .crest-lg{width:52px;height:52px}' +
     '.kickoff.is-score,.lr-score{font-weight:700;display:inline-flex;align-items:center;gap:5px;direction:rtl}' +
     '.kickoff.is-score i,.lr-score i{font-style:normal;font-weight:400;color:#8a8f84}' +
-    '.kickoff.is-score span,.lr-score span{unicode-bidi:isolate}' +
+    '.kickoff.is-score b,.lr-score b{unicode-bidi:isolate;font-weight:700}' +
     '.kickoff.is-live{color:#c62828}' +
     '.scorers-list{display:flex;flex-direction:column;gap:2px}' +
     '.scorers-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #eceee8}' +
@@ -125,15 +125,19 @@
 
   // home number, dash, away number as separate elements: in the RTL flow the
   // home number lands next to the home team, so no bidi reordering can swap them
+  // home number and away number as separate isolated elements inside the RTL
+  // flow, so the home number always sits next to the home team
   function paintScore(el, m, prefix) {
     el.textContent = '';
     if (prefix) el.appendChild(document.createTextNode(prefix));
-    var h = document.createElement('span');
+    var h = document.createElement('b');
+    h.setAttribute('dir', 'ltr');
     h.className = 'sc-home';
     h.textContent = m.home;
     var d = document.createElement('i');
     d.textContent = '-';
-    var a = document.createElement('span');
+    var a = document.createElement('b');
+    a.setAttribute('dir', 'ltr');
     a.className = 'sc-away';
     a.textContent = m.away;
     el.appendChild(h);
