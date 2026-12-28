@@ -323,13 +323,13 @@
   function stampNote() {
     if (document.getElementById('fd-stamp')) return;
     if (!document.querySelector('a.match[data-home], .live-row')) return;
-    var t = D.updated ? cairoTime(D.updated) : null;
+    var t = D.checked ? cairoTime(D.checked) : null;
     var n = document.createElement('div');
     n.id = 'fd-stamp';
     n.className = 'fd-note';
     n.style.textAlign = 'center';
     n.style.margin = '18px auto 6px';
-    n.textContent = 'النتايج من football-data.org' + (t ? ' — آخر تحديث ' + t + ' بتوقيت القاهرة' : '');
+    n.textContent = 'النتايج من football-data.org' + (t ? ' — آخر فحص للمصدر ' + t + ' بتوقيت القاهرة' : '');
     var main = document.querySelector('main') || document.body;
     main.appendChild(n);
   }
@@ -354,13 +354,20 @@
     }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
 
+  function sbStatus() {
+    return fetch(SB_URL + '/rest/v1/fd_state?id=eq.1&select=fired_at', {
+      cache: 'no-store',
+      headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY }
+    }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  }
+
   function get(path) {
     return fetch(BASE + path, { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; });
   }
 
-  Promise.all([get('/data/fd.json'), get('/data/fd-matches.json'), sbScores()]).then(function (res) {
+  Promise.all([get('/data/fd.json'), get('/data/fd-matches.json'), sbScores(), sbStatus()]).then(function (res) {
     var base = res[0] || {};
     var live = res[1] || {};
     var sb = res[2];
@@ -385,7 +392,8 @@
       names: base.names || {},
       leagues: base.leagues || {},
       matches: matches,
-      updated: updated
+      updated: updated,
+      checked: (res[3] && res[3][0] && res[3][0].fired_at) || null
     };
     if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 1500 });
     else setTimeout(run, 60);
