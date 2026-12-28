@@ -269,3 +269,176 @@ if (!DRY) {
   fs.writeFileSync(CACHE_FILE, JSON.stringify({ updated: out.updated, players: playerCache }, null, 1));
   console.log('wrote', OUT, '| new player calls:', newPlayerCalls);
 }
+
+// ---------------------------------------------------------------- match events
+// Goals, cards and substitutions for matches that are finished or being played.
+// The shape is deliberately blunt, because the app draws it without judging:
+//   * type is one of goal, penalty, own_goal, yellow, red, substitution, so a plain
+//     goal, a penalty and an own goal are three different markers;
+//   * minute and minute_added are separate fields, and display_minute is the ready
+//     string ("45+2"), so nothing has to be recomputed to print it;
+//   * a substitution is one record per change, carrying off and on, and every change
+//     the source stamps with the same minute shares a batch_id and shared_minute, so
+//     five changes at 62 print as one group rather than five separate minutes;
+//   * a red card is a red card: the payload does not say straight red or second
+//     yellow, so neither does this file;
+//   * assists are absent on purpose. The API has no per-goal assist, only per-player
+//     totals on another endpoint, and those are not carried here.
+// A finished match never changes, so an entry already in the file is reused instead
+// of being fetched again: a normal run costs a call or two, not one per fixture.
+const EVENTS_OUT = path.join(DATA, 'match-events.json');
+const EVENTS_WINDOW_MS = 72 * 3600 * 1000;
+
+function slugSides(slug) {
+  const bits = slug.replace(/-\d{4}-\d{2}-\d{2}$/, '').split('-');
+  for (let i = 1; i < bits.length; i++) {
+    const h = bits.slice(0, i).join('-'), a = bits.slice(i).join('-');
+    if (teams[h] && teams[a]) return { home: h, away: a };
+  }
+  return null;
+}
+
+let prevEvents = {};
+try { prevEvents = JSON.parse(fs.readFileSync(EVENTS_OUT, 'utf8')).matches || {}; } catch (e) { prevEvents = {}; }
+
+const eventsOut = { updated: new Date().toISOString(), window_hours: 72, matches: {} };
+const eventsReport = [];
+const recent = [];
+for (const [slug, m] of Object.entries(fd)) {
+  const t = Date.parse(m.utcDate || '');
+  if (!t) continue;
+  if (t < now - EVENTS_WINDOW_MS) continue;   // older than the window: let it drain
+  if (t > now + 3 * 3600 * 1000) continue;    // not kicked off yet
+  const sides = slugSides(slug);
+  if (!sides) continue;
+  recent.push({ slug, m, ...sides, t });
+}
+
+const minuteText = (e) => (e.minute_added ? `${e.minute}+${e.minute_added}` : String(e.minute));
+
+async function person(p) {
+  if (!p || !p.id) return null;
+  const out = { id: p.id, name: p.name || null };
+  if (playerCache[p.id]) playerCache[p.id].seen = eventsOut.updated;
+  const cdn = p.image_url || (playerCache[p.id] && playerCache[p.id].image_url) || null;
+  if (cdn) {
+    const site = await mirrorPortrait(p.id, cdn);
+    if (site) out.image_url = site;
+  }
+  return out;
+}
+
+// One marker per thing that happened, with own goals and penalties split out of goal.
+function eventType(e) {
+  if (e.event_type === 'goal') {
+    if (e.is_own_goal === true) return 'own_goal';
+    if (e.is_penalty === true) return 'penalty';
+    return 'goal';
+  }
+  if (e.event_type === 'yellowcard') return 'yellow';
+  if (e.event_type === 'redcard') return 'red';
+  return e.event_type;
+}
+
+for (const f of recent) {
+  const cached = prevEvents[f.slug];
+  if (cached && cached.status === 'finished' && cached.match_id && Array.isArray(cached.events)) {
+    eventsOut.matches[f.slug] = cached;   // a finished match is settled
+    continue;
+  }
+  const day = f.m.utcDate.slice(0, 10);
+  const hs = teams[f.home].short || teams[f.home].apiName || f.home;
+  const as = teams[f.away].short || teams[f.away].apiName || f.away;
+  let best = null, bestScore = 0;
+  try {
+    const season = (await api(`/leagues/${leagueId[f.m.comp]}/matches`)).data.matches || [];
+    const pool = (await dayMatches(day)).concat(season);
+    for (const s of pool) {
+      if ((s.date || '').slice(0, 10) !== day) continue;
+      const sc = Math.min(score(hs, s.home_team?.name), score(as, s.away_team?.name));
+      if (sc > bestScore) { bestScore = sc; best = s; }
+    }
+  } catch (e) { eventsReport.push(`${f.slug}: lookup ${e.message}`); continue; }
+  if (!best || bestScore < 0.5) { eventsReport.push(`${f.slug}: no match id`); continue; }
+
+  let det, ev;
+  try {
+    det = (await api(`/matches/${best.id}`)).data || {};
+    const status = String(det.status || '').toLowerCase();
+    if (status === 'scheduled' || status === 'postponed' || status === 'cancelled' || status === 'abandoned') {
+      eventsReport.push(`${f.slug}: ${status}, no events`); continue;
+    }
+    ev = ((await api(`/matches/${best.id}/events`)).data || {}).events || [];
+  } catch (e) { eventsReport.push(`${f.slug}: events ${e.message}`); continue; }
+
+  const homeId = det.home_team && det.home_team.id;
+  const awayId = det.away_team && det.away_team.id;
+  const sideOf = (teamId) => (teamId && teamId === homeId ? 'home' : teamId && teamId === awayId ? 'away' : null);
+
+  const subs = ev.filter((e) => e.event_type === 'substitution');
+  // How many changes the source puts on each minute: a batch of two or more shares a
+  // batch_id and is flagged, so the app prints one group instead of repeating a minute.
+  const subMinuteCount = new Map();
+  for (const s of subs) { const k = minuteText(s); subMinuteCount.set(k, (subMinuteCount.get(k) || 0) + 1); }
+
+  const list = [];
+  for (const e of ev) {
+    const base = {
+      type: eventType(e),
+      side: sideOf(e.team_id),
+      team_id: e.team_id || null,
+      minute: e.minute,
+      minute_added: e.minute_added || 0,
+      display_minute: minuteText(e),
+    };
+    if (e.event_type === 'substitution') {
+      const key = minuteText(e);
+      const batchCount = subMinuteCount.get(key) || 1;
+      list.push({
+        ...base,
+        batch_id: `${f.slug}-sub-${key}`,
+        shared_minute: batchCount > 1,
+        batch_count: batchCount,
+        off: await person(e.player),
+        on: await person(e.sub_in_player),
+      });
+    } else if (e.event_type === 'goal') {
+      list.push({
+        ...base,
+        player: await person(e.player),
+        score_home: typeof e.score_home === 'number' ? e.score_home : null,
+        score_away: typeof e.score_away === 'number' ? e.score_away : null,
+      });
+    } else {
+      list.push({ ...base, player: await person(e.player) });
+    }
+  }
+  list.sort((a, b) => (a.minute + a.minute_added / 100) - (b.minute + b.minute_added / 100));
+
+  const entry = {
+    match_id: best.id,
+    kickoff: f.m.utcDate,
+    status: det.status || null,
+    score: { home: det.score_home ?? null, away: det.score_away ?? null },
+    teams: {
+      home: { id: homeId || null, name: (det.home_team && det.home_team.name) || null },
+      away: { id: awayId || null, name: (det.away_team && det.away_team.name) || null },
+    },
+    referee: det.referee || null,
+    stadium: det.stadium || null,
+    round_name: det.round_name || null,
+    events: list,
+  };
+  eventsOut.matches[f.slug] = entry;
+  const byType = {};
+  for (const e of list) byType[e.type] = (byType[e.type] || 0) + 1;
+  eventsReport.push(`${f.slug}: ${entry.status} ${entry.score.home}-${entry.score.away} | ${Object.entries(byType).map(([k, v]) => `${k} ${v}`).join(', ') || 'no events'}`);
+}
+
+console.log('--- match events');
+console.log(eventsReport.join('\n') || 'nothing in the window');
+console.log(`events matches written: ${Object.keys(eventsOut.matches).length}`);
+if (!DRY) {
+  fs.writeFileSync(EVENTS_OUT, JSON.stringify(eventsOut, null, 1));
+  console.log('wrote', EVENTS_OUT);
+}
