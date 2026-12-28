@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:52:47.466Z",
+ "generated_at": "2026-12-28T00:59:36.470Z",
  "season": "2026/27",
  "slug": "estrela",
  "name": "Estrela",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "santa-clara-estrela-2026-12-27",
-   "date": "2026-12-27",
-   "kickoff": "17:30",
-   "kickoff_display": "5:30 م",
-   "home": {
-    "name": "Santa Clara",
-    "name_ar": "سانتا كلارا",
-    "slug": "santa-clara",
-    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
-   },
-   "away": {
-    "name": "Estrela",
-    "name_ar": "إستريلا",
-    "slug": "estrela",
-    "url": "https://khedmetak-eg.github.io/livekora/team/estrela/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estrela.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/santa-clara-estrela-2026-12-27/"
-  }
- ]
+ "next": []
 }
