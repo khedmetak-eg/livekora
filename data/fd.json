@@ -1,1 +1,4078 @@
-{"updated":"2026-12-28T13:28:02.445Z","source":"football-data.org (free tier)","teams":{"arsenal":{"id":57,"crest":"assets/crests/arsenal.png","apiName":"Arsenal FC","short":"Arsenal"},"man-city":{"id":65,"crest":"assets/crests/man-city.png","apiName":"Manchester City FC","short":"Man City"},"liverpool":{"id":64,"crest":"assets/crests/liverpool.png","apiName":"Liverpool FC","short":"Liverpool"},"brentford":{"id":402,"crest":"assets/crests/brentford.png","apiName":"Brentford FC","short":"Brentford"},"aston-villa":{"id":58,"crest":"assets/crests/aston-villa.png","apiName":"Aston Villa FC","short":"Aston Villa"},"newcastle":{"id":67,"crest":"assets/crests/newcastle.png","apiName":"Newcastle United FC","short":"Newcastle"},"chelsea":{"id":61,"crest":"assets/crests/chelsea.png","apiName":"Chelsea FC","short":"Chelsea"},"bournemouth":{"id":1044,"crest":"assets/crests/bournemouth.png","apiName":"AFC Bournemouth","short":"Bournemouth"},"tottenham":{"id":73,"crest":"assets/crests/tottenham.png","apiName":"Tottenham Hotspur FC","short":"Tottenham"},"everton":{"id":62,"crest":"assets/crests/everton.png","apiName":"Everton FC","short":"Everton"},"sunderland":{"id":71,"crest":"assets/crests/sunderland.png","apiName":"Sunderland AFC","short":"Sunderland"},"fulham":{"id":63,"crest":"assets/crests/fulham.png","apiName":"Fulham FC","short":"Fulham"},"crystal-palace":{"id":354,"crest":"assets/crests/crystal-palace.png","apiName":"Crystal Palace FC","short":"Crystal Palace"},"man-united":{"id":66,"crest":"assets/crests/man-united.png","apiName":"Manchester United FC","short":"Man United"},"brighton":{"id":397,"crest":"assets/crests/brighton.png","apiName":"Brighton & Hove Albion FC","short":"Brighton Hove"},"leeds":{"id":341,"crest":"assets/crests/leeds.png","apiName":"Leeds United FC","short":"Leeds United"},"hull":{"id":322,"crest":"assets/crests/hull.png","apiName":"Hull City AFC","short":"Hull City"},"coventry":{"id":1076,"crest":"assets/crests/coventry.png","apiName":"Coventry City FC","short":"Coventry City"},"ipswich":{"id":349,"crest":"assets/crests/ipswich.png","apiName":"Ipswich Town FC","short":"Ipswich Town"},"nottm-forest":{"id":351,"crest":"assets/crests/nottm-forest.png","apiName":"Nottingham Forest FC","short":"Nottingham"},"barcelona":{"id":81,"crest":"assets/crests/barcelona.png","apiName":"FC Barcelona","short":"Barça"},"real-madrid":{"id":86,"crest":"assets/crests/real-madrid.png","apiName":"Real Madrid CF","short":"Real Madrid"},"sevilla":{"id":559,"crest":"assets/crests/sevilla.png","apiName":"Sevilla FC","short":"Sevilla FC"},"villarreal":{"id":94,"crest":"assets/crests/villarreal.png","apiName":"Villarreal CF","short":"Villarreal"},"alaves":{"id":263,"crest":"assets/crests/alaves.png","apiName":"Deportivo Alavés","short":"Alavés"},"santander":{"id":5335,"crest":"assets/crests/santander.png","apiName":"Real Racing Club de Santander","short":"Santander"},"osasuna":{"id":79,"crest":"assets/crests/osasuna.png","apiName":"CA Osasuna","short":"Osasuna"},"valencia":{"id":95,"crest":"assets/crests/valencia.png","apiName":"Valencia CF","short":"Valencia"},"getafe":{"id":82,"crest":"assets/crests/getafe.png","apiName":"Getafe CF","short":"Getafe"},"celta":{"id":558,"crest":"assets/crests/celta.png","apiName":"RC Celta de Vigo","short":"Celta"},"levante":{"id":88,"crest":"assets/crests/levante.png","apiName":"Levante UD","short":"Levante"},"elche":{"id":285,"crest":"assets/crests/elche.png","apiName":"Elche CF","short":"Elche"},"malaga":{"id":84,"crest":"assets/crests/malaga.png","apiName":"Málaga CF","short":"Málaga"},"betis":{"id":90,"crest":"assets/crests/betis.png","apiName":"Real Betis Balompié","short":"Real Betis"},"sociedad":{"id":92,"crest":"assets/crests/sociedad.png","apiName":"Real Sociedad de Fútbol","short":"Real Sociedad"},"vallecano":{"id":87,"crest":"assets/crests/vallecano.png","apiName":"Rayo Vallecano de Madrid","short":"Rayo Vallecano"},"ath-madrid":{"id":78,"crest":"assets/crests/ath-madrid.png","apiName":"Club Atlético de Madrid","short":"Atleti"},"ath-bilbao":{"id":77,"crest":"assets/crests/ath-bilbao.png","apiName":"Athletic Club","short":"Athletic"},"espanol":{"id":80,"crest":"assets/crests/espanol.png","apiName":"RCD Espanyol de Barcelona","short":"Espanyol"},"la-coruna":{"id":560,"crest":"assets/crests/la-coruna.png","apiName":"RC Deportivo La Coruña","short":"Deportivo"},"leverkusen":{"id":3,"crest":"assets/crests/leverkusen.png","apiName":"Bayer 04 Leverkusen","short":"Leverkusen"},"freiburg":{"id":17,"crest":"assets/crests/freiburg.png","apiName":"SC Freiburg","short":"Freiburg"},"dortmund":{"id":4,"crest":"assets/crests/dortmund.png","apiName":"Borussia Dortmund","short":"Dortmund"},"rb-leipzig":{"id":721,"crest":"assets/crests/rb-leipzig.png","apiName":"RB Leipzig","short":"RB Leipzig"},"augsburg":{"id":16,"crest":"assets/crests/augsburg.png","apiName":"FC Augsburg","short":"Augsburg"},"elversberg":{"id":719,"crest":"assets/crests/elversberg.png","apiName":"SV 07 Elversberg","short":"Elversberg"},"hoffenheim":{"id":2,"crest":"assets/crests/hoffenheim.png","apiName":"TSG 1899 Hoffenheim","short":"Hoffenheim"},"werder-bremen":{"id":12,"crest":"assets/crests/werder-bremen.png","apiName":"SV Werder Bremen","short":"Bremen"},"mainz":{"id":15,"crest":"assets/crests/mainz.png","apiName":"1. FSV Mainz 05","short":"Mainz"},"stuttgart":{"id":10,"crest":"assets/crests/stuttgart.png","apiName":"VfB Stuttgart","short":"Stuttgart"},"paderborn":{"id":29,"crest":"assets/crests/paderborn.png","apiName":"SC Paderborn 07","short":"SC Paderborn"},"schalke-04":{"id":6,"crest":"assets/crests/schalke-04.png","apiName":"FC Schalke 04","short":"Schalke"},"union-berlin":{"id":28,"crest":"assets/crests/union-berlin.png","apiName":"1. FC Union Berlin","short":"Union Berlin"},"mgladbach":{"id":18,"crest":"assets/crests/mgladbach.png","apiName":"Borussia Mönchengladbach","short":"M'gladbach"},"bayern-munich":{"id":5,"crest":"assets/crests/bayern-munich.png","apiName":"FC Bayern München","short":"Bayern"},"ein-frankfurt":{"id":19,"crest":"assets/crests/ein-frankfurt.png","apiName":"Eintracht Frankfurt","short":"Frankfurt"},"fc-koln":{"id":1,"crest":"assets/crests/fc-koln.png","apiName":"1. FC Köln","short":"1. FC Köln"},"hamburg":{"id":7,"crest":"assets/crests/hamburg.png","apiName":"Hamburger SV","short":"HSV"},"lazio":{"id":110,"crest":"assets/crests/lazio.png","apiName":"SS Lazio","short":"Lazio"},"inter":{"id":108,"crest":"assets/crests/inter.png","apiName":"FC Internazionale Milano","short":"Inter"},"milan":{"id":98,"crest":"assets/crests/milan.png","apiName":"AC Milan","short":"Milan"},"roma":{"id":100,"crest":"assets/crests/roma.png","apiName":"AS Roma","short":"Roma"},"juventus":{"id":109,"crest":"assets/crests/juventus.png","apiName":"Juventus FC","short":"Juventus"},"frosinone":{"id":470,"crest":"assets/crests/frosinone.png","apiName":"Frosinone Calcio","short":"Frosinone"},"bologna":{"id":103,"crest":"assets/crests/bologna.png","apiName":"Bologna FC 1909","short":"Bologna"},"atalanta":{"id":102,"crest":"assets/crests/atalanta.png","apiName":"Atalanta BC","short":"Atalanta"},"napoli":{"id":113,"crest":"assets/crests/napoli.png","apiName":"SSC Napoli","short":"Napoli"},"torino":{"id":586,"crest":"assets/crests/torino.png","apiName":"Torino FC","short":"Torino"},"monza":{"id":5911,"crest":"assets/crests/monza.png","apiName":"AC Monza","short":"Monza"},"cagliari":{"id":104,"crest":"assets/crests/cagliari.png","apiName":"Cagliari Calcio","short":"Cagliari"},"genoa":{"id":107,"crest":"assets/crests/genoa.png","apiName":"Genoa CFC","short":"Genoa"},"sassuolo":{"id":471,"crest":"assets/crests/sassuolo.png","apiName":"US Sassuolo Calcio","short":"Sassuolo"},"lecce":{"id":5890,"crest":"assets/crests/lecce.png","apiName":"US Lecce","short":"Lecce"},"fiorentina":{"id":99,"crest":"assets/crests/fiorentina.png","apiName":"ACF Fiorentina","short":"Fiorentina"},"udinese":{"id":115,"crest":"assets/crests/udinese.png","apiName":"Udinese Calcio","short":"Udinese"},"venezia":{"id":454,"crest":"assets/crests/venezia.png","apiName":"Venezia FC","short":"Venezia FC"},"parma":{"id":112,"crest":"assets/crests/parma.png","apiName":"Parma Calcio 1913","short":"Parma"},"como":{"id":7397,"crest":"assets/crests/como.png","apiName":"Como 1907","short":"Como 1907"},"marseille":{"id":516,"crest":"assets/crests/marseille.png","apiName":"Olympique de Marseille","short":"Marseille"},"paris-fc":{"id":1045,"crest":"assets/crests/paris-fc.png","apiName":"Paris FC","short":"Paris FC"},"monaco":{"id":548,"crest":"assets/crests/monaco.png","apiName":"AS Monaco FC","short":"Monaco"},"lille":{"id":521,"crest":"assets/crests/lille.png","apiName":"Lille OSC","short":"Lille"},"lorient":{"id":525,"crest":"assets/crests/lorient.png","apiName":"FC Lorient","short":"Lorient"},"brest":{"id":512,"crest":"assets/crests/brest.png","apiName":"Stade Brestois 29","short":"Brest"},"nice":{"id":522,"crest":"assets/crests/nice.png","apiName":"OGC Nice","short":"Nice"},"toulouse":{"id":511,"crest":"assets/crests/toulouse.png","apiName":"Toulouse FC","short":"Toulouse"},"le-mans":{"id":535,"crest":"assets/crests/le-mans.png","apiName":"Le Mans FC","short":"Le Mans"},"troyes":{"id":531,"crest":"assets/crests/troyes.png","apiName":"ES Troyes AC","short":"Troyes"},"strasbourg":{"id":576,"crest":"assets/crests/strasbourg.png","apiName":"RC Strasbourg Alsace","short":"Strasbourg"},"auxerre":{"id":519,"crest":"assets/crests/auxerre.png","apiName":"AJ Auxerre","short":"Auxerre"},"le-havre":{"id":533,"crest":"assets/crests/le-havre.png","apiName":"Le Havre AC","short":"Le Havre"},"lyon":{"id":523,"crest":"assets/crests/lyon.png","apiName":"Olympique Lyonnais","short":"Olympique Lyon"},"lens":{"id":546,"crest":"assets/crests/lens.png","apiName":"Racing Club de Lens","short":"RC Lens"},"angers":{"id":532,"crest":"assets/crests/angers.png","apiName":"Angers SCO","short":"Angers SCO"},"middlesbrough":{"id":343,"crest":"assets/crests/middlesbrough.png","apiName":"Middlesbrough FC","short":"Middlesbrough"},"west-brom":{"id":74,"crest":"assets/crests/west-brom.png","apiName":"West Bromwich Albion FC","short":"West Brom"},"stoke":{"id":70,"crest":"assets/crests/stoke.png","apiName":"Stoke City FC","short":"Stoke"},"southampton":{"id":340,"crest":"assets/crests/southampton.png","apiName":"Southampton FC","short":"Southampton"},"birmingham":{"id":332,"crest":"assets/crests/birmingham.png","apiName":"Birmingham City FC","short":"Birmingham"},"swansea":{"id":72,"crest":"assets/crests/swansea.png","apiName":"Swansea City AFC","short":"Swansea"},"west-ham":{"id":563,"crest":"assets/crests/west-ham.png","apiName":"West Ham United FC","short":"West Ham"},"norwich":{"id":68,"crest":"assets/crests/norwich.png","apiName":"Norwich City FC","short":"Norwich"},"sheffield-united":{"id":356,"crest":"assets/crests/sheffield-united.png","apiName":"Sheffield United FC","short":"Sheffield Utd"},"qpr":{"id":69,"crest":"assets/crests/qpr.png","apiName":"Queens Park Rangers FC","short":"QPR"},"wrexham":{"id":404,"crest":"assets/crests/wrexham.png","apiName":"Wrexham AFC","short":"Wrexham"},"bolton":{"id":60,"crest":"assets/crests/bolton.png","apiName":"Bolton Wanderers FC","short":"Bolton"},"portsmouth":{"id":325,"crest":"assets/crests/portsmouth.png","apiName":"Portsmouth FC","short":"Portsmouth"},"blackburn":{"id":59,"crest":"assets/crests/blackburn.png","apiName":"Blackburn Rovers FC","short":"Blackburn"},"cardiff":{"id":715,"crest":"assets/crests/cardiff.png","apiName":"Cardiff City FC","short":"Cardiff"},"charlton":{"id":348,"crest":"assets/crests/charlton.png","apiName":"Charlton Athletic FC","short":"Charlton"},"millwall":{"id":384,"crest":"assets/crests/millwall.png","apiName":"Millwall FC","short":"Millwall"},"watford":{"id":346,"crest":"assets/crests/watford.png","apiName":"Watford FC","short":"Watford"},"bristol-city":{"id":387,"crest":"assets/crests/bristol-city.png","apiName":"Bristol City FC","short":"Bristol City"},"burnley":{"id":328,"crest":"assets/crests/burnley.png","apiName":"Burnley FC","short":"Burnley"},"lincoln":{"id":1126,"crest":"assets/crests/lincoln.png","apiName":"Lincoln City FC","short":"Lincoln City"},"derby":{"id":342,"crest":"assets/crests/derby.png","apiName":"Derby County FC","short":"Derby County"},"preston":{"id":1081,"crest":"assets/crests/preston.png","apiName":"Preston North End FC","short":"Preston NE"},"paris-sg":{"id":524,"crest":"assets/crests/paris-sg.png","apiName":"Paris Saint-Germain FC","short":"PSG"},"rennes":{"id":529,"crest":"assets/crests/rennes.png","apiName":"Stade Rennais FC 1901","short":"Stade Rennais"},"wolves":{"id":76,"crest":"assets/crests/wolves.png","apiName":"Wolverhampton Wanderers FC","short":"Wolverhampton"},"ajax":{"id":678,"crest":"assets/crests/ajax.png","apiName":"AFC Ajax","short":"Ajax"},"heerenveen":{"id":673,"crest":"assets/crests/heerenveen.png","apiName":"SC Heerenveen","short":"Heerenveen"},"twente":{"id":666,"crest":"assets/crests/twente.png","apiName":"FC Twente '65","short":"Twente"},"feyenoord":{"id":675,"crest":"assets/crests/feyenoord.png","apiName":"Feyenoord Rotterdam","short":"Feyenoord"},"groningen":{"id":677,"crest":"assets/crests/groningen.png","apiName":"FC Groningen","short":"Groningen"},"go-ahead-eagles":{"id":718,"crest":"assets/crests/go-ahead-eagles.png","apiName":"Go Ahead Eagles","short":"Go Ahead"},"excelsior":{"id":670,"crest":"assets/crests/excelsior.png","apiName":"SBV Excelsior","short":"Excelsior"},"cambuur":{"id":1909,"crest":"assets/crests/cambuur.png","apiName":"SC Cambuur-Leeuwarden","short":"Cambuur"},"utrecht":{"id":676,"crest":"assets/crests/utrecht.png","apiName":"FC Utrecht","short":"Utrecht"},"zwolle":{"id":684,"crest":"assets/crests/zwolle.png","apiName":"PEC Zwolle","short":"Zwolle"},"sparta-rotterdam":{"id":6806,"crest":"assets/crests/sparta-rotterdam.png","apiName":"Sparta Rotterdam","short":"Sparta"},"telstar":{"id":1912,"crest":"assets/crests/telstar.png","apiName":"Telstar 1963","short":"Telstar"},"den-haag":{"id":680,"crest":"assets/crests/den-haag.png","apiName":"ADO Den Haag","short":"Den Haag"},"willem-ii":{"id":672,"crest":"assets/crests/willem-ii.png","apiName":"Willem II Tilburg","short":"Willem II"},"psv-eindhoven":{"id":674,"crest":"assets/crests/psv-eindhoven.png","apiName":"PSV","short":"PSV"},"az-alkmaar":{"id":682,"crest":"assets/crests/az-alkmaar.png","apiName":"AZ","short":"AZ"},"for-sittard":{"id":1920,"crest":"assets/crests/for-sittard.png","apiName":"Fortuna Sittard","short":"Sittard"},"porto":{"id":503,"crest":"assets/crests/porto.png","apiName":"FC Porto","short":"Porto"},"santa-clara":{"id":5530,"crest":"assets/crests/santa-clara.png","apiName":"CD Santa Clara","short":"Santa Clara"},"gil-vicente":{"id":5533,"crest":"assets/crests/gil-vicente.png","apiName":"Gil Vicente FC","short":"Gil Vicente"},"arouca":{"id":712,"crest":"assets/crests/arouca.png","apiName":"FC Arouca","short":"Arouca"},"academico-viseu":{"id":5527,"crest":"assets/crests/academico-viseu.png","apiName":"Académico de Viseu FC","short":"Acad. Viseu"},"alverca":{"id":7822,"crest":"assets/crests/alverca.png","apiName":"FC Alverca","short":"Alverca"},"famalicao":{"id":5531,"crest":"assets/crests/famalicao.png","apiName":"FC Famalicão","short":"Famalicão"},"nacional":{"id":5529,"crest":"assets/crests/nacional.png","apiName":"CD Nacional","short":"CD Nacional"},"moreirense":{"id":583,"crest":"assets/crests/moreirense.png","apiName":"Moreirense FC","short":"Moreirense"},"rio-ave":{"id":496,"crest":"assets/crests/rio-ave.png","apiName":"Rio Ave FC","short":"Rio Ave"},"casa-pia":{"id":6618,"crest":"assets/crests/casa-pia.png","apiName":"Casa Pia AC","short":"Casa Pia"},"maritimo":{"id":5575,"crest":"assets/crests/maritimo.png","apiName":"CS Marítimo","short":"Marítimo"},"benfica":{"id":1903,"crest":"assets/crests/benfica.png","apiName":"Sport Lisboa e Benfica","short":"SL Benfica"},"sp-braga":{"id":5613,"crest":"assets/crests/sp-braga.png","apiName":"Sporting Clube de Braga","short":"Braga"},"estoril":{"id":582,"crest":"assets/crests/estoril.png","apiName":"GD Estoril Praia","short":"Estoril Praia"},"nijmegen":{"id":1915,"crest":"assets/crests/nijmegen.png","apiName":"NEC","short":"NEC"},"sp-lisbon":{"id":498,"crest":"assets/crests/sp-lisbon.png","apiName":"Sporting Clube de Portugal","short":"Sporting CP"},"guimaraes":{"id":5543,"crest":"assets/crests/guimaraes.png","apiName":"Vitória SC","short":"Vitória SC"},"estrela":{"id":9136,"crest":"assets/crests/estrela.png","apiName":"CF Estrela da Amadora","short":"Amadora"}},"names":{"arsenal":"arsenal","man city":"man-city","manchester city":"man-city","liverpool":"liverpool","brentford":"brentford","aston villa":"aston-villa","newcastle":"newcastle","newcastle united":"newcastle","chelsea":"chelsea","bournemouth":"bournemouth","tottenham":"tottenham","tottenham hotspur":"tottenham","everton":"everton","sunderland":"sunderland","fulham":"fulham","crystal palace":"crystal-palace","man united":"man-united","manchester united":"man-united","brighton":"brighton","brighton hove":"brighton","brighton and hove albion":"brighton","leeds":"leeds","leeds united":"leeds","hull":"hull","hull city":"hull","coventry":"coventry","coventry city":"coventry","ipswich":"ipswich","ipswich town":"ipswich","nott m forest":"nottm-forest","nottingham":"nottm-forest","nottingham forest":"nottm-forest","barcelona":"barcelona","barca":"barcelona","real madrid":"real-madrid","sevilla":"sevilla","villarreal":"villarreal","alaves":"alaves","deportivo alaves":"alaves","santander":"santander","real racing santander":"santander","osasuna":"osasuna","ca osasuna":"osasuna","valencia":"valencia","getafe":"getafe","celta":"celta","rc celta vigo":"celta","levante":"levante","levante ud":"levante","elche":"elche","malaga":"malaga","betis":"betis","real betis":"betis","real betis balompie":"betis","sociedad":"sociedad","real sociedad":"sociedad","real sociedad futbol":"sociedad","vallecano":"vallecano","rayo vallecano":"vallecano","rayo vallecano madrid":"vallecano","ath madrid":"ath-madrid","atleti":"ath-madrid","atletico madrid":"ath-madrid","ath bilbao":"ath-bilbao","athletic":"ath-bilbao","espanol":"espanol","espanyol":"espanol","rcd espanyol barcelona":"espanol","la coruna":"la-coruna","deportivo":"la-coruna","rc deportivo la coruna":"la-coruna","leverkusen":"leverkusen","bayer 04 leverkusen":"leverkusen","freiburg":"freiburg","dortmund":"dortmund","borussia dortmund":"dortmund","rb leipzig":"rb-leipzig","augsburg":"augsburg","elversberg":"elversberg","07 elversberg":"elversberg","hoffenheim":"hoffenheim","1899 hoffenheim":"hoffenheim","werder bremen":"werder-bremen","bremen":"werder-bremen","mainz":"mainz","1 mainz 05":"mainz","stuttgart":"stuttgart","paderborn":"paderborn","paderborn 07":"paderborn","schalke 04":"schalke-04","schalke":"schalke-04","union berlin":"union-berlin","1 union berlin":"union-berlin","m gladbach":"mgladbach","borussia monchengladbach":"mgladbach","bayern munich":"bayern-munich","bayern":"bayern-munich","bayern munchen":"bayern-munich","ein frankfurt":"ein-frankfurt","frankfurt":"ein-frankfurt","eintracht frankfurt":"ein-frankfurt","koln":"fc-koln","1 koln":"fc-koln","hamburg":"hamburg","hsv":"hamburg","hamburger":"hamburg","lazio":"lazio","inter":"inter","internazionale milano":"inter","milan":"milan","roma":"roma","juventus":"juventus","frosinone":"frosinone","bologna":"bologna","bologna 1909":"bologna","atalanta":"atalanta","atalanta bc":"atalanta","napoli":"napoli","ssc napoli":"napoli","torino":"torino","monza":"monza","cagliari":"cagliari","genoa":"genoa","genoa cfc":"genoa","sassuolo":"sassuolo","lecce":"lecce","fiorentina":"fiorentina","acf fiorentina":"fiorentina","udinese":"udinese","venezia":"venezia","parma":"parma","parma 1913":"parma","como":"como","como 1907":"como","marseille":"marseille","olympique marseille":"marseille","paris":"paris-fc","monaco":"monaco","lille":"lille","lille osc":"lille","lorient":"lorient","brest":"brest","stade brestois 29":"brest","nice":"nice","ogc nice":"nice","toulouse":"toulouse","le mans":"le-mans","troyes":"troyes","es troyes":"troyes","strasbourg":"strasbourg","rc strasbourg alsace":"strasbourg","auxerre":"auxerre","aj auxerre":"auxerre","le havre":"le-havre","lyon":"lyon","olympique lyon":"lyon","olympique lyonnais":"lyon","lens":"lens","rc lens":"lens","racing lens":"lens","angers":"angers","angers sco":"angers","middlesbrough":"middlesbrough","west brom":"west-brom","west bromwich albion":"west-brom","stoke":"stoke","stoke city":"stoke","southampton":"southampton","birmingham":"birmingham","birmingham city":"birmingham","swansea":"swansea","swansea city":"swansea","west ham":"west-ham","west ham united":"west-ham","norwich":"norwich","norwich city":"norwich","sheffield united":"sheffield-united","sheffield utd":"sheffield-united","qpr":"qpr","queens park rangers":"qpr","wrexham":"wrexham","bolton":"bolton","bolton wanderers":"bolton","portsmouth":"portsmouth","blackburn":"blackburn","blackburn rovers":"blackburn","cardiff":"cardiff","cardiff city":"cardiff","charlton":"charlton","charlton athletic":"charlton","millwall":"millwall","watford":"watford","bristol city":"bristol-city","burnley":"burnley","lincoln":"lincoln","lincoln city":"lincoln","derby":"derby","derby county":"derby","preston":"preston","preston ne":"preston","preston north end":"preston","paris sg":"paris-sg","psg":"paris-sg","paris saint germain":"paris-sg","rennes":"rennes","stade rennais":"rennes","stade rennais 1901":"rennes","wolves":"wolves","wolverhampton":"wolves","wolverhampton wanderers":"wolves","ajax":"ajax","heerenveen":"heerenveen","twente":"twente","twente 65":"twente","feyenoord":"feyenoord","feyenoord rotterdam":"feyenoord","groningen":"groningen","go ahead eagles":"go-ahead-eagles","go ahead":"go-ahead-eagles","excelsior":"excelsior","sbv excelsior":"excelsior","cambuur":"cambuur","cambuur leeuwarden":"cambuur","utrecht":"utrecht","zwolle":"zwolle","pec zwolle":"zwolle","sparta rotterdam":"sparta-rotterdam","sparta":"sparta-rotterdam","telstar":"telstar","telstar 1963":"telstar","den haag":"den-haag","ado den haag":"den-haag","willem ii":"willem-ii","willem ii tilburg":"willem-ii","psv eindhoven":"psv-eindhoven","psv":"psv-eindhoven","az alkmaar":"az-alkmaar","az":"az-alkmaar","for sittard":"for-sittard","sittard":"for-sittard","fortuna sittard":"for-sittard","porto":"porto","santa clara":"santa-clara","gil vicente":"gil-vicente","arouca":"arouca","academico viseu":"academico-viseu","acad viseu":"academico-viseu","alverca":"alverca","famalicao":"famalicao","nacional":"nacional","moreirense":"moreirense","rio ave":"rio-ave","casa pia":"casa-pia","maritimo":"maritimo","cs maritimo":"maritimo","benfica":"benfica","sl benfica":"benfica","sport lisboa e benfica":"benfica","sp braga":"sp-braga","braga":"sp-braga","sporting braga":"sp-braga","estoril":"estoril","estoril praia":"estoril","gd estoril praia":"estoril","nijmegen":"nijmegen","nec":"nijmegen","sp lisbon":"sp-lisbon","sporting cp":"sp-lisbon","sporting portugal":"sp-lisbon","guimaraes":"guimaraes","vitoria":"guimaraes","estrela":"estrela","amadora":"estrela","estrela da amadora":"estrela"},"leagues":{"england-premier-league":{"code":"PL","standings":[{"slug":"arsenal","team":"Arsenal","pos":1,"p":17,"w":11,"d":5,"l":1,"gf":29,"ga":15,"pts":38,"form":""},{"slug":"man-city","team":"Man City","pos":2,"p":17,"w":10,"d":4,"l":3,"gf":34,"ga":22,"pts":34,"form":""},{"slug":"brighton","team":"Brighton Hove","pos":3,"p":17,"w":10,"d":3,"l":4,"gf":36,"ga":11,"pts":33,"form":""},{"slug":"liverpool","team":"Liverpool","pos":4,"p":17,"w":8,"d":6,"l":3,"gf":24,"ga":17,"pts":30,"form":""},{"slug":"aston-villa","team":"Aston Villa","pos":5,"p":17,"w":7,"d":7,"l":3,"gf":31,"ga":23,"pts":28,"form":""},{"slug":"leeds","team":"Leeds United","pos":6,"p":17,"w":7,"d":6,"l":4,"gf":22,"ga":14,"pts":27,"form":""},{"slug":"brentford","team":"Brentford","pos":7,"p":17,"w":6,"d":8,"l":3,"gf":29,"ga":17,"pts":26,"form":""},{"slug":"chelsea","team":"Chelsea","pos":8,"p":17,"w":8,"d":2,"l":7,"gf":33,"ga":30,"pts":26,"form":""},{"slug":"hull","team":"Hull City","pos":9,"p":17,"w":6,"d":7,"l":4,"gf":23,"ga":17,"pts":25,"form":""},{"slug":"newcastle","team":"Newcastle","pos":10,"p":17,"w":7,"d":4,"l":6,"gf":26,"ga":23,"pts":25,"form":""},{"slug":"tottenham","team":"Tottenham","pos":11,"p":17,"w":6,"d":5,"l":6,"gf":18,"ga":17,"pts":23,"form":""},{"slug":"bournemouth","team":"Bournemouth","pos":12,"p":17,"w":6,"d":5,"l":6,"gf":22,"ga":23,"pts":23,"form":""},{"slug":"nottm-forest","team":"Nottingham","pos":13,"p":17,"w":4,"d":6,"l":7,"gf":17,"ga":23,"pts":18,"form":""},{"slug":"everton","team":"Everton","pos":14,"p":17,"w":4,"d":6,"l":7,"gf":18,"ga":25,"pts":18,"form":""},{"slug":"sunderland","team":"Sunderland","pos":15,"p":17,"w":4,"d":5,"l":8,"gf":16,"ga":25,"pts":17,"form":""},{"slug":"coventry","team":"Coventry City","pos":16,"p":17,"w":5,"d":1,"l":11,"gf":18,"ga":37,"pts":16,"form":""},{"slug":"man-united","team":"Man United","pos":17,"p":17,"w":3,"d":5,"l":9,"gf":23,"ga":35,"pts":14,"form":""},{"slug":"fulham","team":"Fulham","pos":18,"p":17,"w":2,"d":7,"l":8,"gf":15,"ga":27,"pts":13,"form":""},{"slug":"crystal-palace","team":"Crystal Palace","pos":19,"p":17,"w":3,"d":4,"l":10,"gf":23,"ga":39,"pts":13,"form":""},{"slug":"ipswich","team":"Ipswich Town","pos":20,"p":17,"w":3,"d":4,"l":10,"gf":18,"ga":35,"pts":13,"form":""}],"scorers":[{"player":"Erling Haaland","slug":"man-city","team":"Man City","goals":16,"assists":1,"penalties":1},{"player":"Nicolas Jackson","slug":"aston-villa","team":"Aston Villa","goals":10,"assists":1,"penalties":null},{"player":"Dominic Calvert-Lewin","slug":"leeds","team":"Leeds United","goals":9,"assists":2,"penalties":1},{"player":"João Pedro","slug":"chelsea","team":"Chelsea","goals":8,"assists":3,"penalties":null},{"player":"Harvey Barnes","slug":"newcastle","team":"Newcastle","goals":8,"assists":3,"penalties":1},{"player":"Alysson","slug":"aston-villa","team":"Aston Villa","goals":8,"assists":null,"penalties":null},{"player":"Kai Havertz","slug":"arsenal","team":"Arsenal","goals":7,"assists":1,"penalties":1},{"player":"Thierno Barry","slug":"everton","team":"Everton","goals":7,"assists":2,"penalties":null},{"player":"Alexander Isak","slug":"liverpool","team":"Liverpool","goals":7,"assists":null,"penalties":null},{"player":"Bruno Fernandes","slug":"man-united","team":"Man United","goals":7,"assists":5,"penalties":3}]},"spain-la-liga":{"code":"PD","standings":[{"slug":"barcelona","team":"Barça","pos":1,"p":18,"w":17,"d":0,"l":1,"gf":71,"ga":18,"pts":51,"form":""},{"slug":"real-madrid","team":"Real Madrid","pos":2,"p":18,"w":14,"d":1,"l":3,"gf":47,"ga":14,"pts":43,"form":""},{"slug":"ath-madrid","team":"Atleti","pos":3,"p":18,"w":12,"d":2,"l":4,"gf":39,"ga":22,"pts":38,"form":""},{"slug":"betis","team":"Real Betis","pos":4,"p":17,"w":9,"d":4,"l":4,"gf":29,"ga":25,"pts":31,"form":""},{"slug":"sevilla","team":"Sevilla FC","pos":5,"p":17,"w":8,"d":5,"l":4,"gf":32,"ga":23,"pts":29,"form":""},{"slug":"ath-bilbao","team":"Athletic","pos":6,"p":17,"w":7,"d":6,"l":4,"gf":28,"ga":18,"pts":27,"form":""},{"slug":"villarreal","team":"Villarreal","pos":7,"p":17,"w":8,"d":3,"l":6,"gf":29,"ga":21,"pts":27,"form":""},{"slug":"sociedad","team":"Real Sociedad","pos":8,"p":18,"w":8,"d":1,"l":9,"gf":28,"ga":37,"pts":25,"form":""},{"slug":"alaves","team":"Alavés","pos":9,"p":17,"w":6,"d":6,"l":5,"gf":27,"ga":24,"pts":24,"form":""},{"slug":"espanol","team":"Espanyol","pos":10,"p":17,"w":5,"d":6,"l":6,"gf":19,"ga":17,"pts":21,"form":""},{"slug":"vallecano","team":"Rayo Vallecano","pos":11,"p":17,"w":6,"d":3,"l":8,"gf":21,"ga":32,"pts":21,"form":""},{"slug":"santander","team":"Santander","pos":12,"p":17,"w":6,"d":3,"l":8,"gf":25,"ga":40,"pts":21,"form":""},{"slug":"la-coruna","team":"Deportivo","pos":13,"p":17,"w":4,"d":7,"l":6,"gf":20,"ga":27,"pts":19,"form":""},{"slug":"osasuna","team":"Osasuna","pos":14,"p":17,"w":5,"d":4,"l":8,"gf":17,"ga":32,"pts":19,"form":""},{"slug":"valencia","team":"Valencia","pos":15,"p":17,"w":4,"d":5,"l":8,"gf":15,"ga":25,"pts":17,"form":""},{"slug":"getafe","team":"Getafe","pos":16,"p":17,"w":4,"d":4,"l":9,"gf":9,"ga":26,"pts":16,"form":""},{"slug":"celta","team":"Celta","pos":17,"p":17,"w":2,"d":8,"l":7,"gf":14,"ga":21,"pts":14,"form":""},{"slug":"levante","team":"Levante","pos":18,"p":17,"w":2,"d":7,"l":8,"gf":22,"ga":31,"pts":13,"form":""},{"slug":"elche","team":"Elche","pos":19,"p":17,"w":2,"d":6,"l":9,"gf":17,"ga":28,"pts":12,"form":""},{"slug":"malaga","team":"Málaga","pos":20,"p":17,"w":0,"d":5,"l":12,"gf":15,"ga":43,"pts":5,"form":""}],"scorers":[{"player":"Raphinha","slug":"barcelona","team":"Barça","goals":24,"assists":4,"penalties":5},{"player":"Kylian Mbappé","slug":"real-madrid","team":"Real Madrid","goals":17,"assists":4,"penalties":5},{"player":"Yassir Zabiri","slug":"santander","team":"Santander","goals":13,"assists":null,"penalties":null},{"player":"Lamine Yamal","slug":"barcelona","team":"Barça","goals":12,"assists":11,"penalties":1},{"player":"Fermín López","slug":"barcelona","team":"Barça","goals":10,"assists":6,"penalties":null},{"player":"Ante Budimir","slug":"osasuna","team":"Osasuna","goals":10,"assists":null,"penalties":5},{"player":"Roberto Fernández","slug":"espanol","team":"Espanyol","goals":9,"assists":1,"penalties":null},{"player":"Adrián","slug":"malaga","team":"Málaga","goals":9,"assists":1,"penalties":null},{"player":"Georges Mikautadze","slug":"villarreal","team":"Villarreal","goals":8,"assists":1,"penalties":2},{"player":"Lucas Boyé","slug":"alaves","team":"Alavés","goals":8,"assists":1,"penalties":2}]},"germany-bundesliga":{"code":"BL1","standings":[{"slug":"leverkusen","team":"Leverkusen","pos":1,"p":14,"w":10,"d":1,"l":3,"gf":36,"ga":20,"pts":31,"form":""},{"slug":"freiburg","team":"Freiburg","pos":2,"p":14,"w":9,"d":3,"l":2,"gf":30,"ga":15,"pts":30,"form":""},{"slug":"dortmund","team":"Dortmund","pos":3,"p":14,"w":9,"d":3,"l":2,"gf":23,"ga":13,"pts":30,"form":""},{"slug":"bayern-munich","team":"Bayern","pos":4,"p":14,"w":8,"d":5,"l":1,"gf":34,"ga":13,"pts":29,"form":""},{"slug":"rb-leipzig","team":"RB Leipzig","pos":5,"p":14,"w":8,"d":1,"l":5,"gf":38,"ga":23,"pts":25,"form":""},{"slug":"augsburg","team":"Augsburg","pos":6,"p":14,"w":6,"d":3,"l":5,"gf":34,"ga":27,"pts":21,"form":""},{"slug":"elversberg","team":"Elversberg","pos":7,"p":14,"w":6,"d":2,"l":6,"gf":27,"ga":28,"pts":20,"form":""},{"slug":"ein-frankfurt","team":"Frankfurt","pos":8,"p":14,"w":5,"d":5,"l":4,"gf":23,"ga":29,"pts":20,"form":""},{"slug":"hoffenheim","team":"Hoffenheim","pos":9,"p":14,"w":6,"d":1,"l":7,"gf":25,"ga":25,"pts":19,"form":""},{"slug":"werder-bremen","team":"Bremen","pos":9,"p":14,"w":5,"d":4,"l":5,"gf":25,"ga":25,"pts":19,"form":""},{"slug":"fc-koln","team":"1. FC Köln","pos":11,"p":14,"w":4,"d":5,"l":5,"gf":22,"ga":20,"pts":17,"form":""},{"slug":"mainz","team":"Mainz","pos":12,"p":14,"w":5,"d":2,"l":7,"gf":27,"ga":30,"pts":17,"form":""},{"slug":"stuttgart","team":"Stuttgart","pos":13,"p":14,"w":5,"d":2,"l":7,"gf":22,"ga":25,"pts":17,"form":""},{"slug":"hamburg","team":"HSV","pos":14,"p":14,"w":5,"d":2,"l":7,"gf":14,"ga":29,"pts":17,"form":""},{"slug":"paderborn","team":"SC Paderborn","pos":15,"p":14,"w":3,"d":4,"l":7,"gf":19,"ga":24,"pts":13,"form":""},{"slug":"schalke-04","team":"Schalke","pos":16,"p":14,"w":3,"d":4,"l":7,"gf":11,"ga":22,"pts":13,"form":""},{"slug":"union-berlin","team":"Union Berlin","pos":17,"p":14,"w":1,"d":4,"l":9,"gf":12,"ga":37,"pts":7,"form":""},{"slug":"mgladbach","team":"M'gladbach","pos":18,"p":14,"w":1,"d":3,"l":10,"gf":19,"ga":36,"pts":6,"form":""}],"scorers":[{"player":"Patrik Schick","slug":"leverkusen","team":"Leverkusen","goals":14,"assists":2,"penalties":3},{"player":"Niclas Füllkrug","slug":"werder-bremen","team":"Bremen","goals":11,"assists":1,"penalties":3},{"player":"Phillip Tietz","slug":"mainz","team":"Mainz","goals":9,"assists":null,"penalties":null},{"player":"Younes Ebnoutalib","slug":"ein-frankfurt","team":"Frankfurt","goals":8,"assists":2,"penalties":null},{"player":"Igor Matanovic","slug":"freiburg","team":"Freiburg","goals":8,"assists":1,"penalties":null},{"player":"Michael Gregoritsch","slug":"augsburg","team":"Augsburg","goals":8,"assists":null,"penalties":1},{"player":"Christopher Nkunku","slug":"rb-leipzig","team":"RB Leipzig","goals":8,"assists":3,"penalties":1},{"player":"Michael Olise","slug":"bayern-munich","team":"Bayern","goals":7,"assists":3,"penalties":null},{"player":"Said El Mala","slug":"fc-koln","team":"1. FC Köln","goals":7,"assists":4,"penalties":1},{"player":"Yuito Suzuki","slug":"freiburg","team":"Freiburg","goals":7,"assists":null,"penalties":null}]},"italy-serie-a":{"code":"SA","standings":[{"slug":"lazio","team":"Lazio","pos":1,"p":16,"w":13,"d":3,"l":0,"gf":40,"ga":15,"pts":42,"form":""},{"slug":"inter","team":"Inter","pos":2,"p":16,"w":11,"d":4,"l":1,"gf":48,"ga":25,"pts":37,"form":""},{"slug":"milan","team":"Milan","pos":3,"p":16,"w":10,"d":5,"l":1,"gf":32,"ga":16,"pts":35,"form":""},{"slug":"roma","team":"Roma","pos":4,"p":16,"w":10,"d":3,"l":3,"gf":41,"ga":17,"pts":33,"form":""},{"slug":"como","team":"Como 1907","pos":5,"p":16,"w":10,"d":3,"l":3,"gf":26,"ga":14,"pts":33,"form":""},{"slug":"juventus","team":"Juventus","pos":6,"p":16,"w":8,"d":3,"l":5,"gf":27,"ga":17,"pts":27,"form":""},{"slug":"frosinone","team":"Frosinone","pos":7,"p":16,"w":8,"d":3,"l":5,"gf":37,"ga":32,"pts":27,"form":""},{"slug":"bologna","team":"Bologna","pos":8,"p":16,"w":7,"d":4,"l":5,"gf":22,"ga":18,"pts":25,"form":""},{"slug":"atalanta","team":"Atalanta","pos":9,"p":16,"w":6,"d":5,"l":5,"gf":30,"ga":29,"pts":23,"form":""},{"slug":"napoli","team":"Napoli","pos":10,"p":16,"w":5,"d":6,"l":5,"gf":22,"ga":18,"pts":21,"form":""},{"slug":"torino","team":"Torino","pos":11,"p":16,"w":5,"d":4,"l":7,"gf":22,"ga":25,"pts":19,"form":""},{"slug":"monza","team":"Monza","pos":12,"p":16,"w":6,"d":1,"l":9,"gf":26,"ga":31,"pts":19,"form":""},{"slug":"cagliari","team":"Cagliari","pos":13,"p":16,"w":5,"d":2,"l":9,"gf":11,"ga":22,"pts":17,"form":""},{"slug":"genoa","team":"Genoa","pos":14,"p":16,"w":5,"d":2,"l":9,"gf":15,"ga":27,"pts":17,"form":""},{"slug":"sassuolo","team":"Sassuolo","pos":15,"p":16,"w":4,"d":3,"l":9,"gf":22,"ga":34,"pts":15,"form":""},{"slug":"lecce","team":"Lecce","pos":16,"p":16,"w":4,"d":1,"l":11,"gf":15,"ga":33,"pts":13,"form":""},{"slug":"fiorentina","team":"Fiorentina","pos":17,"p":16,"w":3,"d":3,"l":10,"gf":21,"ga":34,"pts":12,"form":""},{"slug":"udinese","team":"Udinese","pos":18,"p":16,"w":3,"d":3,"l":10,"gf":18,"ga":33,"pts":12,"form":""},{"slug":"venezia","team":"Venezia FC","pos":19,"p":16,"w":3,"d":2,"l":11,"gf":11,"ga":28,"pts":11,"form":""},{"slug":"parma","team":"Parma","pos":20,"p":16,"w":3,"d":2,"l":11,"gf":12,"ga":30,"pts":11,"form":""}],"scorers":[{"player":"Donyell Malen","slug":"roma","team":"Roma","goals":14,"assists":3,"penalties":null},{"player":"Gustavo Varela","slug":"monza","team":"Monza","goals":13,"assists":1,"penalties":3},{"player":"Nikola Krstović","slug":"atalanta","team":"Atalanta","goals":11,"assists":2,"penalties":null},{"player":"Marcus Thuram-Ulien","slug":"inter","team":"Inter","goals":10,"assists":3,"penalties":null},{"player":"Francesco Esposito","slug":"inter","team":"Inter","goals":9,"assists":2,"penalties":null},{"player":"Antonio Raimondo","slug":"frosinone","team":"Frosinone","goals":9,"assists":null,"penalties":1},{"player":"Anastasios Douvikas","slug":"como","team":"Como 1907","goals":7,"assists":1,"penalties":null},{"player":"Mateo Pellegrino","slug":"fiorentina","team":"Fiorentina","goals":7,"assists":null,"penalties":null},{"player":"Lautaro Martínez","slug":"inter","team":"Inter","goals":7,"assists":5,"penalties":null},{"player":"Tijjani Noslin","slug":"lazio","team":"Lazio","goals":7,"assists":5,"penalties":null}]},"france-ligue-1":{"code":"FL1","standings":[{"slug":"paris-sg","team":"PSG","pos":1,"p":14,"w":11,"d":2,"l":1,"gf":31,"ga":12,"pts":35,"form":""},{"slug":"marseille","team":"Marseille","pos":2,"p":14,"w":9,"d":0,"l":5,"gf":29,"ga":18,"pts":27,"form":""},{"slug":"paris-fc","team":"Paris FC","pos":3,"p":14,"w":7,"d":3,"l":4,"gf":21,"ga":13,"pts":24,"form":""},{"slug":"lyon","team":"Olympique Lyon","pos":4,"p":14,"w":7,"d":2,"l":5,"gf":20,"ga":15,"pts":23,"form":""},{"slug":"monaco","team":"Monaco","pos":5,"p":14,"w":6,"d":5,"l":3,"gf":21,"ga":18,"pts":23,"form":""},{"slug":"rennes","team":"Stade Rennais","pos":6,"p":14,"w":7,"d":2,"l":5,"gf":32,"ga":30,"pts":23,"form":""},{"slug":"lille","team":"Lille","pos":7,"p":14,"w":6,"d":4,"l":4,"gf":16,"ga":13,"pts":22,"form":""},{"slug":"lorient","team":"Lorient","pos":8,"p":14,"w":6,"d":4,"l":4,"gf":14,"ga":11,"pts":22,"form":""},{"slug":"brest","team":"Brest","pos":9,"p":14,"w":6,"d":3,"l":5,"gf":23,"ga":17,"pts":21,"form":""},{"slug":"lens","team":"RC Lens","pos":10,"p":14,"w":6,"d":2,"l":6,"gf":25,"ga":20,"pts":20,"form":""},{"slug":"nice","team":"Nice","pos":11,"p":14,"w":6,"d":2,"l":6,"gf":22,"ga":19,"pts":20,"form":""},{"slug":"toulouse","team":"Toulouse","pos":12,"p":14,"w":4,"d":6,"l":4,"gf":20,"ga":20,"pts":18,"form":""},{"slug":"le-mans","team":"Le Mans","pos":13,"p":14,"w":3,"d":6,"l":5,"gf":17,"ga":24,"pts":15,"form":""},{"slug":"troyes","team":"Troyes","pos":14,"p":14,"w":4,"d":2,"l":8,"gf":13,"ga":24,"pts":14,"form":""},{"slug":"strasbourg","team":"Strasbourg","pos":15,"p":14,"w":4,"d":1,"l":9,"gf":21,"ga":27,"pts":13,"form":""},{"slug":"auxerre","team":"Auxerre","pos":16,"p":14,"w":3,"d":4,"l":7,"gf":16,"ga":29,"pts":13,"form":""},{"slug":"angers","team":"Angers SCO","pos":17,"p":14,"w":3,"d":2,"l":9,"gf":13,"ga":30,"pts":11,"form":""},{"slug":"le-havre","team":"Le Havre","pos":18,"p":14,"w":2,"d":2,"l":10,"gf":14,"ga":28,"pts":8,"form":""}],"scorers":[{"player":"Esteban Lepaul","slug":"rennes","team":"Stade Rennais","goals":12,"assists":2,"penalties":5},{"player":"Amine Gouiri","slug":"marseille","team":"Marseille","goals":11,"assists":4,"penalties":2},{"player":"Lassine Sinayoko","slug":"paris-fc","team":"Paris FC","goals":9,"assists":5,"penalties":3},{"player":"Sepe Elye Wahi","slug":"nice","team":"Nice","goals":9,"assists":2,"penalties":2},{"player":"Cameron Archer","slug":"auxerre","team":"Auxerre","goals":7,"assists":null,"penalties":null},{"player":"Boulaye Dia","slug":"rennes","team":"Stade Rennais","goals":7,"assists":null,"penalties":1},{"player":"Louis Mafouta","slug":"le-mans","team":"Le Mans","goals":6,"assists":null,"penalties":1},{"player":"Ferrán Torres","slug":"paris-sg","team":"PSG","goals":6,"assists":2,"penalties":null},{"player":"Amine El Ouazzani","slug":"angers","team":"Angers SCO","goals":6,"assists":1,"penalties":1},{"player":"Ludovic Ajorque","slug":"brest","team":"Brest","goals":6,"assists":2,"penalties":1}]},"england-championship":{"code":"ELC","standings":[{"slug":"middlesbrough","team":"Middlesbrough","pos":1,"p":23,"w":13,"d":6,"l":4,"gf":41,"ga":25,"pts":45,"form":""},{"slug":"wolves","team":"Wolverhampton","pos":2,"p":23,"w":12,"d":7,"l":4,"gf":40,"ga":26,"pts":43,"form":""},{"slug":"west-brom","team":"West Brom","pos":3,"p":23,"w":12,"d":7,"l":4,"gf":34,"ga":20,"pts":43,"form":""},{"slug":"stoke","team":"Stoke","pos":4,"p":23,"w":13,"d":3,"l":7,"gf":33,"ga":27,"pts":42,"form":""},{"slug":"birmingham","team":"Birmingham","pos":5,"p":23,"w":11,"d":6,"l":6,"gf":39,"ga":26,"pts":39,"form":""},{"slug":"swansea","team":"Swansea","pos":6,"p":23,"w":10,"d":6,"l":7,"gf":37,"ga":30,"pts":36,"form":""},{"slug":"west-ham","team":"West Ham","pos":7,"p":23,"w":9,"d":8,"l":6,"gf":45,"ga":29,"pts":35,"form":""},{"slug":"southampton","team":"Southampton","pos":8,"p":23,"w":11,"d":6,"l":6,"gf":41,"ga":29,"pts":35,"form":""},{"slug":"sheffield-united","team":"Sheffield Utd","pos":9,"p":23,"w":9,"d":8,"l":6,"gf":34,"ga":26,"pts":35,"form":""},{"slug":"wrexham","team":"Wrexham","pos":10,"p":23,"w":9,"d":8,"l":6,"gf":28,"ga":25,"pts":35,"form":""},{"slug":"norwich","team":"Norwich","pos":11,"p":23,"w":9,"d":6,"l":8,"gf":45,"ga":34,"pts":33,"form":""},{"slug":"qpr","team":"QPR","pos":12,"p":23,"w":8,"d":9,"l":6,"gf":32,"ga":27,"pts":33,"form":""},{"slug":"bolton","team":"Bolton","pos":13,"p":23,"w":10,"d":3,"l":10,"gf":36,"ga":41,"pts":33,"form":""},{"slug":"portsmouth","team":"Portsmouth","pos":14,"p":23,"w":8,"d":6,"l":9,"gf":27,"ga":28,"pts":30,"form":""},{"slug":"blackburn","team":"Blackburn","pos":15,"p":23,"w":8,"d":5,"l":10,"gf":31,"ga":36,"pts":29,"form":""},{"slug":"cardiff","team":"Cardiff","pos":16,"p":23,"w":7,"d":7,"l":9,"gf":40,"ga":42,"pts":28,"form":""},{"slug":"charlton","team":"Charlton","pos":17,"p":23,"w":7,"d":7,"l":9,"gf":24,"ga":32,"pts":28,"form":""},{"slug":"millwall","team":"Millwall","pos":18,"p":23,"w":7,"d":6,"l":10,"gf":31,"ga":36,"pts":27,"form":""},{"slug":"lincoln","team":"Lincoln City","pos":19,"p":23,"w":5,"d":7,"l":11,"gf":22,"ga":37,"pts":22,"form":""},{"slug":"watford","team":"Watford","pos":20,"p":23,"w":5,"d":6,"l":12,"gf":26,"ga":42,"pts":21,"form":""},{"slug":"derby","team":"Derby County","pos":21,"p":23,"w":4,"d":8,"l":11,"gf":21,"ga":38,"pts":20,"form":""},{"slug":"bristol-city","team":"Bristol City","pos":22,"p":23,"w":5,"d":5,"l":13,"gf":21,"ga":42,"pts":20,"form":""},{"slug":"burnley","team":"Burnley","pos":23,"p":23,"w":2,"d":11,"l":10,"gf":31,"ga":45,"pts":17,"form":""},{"slug":"preston","team":"Preston NE","pos":24,"p":23,"w":3,"d":7,"l":13,"gf":23,"ga":39,"pts":16,"form":""}],"scorers":[{"player":"William Lankshear","slug":"middlesbrough","team":"Middlesbrough","goals":16,"assists":null,"penalties":null},{"player":"Jack Moylan","slug":"cardiff","team":"Cardiff","goals":16,"assists":3,"penalties":4},{"player":"Andri Guðjohnsen","slug":"blackburn","team":"Blackburn","goals":11,"assists":1,"penalties":null},{"player":"Cyle Larin","slug":"southampton","team":"Southampton","goals":11,"assists":1,"penalties":1},{"player":"Adam Armstrong","slug":"wolves","team":"Wolverhampton","goals":9,"assists":1,"penalties":null},{"player":"August Priske","slug":"birmingham","team":"Birmingham","goals":9,"assists":1,"penalties":1},{"player":"Yousef Salech","slug":"cardiff","team":"Cardiff","goals":8,"assists":2,"penalties":null},{"player":"Fer López","slug":"wolves","team":"Wolverhampton","goals":8,"assists":3,"penalties":null},{"player":"Konstantinos Mavropanos","slug":"west-ham","team":"West Ham","goals":8,"assists":null,"penalties":null},{"player":"Sam Dalby","slug":"bolton","team":"Bolton","goals":7,"assists":null,"penalties":null}]},"netherlands-eredivisie":{"code":"DED","standings":[{"slug":"psv-eindhoven","team":"PSV","pos":1,"p":17,"w":13,"d":2,"l":2,"gf":55,"ga":18,"pts":41,"form":""},{"slug":"ajax","team":"Ajax","pos":2,"p":17,"w":10,"d":6,"l":1,"gf":42,"ga":17,"pts":36,"form":""},{"slug":"heerenveen","team":"Heerenveen","pos":3,"p":17,"w":10,"d":4,"l":3,"gf":34,"ga":19,"pts":34,"form":""},{"slug":"twente","team":"Twente","pos":4,"p":16,"w":10,"d":3,"l":3,"gf":39,"ga":17,"pts":33,"form":""},{"slug":"az-alkmaar","team":"AZ","pos":5,"p":17,"w":9,"d":3,"l":5,"gf":34,"ga":22,"pts":30,"form":""},{"slug":"feyenoord","team":"Feyenoord","pos":6,"p":17,"w":7,"d":5,"l":5,"gf":45,"ga":32,"pts":26,"form":""},{"slug":"for-sittard","team":"Sittard","pos":7,"p":17,"w":6,"d":6,"l":5,"gf":23,"ga":25,"pts":24,"form":""},{"slug":"nijmegen","team":"NEC","pos":8,"p":17,"w":6,"d":5,"l":6,"gf":28,"ga":26,"pts":23,"form":""},{"slug":"groningen","team":"Groningen","pos":9,"p":17,"w":6,"d":5,"l":6,"gf":40,"ga":39,"pts":23,"form":""},{"slug":"go-ahead-eagles","team":"Go Ahead","pos":10,"p":17,"w":5,"d":6,"l":6,"gf":27,"ga":37,"pts":21,"form":""},{"slug":"excelsior","team":"Excelsior","pos":11,"p":16,"w":6,"d":2,"l":8,"gf":23,"ga":34,"pts":20,"form":""},{"slug":"cambuur","team":"Cambuur","pos":12,"p":17,"w":5,"d":4,"l":8,"gf":33,"ga":37,"pts":19,"form":""},{"slug":"utrecht","team":"Utrecht","pos":13,"p":17,"w":5,"d":4,"l":8,"gf":28,"ga":44,"pts":19,"form":""},{"slug":"zwolle","team":"Zwolle","pos":14,"p":17,"w":4,"d":5,"l":8,"gf":17,"ga":29,"pts":17,"form":""},{"slug":"sparta-rotterdam","team":"Sparta","pos":15,"p":16,"w":4,"d":4,"l":8,"gf":26,"ga":40,"pts":16,"form":""},{"slug":"telstar","team":"Telstar","pos":16,"p":17,"w":3,"d":5,"l":9,"gf":23,"ga":34,"pts":14,"form":""},{"slug":"den-haag","team":"Den Haag","pos":17,"p":16,"w":2,"d":4,"l":10,"gf":19,"ga":35,"pts":10,"form":""},{"slug":"willem-ii","team":"Willem II","pos":18,"p":17,"w":1,"d":5,"l":11,"gf":14,"ga":45,"pts":8,"form":""}],"scorers":[{"player":"Thom van Bergen","slug":"groningen","team":"Groningen","goals":13,"assists":5,"penalties":1},{"player":"Brynjolfur Darri Willumsson","slug":"groningen","team":"Groningen","goals":12,"assists":1,"penalties":null},{"player":"Milan Zonneveld","slug":"sparta-rotterdam","team":"Sparta","goals":10,"assists":2,"penalties":1},{"player":"Sven Mijnans","slug":"psv-eindhoven","team":"PSV","goals":10,"assists":4,"penalties":null},{"player":"Søren Tengstedt","slug":"go-ahead-eagles","team":"Go Ahead","goals":9,"assists":3,"penalties":null},{"player":"Julian Brandt","slug":"ajax","team":"Ajax","goals":9,"assists":3,"penalties":null},{"player":"Toluwalas Arokodare","slug":"ajax","team":"Ajax","goals":9,"assists":1,"penalties":null},{"player":"Wout Weghorst","slug":"twente","team":"Twente","goals":9,"assists":3,"penalties":3},{"player":"Mexx Meerdink","slug":"az-alkmaar","team":"AZ","goals":8,"assists":3,"penalties":2},{"player":"Artem Stepanov","slug":"utrecht","team":"Utrecht","goals":8,"assists":null,"penalties":1}]},"portugal-primeira-liga":{"code":"PPL","standings":[{"slug":"porto","team":"Porto","pos":1,"p":15,"w":14,"d":1,"l":0,"gf":38,"ga":12,"pts":43,"form":""},{"slug":"benfica","team":"SL Benfica","pos":2,"p":15,"w":13,"d":1,"l":1,"gf":46,"ga":14,"pts":40,"form":""},{"slug":"sp-lisbon","team":"Sporting CP","pos":3,"p":15,"w":10,"d":3,"l":2,"gf":34,"ga":16,"pts":33,"form":""},{"slug":"santa-clara","team":"Santa Clara","pos":4,"p":16,"w":8,"d":5,"l":3,"gf":25,"ga":13,"pts":29,"form":""},{"slug":"sp-braga","team":"Braga","pos":5,"p":15,"w":7,"d":3,"l":5,"gf":22,"ga":19,"pts":24,"form":""},{"slug":"gil-vicente","team":"Gil Vicente","pos":6,"p":15,"w":7,"d":3,"l":5,"gf":15,"ga":14,"pts":24,"form":""},{"slug":"arouca","team":"Arouca","pos":7,"p":15,"w":6,"d":5,"l":4,"gf":17,"ga":13,"pts":23,"form":""},{"slug":"academico-viseu","team":"Acad. Viseu","pos":8,"p":15,"w":6,"d":3,"l":6,"gf":20,"ga":22,"pts":21,"form":""},{"slug":"alverca","team":"Alverca","pos":9,"p":15,"w":5,"d":3,"l":7,"gf":21,"ga":21,"pts":18,"form":""},{"slug":"famalicao","team":"Famalicão","pos":10,"p":15,"w":4,"d":5,"l":6,"gf":23,"ga":25,"pts":17,"form":""},{"slug":"nacional","team":"CD Nacional","pos":11,"p":15,"w":5,"d":2,"l":8,"gf":15,"ga":25,"pts":17,"form":""},{"slug":"moreirense","team":"Moreirense","pos":12,"p":15,"w":4,"d":4,"l":7,"gf":18,"ga":27,"pts":16,"form":""},{"slug":"guimaraes","team":"Vitória SC","pos":13,"p":15,"w":3,"d":6,"l":6,"gf":15,"ga":15,"pts":15,"form":""},{"slug":"estrela","team":"Amadora","pos":14,"p":16,"w":3,"d":6,"l":7,"gf":22,"ga":31,"pts":15,"form":""},{"slug":"rio-ave","team":"Rio Ave","pos":15,"p":15,"w":3,"d":3,"l":9,"gf":15,"ga":32,"pts":12,"form":""},{"slug":"casa-pia","team":"Casa Pia","pos":16,"p":15,"w":2,"d":5,"l":8,"gf":10,"ga":25,"pts":11,"form":""},{"slug":"maritimo","team":"Marítimo","pos":17,"p":14,"w":2,"d":3,"l":9,"gf":14,"ga":29,"pts":9,"form":""},{"slug":"estoril","team":"Estoril Praia","pos":18,"p":14,"w":1,"d":3,"l":10,"gf":9,"ga":26,"pts":6,"form":""}],"scorers":[{"player":"Vangelis Pavlidis","slug":"benfica","team":"SL Benfica","goals":18,"assists":5,"penalties":6},{"player":"Luis Suárez","slug":"sp-lisbon","team":"Sporting CP","goals":9,"assists":2,"penalties":2},{"player":"Georgios Koutsias","slug":"famalicao","team":"Famalicão","goals":8,"assists":null,"penalties":2},{"player":"Barbero","slug":"arouca","team":"Arouca","goals":8,"assists":null,"penalties":3},{"player":"Gianluca Prestianni","slug":"benfica","team":"SL Benfica","goals":8,"assists":4,"penalties":null},{"player":"Borja Sainz","slug":"porto","team":"Porto","goals":8,"assists":2,"penalties":null},{"player":"Gabriel Veiga","slug":"porto","team":"Porto","goals":7,"assists":5,"penalties":1},{"player":"Pau Victor Delgado","slug":"sp-braga","team":"Braga","goals":7,"assists":2,"penalties":1},{"player":"Rodrigo Zalazar","slug":"sp-lisbon","team":"Sporting CP","goals":6,"assists":2,"penalties":null},{"player":"Leandro Antonetti","slug":"estrela","team":"Amadora","goals":6,"assists":1,"penalties":null}]}}}
+{
+ "updated": "2026-12-28T13:28:02.445Z",
+ "source": "football-data.org (free tier)",
+ "teams": {
+  "arsenal": {
+   "id": 57,
+   "crest": "assets/crests/arsenal.png",
+   "apiName": "Arsenal FC",
+   "short": "Arsenal",
+   "name_ar": "أرسنال"
+  },
+  "man-city": {
+   "id": 65,
+   "crest": "assets/crests/man-city.png",
+   "apiName": "Manchester City FC",
+   "short": "Man City",
+   "name_ar": "مانشستر سيتي"
+  },
+  "liverpool": {
+   "id": 64,
+   "crest": "assets/crests/liverpool.png",
+   "apiName": "Liverpool FC",
+   "short": "Liverpool",
+   "name_ar": "ليفربول"
+  },
+  "brentford": {
+   "id": 402,
+   "crest": "assets/crests/brentford.png",
+   "apiName": "Brentford FC",
+   "short": "Brentford",
+   "name_ar": "برينتفورد"
+  },
+  "aston-villa": {
+   "id": 58,
+   "crest": "assets/crests/aston-villa.png",
+   "apiName": "Aston Villa FC",
+   "short": "Aston Villa",
+   "name_ar": "أستون فيلا"
+  },
+  "newcastle": {
+   "id": 67,
+   "crest": "assets/crests/newcastle.png",
+   "apiName": "Newcastle United FC",
+   "short": "Newcastle",
+   "name_ar": "نيوكاسل يونايتد"
+  },
+  "chelsea": {
+   "id": 61,
+   "crest": "assets/crests/chelsea.png",
+   "apiName": "Chelsea FC",
+   "short": "Chelsea",
+   "name_ar": "تشيلسي"
+  },
+  "bournemouth": {
+   "id": 1044,
+   "crest": "assets/crests/bournemouth.png",
+   "apiName": "AFC Bournemouth",
+   "short": "Bournemouth",
+   "name_ar": "بورنموث"
+  },
+  "tottenham": {
+   "id": 73,
+   "crest": "assets/crests/tottenham.png",
+   "apiName": "Tottenham Hotspur FC",
+   "short": "Tottenham",
+   "name_ar": "توتنهام"
+  },
+  "everton": {
+   "id": 62,
+   "crest": "assets/crests/everton.png",
+   "apiName": "Everton FC",
+   "short": "Everton",
+   "name_ar": "إيفرتون"
+  },
+  "sunderland": {
+   "id": 71,
+   "crest": "assets/crests/sunderland.png",
+   "apiName": "Sunderland AFC",
+   "short": "Sunderland",
+   "name_ar": "سندرلاند"
+  },
+  "fulham": {
+   "id": 63,
+   "crest": "assets/crests/fulham.png",
+   "apiName": "Fulham FC",
+   "short": "Fulham",
+   "name_ar": "فولهام"
+  },
+  "crystal-palace": {
+   "id": 354,
+   "crest": "assets/crests/crystal-palace.png",
+   "apiName": "Crystal Palace FC",
+   "short": "Crystal Palace",
+   "name_ar": "كريستال بالاس"
+  },
+  "man-united": {
+   "id": 66,
+   "crest": "assets/crests/man-united.png",
+   "apiName": "Manchester United FC",
+   "short": "Man United",
+   "name_ar": "مانشستر يونايتد"
+  },
+  "brighton": {
+   "id": 397,
+   "crest": "assets/crests/brighton.png",
+   "apiName": "Brighton & Hove Albion FC",
+   "short": "Brighton Hove"
+  },
+  "leeds": {
+   "id": 341,
+   "crest": "assets/crests/leeds.png",
+   "apiName": "Leeds United FC",
+   "short": "Leeds United",
+   "name_ar": "ليدز يونايتد"
+  },
+  "hull": {
+   "id": 322,
+   "crest": "assets/crests/hull.png",
+   "apiName": "Hull City AFC",
+   "short": "Hull City"
+  },
+  "coventry": {
+   "id": 1076,
+   "crest": "assets/crests/coventry.png",
+   "apiName": "Coventry City FC",
+   "short": "Coventry City"
+  },
+  "ipswich": {
+   "id": 349,
+   "crest": "assets/crests/ipswich.png",
+   "apiName": "Ipswich Town FC",
+   "short": "Ipswich Town"
+  },
+  "nottm-forest": {
+   "id": 351,
+   "crest": "assets/crests/nottm-forest.png",
+   "apiName": "Nottingham Forest FC",
+   "short": "Nottingham"
+  },
+  "barcelona": {
+   "id": 81,
+   "crest": "assets/crests/barcelona.png",
+   "apiName": "FC Barcelona",
+   "short": "Barça",
+   "name_ar": "برشلونة"
+  },
+  "real-madrid": {
+   "id": 86,
+   "crest": "assets/crests/real-madrid.png",
+   "apiName": "Real Madrid CF",
+   "short": "Real Madrid",
+   "name_ar": "ريال مدريد"
+  },
+  "sevilla": {
+   "id": 559,
+   "crest": "assets/crests/sevilla.png",
+   "apiName": "Sevilla FC",
+   "short": "Sevilla FC",
+   "name_ar": "إشبيلية"
+  },
+  "villarreal": {
+   "id": 94,
+   "crest": "assets/crests/villarreal.png",
+   "apiName": "Villarreal CF",
+   "short": "Villarreal",
+   "name_ar": "فياريال"
+  },
+  "alaves": {
+   "id": 263,
+   "crest": "assets/crests/alaves.png",
+   "apiName": "Deportivo Alavés",
+   "short": "Alavés",
+   "name_ar": "ألافيس"
+  },
+  "santander": {
+   "id": 5335,
+   "crest": "assets/crests/santander.png",
+   "apiName": "Real Racing Club de Santander",
+   "short": "Santander",
+   "name_ar": "راسينغ سانتاندير"
+  },
+  "osasuna": {
+   "id": 79,
+   "crest": "assets/crests/osasuna.png",
+   "apiName": "CA Osasuna",
+   "short": "Osasuna",
+   "name_ar": "أوساسونا"
+  },
+  "valencia": {
+   "id": 95,
+   "crest": "assets/crests/valencia.png",
+   "apiName": "Valencia CF",
+   "short": "Valencia",
+   "name_ar": "فالنسيا"
+  },
+  "getafe": {
+   "id": 82,
+   "crest": "assets/crests/getafe.png",
+   "apiName": "Getafe CF",
+   "short": "Getafe",
+   "name_ar": "خيتافي"
+  },
+  "celta": {
+   "id": 558,
+   "crest": "assets/crests/celta.png",
+   "apiName": "RC Celta de Vigo",
+   "short": "Celta",
+   "name_ar": "سيلتا فيغو"
+  },
+  "levante": {
+   "id": 88,
+   "crest": "assets/crests/levante.png",
+   "apiName": "Levante UD",
+   "short": "Levante",
+   "name_ar": "ليفانتي"
+  },
+  "elche": {
+   "id": 285,
+   "crest": "assets/crests/elche.png",
+   "apiName": "Elche CF",
+   "short": "Elche",
+   "name_ar": "إلتشي"
+  },
+  "malaga": {
+   "id": 84,
+   "crest": "assets/crests/malaga.png",
+   "apiName": "Málaga CF",
+   "short": "Málaga",
+   "name_ar": "مالقا"
+  },
+  "betis": {
+   "id": 90,
+   "crest": "assets/crests/betis.png",
+   "apiName": "Real Betis Balompié",
+   "short": "Real Betis"
+  },
+  "sociedad": {
+   "id": 92,
+   "crest": "assets/crests/sociedad.png",
+   "apiName": "Real Sociedad de Fútbol",
+   "short": "Real Sociedad"
+  },
+  "vallecano": {
+   "id": 87,
+   "crest": "assets/crests/vallecano.png",
+   "apiName": "Rayo Vallecano de Madrid",
+   "short": "Rayo Vallecano"
+  },
+  "ath-madrid": {
+   "id": 78,
+   "crest": "assets/crests/ath-madrid.png",
+   "apiName": "Club Atlético de Madrid",
+   "short": "Atleti"
+  },
+  "ath-bilbao": {
+   "id": 77,
+   "crest": "assets/crests/ath-bilbao.png",
+   "apiName": "Athletic Club",
+   "short": "Athletic"
+  },
+  "espanol": {
+   "id": 80,
+   "crest": "assets/crests/espanol.png",
+   "apiName": "RCD Espanyol de Barcelona",
+   "short": "Espanyol",
+   "name_ar": "إسبانيول"
+  },
+  "la-coruna": {
+   "id": 560,
+   "crest": "assets/crests/la-coruna.png",
+   "apiName": "RC Deportivo La Coruña",
+   "short": "Deportivo"
+  },
+  "leverkusen": {
+   "id": 3,
+   "crest": "assets/crests/leverkusen.png",
+   "apiName": "Bayer 04 Leverkusen",
+   "short": "Leverkusen",
+   "name_ar": "باير ليفركوزن"
+  },
+  "freiburg": {
+   "id": 17,
+   "crest": "assets/crests/freiburg.png",
+   "apiName": "SC Freiburg",
+   "short": "Freiburg",
+   "name_ar": "فرايبورغ"
+  },
+  "dortmund": {
+   "id": 4,
+   "crest": "assets/crests/dortmund.png",
+   "apiName": "Borussia Dortmund",
+   "short": "Dortmund",
+   "name_ar": "بوروسيا دورتموند"
+  },
+  "rb-leipzig": {
+   "id": 721,
+   "crest": "assets/crests/rb-leipzig.png",
+   "apiName": "RB Leipzig",
+   "short": "RB Leipzig",
+   "name_ar": "لايبزيغ"
+  },
+  "augsburg": {
+   "id": 16,
+   "crest": "assets/crests/augsburg.png",
+   "apiName": "FC Augsburg",
+   "short": "Augsburg",
+   "name_ar": "أوغسبورغ"
+  },
+  "elversberg": {
+   "id": 719,
+   "crest": "assets/crests/elversberg.png",
+   "apiName": "SV 07 Elversberg",
+   "short": "Elversberg",
+   "name_ar": "إلفرسبيرغ"
+  },
+  "hoffenheim": {
+   "id": 2,
+   "crest": "assets/crests/hoffenheim.png",
+   "apiName": "TSG 1899 Hoffenheim",
+   "short": "Hoffenheim",
+   "name_ar": "هوفنهايم"
+  },
+  "werder-bremen": {
+   "id": 12,
+   "crest": "assets/crests/werder-bremen.png",
+   "apiName": "SV Werder Bremen",
+   "short": "Bremen",
+   "name_ar": "فيردر بريمن"
+  },
+  "mainz": {
+   "id": 15,
+   "crest": "assets/crests/mainz.png",
+   "apiName": "1. FSV Mainz 05",
+   "short": "Mainz",
+   "name_ar": "ماينز"
+  },
+  "stuttgart": {
+   "id": 10,
+   "crest": "assets/crests/stuttgart.png",
+   "apiName": "VfB Stuttgart",
+   "short": "Stuttgart",
+   "name_ar": "شتوتغارت"
+  },
+  "paderborn": {
+   "id": 29,
+   "crest": "assets/crests/paderborn.png",
+   "apiName": "SC Paderborn 07",
+   "short": "SC Paderborn",
+   "name_ar": "بادربورن"
+  },
+  "schalke-04": {
+   "id": 6,
+   "crest": "assets/crests/schalke-04.png",
+   "apiName": "FC Schalke 04",
+   "short": "Schalke",
+   "name_ar": "شالكه"
+  },
+  "union-berlin": {
+   "id": 28,
+   "crest": "assets/crests/union-berlin.png",
+   "apiName": "1. FC Union Berlin",
+   "short": "Union Berlin",
+   "name_ar": "يونيون برلين"
+  },
+  "mgladbach": {
+   "id": 18,
+   "crest": "assets/crests/mgladbach.png",
+   "apiName": "Borussia Mönchengladbach",
+   "short": "M'gladbach",
+   "name_ar": "بوروسيا مونشنغلادباخ"
+  },
+  "bayern-munich": {
+   "id": 5,
+   "crest": "assets/crests/bayern-munich.png",
+   "apiName": "FC Bayern München",
+   "short": "Bayern",
+   "name_ar": "بايرن ميونخ"
+  },
+  "ein-frankfurt": {
+   "id": 19,
+   "crest": "assets/crests/ein-frankfurt.png",
+   "apiName": "Eintracht Frankfurt",
+   "short": "Frankfurt",
+   "name_ar": "أينتراخت فرانكفورت"
+  },
+  "fc-koln": {
+   "id": 1,
+   "crest": "assets/crests/fc-koln.png",
+   "apiName": "1. FC Köln",
+   "short": "1. FC Köln",
+   "name_ar": "كولن"
+  },
+  "hamburg": {
+   "id": 7,
+   "crest": "assets/crests/hamburg.png",
+   "apiName": "Hamburger SV",
+   "short": "HSV",
+   "name_ar": "هامبورغ"
+  },
+  "lazio": {
+   "id": 110,
+   "crest": "assets/crests/lazio.png",
+   "apiName": "SS Lazio",
+   "short": "Lazio",
+   "name_ar": "لاتسيو"
+  },
+  "inter": {
+   "id": 108,
+   "crest": "assets/crests/inter.png",
+   "apiName": "FC Internazionale Milano",
+   "short": "Inter",
+   "name_ar": "إنتر ميلان"
+  },
+  "milan": {
+   "id": 98,
+   "crest": "assets/crests/milan.png",
+   "apiName": "AC Milan",
+   "short": "Milan",
+   "name_ar": "ميلان"
+  },
+  "roma": {
+   "id": 100,
+   "crest": "assets/crests/roma.png",
+   "apiName": "AS Roma",
+   "short": "Roma",
+   "name_ar": "روما"
+  },
+  "juventus": {
+   "id": 109,
+   "crest": "assets/crests/juventus.png",
+   "apiName": "Juventus FC",
+   "short": "Juventus",
+   "name_ar": "يوفنتوس"
+  },
+  "frosinone": {
+   "id": 470,
+   "crest": "assets/crests/frosinone.png",
+   "apiName": "Frosinone Calcio",
+   "short": "Frosinone",
+   "name_ar": "فروزينوني"
+  },
+  "bologna": {
+   "id": 103,
+   "crest": "assets/crests/bologna.png",
+   "apiName": "Bologna FC 1909",
+   "short": "Bologna",
+   "name_ar": "بولونيا"
+  },
+  "atalanta": {
+   "id": 102,
+   "crest": "assets/crests/atalanta.png",
+   "apiName": "Atalanta BC",
+   "short": "Atalanta",
+   "name_ar": "أتالانتا"
+  },
+  "napoli": {
+   "id": 113,
+   "crest": "assets/crests/napoli.png",
+   "apiName": "SSC Napoli",
+   "short": "Napoli",
+   "name_ar": "نابولي"
+  },
+  "torino": {
+   "id": 586,
+   "crest": "assets/crests/torino.png",
+   "apiName": "Torino FC",
+   "short": "Torino",
+   "name_ar": "تورينو"
+  },
+  "monza": {
+   "id": 5911,
+   "crest": "assets/crests/monza.png",
+   "apiName": "AC Monza",
+   "short": "Monza",
+   "name_ar": "مونزا"
+  },
+  "cagliari": {
+   "id": 104,
+   "crest": "assets/crests/cagliari.png",
+   "apiName": "Cagliari Calcio",
+   "short": "Cagliari",
+   "name_ar": "كالياري"
+  },
+  "genoa": {
+   "id": 107,
+   "crest": "assets/crests/genoa.png",
+   "apiName": "Genoa CFC",
+   "short": "Genoa",
+   "name_ar": "جنوى"
+  },
+  "sassuolo": {
+   "id": 471,
+   "crest": "assets/crests/sassuolo.png",
+   "apiName": "US Sassuolo Calcio",
+   "short": "Sassuolo",
+   "name_ar": "ساسولو"
+  },
+  "lecce": {
+   "id": 5890,
+   "crest": "assets/crests/lecce.png",
+   "apiName": "US Lecce",
+   "short": "Lecce",
+   "name_ar": "ليتشي"
+  },
+  "fiorentina": {
+   "id": 99,
+   "crest": "assets/crests/fiorentina.png",
+   "apiName": "ACF Fiorentina",
+   "short": "Fiorentina",
+   "name_ar": "فيورنتينا"
+  },
+  "udinese": {
+   "id": 115,
+   "crest": "assets/crests/udinese.png",
+   "apiName": "Udinese Calcio",
+   "short": "Udinese",
+   "name_ar": "أودينيزي"
+  },
+  "venezia": {
+   "id": 454,
+   "crest": "assets/crests/venezia.png",
+   "apiName": "Venezia FC",
+   "short": "Venezia FC",
+   "name_ar": "فينيسيا"
+  },
+  "parma": {
+   "id": 112,
+   "crest": "assets/crests/parma.png",
+   "apiName": "Parma Calcio 1913",
+   "short": "Parma",
+   "name_ar": "بارما"
+  },
+  "como": {
+   "id": 7397,
+   "crest": "assets/crests/como.png",
+   "apiName": "Como 1907",
+   "short": "Como 1907",
+   "name_ar": "كومو"
+  },
+  "marseille": {
+   "id": 516,
+   "crest": "assets/crests/marseille.png",
+   "apiName": "Olympique de Marseille",
+   "short": "Marseille",
+   "name_ar": "مارسيليا"
+  },
+  "paris-fc": {
+   "id": 1045,
+   "crest": "assets/crests/paris-fc.png",
+   "apiName": "Paris FC",
+   "short": "Paris FC",
+   "name_ar": "باريس إف سي"
+  },
+  "monaco": {
+   "id": 548,
+   "crest": "assets/crests/monaco.png",
+   "apiName": "AS Monaco FC",
+   "short": "Monaco",
+   "name_ar": "موناكو"
+  },
+  "lille": {
+   "id": 521,
+   "crest": "assets/crests/lille.png",
+   "apiName": "Lille OSC",
+   "short": "Lille",
+   "name_ar": "ليل"
+  },
+  "lorient": {
+   "id": 525,
+   "crest": "assets/crests/lorient.png",
+   "apiName": "FC Lorient",
+   "short": "Lorient",
+   "name_ar": "لوريان"
+  },
+  "brest": {
+   "id": 512,
+   "crest": "assets/crests/brest.png",
+   "apiName": "Stade Brestois 29",
+   "short": "Brest",
+   "name_ar": "بريست"
+  },
+  "nice": {
+   "id": 522,
+   "crest": "assets/crests/nice.png",
+   "apiName": "OGC Nice",
+   "short": "Nice",
+   "name_ar": "نيس"
+  },
+  "toulouse": {
+   "id": 511,
+   "crest": "assets/crests/toulouse.png",
+   "apiName": "Toulouse FC",
+   "short": "Toulouse",
+   "name_ar": "تولوز"
+  },
+  "le-mans": {
+   "id": 535,
+   "crest": "assets/crests/le-mans.png",
+   "apiName": "Le Mans FC",
+   "short": "Le Mans",
+   "name_ar": "لومان"
+  },
+  "troyes": {
+   "id": 531,
+   "crest": "assets/crests/troyes.png",
+   "apiName": "ES Troyes AC",
+   "short": "Troyes",
+   "name_ar": "تروا"
+  },
+  "strasbourg": {
+   "id": 576,
+   "crest": "assets/crests/strasbourg.png",
+   "apiName": "RC Strasbourg Alsace",
+   "short": "Strasbourg",
+   "name_ar": "ستراسبورغ"
+  },
+  "auxerre": {
+   "id": 519,
+   "crest": "assets/crests/auxerre.png",
+   "apiName": "AJ Auxerre",
+   "short": "Auxerre",
+   "name_ar": "أوكسير"
+  },
+  "le-havre": {
+   "id": 533,
+   "crest": "assets/crests/le-havre.png",
+   "apiName": "Le Havre AC",
+   "short": "Le Havre",
+   "name_ar": "لوهافر"
+  },
+  "lyon": {
+   "id": 523,
+   "crest": "assets/crests/lyon.png",
+   "apiName": "Olympique Lyonnais",
+   "short": "Olympique Lyon"
+  },
+  "lens": {
+   "id": 546,
+   "crest": "assets/crests/lens.png",
+   "apiName": "Racing Club de Lens",
+   "short": "RC Lens"
+  },
+  "angers": {
+   "id": 532,
+   "crest": "assets/crests/angers.png",
+   "apiName": "Angers SCO",
+   "short": "Angers SCO",
+   "name_ar": "أنجيه"
+  },
+  "middlesbrough": {
+   "id": 343,
+   "crest": "assets/crests/middlesbrough.png",
+   "apiName": "Middlesbrough FC",
+   "short": "Middlesbrough",
+   "name_ar": "ميدلسبره"
+  },
+  "west-brom": {
+   "id": 74,
+   "crest": "assets/crests/west-brom.png",
+   "apiName": "West Bromwich Albion FC",
+   "short": "West Brom",
+   "name_ar": "وست بروميتش"
+  },
+  "stoke": {
+   "id": 70,
+   "crest": "assets/crests/stoke.png",
+   "apiName": "Stoke City FC",
+   "short": "Stoke",
+   "name_ar": "ستوك سيتي"
+  },
+  "southampton": {
+   "id": 340,
+   "crest": "assets/crests/southampton.png",
+   "apiName": "Southampton FC",
+   "short": "Southampton",
+   "name_ar": "ساوثهامبتون"
+  },
+  "birmingham": {
+   "id": 332,
+   "crest": "assets/crests/birmingham.png",
+   "apiName": "Birmingham City FC",
+   "short": "Birmingham",
+   "name_ar": "برمنغهام"
+  },
+  "swansea": {
+   "id": 72,
+   "crest": "assets/crests/swansea.png",
+   "apiName": "Swansea City AFC",
+   "short": "Swansea",
+   "name_ar": "سوانزي سيتي"
+  },
+  "west-ham": {
+   "id": 563,
+   "crest": "assets/crests/west-ham.png",
+   "apiName": "West Ham United FC",
+   "short": "West Ham",
+   "name_ar": "وست هام"
+  },
+  "norwich": {
+   "id": 68,
+   "crest": "assets/crests/norwich.png",
+   "apiName": "Norwich City FC",
+   "short": "Norwich",
+   "name_ar": "نورويتش سيتي"
+  },
+  "sheffield-united": {
+   "id": 356,
+   "crest": "assets/crests/sheffield-united.png",
+   "apiName": "Sheffield United FC",
+   "short": "Sheffield Utd",
+   "name_ar": "شيفيلد يونايتد"
+  },
+  "qpr": {
+   "id": 69,
+   "crest": "assets/crests/qpr.png",
+   "apiName": "Queens Park Rangers FC",
+   "short": "QPR",
+   "name_ar": "كوينز بارك رينجرز"
+  },
+  "wrexham": {
+   "id": 404,
+   "crest": "assets/crests/wrexham.png",
+   "apiName": "Wrexham AFC",
+   "short": "Wrexham",
+   "name_ar": "ريكسهام"
+  },
+  "bolton": {
+   "id": 60,
+   "crest": "assets/crests/bolton.png",
+   "apiName": "Bolton Wanderers FC",
+   "short": "Bolton",
+   "name_ar": "بولتون"
+  },
+  "portsmouth": {
+   "id": 325,
+   "crest": "assets/crests/portsmouth.png",
+   "apiName": "Portsmouth FC",
+   "short": "Portsmouth",
+   "name_ar": "بورتسموث"
+  },
+  "blackburn": {
+   "id": 59,
+   "crest": "assets/crests/blackburn.png",
+   "apiName": "Blackburn Rovers FC",
+   "short": "Blackburn",
+   "name_ar": "بلاكبيرن روفرز"
+  },
+  "cardiff": {
+   "id": 715,
+   "crest": "assets/crests/cardiff.png",
+   "apiName": "Cardiff City FC",
+   "short": "Cardiff",
+   "name_ar": "كارديف سيتي"
+  },
+  "charlton": {
+   "id": 348,
+   "crest": "assets/crests/charlton.png",
+   "apiName": "Charlton Athletic FC",
+   "short": "Charlton",
+   "name_ar": "تشارلتون"
+  },
+  "millwall": {
+   "id": 384,
+   "crest": "assets/crests/millwall.png",
+   "apiName": "Millwall FC",
+   "short": "Millwall",
+   "name_ar": "ميلوول"
+  },
+  "watford": {
+   "id": 346,
+   "crest": "assets/crests/watford.png",
+   "apiName": "Watford FC",
+   "short": "Watford",
+   "name_ar": "واتفورد"
+  },
+  "bristol-city": {
+   "id": 387,
+   "crest": "assets/crests/bristol-city.png",
+   "apiName": "Bristol City FC",
+   "short": "Bristol City",
+   "name_ar": "بريستول سيتي"
+  },
+  "burnley": {
+   "id": 328,
+   "crest": "assets/crests/burnley.png",
+   "apiName": "Burnley FC",
+   "short": "Burnley",
+   "name_ar": "بيرنلي"
+  },
+  "lincoln": {
+   "id": 1126,
+   "crest": "assets/crests/lincoln.png",
+   "apiName": "Lincoln City FC",
+   "short": "Lincoln City"
+  },
+  "derby": {
+   "id": 342,
+   "crest": "assets/crests/derby.png",
+   "apiName": "Derby County FC",
+   "short": "Derby County"
+  },
+  "preston": {
+   "id": 1081,
+   "crest": "assets/crests/preston.png",
+   "apiName": "Preston North End FC",
+   "short": "Preston NE"
+  },
+  "paris-sg": {
+   "id": 524,
+   "crest": "assets/crests/paris-sg.png",
+   "apiName": "Paris Saint-Germain FC",
+   "short": "PSG",
+   "name_ar": "باريس سان جيرمان"
+  },
+  "rennes": {
+   "id": 529,
+   "crest": "assets/crests/rennes.png",
+   "apiName": "Stade Rennais FC 1901",
+   "short": "Stade Rennais",
+   "name_ar": "رين"
+  },
+  "wolves": {
+   "id": 76,
+   "crest": "assets/crests/wolves.png",
+   "apiName": "Wolverhampton Wanderers FC",
+   "short": "Wolverhampton",
+   "name_ar": "وولفرهامبتون"
+  },
+  "ajax": {
+   "id": 678,
+   "crest": "assets/crests/ajax.png",
+   "apiName": "AFC Ajax",
+   "short": "Ajax",
+   "name_ar": "أياكس"
+  },
+  "heerenveen": {
+   "id": 673,
+   "crest": "assets/crests/heerenveen.png",
+   "apiName": "SC Heerenveen",
+   "short": "Heerenveen",
+   "name_ar": "هيرينفين"
+  },
+  "twente": {
+   "id": 666,
+   "crest": "assets/crests/twente.png",
+   "apiName": "FC Twente '65",
+   "short": "Twente",
+   "name_ar": "تفينتي"
+  },
+  "feyenoord": {
+   "id": 675,
+   "crest": "assets/crests/feyenoord.png",
+   "apiName": "Feyenoord Rotterdam",
+   "short": "Feyenoord",
+   "name_ar": "فينورد"
+  },
+  "groningen": {
+   "id": 677,
+   "crest": "assets/crests/groningen.png",
+   "apiName": "FC Groningen",
+   "short": "Groningen",
+   "name_ar": "خرونينغن"
+  },
+  "go-ahead-eagles": {
+   "id": 718,
+   "crest": "assets/crests/go-ahead-eagles.png",
+   "apiName": "Go Ahead Eagles",
+   "short": "Go Ahead",
+   "name_ar": "غو أهيد إيغلز"
+  },
+  "excelsior": {
+   "id": 670,
+   "crest": "assets/crests/excelsior.png",
+   "apiName": "SBV Excelsior",
+   "short": "Excelsior",
+   "name_ar": "إكسلسيور"
+  },
+  "cambuur": {
+   "id": 1909,
+   "crest": "assets/crests/cambuur.png",
+   "apiName": "SC Cambuur-Leeuwarden",
+   "short": "Cambuur",
+   "name_ar": "كامبور"
+  },
+  "utrecht": {
+   "id": 676,
+   "crest": "assets/crests/utrecht.png",
+   "apiName": "FC Utrecht",
+   "short": "Utrecht",
+   "name_ar": "أوترخت"
+  },
+  "zwolle": {
+   "id": 684,
+   "crest": "assets/crests/zwolle.png",
+   "apiName": "PEC Zwolle",
+   "short": "Zwolle",
+   "name_ar": "زفوله"
+  },
+  "sparta-rotterdam": {
+   "id": 6806,
+   "crest": "assets/crests/sparta-rotterdam.png",
+   "apiName": "Sparta Rotterdam",
+   "short": "Sparta",
+   "name_ar": "سبارتا روتردام"
+  },
+  "telstar": {
+   "id": 1912,
+   "crest": "assets/crests/telstar.png",
+   "apiName": "Telstar 1963",
+   "short": "Telstar",
+   "name_ar": "تيلستار"
+  },
+  "den-haag": {
+   "id": 680,
+   "crest": "assets/crests/den-haag.png",
+   "apiName": "ADO Den Haag",
+   "short": "Den Haag",
+   "name_ar": "دن هاخ"
+  },
+  "willem-ii": {
+   "id": 672,
+   "crest": "assets/crests/willem-ii.png",
+   "apiName": "Willem II Tilburg",
+   "short": "Willem II",
+   "name_ar": "فيليم الثاني"
+  },
+  "psv-eindhoven": {
+   "id": 674,
+   "crest": "assets/crests/psv-eindhoven.png",
+   "apiName": "PSV",
+   "short": "PSV",
+   "name_ar": "آيندهوفن"
+  },
+  "az-alkmaar": {
+   "id": 682,
+   "crest": "assets/crests/az-alkmaar.png",
+   "apiName": "AZ",
+   "short": "AZ",
+   "name_ar": "ألكمار"
+  },
+  "for-sittard": {
+   "id": 1920,
+   "crest": "assets/crests/for-sittard.png",
+   "apiName": "Fortuna Sittard",
+   "short": "Sittard"
+  },
+  "porto": {
+   "id": 503,
+   "crest": "assets/crests/porto.png",
+   "apiName": "FC Porto",
+   "short": "Porto",
+   "name_ar": "بورتو"
+  },
+  "santa-clara": {
+   "id": 5530,
+   "crest": "assets/crests/santa-clara.png",
+   "apiName": "CD Santa Clara",
+   "short": "Santa Clara",
+   "name_ar": "سانتا كلارا"
+  },
+  "gil-vicente": {
+   "id": 5533,
+   "crest": "assets/crests/gil-vicente.png",
+   "apiName": "Gil Vicente FC",
+   "short": "Gil Vicente",
+   "name_ar": "جيل فيسنتي"
+  },
+  "arouca": {
+   "id": 712,
+   "crest": "assets/crests/arouca.png",
+   "apiName": "FC Arouca",
+   "short": "Arouca",
+   "name_ar": "أروكا"
+  },
+  "academico-viseu": {
+   "id": 5527,
+   "crest": "assets/crests/academico-viseu.png",
+   "apiName": "Académico de Viseu FC",
+   "short": "Acad. Viseu"
+  },
+  "alverca": {
+   "id": 7822,
+   "crest": "assets/crests/alverca.png",
+   "apiName": "FC Alverca",
+   "short": "Alverca",
+   "name_ar": "ألفيركا"
+  },
+  "famalicao": {
+   "id": 5531,
+   "crest": "assets/crests/famalicao.png",
+   "apiName": "FC Famalicão",
+   "short": "Famalicão",
+   "name_ar": "فاماليكاو"
+  },
+  "nacional": {
+   "id": 5529,
+   "crest": "assets/crests/nacional.png",
+   "apiName": "CD Nacional",
+   "short": "CD Nacional"
+  },
+  "moreirense": {
+   "id": 583,
+   "crest": "assets/crests/moreirense.png",
+   "apiName": "Moreirense FC",
+   "short": "Moreirense",
+   "name_ar": "موريرينسي"
+  },
+  "rio-ave": {
+   "id": 496,
+   "crest": "assets/crests/rio-ave.png",
+   "apiName": "Rio Ave FC",
+   "short": "Rio Ave",
+   "name_ar": "ريو أفي"
+  },
+  "casa-pia": {
+   "id": 6618,
+   "crest": "assets/crests/casa-pia.png",
+   "apiName": "Casa Pia AC",
+   "short": "Casa Pia",
+   "name_ar": "كازا بيا"
+  },
+  "maritimo": {
+   "id": 5575,
+   "crest": "assets/crests/maritimo.png",
+   "apiName": "CS Marítimo",
+   "short": "Marítimo",
+   "name_ar": "ماريتيمو"
+  },
+  "benfica": {
+   "id": 1903,
+   "crest": "assets/crests/benfica.png",
+   "apiName": "Sport Lisboa e Benfica",
+   "short": "SL Benfica",
+   "name_ar": "بنفيكا"
+  },
+  "sp-braga": {
+   "id": 5613,
+   "crest": "assets/crests/sp-braga.png",
+   "apiName": "Sporting Clube de Braga",
+   "short": "Braga",
+   "name_ar": "براغا"
+  },
+  "estoril": {
+   "id": 582,
+   "crest": "assets/crests/estoril.png",
+   "apiName": "GD Estoril Praia",
+   "short": "Estoril Praia"
+  },
+  "nijmegen": {
+   "id": 1915,
+   "crest": "assets/crests/nijmegen.png",
+   "apiName": "NEC",
+   "short": "NEC"
+  },
+  "sp-lisbon": {
+   "id": 498,
+   "crest": "assets/crests/sp-lisbon.png",
+   "apiName": "Sporting Clube de Portugal",
+   "short": "Sporting CP",
+   "name_ar": "سبورتينغ لشبونة"
+  },
+  "guimaraes": {
+   "id": 5543,
+   "crest": "assets/crests/guimaraes.png",
+   "apiName": "Vitória SC",
+   "short": "Vitória SC"
+  },
+  "estrela": {
+   "id": 9136,
+   "crest": "assets/crests/estrela.png",
+   "apiName": "CF Estrela da Amadora",
+   "short": "Amadora",
+   "name_ar": "إستريلا"
+  }
+ },
+ "names": {
+  "arsenal": "arsenal",
+  "man city": "man-city",
+  "manchester city": "man-city",
+  "liverpool": "liverpool",
+  "brentford": "brentford",
+  "aston villa": "aston-villa",
+  "newcastle": "newcastle",
+  "newcastle united": "newcastle",
+  "chelsea": "chelsea",
+  "bournemouth": "bournemouth",
+  "tottenham": "tottenham",
+  "tottenham hotspur": "tottenham",
+  "everton": "everton",
+  "sunderland": "sunderland",
+  "fulham": "fulham",
+  "crystal palace": "crystal-palace",
+  "man united": "man-united",
+  "manchester united": "man-united",
+  "brighton": "brighton",
+  "brighton hove": "brighton",
+  "brighton and hove albion": "brighton",
+  "leeds": "leeds",
+  "leeds united": "leeds",
+  "hull": "hull",
+  "hull city": "hull",
+  "coventry": "coventry",
+  "coventry city": "coventry",
+  "ipswich": "ipswich",
+  "ipswich town": "ipswich",
+  "nott m forest": "nottm-forest",
+  "nottingham": "nottm-forest",
+  "nottingham forest": "nottm-forest",
+  "barcelona": "barcelona",
+  "barca": "barcelona",
+  "real madrid": "real-madrid",
+  "sevilla": "sevilla",
+  "villarreal": "villarreal",
+  "alaves": "alaves",
+  "deportivo alaves": "alaves",
+  "santander": "santander",
+  "real racing santander": "santander",
+  "osasuna": "osasuna",
+  "ca osasuna": "osasuna",
+  "valencia": "valencia",
+  "getafe": "getafe",
+  "celta": "celta",
+  "rc celta vigo": "celta",
+  "levante": "levante",
+  "levante ud": "levante",
+  "elche": "elche",
+  "malaga": "malaga",
+  "betis": "betis",
+  "real betis": "betis",
+  "real betis balompie": "betis",
+  "sociedad": "sociedad",
+  "real sociedad": "sociedad",
+  "real sociedad futbol": "sociedad",
+  "vallecano": "vallecano",
+  "rayo vallecano": "vallecano",
+  "rayo vallecano madrid": "vallecano",
+  "ath madrid": "ath-madrid",
+  "atleti": "ath-madrid",
+  "atletico madrid": "ath-madrid",
+  "ath bilbao": "ath-bilbao",
+  "athletic": "ath-bilbao",
+  "espanol": "espanol",
+  "espanyol": "espanol",
+  "rcd espanyol barcelona": "espanol",
+  "la coruna": "la-coruna",
+  "deportivo": "la-coruna",
+  "rc deportivo la coruna": "la-coruna",
+  "leverkusen": "leverkusen",
+  "bayer 04 leverkusen": "leverkusen",
+  "freiburg": "freiburg",
+  "dortmund": "dortmund",
+  "borussia dortmund": "dortmund",
+  "rb leipzig": "rb-leipzig",
+  "augsburg": "augsburg",
+  "elversberg": "elversberg",
+  "07 elversberg": "elversberg",
+  "hoffenheim": "hoffenheim",
+  "1899 hoffenheim": "hoffenheim",
+  "werder bremen": "werder-bremen",
+  "bremen": "werder-bremen",
+  "mainz": "mainz",
+  "1 mainz 05": "mainz",
+  "stuttgart": "stuttgart",
+  "paderborn": "paderborn",
+  "paderborn 07": "paderborn",
+  "schalke 04": "schalke-04",
+  "schalke": "schalke-04",
+  "union berlin": "union-berlin",
+  "1 union berlin": "union-berlin",
+  "m gladbach": "mgladbach",
+  "borussia monchengladbach": "mgladbach",
+  "bayern munich": "bayern-munich",
+  "bayern": "bayern-munich",
+  "bayern munchen": "bayern-munich",
+  "ein frankfurt": "ein-frankfurt",
+  "frankfurt": "ein-frankfurt",
+  "eintracht frankfurt": "ein-frankfurt",
+  "koln": "fc-koln",
+  "1 koln": "fc-koln",
+  "hamburg": "hamburg",
+  "hsv": "hamburg",
+  "hamburger": "hamburg",
+  "lazio": "lazio",
+  "inter": "inter",
+  "internazionale milano": "inter",
+  "milan": "milan",
+  "roma": "roma",
+  "juventus": "juventus",
+  "frosinone": "frosinone",
+  "bologna": "bologna",
+  "bologna 1909": "bologna",
+  "atalanta": "atalanta",
+  "atalanta bc": "atalanta",
+  "napoli": "napoli",
+  "ssc napoli": "napoli",
+  "torino": "torino",
+  "monza": "monza",
+  "cagliari": "cagliari",
+  "genoa": "genoa",
+  "genoa cfc": "genoa",
+  "sassuolo": "sassuolo",
+  "lecce": "lecce",
+  "fiorentina": "fiorentina",
+  "acf fiorentina": "fiorentina",
+  "udinese": "udinese",
+  "venezia": "venezia",
+  "parma": "parma",
+  "parma 1913": "parma",
+  "como": "como",
+  "como 1907": "como",
+  "marseille": "marseille",
+  "olympique marseille": "marseille",
+  "paris": "paris-fc",
+  "monaco": "monaco",
+  "lille": "lille",
+  "lille osc": "lille",
+  "lorient": "lorient",
+  "brest": "brest",
+  "stade brestois 29": "brest",
+  "nice": "nice",
+  "ogc nice": "nice",
+  "toulouse": "toulouse",
+  "le mans": "le-mans",
+  "troyes": "troyes",
+  "es troyes": "troyes",
+  "strasbourg": "strasbourg",
+  "rc strasbourg alsace": "strasbourg",
+  "auxerre": "auxerre",
+  "aj auxerre": "auxerre",
+  "le havre": "le-havre",
+  "lyon": "lyon",
+  "olympique lyon": "lyon",
+  "olympique lyonnais": "lyon",
+  "lens": "lens",
+  "rc lens": "lens",
+  "racing lens": "lens",
+  "angers": "angers",
+  "angers sco": "angers",
+  "middlesbrough": "middlesbrough",
+  "west brom": "west-brom",
+  "west bromwich albion": "west-brom",
+  "stoke": "stoke",
+  "stoke city": "stoke",
+  "southampton": "southampton",
+  "birmingham": "birmingham",
+  "birmingham city": "birmingham",
+  "swansea": "swansea",
+  "swansea city": "swansea",
+  "west ham": "west-ham",
+  "west ham united": "west-ham",
+  "norwich": "norwich",
+  "norwich city": "norwich",
+  "sheffield united": "sheffield-united",
+  "sheffield utd": "sheffield-united",
+  "qpr": "qpr",
+  "queens park rangers": "qpr",
+  "wrexham": "wrexham",
+  "bolton": "bolton",
+  "bolton wanderers": "bolton",
+  "portsmouth": "portsmouth",
+  "blackburn": "blackburn",
+  "blackburn rovers": "blackburn",
+  "cardiff": "cardiff",
+  "cardiff city": "cardiff",
+  "charlton": "charlton",
+  "charlton athletic": "charlton",
+  "millwall": "millwall",
+  "watford": "watford",
+  "bristol city": "bristol-city",
+  "burnley": "burnley",
+  "lincoln": "lincoln",
+  "lincoln city": "lincoln",
+  "derby": "derby",
+  "derby county": "derby",
+  "preston": "preston",
+  "preston ne": "preston",
+  "preston north end": "preston",
+  "paris sg": "paris-sg",
+  "psg": "paris-sg",
+  "paris saint germain": "paris-sg",
+  "rennes": "rennes",
+  "stade rennais": "rennes",
+  "stade rennais 1901": "rennes",
+  "wolves": "wolves",
+  "wolverhampton": "wolves",
+  "wolverhampton wanderers": "wolves",
+  "ajax": "ajax",
+  "heerenveen": "heerenveen",
+  "twente": "twente",
+  "twente 65": "twente",
+  "feyenoord": "feyenoord",
+  "feyenoord rotterdam": "feyenoord",
+  "groningen": "groningen",
+  "go ahead eagles": "go-ahead-eagles",
+  "go ahead": "go-ahead-eagles",
+  "excelsior": "excelsior",
+  "sbv excelsior": "excelsior",
+  "cambuur": "cambuur",
+  "cambuur leeuwarden": "cambuur",
+  "utrecht": "utrecht",
+  "zwolle": "zwolle",
+  "pec zwolle": "zwolle",
+  "sparta rotterdam": "sparta-rotterdam",
+  "sparta": "sparta-rotterdam",
+  "telstar": "telstar",
+  "telstar 1963": "telstar",
+  "den haag": "den-haag",
+  "ado den haag": "den-haag",
+  "willem ii": "willem-ii",
+  "willem ii tilburg": "willem-ii",
+  "psv eindhoven": "psv-eindhoven",
+  "psv": "psv-eindhoven",
+  "az alkmaar": "az-alkmaar",
+  "az": "az-alkmaar",
+  "for sittard": "for-sittard",
+  "sittard": "for-sittard",
+  "fortuna sittard": "for-sittard",
+  "porto": "porto",
+  "santa clara": "santa-clara",
+  "gil vicente": "gil-vicente",
+  "arouca": "arouca",
+  "academico viseu": "academico-viseu",
+  "acad viseu": "academico-viseu",
+  "alverca": "alverca",
+  "famalicao": "famalicao",
+  "nacional": "nacional",
+  "moreirense": "moreirense",
+  "rio ave": "rio-ave",
+  "casa pia": "casa-pia",
+  "maritimo": "maritimo",
+  "cs maritimo": "maritimo",
+  "benfica": "benfica",
+  "sl benfica": "benfica",
+  "sport lisboa e benfica": "benfica",
+  "sp braga": "sp-braga",
+  "braga": "sp-braga",
+  "sporting braga": "sp-braga",
+  "estoril": "estoril",
+  "estoril praia": "estoril",
+  "gd estoril praia": "estoril",
+  "nijmegen": "nijmegen",
+  "nec": "nijmegen",
+  "sp lisbon": "sp-lisbon",
+  "sporting cp": "sp-lisbon",
+  "sporting portugal": "sp-lisbon",
+  "guimaraes": "guimaraes",
+  "vitoria": "guimaraes",
+  "estrela": "estrela",
+  "amadora": "estrela",
+  "estrela da amadora": "estrela"
+ },
+ "leagues": {
+  "england-premier-league": {
+   "code": "PL",
+   "standings": [
+    {
+     "slug": "arsenal",
+     "team": "Arsenal",
+     "pos": 1,
+     "p": 17,
+     "w": 11,
+     "d": 5,
+     "l": 1,
+     "gf": 29,
+     "ga": 15,
+     "pts": 38,
+     "form": ""
+    },
+    {
+     "slug": "man-city",
+     "team": "Man City",
+     "pos": 2,
+     "p": 17,
+     "w": 10,
+     "d": 4,
+     "l": 3,
+     "gf": 34,
+     "ga": 22,
+     "pts": 34,
+     "form": ""
+    },
+    {
+     "slug": "brighton",
+     "team": "Brighton Hove",
+     "pos": 3,
+     "p": 17,
+     "w": 10,
+     "d": 3,
+     "l": 4,
+     "gf": 36,
+     "ga": 11,
+     "pts": 33,
+     "form": ""
+    },
+    {
+     "slug": "liverpool",
+     "team": "Liverpool",
+     "pos": 4,
+     "p": 17,
+     "w": 8,
+     "d": 6,
+     "l": 3,
+     "gf": 24,
+     "ga": 17,
+     "pts": 30,
+     "form": ""
+    },
+    {
+     "slug": "aston-villa",
+     "team": "Aston Villa",
+     "pos": 5,
+     "p": 17,
+     "w": 7,
+     "d": 7,
+     "l": 3,
+     "gf": 31,
+     "ga": 23,
+     "pts": 28,
+     "form": ""
+    },
+    {
+     "slug": "leeds",
+     "team": "Leeds United",
+     "pos": 6,
+     "p": 17,
+     "w": 7,
+     "d": 6,
+     "l": 4,
+     "gf": 22,
+     "ga": 14,
+     "pts": 27,
+     "form": ""
+    },
+    {
+     "slug": "brentford",
+     "team": "Brentford",
+     "pos": 7,
+     "p": 17,
+     "w": 6,
+     "d": 8,
+     "l": 3,
+     "gf": 29,
+     "ga": 17,
+     "pts": 26,
+     "form": ""
+    },
+    {
+     "slug": "chelsea",
+     "team": "Chelsea",
+     "pos": 8,
+     "p": 17,
+     "w": 8,
+     "d": 2,
+     "l": 7,
+     "gf": 33,
+     "ga": 30,
+     "pts": 26,
+     "form": ""
+    },
+    {
+     "slug": "hull",
+     "team": "Hull City",
+     "pos": 9,
+     "p": 17,
+     "w": 6,
+     "d": 7,
+     "l": 4,
+     "gf": 23,
+     "ga": 17,
+     "pts": 25,
+     "form": ""
+    },
+    {
+     "slug": "newcastle",
+     "team": "Newcastle",
+     "pos": 10,
+     "p": 17,
+     "w": 7,
+     "d": 4,
+     "l": 6,
+     "gf": 26,
+     "ga": 23,
+     "pts": 25,
+     "form": ""
+    },
+    {
+     "slug": "tottenham",
+     "team": "Tottenham",
+     "pos": 11,
+     "p": 17,
+     "w": 6,
+     "d": 5,
+     "l": 6,
+     "gf": 18,
+     "ga": 17,
+     "pts": 23,
+     "form": ""
+    },
+    {
+     "slug": "bournemouth",
+     "team": "Bournemouth",
+     "pos": 12,
+     "p": 17,
+     "w": 6,
+     "d": 5,
+     "l": 6,
+     "gf": 22,
+     "ga": 23,
+     "pts": 23,
+     "form": ""
+    },
+    {
+     "slug": "nottm-forest",
+     "team": "Nottingham",
+     "pos": 13,
+     "p": 17,
+     "w": 4,
+     "d": 6,
+     "l": 7,
+     "gf": 17,
+     "ga": 23,
+     "pts": 18,
+     "form": ""
+    },
+    {
+     "slug": "everton",
+     "team": "Everton",
+     "pos": 14,
+     "p": 17,
+     "w": 4,
+     "d": 6,
+     "l": 7,
+     "gf": 18,
+     "ga": 25,
+     "pts": 18,
+     "form": ""
+    },
+    {
+     "slug": "sunderland",
+     "team": "Sunderland",
+     "pos": 15,
+     "p": 17,
+     "w": 4,
+     "d": 5,
+     "l": 8,
+     "gf": 16,
+     "ga": 25,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "coventry",
+     "team": "Coventry City",
+     "pos": 16,
+     "p": 17,
+     "w": 5,
+     "d": 1,
+     "l": 11,
+     "gf": 18,
+     "ga": 37,
+     "pts": 16,
+     "form": ""
+    },
+    {
+     "slug": "man-united",
+     "team": "Man United",
+     "pos": 17,
+     "p": 17,
+     "w": 3,
+     "d": 5,
+     "l": 9,
+     "gf": 23,
+     "ga": 35,
+     "pts": 14,
+     "form": ""
+    },
+    {
+     "slug": "fulham",
+     "team": "Fulham",
+     "pos": 18,
+     "p": 17,
+     "w": 2,
+     "d": 7,
+     "l": 8,
+     "gf": 15,
+     "ga": 27,
+     "pts": 13,
+     "form": ""
+    },
+    {
+     "slug": "crystal-palace",
+     "team": "Crystal Palace",
+     "pos": 19,
+     "p": 17,
+     "w": 3,
+     "d": 4,
+     "l": 10,
+     "gf": 23,
+     "ga": 39,
+     "pts": 13,
+     "form": ""
+    },
+    {
+     "slug": "ipswich",
+     "team": "Ipswich Town",
+     "pos": 20,
+     "p": 17,
+     "w": 3,
+     "d": 4,
+     "l": 10,
+     "gf": 18,
+     "ga": 35,
+     "pts": 13,
+     "form": ""
+    }
+   ],
+   "scorers": [
+    {
+     "player": "Erling Haaland",
+     "slug": "man-city",
+     "team": "Man City",
+     "goals": 16,
+     "assists": 1,
+     "penalties": 1
+    },
+    {
+     "player": "Nicolas Jackson",
+     "slug": "aston-villa",
+     "team": "Aston Villa",
+     "goals": 10,
+     "assists": 1,
+     "penalties": null
+    },
+    {
+     "player": "Dominic Calvert-Lewin",
+     "slug": "leeds",
+     "team": "Leeds United",
+     "goals": 9,
+     "assists": 2,
+     "penalties": 1
+    },
+    {
+     "player": "João Pedro",
+     "slug": "chelsea",
+     "team": "Chelsea",
+     "goals": 8,
+     "assists": 3,
+     "penalties": null
+    },
+    {
+     "player": "Harvey Barnes",
+     "slug": "newcastle",
+     "team": "Newcastle",
+     "goals": 8,
+     "assists": 3,
+     "penalties": 1
+    },
+    {
+     "player": "Alysson",
+     "slug": "aston-villa",
+     "team": "Aston Villa",
+     "goals": 8,
+     "assists": null,
+     "penalties": null
+    },
+    {
+     "player": "Kai Havertz",
+     "slug": "arsenal",
+     "team": "Arsenal",
+     "goals": 7,
+     "assists": 1,
+     "penalties": 1
+    },
+    {
+     "player": "Thierno Barry",
+     "slug": "everton",
+     "team": "Everton",
+     "goals": 7,
+     "assists": 2,
+     "penalties": null
+    },
+    {
+     "player": "Alexander Isak",
+     "slug": "liverpool",
+     "team": "Liverpool",
+     "goals": 7,
+     "assists": null,
+     "penalties": null
+    },
+    {
+     "player": "Bruno Fernandes",
+     "slug": "man-united",
+     "team": "Man United",
+     "goals": 7,
+     "assists": 5,
+     "penalties": 3
+    }
+   ]
+  },
+  "spain-la-liga": {
+   "code": "PD",
+   "standings": [
+    {
+     "slug": "barcelona",
+     "team": "Barça",
+     "pos": 1,
+     "p": 18,
+     "w": 17,
+     "d": 0,
+     "l": 1,
+     "gf": 71,
+     "ga": 18,
+     "pts": 51,
+     "form": ""
+    },
+    {
+     "slug": "real-madrid",
+     "team": "Real Madrid",
+     "pos": 2,
+     "p": 18,
+     "w": 14,
+     "d": 1,
+     "l": 3,
+     "gf": 47,
+     "ga": 14,
+     "pts": 43,
+     "form": ""
+    },
+    {
+     "slug": "ath-madrid",
+     "team": "Atleti",
+     "pos": 3,
+     "p": 18,
+     "w": 12,
+     "d": 2,
+     "l": 4,
+     "gf": 39,
+     "ga": 22,
+     "pts": 38,
+     "form": ""
+    },
+    {
+     "slug": "betis",
+     "team": "Real Betis",
+     "pos": 4,
+     "p": 17,
+     "w": 9,
+     "d": 4,
+     "l": 4,
+     "gf": 29,
+     "ga": 25,
+     "pts": 31,
+     "form": ""
+    },
+    {
+     "slug": "sevilla",
+     "team": "Sevilla FC",
+     "pos": 5,
+     "p": 17,
+     "w": 8,
+     "d": 5,
+     "l": 4,
+     "gf": 32,
+     "ga": 23,
+     "pts": 29,
+     "form": ""
+    },
+    {
+     "slug": "ath-bilbao",
+     "team": "Athletic",
+     "pos": 6,
+     "p": 17,
+     "w": 7,
+     "d": 6,
+     "l": 4,
+     "gf": 28,
+     "ga": 18,
+     "pts": 27,
+     "form": ""
+    },
+    {
+     "slug": "villarreal",
+     "team": "Villarreal",
+     "pos": 7,
+     "p": 17,
+     "w": 8,
+     "d": 3,
+     "l": 6,
+     "gf": 29,
+     "ga": 21,
+     "pts": 27,
+     "form": ""
+    },
+    {
+     "slug": "sociedad",
+     "team": "Real Sociedad",
+     "pos": 8,
+     "p": 18,
+     "w": 8,
+     "d": 1,
+     "l": 9,
+     "gf": 28,
+     "ga": 37,
+     "pts": 25,
+     "form": ""
+    },
+    {
+     "slug": "alaves",
+     "team": "Alavés",
+     "pos": 9,
+     "p": 17,
+     "w": 6,
+     "d": 6,
+     "l": 5,
+     "gf": 27,
+     "ga": 24,
+     "pts": 24,
+     "form": ""
+    },
+    {
+     "slug": "espanol",
+     "team": "Espanyol",
+     "pos": 10,
+     "p": 17,
+     "w": 5,
+     "d": 6,
+     "l": 6,
+     "gf": 19,
+     "ga": 17,
+     "pts": 21,
+     "form": ""
+    },
+    {
+     "slug": "vallecano",
+     "team": "Rayo Vallecano",
+     "pos": 11,
+     "p": 17,
+     "w": 6,
+     "d": 3,
+     "l": 8,
+     "gf": 21,
+     "ga": 32,
+     "pts": 21,
+     "form": ""
+    },
+    {
+     "slug": "santander",
+     "team": "Santander",
+     "pos": 12,
+     "p": 17,
+     "w": 6,
+     "d": 3,
+     "l": 8,
+     "gf": 25,
+     "ga": 40,
+     "pts": 21,
+     "form": ""
+    },
+    {
+     "slug": "la-coruna",
+     "team": "Deportivo",
+     "pos": 13,
+     "p": 17,
+     "w": 4,
+     "d": 7,
+     "l": 6,
+     "gf": 20,
+     "ga": 27,
+     "pts": 19,
+     "form": ""
+    },
+    {
+     "slug": "osasuna",
+     "team": "Osasuna",
+     "pos": 14,
+     "p": 17,
+     "w": 5,
+     "d": 4,
+     "l": 8,
+     "gf": 17,
+     "ga": 32,
+     "pts": 19,
+     "form": ""
+    },
+    {
+     "slug": "valencia",
+     "team": "Valencia",
+     "pos": 15,
+     "p": 17,
+     "w": 4,
+     "d": 5,
+     "l": 8,
+     "gf": 15,
+     "ga": 25,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "getafe",
+     "team": "Getafe",
+     "pos": 16,
+     "p": 17,
+     "w": 4,
+     "d": 4,
+     "l": 9,
+     "gf": 9,
+     "ga": 26,
+     "pts": 16,
+     "form": ""
+    },
+    {
+     "slug": "celta",
+     "team": "Celta",
+     "pos": 17,
+     "p": 17,
+     "w": 2,
+     "d": 8,
+     "l": 7,
+     "gf": 14,
+     "ga": 21,
+     "pts": 14,
+     "form": ""
+    },
+    {
+     "slug": "levante",
+     "team": "Levante",
+     "pos": 18,
+     "p": 17,
+     "w": 2,
+     "d": 7,
+     "l": 8,
+     "gf": 22,
+     "ga": 31,
+     "pts": 13,
+     "form": ""
+    },
+    {
+     "slug": "elche",
+     "team": "Elche",
+     "pos": 19,
+     "p": 17,
+     "w": 2,
+     "d": 6,
+     "l": 9,
+     "gf": 17,
+     "ga": 28,
+     "pts": 12,
+     "form": ""
+    },
+    {
+     "slug": "malaga",
+     "team": "Málaga",
+     "pos": 20,
+     "p": 17,
+     "w": 0,
+     "d": 5,
+     "l": 12,
+     "gf": 15,
+     "ga": 43,
+     "pts": 5,
+     "form": ""
+    }
+   ],
+   "scorers": [
+    {
+     "player": "Raphinha",
+     "slug": "barcelona",
+     "team": "Barça",
+     "goals": 24,
+     "assists": 4,
+     "penalties": 5
+    },
+    {
+     "player": "Kylian Mbappé",
+     "slug": "real-madrid",
+     "team": "Real Madrid",
+     "goals": 17,
+     "assists": 4,
+     "penalties": 5
+    },
+    {
+     "player": "Yassir Zabiri",
+     "slug": "santander",
+     "team": "Santander",
+     "goals": 13,
+     "assists": null,
+     "penalties": null
+    },
+    {
+     "player": "Lamine Yamal",
+     "slug": "barcelona",
+     "team": "Barça",
+     "goals": 12,
+     "assists": 11,
+     "penalties": 1
+    },
+    {
+     "player": "Fermín López",
+     "slug": "barcelona",
+     "team": "Barça",
+     "goals": 10,
+     "assists": 6,
+     "penalties": null
+    },
+    {
+     "player": "Ante Budimir",
+     "slug": "osasuna",
+     "team": "Osasuna",
+     "goals": 10,
+     "assists": null,
+     "penalties": 5
+    },
+    {
+     "player": "Roberto Fernández",
+     "slug": "espanol",
+     "team": "Espanyol",
+     "goals": 9,
+     "assists": 1,
+     "penalties": null
+    },
+    {
+     "player": "Adrián",
+     "slug": "malaga",
+     "team": "Málaga",
+     "goals": 9,
+     "assists": 1,
+     "penalties": null
+    },
+    {
+     "player": "Georges Mikautadze",
+     "slug": "villarreal",
+     "team": "Villarreal",
+     "goals": 8,
+     "assists": 1,
+     "penalties": 2
+    },
+    {
+     "player": "Lucas Boyé",
+     "slug": "alaves",
+     "team": "Alavés",
+     "goals": 8,
+     "assists": 1,
+     "penalties": 2
+    }
+   ]
+  },
+  "germany-bundesliga": {
+   "code": "BL1",
+   "standings": [
+    {
+     "slug": "leverkusen",
+     "team": "Leverkusen",
+     "pos": 1,
+     "p": 14,
+     "w": 10,
+     "d": 1,
+     "l": 3,
+     "gf": 36,
+     "ga": 20,
+     "pts": 31,
+     "form": ""
+    },
+    {
+     "slug": "freiburg",
+     "team": "Freiburg",
+     "pos": 2,
+     "p": 14,
+     "w": 9,
+     "d": 3,
+     "l": 2,
+     "gf": 30,
+     "ga": 15,
+     "pts": 30,
+     "form": ""
+    },
+    {
+     "slug": "dortmund",
+     "team": "Dortmund",
+     "pos": 3,
+     "p": 14,
+     "w": 9,
+     "d": 3,
+     "l": 2,
+     "gf": 23,
+     "ga": 13,
+     "pts": 30,
+     "form": ""
+    },
+    {
+     "slug": "bayern-munich",
+     "team": "Bayern",
+     "pos": 4,
+     "p": 14,
+     "w": 8,
+     "d": 5,
+     "l": 1,
+     "gf": 34,
+     "ga": 13,
+     "pts": 29,
+     "form": ""
+    },
+    {
+     "slug": "rb-leipzig",
+     "team": "RB Leipzig",
+     "pos": 5,
+     "p": 14,
+     "w": 8,
+     "d": 1,
+     "l": 5,
+     "gf": 38,
+     "ga": 23,
+     "pts": 25,
+     "form": ""
+    },
+    {
+     "slug": "augsburg",
+     "team": "Augsburg",
+     "pos": 6,
+     "p": 14,
+     "w": 6,
+     "d": 3,
+     "l": 5,
+     "gf": 34,
+     "ga": 27,
+     "pts": 21,
+     "form": ""
+    },
+    {
+     "slug": "elversberg",
+     "team": "Elversberg",
+     "pos": 7,
+     "p": 14,
+     "w": 6,
+     "d": 2,
+     "l": 6,
+     "gf": 27,
+     "ga": 28,
+     "pts": 20,
+     "form": ""
+    },
+    {
+     "slug": "ein-frankfurt",
+     "team": "Frankfurt",
+     "pos": 8,
+     "p": 14,
+     "w": 5,
+     "d": 5,
+     "l": 4,
+     "gf": 23,
+     "ga": 29,
+     "pts": 20,
+     "form": ""
+    },
+    {
+     "slug": "hoffenheim",
+     "team": "Hoffenheim",
+     "pos": 9,
+     "p": 14,
+     "w": 6,
+     "d": 1,
+     "l": 7,
+     "gf": 25,
+     "ga": 25,
+     "pts": 19,
+     "form": ""
+    },
+    {
+     "slug": "werder-bremen",
+     "team": "Bremen",
+     "pos": 9,
+     "p": 14,
+     "w": 5,
+     "d": 4,
+     "l": 5,
+     "gf": 25,
+     "ga": 25,
+     "pts": 19,
+     "form": ""
+    },
+    {
+     "slug": "fc-koln",
+     "team": "1. FC Köln",
+     "pos": 11,
+     "p": 14,
+     "w": 4,
+     "d": 5,
+     "l": 5,
+     "gf": 22,
+     "ga": 20,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "mainz",
+     "team": "Mainz",
+     "pos": 12,
+     "p": 14,
+     "w": 5,
+     "d": 2,
+     "l": 7,
+     "gf": 27,
+     "ga": 30,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "stuttgart",
+     "team": "Stuttgart",
+     "pos": 13,
+     "p": 14,
+     "w": 5,
+     "d": 2,
+     "l": 7,
+     "gf": 22,
+     "ga": 25,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "hamburg",
+     "team": "HSV",
+     "pos": 14,
+     "p": 14,
+     "w": 5,
+     "d": 2,
+     "l": 7,
+     "gf": 14,
+     "ga": 29,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "paderborn",
+     "team": "SC Paderborn",
+     "pos": 15,
+     "p": 14,
+     "w": 3,
+     "d": 4,
+     "l": 7,
+     "gf": 19,
+     "ga": 24,
+     "pts": 13,
+     "form": ""
+    },
+    {
+     "slug": "schalke-04",
+     "team": "Schalke",
+     "pos": 16,
+     "p": 14,
+     "w": 3,
+     "d": 4,
+     "l": 7,
+     "gf": 11,
+     "ga": 22,
+     "pts": 13,
+     "form": ""
+    },
+    {
+     "slug": "union-berlin",
+     "team": "Union Berlin",
+     "pos": 17,
+     "p": 14,
+     "w": 1,
+     "d": 4,
+     "l": 9,
+     "gf": 12,
+     "ga": 37,
+     "pts": 7,
+     "form": ""
+    },
+    {
+     "slug": "mgladbach",
+     "team": "M'gladbach",
+     "pos": 18,
+     "p": 14,
+     "w": 1,
+     "d": 3,
+     "l": 10,
+     "gf": 19,
+     "ga": 36,
+     "pts": 6,
+     "form": ""
+    }
+   ],
+   "scorers": [
+    {
+     "player": "Patrik Schick",
+     "slug": "leverkusen",
+     "team": "Leverkusen",
+     "goals": 14,
+     "assists": 2,
+     "penalties": 3
+    },
+    {
+     "player": "Niclas Füllkrug",
+     "slug": "werder-bremen",
+     "team": "Bremen",
+     "goals": 11,
+     "assists": 1,
+     "penalties": 3
+    },
+    {
+     "player": "Phillip Tietz",
+     "slug": "mainz",
+     "team": "Mainz",
+     "goals": 9,
+     "assists": null,
+     "penalties": null
+    },
+    {
+     "player": "Younes Ebnoutalib",
+     "slug": "ein-frankfurt",
+     "team": "Frankfurt",
+     "goals": 8,
+     "assists": 2,
+     "penalties": null
+    },
+    {
+     "player": "Igor Matanovic",
+     "slug": "freiburg",
+     "team": "Freiburg",
+     "goals": 8,
+     "assists": 1,
+     "penalties": null
+    },
+    {
+     "player": "Michael Gregoritsch",
+     "slug": "augsburg",
+     "team": "Augsburg",
+     "goals": 8,
+     "assists": null,
+     "penalties": 1
+    },
+    {
+     "player": "Christopher Nkunku",
+     "slug": "rb-leipzig",
+     "team": "RB Leipzig",
+     "goals": 8,
+     "assists": 3,
+     "penalties": 1
+    },
+    {
+     "player": "Michael Olise",
+     "slug": "bayern-munich",
+     "team": "Bayern",
+     "goals": 7,
+     "assists": 3,
+     "penalties": null
+    },
+    {
+     "player": "Said El Mala",
+     "slug": "fc-koln",
+     "team": "1. FC Köln",
+     "goals": 7,
+     "assists": 4,
+     "penalties": 1
+    },
+    {
+     "player": "Yuito Suzuki",
+     "slug": "freiburg",
+     "team": "Freiburg",
+     "goals": 7,
+     "assists": null,
+     "penalties": null
+    }
+   ]
+  },
+  "italy-serie-a": {
+   "code": "SA",
+   "standings": [
+    {
+     "slug": "lazio",
+     "team": "Lazio",
+     "pos": 1,
+     "p": 16,
+     "w": 13,
+     "d": 3,
+     "l": 0,
+     "gf": 40,
+     "ga": 15,
+     "pts": 42,
+     "form": ""
+    },
+    {
+     "slug": "inter",
+     "team": "Inter",
+     "pos": 2,
+     "p": 16,
+     "w": 11,
+     "d": 4,
+     "l": 1,
+     "gf": 48,
+     "ga": 25,
+     "pts": 37,
+     "form": ""
+    },
+    {
+     "slug": "milan",
+     "team": "Milan",
+     "pos": 3,
+     "p": 16,
+     "w": 10,
+     "d": 5,
+     "l": 1,
+     "gf": 32,
+     "ga": 16,
+     "pts": 35,
+     "form": ""
+    },
+    {
+     "slug": "roma",
+     "team": "Roma",
+     "pos": 4,
+     "p": 16,
+     "w": 10,
+     "d": 3,
+     "l": 3,
+     "gf": 41,
+     "ga": 17,
+     "pts": 33,
+     "form": ""
+    },
+    {
+     "slug": "como",
+     "team": "Como 1907",
+     "pos": 5,
+     "p": 16,
+     "w": 10,
+     "d": 3,
+     "l": 3,
+     "gf": 26,
+     "ga": 14,
+     "pts": 33,
+     "form": ""
+    },
+    {
+     "slug": "juventus",
+     "team": "Juventus",
+     "pos": 6,
+     "p": 16,
+     "w": 8,
+     "d": 3,
+     "l": 5,
+     "gf": 27,
+     "ga": 17,
+     "pts": 27,
+     "form": ""
+    },
+    {
+     "slug": "frosinone",
+     "team": "Frosinone",
+     "pos": 7,
+     "p": 16,
+     "w": 8,
+     "d": 3,
+     "l": 5,
+     "gf": 37,
+     "ga": 32,
+     "pts": 27,
+     "form": ""
+    },
+    {
+     "slug": "bologna",
+     "team": "Bologna",
+     "pos": 8,
+     "p": 16,
+     "w": 7,
+     "d": 4,
+     "l": 5,
+     "gf": 22,
+     "ga": 18,
+     "pts": 25,
+     "form": ""
+    },
+    {
+     "slug": "atalanta",
+     "team": "Atalanta",
+     "pos": 9,
+     "p": 16,
+     "w": 6,
+     "d": 5,
+     "l": 5,
+     "gf": 30,
+     "ga": 29,
+     "pts": 23,
+     "form": ""
+    },
+    {
+     "slug": "napoli",
+     "team": "Napoli",
+     "pos": 10,
+     "p": 16,
+     "w": 5,
+     "d": 6,
+     "l": 5,
+     "gf": 22,
+     "ga": 18,
+     "pts": 21,
+     "form": ""
+    },
+    {
+     "slug": "torino",
+     "team": "Torino",
+     "pos": 11,
+     "p": 16,
+     "w": 5,
+     "d": 4,
+     "l": 7,
+     "gf": 22,
+     "ga": 25,
+     "pts": 19,
+     "form": ""
+    },
+    {
+     "slug": "monza",
+     "team": "Monza",
+     "pos": 12,
+     "p": 16,
+     "w": 6,
+     "d": 1,
+     "l": 9,
+     "gf": 26,
+     "ga": 31,
+     "pts": 19,
+     "form": ""
+    },
+    {
+     "slug": "cagliari",
+     "team": "Cagliari",
+     "pos": 13,
+     "p": 16,
+     "w": 5,
+     "d": 2,
+     "l": 9,
+     "gf": 11,
+     "ga": 22,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "genoa",
+     "team": "Genoa",
+     "pos": 14,
+     "p": 16,
+     "w": 5,
+     "d": 2,
+     "l": 9,
+     "gf": 15,
+     "ga": 27,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "sassuolo",
+     "team": "Sassuolo",
+     "pos": 15,
+     "p": 16,
+     "w": 4,
+     "d": 3,
+     "l": 9,
+     "gf": 22,
+     "ga": 34,
+     "pts": 15,
+     "form": ""
+    },
+    {
+     "slug": "lecce",
+     "team": "Lecce",
+     "pos": 16,
+     "p": 16,
+     "w": 4,
+     "d": 1,
+     "l": 11,
+     "gf": 15,
+     "ga": 33,
+     "pts": 13,
+     "form": ""
+    },
+    {
+     "slug": "fiorentina",
+     "team": "Fiorentina",
+     "pos": 17,
+     "p": 16,
+     "w": 3,
+     "d": 3,
+     "l": 10,
+     "gf": 21,
+     "ga": 34,
+     "pts": 12,
+     "form": ""
+    },
+    {
+     "slug": "udinese",
+     "team": "Udinese",
+     "pos": 18,
+     "p": 16,
+     "w": 3,
+     "d": 3,
+     "l": 10,
+     "gf": 18,
+     "ga": 33,
+     "pts": 12,
+     "form": ""
+    },
+    {
+     "slug": "venezia",
+     "team": "Venezia FC",
+     "pos": 19,
+     "p": 16,
+     "w": 3,
+     "d": 2,
+     "l": 11,
+     "gf": 11,
+     "ga": 28,
+     "pts": 11,
+     "form": ""
+    },
+    {
+     "slug": "parma",
+     "team": "Parma",
+     "pos": 20,
+     "p": 16,
+     "w": 3,
+     "d": 2,
+     "l": 11,
+     "gf": 12,
+     "ga": 30,
+     "pts": 11,
+     "form": ""
+    }
+   ],
+   "scorers": [
+    {
+     "player": "Donyell Malen",
+     "slug": "roma",
+     "team": "Roma",
+     "goals": 14,
+     "assists": 3,
+     "penalties": null
+    },
+    {
+     "player": "Gustavo Varela",
+     "slug": "monza",
+     "team": "Monza",
+     "goals": 13,
+     "assists": 1,
+     "penalties": 3
+    },
+    {
+     "player": "Nikola Krstović",
+     "slug": "atalanta",
+     "team": "Atalanta",
+     "goals": 11,
+     "assists": 2,
+     "penalties": null
+    },
+    {
+     "player": "Marcus Thuram-Ulien",
+     "slug": "inter",
+     "team": "Inter",
+     "goals": 10,
+     "assists": 3,
+     "penalties": null
+    },
+    {
+     "player": "Francesco Esposito",
+     "slug": "inter",
+     "team": "Inter",
+     "goals": 9,
+     "assists": 2,
+     "penalties": null
+    },
+    {
+     "player": "Antonio Raimondo",
+     "slug": "frosinone",
+     "team": "Frosinone",
+     "goals": 9,
+     "assists": null,
+     "penalties": 1
+    },
+    {
+     "player": "Anastasios Douvikas",
+     "slug": "como",
+     "team": "Como 1907",
+     "goals": 7,
+     "assists": 1,
+     "penalties": null
+    },
+    {
+     "player": "Mateo Pellegrino",
+     "slug": "fiorentina",
+     "team": "Fiorentina",
+     "goals": 7,
+     "assists": null,
+     "penalties": null
+    },
+    {
+     "player": "Lautaro Martínez",
+     "slug": "inter",
+     "team": "Inter",
+     "goals": 7,
+     "assists": 5,
+     "penalties": null
+    },
+    {
+     "player": "Tijjani Noslin",
+     "slug": "lazio",
+     "team": "Lazio",
+     "goals": 7,
+     "assists": 5,
+     "penalties": null
+    }
+   ]
+  },
+  "france-ligue-1": {
+   "code": "FL1",
+   "standings": [
+    {
+     "slug": "paris-sg",
+     "team": "PSG",
+     "pos": 1,
+     "p": 14,
+     "w": 11,
+     "d": 2,
+     "l": 1,
+     "gf": 31,
+     "ga": 12,
+     "pts": 35,
+     "form": ""
+    },
+    {
+     "slug": "marseille",
+     "team": "Marseille",
+     "pos": 2,
+     "p": 14,
+     "w": 9,
+     "d": 0,
+     "l": 5,
+     "gf": 29,
+     "ga": 18,
+     "pts": 27,
+     "form": ""
+    },
+    {
+     "slug": "paris-fc",
+     "team": "Paris FC",
+     "pos": 3,
+     "p": 14,
+     "w": 7,
+     "d": 3,
+     "l": 4,
+     "gf": 21,
+     "ga": 13,
+     "pts": 24,
+     "form": ""
+    },
+    {
+     "slug": "lyon",
+     "team": "Olympique Lyon",
+     "pos": 4,
+     "p": 14,
+     "w": 7,
+     "d": 2,
+     "l": 5,
+     "gf": 20,
+     "ga": 15,
+     "pts": 23,
+     "form": ""
+    },
+    {
+     "slug": "monaco",
+     "team": "Monaco",
+     "pos": 5,
+     "p": 14,
+     "w": 6,
+     "d": 5,
+     "l": 3,
+     "gf": 21,
+     "ga": 18,
+     "pts": 23,
+     "form": ""
+    },
+    {
+     "slug": "rennes",
+     "team": "Stade Rennais",
+     "pos": 6,
+     "p": 14,
+     "w": 7,
+     "d": 2,
+     "l": 5,
+     "gf": 32,
+     "ga": 30,
+     "pts": 23,
+     "form": ""
+    },
+    {
+     "slug": "lille",
+     "team": "Lille",
+     "pos": 7,
+     "p": 14,
+     "w": 6,
+     "d": 4,
+     "l": 4,
+     "gf": 16,
+     "ga": 13,
+     "pts": 22,
+     "form": ""
+    },
+    {
+     "slug": "lorient",
+     "team": "Lorient",
+     "pos": 8,
+     "p": 14,
+     "w": 6,
+     "d": 4,
+     "l": 4,
+     "gf": 14,
+     "ga": 11,
+     "pts": 22,
+     "form": ""
+    },
+    {
+     "slug": "brest",
+     "team": "Brest",
+     "pos": 9,
+     "p": 14,
+     "w": 6,
+     "d": 3,
+     "l": 5,
+     "gf": 23,
+     "ga": 17,
+     "pts": 21,
+     "form": ""
+    },
+    {
+     "slug": "lens",
+     "team": "RC Lens",
+     "pos": 10,
+     "p": 14,
+     "w": 6,
+     "d": 2,
+     "l": 6,
+     "gf": 25,
+     "ga": 20,
+     "pts": 20,
+     "form": ""
+    },
+    {
+     "slug": "nice",
+     "team": "Nice",
+     "pos": 11,
+     "p": 14,
+     "w": 6,
+     "d": 2,
+     "l": 6,
+     "gf": 22,
+     "ga": 19,
+     "pts": 20,
+     "form": ""
+    },
+    {
+     "slug": "toulouse",
+     "team": "Toulouse",
+     "pos": 12,
+     "p": 14,
+     "w": 4,
+     "d": 6,
+     "l": 4,
+     "gf": 20,
+     "ga": 20,
+     "pts": 18,
+     "form": ""
+    },
+    {
+     "slug": "le-mans",
+     "team": "Le Mans",
+     "pos": 13,
+     "p": 14,
+     "w": 3,
+     "d": 6,
+     "l": 5,
+     "gf": 17,
+     "ga": 24,
+     "pts": 15,
+     "form": ""
+    },
+    {
+     "slug": "troyes",
+     "team": "Troyes",
+     "pos": 14,
+     "p": 14,
+     "w": 4,
+     "d": 2,
+     "l": 8,
+     "gf": 13,
+     "ga": 24,
+     "pts": 14,
+     "form": ""
+    },
+    {
+     "slug": "strasbourg",
+     "team": "Strasbourg",
+     "pos": 15,
+     "p": 14,
+     "w": 4,
+     "d": 1,
+     "l": 9,
+     "gf": 21,
+     "ga": 27,
+     "pts": 13,
+     "form": ""
+    },
+    {
+     "slug": "auxerre",
+     "team": "Auxerre",
+     "pos": 16,
+     "p": 14,
+     "w": 3,
+     "d": 4,
+     "l": 7,
+     "gf": 16,
+     "ga": 29,
+     "pts": 13,
+     "form": ""
+    },
+    {
+     "slug": "angers",
+     "team": "Angers SCO",
+     "pos": 17,
+     "p": 14,
+     "w": 3,
+     "d": 2,
+     "l": 9,
+     "gf": 13,
+     "ga": 30,
+     "pts": 11,
+     "form": ""
+    },
+    {
+     "slug": "le-havre",
+     "team": "Le Havre",
+     "pos": 18,
+     "p": 14,
+     "w": 2,
+     "d": 2,
+     "l": 10,
+     "gf": 14,
+     "ga": 28,
+     "pts": 8,
+     "form": ""
+    }
+   ],
+   "scorers": [
+    {
+     "player": "Esteban Lepaul",
+     "slug": "rennes",
+     "team": "Stade Rennais",
+     "goals": 12,
+     "assists": 2,
+     "penalties": 5
+    },
+    {
+     "player": "Amine Gouiri",
+     "slug": "marseille",
+     "team": "Marseille",
+     "goals": 11,
+     "assists": 4,
+     "penalties": 2
+    },
+    {
+     "player": "Lassine Sinayoko",
+     "slug": "paris-fc",
+     "team": "Paris FC",
+     "goals": 9,
+     "assists": 5,
+     "penalties": 3
+    },
+    {
+     "player": "Sepe Elye Wahi",
+     "slug": "nice",
+     "team": "Nice",
+     "goals": 9,
+     "assists": 2,
+     "penalties": 2
+    },
+    {
+     "player": "Cameron Archer",
+     "slug": "auxerre",
+     "team": "Auxerre",
+     "goals": 7,
+     "assists": null,
+     "penalties": null
+    },
+    {
+     "player": "Boulaye Dia",
+     "slug": "rennes",
+     "team": "Stade Rennais",
+     "goals": 7,
+     "assists": null,
+     "penalties": 1
+    },
+    {
+     "player": "Louis Mafouta",
+     "slug": "le-mans",
+     "team": "Le Mans",
+     "goals": 6,
+     "assists": null,
+     "penalties": 1
+    },
+    {
+     "player": "Ferrán Torres",
+     "slug": "paris-sg",
+     "team": "PSG",
+     "goals": 6,
+     "assists": 2,
+     "penalties": null
+    },
+    {
+     "player": "Amine El Ouazzani",
+     "slug": "angers",
+     "team": "Angers SCO",
+     "goals": 6,
+     "assists": 1,
+     "penalties": 1
+    },
+    {
+     "player": "Ludovic Ajorque",
+     "slug": "brest",
+     "team": "Brest",
+     "goals": 6,
+     "assists": 2,
+     "penalties": 1
+    }
+   ]
+  },
+  "england-championship": {
+   "code": "ELC",
+   "standings": [
+    {
+     "slug": "middlesbrough",
+     "team": "Middlesbrough",
+     "pos": 1,
+     "p": 23,
+     "w": 13,
+     "d": 6,
+     "l": 4,
+     "gf": 41,
+     "ga": 25,
+     "pts": 45,
+     "form": ""
+    },
+    {
+     "slug": "wolves",
+     "team": "Wolverhampton",
+     "pos": 2,
+     "p": 23,
+     "w": 12,
+     "d": 7,
+     "l": 4,
+     "gf": 40,
+     "ga": 26,
+     "pts": 43,
+     "form": ""
+    },
+    {
+     "slug": "west-brom",
+     "team": "West Brom",
+     "pos": 3,
+     "p": 23,
+     "w": 12,
+     "d": 7,
+     "l": 4,
+     "gf": 34,
+     "ga": 20,
+     "pts": 43,
+     "form": ""
+    },
+    {
+     "slug": "stoke",
+     "team": "Stoke",
+     "pos": 4,
+     "p": 23,
+     "w": 13,
+     "d": 3,
+     "l": 7,
+     "gf": 33,
+     "ga": 27,
+     "pts": 42,
+     "form": ""
+    },
+    {
+     "slug": "birmingham",
+     "team": "Birmingham",
+     "pos": 5,
+     "p": 23,
+     "w": 11,
+     "d": 6,
+     "l": 6,
+     "gf": 39,
+     "ga": 26,
+     "pts": 39,
+     "form": ""
+    },
+    {
+     "slug": "swansea",
+     "team": "Swansea",
+     "pos": 6,
+     "p": 23,
+     "w": 10,
+     "d": 6,
+     "l": 7,
+     "gf": 37,
+     "ga": 30,
+     "pts": 36,
+     "form": ""
+    },
+    {
+     "slug": "west-ham",
+     "team": "West Ham",
+     "pos": 7,
+     "p": 23,
+     "w": 9,
+     "d": 8,
+     "l": 6,
+     "gf": 45,
+     "ga": 29,
+     "pts": 35,
+     "form": ""
+    },
+    {
+     "slug": "southampton",
+     "team": "Southampton",
+     "pos": 8,
+     "p": 23,
+     "w": 11,
+     "d": 6,
+     "l": 6,
+     "gf": 41,
+     "ga": 29,
+     "pts": 35,
+     "form": ""
+    },
+    {
+     "slug": "sheffield-united",
+     "team": "Sheffield Utd",
+     "pos": 9,
+     "p": 23,
+     "w": 9,
+     "d": 8,
+     "l": 6,
+     "gf": 34,
+     "ga": 26,
+     "pts": 35,
+     "form": ""
+    },
+    {
+     "slug": "wrexham",
+     "team": "Wrexham",
+     "pos": 10,
+     "p": 23,
+     "w": 9,
+     "d": 8,
+     "l": 6,
+     "gf": 28,
+     "ga": 25,
+     "pts": 35,
+     "form": ""
+    },
+    {
+     "slug": "norwich",
+     "team": "Norwich",
+     "pos": 11,
+     "p": 23,
+     "w": 9,
+     "d": 6,
+     "l": 8,
+     "gf": 45,
+     "ga": 34,
+     "pts": 33,
+     "form": ""
+    },
+    {
+     "slug": "qpr",
+     "team": "QPR",
+     "pos": 12,
+     "p": 23,
+     "w": 8,
+     "d": 9,
+     "l": 6,
+     "gf": 32,
+     "ga": 27,
+     "pts": 33,
+     "form": ""
+    },
+    {
+     "slug": "bolton",
+     "team": "Bolton",
+     "pos": 13,
+     "p": 23,
+     "w": 10,
+     "d": 3,
+     "l": 10,
+     "gf": 36,
+     "ga": 41,
+     "pts": 33,
+     "form": ""
+    },
+    {
+     "slug": "portsmouth",
+     "team": "Portsmouth",
+     "pos": 14,
+     "p": 23,
+     "w": 8,
+     "d": 6,
+     "l": 9,
+     "gf": 27,
+     "ga": 28,
+     "pts": 30,
+     "form": ""
+    },
+    {
+     "slug": "blackburn",
+     "team": "Blackburn",
+     "pos": 15,
+     "p": 23,
+     "w": 8,
+     "d": 5,
+     "l": 10,
+     "gf": 31,
+     "ga": 36,
+     "pts": 29,
+     "form": ""
+    },
+    {
+     "slug": "cardiff",
+     "team": "Cardiff",
+     "pos": 16,
+     "p": 23,
+     "w": 7,
+     "d": 7,
+     "l": 9,
+     "gf": 40,
+     "ga": 42,
+     "pts": 28,
+     "form": ""
+    },
+    {
+     "slug": "charlton",
+     "team": "Charlton",
+     "pos": 17,
+     "p": 23,
+     "w": 7,
+     "d": 7,
+     "l": 9,
+     "gf": 24,
+     "ga": 32,
+     "pts": 28,
+     "form": ""
+    },
+    {
+     "slug": "millwall",
+     "team": "Millwall",
+     "pos": 18,
+     "p": 23,
+     "w": 7,
+     "d": 6,
+     "l": 10,
+     "gf": 31,
+     "ga": 36,
+     "pts": 27,
+     "form": ""
+    },
+    {
+     "slug": "lincoln",
+     "team": "Lincoln City",
+     "pos": 19,
+     "p": 23,
+     "w": 5,
+     "d": 7,
+     "l": 11,
+     "gf": 22,
+     "ga": 37,
+     "pts": 22,
+     "form": ""
+    },
+    {
+     "slug": "watford",
+     "team": "Watford",
+     "pos": 20,
+     "p": 23,
+     "w": 5,
+     "d": 6,
+     "l": 12,
+     "gf": 26,
+     "ga": 42,
+     "pts": 21,
+     "form": ""
+    },
+    {
+     "slug": "derby",
+     "team": "Derby County",
+     "pos": 21,
+     "p": 23,
+     "w": 4,
+     "d": 8,
+     "l": 11,
+     "gf": 21,
+     "ga": 38,
+     "pts": 20,
+     "form": ""
+    },
+    {
+     "slug": "bristol-city",
+     "team": "Bristol City",
+     "pos": 22,
+     "p": 23,
+     "w": 5,
+     "d": 5,
+     "l": 13,
+     "gf": 21,
+     "ga": 42,
+     "pts": 20,
+     "form": ""
+    },
+    {
+     "slug": "burnley",
+     "team": "Burnley",
+     "pos": 23,
+     "p": 23,
+     "w": 2,
+     "d": 11,
+     "l": 10,
+     "gf": 31,
+     "ga": 45,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "preston",
+     "team": "Preston NE",
+     "pos": 24,
+     "p": 23,
+     "w": 3,
+     "d": 7,
+     "l": 13,
+     "gf": 23,
+     "ga": 39,
+     "pts": 16,
+     "form": ""
+    }
+   ],
+   "scorers": [
+    {
+     "player": "William Lankshear",
+     "slug": "middlesbrough",
+     "team": "Middlesbrough",
+     "goals": 16,
+     "assists": null,
+     "penalties": null
+    },
+    {
+     "player": "Jack Moylan",
+     "slug": "cardiff",
+     "team": "Cardiff",
+     "goals": 16,
+     "assists": 3,
+     "penalties": 4
+    },
+    {
+     "player": "Andri Guðjohnsen",
+     "slug": "blackburn",
+     "team": "Blackburn",
+     "goals": 11,
+     "assists": 1,
+     "penalties": null
+    },
+    {
+     "player": "Cyle Larin",
+     "slug": "southampton",
+     "team": "Southampton",
+     "goals": 11,
+     "assists": 1,
+     "penalties": 1
+    },
+    {
+     "player": "Adam Armstrong",
+     "slug": "wolves",
+     "team": "Wolverhampton",
+     "goals": 9,
+     "assists": 1,
+     "penalties": null
+    },
+    {
+     "player": "August Priske",
+     "slug": "birmingham",
+     "team": "Birmingham",
+     "goals": 9,
+     "assists": 1,
+     "penalties": 1
+    },
+    {
+     "player": "Yousef Salech",
+     "slug": "cardiff",
+     "team": "Cardiff",
+     "goals": 8,
+     "assists": 2,
+     "penalties": null
+    },
+    {
+     "player": "Fer López",
+     "slug": "wolves",
+     "team": "Wolverhampton",
+     "goals": 8,
+     "assists": 3,
+     "penalties": null
+    },
+    {
+     "player": "Konstantinos Mavropanos",
+     "slug": "west-ham",
+     "team": "West Ham",
+     "goals": 8,
+     "assists": null,
+     "penalties": null
+    },
+    {
+     "player": "Sam Dalby",
+     "slug": "bolton",
+     "team": "Bolton",
+     "goals": 7,
+     "assists": null,
+     "penalties": null
+    }
+   ]
+  },
+  "netherlands-eredivisie": {
+   "code": "DED",
+   "standings": [
+    {
+     "slug": "psv-eindhoven",
+     "team": "PSV",
+     "pos": 1,
+     "p": 17,
+     "w": 13,
+     "d": 2,
+     "l": 2,
+     "gf": 55,
+     "ga": 18,
+     "pts": 41,
+     "form": ""
+    },
+    {
+     "slug": "ajax",
+     "team": "Ajax",
+     "pos": 2,
+     "p": 17,
+     "w": 10,
+     "d": 6,
+     "l": 1,
+     "gf": 42,
+     "ga": 17,
+     "pts": 36,
+     "form": ""
+    },
+    {
+     "slug": "heerenveen",
+     "team": "Heerenveen",
+     "pos": 3,
+     "p": 17,
+     "w": 10,
+     "d": 4,
+     "l": 3,
+     "gf": 34,
+     "ga": 19,
+     "pts": 34,
+     "form": ""
+    },
+    {
+     "slug": "twente",
+     "team": "Twente",
+     "pos": 4,
+     "p": 16,
+     "w": 10,
+     "d": 3,
+     "l": 3,
+     "gf": 39,
+     "ga": 17,
+     "pts": 33,
+     "form": ""
+    },
+    {
+     "slug": "az-alkmaar",
+     "team": "AZ",
+     "pos": 5,
+     "p": 17,
+     "w": 9,
+     "d": 3,
+     "l": 5,
+     "gf": 34,
+     "ga": 22,
+     "pts": 30,
+     "form": ""
+    },
+    {
+     "slug": "feyenoord",
+     "team": "Feyenoord",
+     "pos": 6,
+     "p": 17,
+     "w": 7,
+     "d": 5,
+     "l": 5,
+     "gf": 45,
+     "ga": 32,
+     "pts": 26,
+     "form": ""
+    },
+    {
+     "slug": "for-sittard",
+     "team": "Sittard",
+     "pos": 7,
+     "p": 17,
+     "w": 6,
+     "d": 6,
+     "l": 5,
+     "gf": 23,
+     "ga": 25,
+     "pts": 24,
+     "form": ""
+    },
+    {
+     "slug": "nijmegen",
+     "team": "NEC",
+     "pos": 8,
+     "p": 17,
+     "w": 6,
+     "d": 5,
+     "l": 6,
+     "gf": 28,
+     "ga": 26,
+     "pts": 23,
+     "form": ""
+    },
+    {
+     "slug": "groningen",
+     "team": "Groningen",
+     "pos": 9,
+     "p": 17,
+     "w": 6,
+     "d": 5,
+     "l": 6,
+     "gf": 40,
+     "ga": 39,
+     "pts": 23,
+     "form": ""
+    },
+    {
+     "slug": "go-ahead-eagles",
+     "team": "Go Ahead",
+     "pos": 10,
+     "p": 17,
+     "w": 5,
+     "d": 6,
+     "l": 6,
+     "gf": 27,
+     "ga": 37,
+     "pts": 21,
+     "form": ""
+    },
+    {
+     "slug": "excelsior",
+     "team": "Excelsior",
+     "pos": 11,
+     "p": 16,
+     "w": 6,
+     "d": 2,
+     "l": 8,
+     "gf": 23,
+     "ga": 34,
+     "pts": 20,
+     "form": ""
+    },
+    {
+     "slug": "cambuur",
+     "team": "Cambuur",
+     "pos": 12,
+     "p": 17,
+     "w": 5,
+     "d": 4,
+     "l": 8,
+     "gf": 33,
+     "ga": 37,
+     "pts": 19,
+     "form": ""
+    },
+    {
+     "slug": "utrecht",
+     "team": "Utrecht",
+     "pos": 13,
+     "p": 17,
+     "w": 5,
+     "d": 4,
+     "l": 8,
+     "gf": 28,
+     "ga": 44,
+     "pts": 19,
+     "form": ""
+    },
+    {
+     "slug": "zwolle",
+     "team": "Zwolle",
+     "pos": 14,
+     "p": 17,
+     "w": 4,
+     "d": 5,
+     "l": 8,
+     "gf": 17,
+     "ga": 29,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "sparta-rotterdam",
+     "team": "Sparta",
+     "pos": 15,
+     "p": 16,
+     "w": 4,
+     "d": 4,
+     "l": 8,
+     "gf": 26,
+     "ga": 40,
+     "pts": 16,
+     "form": ""
+    },
+    {
+     "slug": "telstar",
+     "team": "Telstar",
+     "pos": 16,
+     "p": 17,
+     "w": 3,
+     "d": 5,
+     "l": 9,
+     "gf": 23,
+     "ga": 34,
+     "pts": 14,
+     "form": ""
+    },
+    {
+     "slug": "den-haag",
+     "team": "Den Haag",
+     "pos": 17,
+     "p": 16,
+     "w": 2,
+     "d": 4,
+     "l": 10,
+     "gf": 19,
+     "ga": 35,
+     "pts": 10,
+     "form": ""
+    },
+    {
+     "slug": "willem-ii",
+     "team": "Willem II",
+     "pos": 18,
+     "p": 17,
+     "w": 1,
+     "d": 5,
+     "l": 11,
+     "gf": 14,
+     "ga": 45,
+     "pts": 8,
+     "form": ""
+    }
+   ],
+   "scorers": [
+    {
+     "player": "Thom van Bergen",
+     "slug": "groningen",
+     "team": "Groningen",
+     "goals": 13,
+     "assists": 5,
+     "penalties": 1
+    },
+    {
+     "player": "Brynjolfur Darri Willumsson",
+     "slug": "groningen",
+     "team": "Groningen",
+     "goals": 12,
+     "assists": 1,
+     "penalties": null
+    },
+    {
+     "player": "Milan Zonneveld",
+     "slug": "sparta-rotterdam",
+     "team": "Sparta",
+     "goals": 10,
+     "assists": 2,
+     "penalties": 1
+    },
+    {
+     "player": "Sven Mijnans",
+     "slug": "psv-eindhoven",
+     "team": "PSV",
+     "goals": 10,
+     "assists": 4,
+     "penalties": null
+    },
+    {
+     "player": "Søren Tengstedt",
+     "slug": "go-ahead-eagles",
+     "team": "Go Ahead",
+     "goals": 9,
+     "assists": 3,
+     "penalties": null
+    },
+    {
+     "player": "Julian Brandt",
+     "slug": "ajax",
+     "team": "Ajax",
+     "goals": 9,
+     "assists": 3,
+     "penalties": null
+    },
+    {
+     "player": "Toluwalas Arokodare",
+     "slug": "ajax",
+     "team": "Ajax",
+     "goals": 9,
+     "assists": 1,
+     "penalties": null
+    },
+    {
+     "player": "Wout Weghorst",
+     "slug": "twente",
+     "team": "Twente",
+     "goals": 9,
+     "assists": 3,
+     "penalties": 3
+    },
+    {
+     "player": "Mexx Meerdink",
+     "slug": "az-alkmaar",
+     "team": "AZ",
+     "goals": 8,
+     "assists": 3,
+     "penalties": 2
+    },
+    {
+     "player": "Artem Stepanov",
+     "slug": "utrecht",
+     "team": "Utrecht",
+     "goals": 8,
+     "assists": null,
+     "penalties": 1
+    }
+   ]
+  },
+  "portugal-primeira-liga": {
+   "code": "PPL",
+   "standings": [
+    {
+     "slug": "porto",
+     "team": "Porto",
+     "pos": 1,
+     "p": 15,
+     "w": 14,
+     "d": 1,
+     "l": 0,
+     "gf": 38,
+     "ga": 12,
+     "pts": 43,
+     "form": ""
+    },
+    {
+     "slug": "benfica",
+     "team": "SL Benfica",
+     "pos": 2,
+     "p": 15,
+     "w": 13,
+     "d": 1,
+     "l": 1,
+     "gf": 46,
+     "ga": 14,
+     "pts": 40,
+     "form": ""
+    },
+    {
+     "slug": "sp-lisbon",
+     "team": "Sporting CP",
+     "pos": 3,
+     "p": 15,
+     "w": 10,
+     "d": 3,
+     "l": 2,
+     "gf": 34,
+     "ga": 16,
+     "pts": 33,
+     "form": ""
+    },
+    {
+     "slug": "santa-clara",
+     "team": "Santa Clara",
+     "pos": 4,
+     "p": 16,
+     "w": 8,
+     "d": 5,
+     "l": 3,
+     "gf": 25,
+     "ga": 13,
+     "pts": 29,
+     "form": ""
+    },
+    {
+     "slug": "sp-braga",
+     "team": "Braga",
+     "pos": 5,
+     "p": 15,
+     "w": 7,
+     "d": 3,
+     "l": 5,
+     "gf": 22,
+     "ga": 19,
+     "pts": 24,
+     "form": ""
+    },
+    {
+     "slug": "gil-vicente",
+     "team": "Gil Vicente",
+     "pos": 6,
+     "p": 15,
+     "w": 7,
+     "d": 3,
+     "l": 5,
+     "gf": 15,
+     "ga": 14,
+     "pts": 24,
+     "form": ""
+    },
+    {
+     "slug": "arouca",
+     "team": "Arouca",
+     "pos": 7,
+     "p": 15,
+     "w": 6,
+     "d": 5,
+     "l": 4,
+     "gf": 17,
+     "ga": 13,
+     "pts": 23,
+     "form": ""
+    },
+    {
+     "slug": "academico-viseu",
+     "team": "Acad. Viseu",
+     "pos": 8,
+     "p": 15,
+     "w": 6,
+     "d": 3,
+     "l": 6,
+     "gf": 20,
+     "ga": 22,
+     "pts": 21,
+     "form": ""
+    },
+    {
+     "slug": "alverca",
+     "team": "Alverca",
+     "pos": 9,
+     "p": 15,
+     "w": 5,
+     "d": 3,
+     "l": 7,
+     "gf": 21,
+     "ga": 21,
+     "pts": 18,
+     "form": ""
+    },
+    {
+     "slug": "famalicao",
+     "team": "Famalicão",
+     "pos": 10,
+     "p": 15,
+     "w": 4,
+     "d": 5,
+     "l": 6,
+     "gf": 23,
+     "ga": 25,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "nacional",
+     "team": "CD Nacional",
+     "pos": 11,
+     "p": 15,
+     "w": 5,
+     "d": 2,
+     "l": 8,
+     "gf": 15,
+     "ga": 25,
+     "pts": 17,
+     "form": ""
+    },
+    {
+     "slug": "moreirense",
+     "team": "Moreirense",
+     "pos": 12,
+     "p": 15,
+     "w": 4,
+     "d": 4,
+     "l": 7,
+     "gf": 18,
+     "ga": 27,
+     "pts": 16,
+     "form": ""
+    },
+    {
+     "slug": "guimaraes",
+     "team": "Vitória SC",
+     "pos": 13,
+     "p": 15,
+     "w": 3,
+     "d": 6,
+     "l": 6,
+     "gf": 15,
+     "ga": 15,
+     "pts": 15,
+     "form": ""
+    },
+    {
+     "slug": "estrela",
+     "team": "Amadora",
+     "pos": 14,
+     "p": 16,
+     "w": 3,
+     "d": 6,
+     "l": 7,
+     "gf": 22,
+     "ga": 31,
+     "pts": 15,
+     "form": ""
+    },
+    {
+     "slug": "rio-ave",
+     "team": "Rio Ave",
+     "pos": 15,
+     "p": 15,
+     "w": 3,
+     "d": 3,
+     "l": 9,
+     "gf": 15,
+     "ga": 32,
+     "pts": 12,
+     "form": ""
+    },
+    {
+     "slug": "casa-pia",
+     "team": "Casa Pia",
+     "pos": 16,
+     "p": 15,
+     "w": 2,
+     "d": 5,
+     "l": 8,
+     "gf": 10,
+     "ga": 25,
+     "pts": 11,
+     "form": ""
+    },
+    {
+     "slug": "maritimo",
+     "team": "Marítimo",
+     "pos": 17,
+     "p": 14,
+     "w": 2,
+     "d": 3,
+     "l": 9,
+     "gf": 14,
+     "ga": 29,
+     "pts": 9,
+     "form": ""
+    },
+    {
+     "slug": "estoril",
+     "team": "Estoril Praia",
+     "pos": 18,
+     "p": 14,
+     "w": 1,
+     "d": 3,
+     "l": 10,
+     "gf": 9,
+     "ga": 26,
+     "pts": 6,
+     "form": ""
+    }
+   ],
+   "scorers": [
+    {
+     "player": "Vangelis Pavlidis",
+     "slug": "benfica",
+     "team": "SL Benfica",
+     "goals": 18,
+     "assists": 5,
+     "penalties": 6
+    },
+    {
+     "player": "Luis Suárez",
+     "slug": "sp-lisbon",
+     "team": "Sporting CP",
+     "goals": 9,
+     "assists": 2,
+     "penalties": 2
+    },
+    {
+     "player": "Georgios Koutsias",
+     "slug": "famalicao",
+     "team": "Famalicão",
+     "goals": 8,
+     "assists": null,
+     "penalties": 2
+    },
+    {
+     "player": "Barbero",
+     "slug": "arouca",
+     "team": "Arouca",
+     "goals": 8,
+     "assists": null,
+     "penalties": 3
+    },
+    {
+     "player": "Gianluca Prestianni",
+     "slug": "benfica",
+     "team": "SL Benfica",
+     "goals": 8,
+     "assists": 4,
+     "penalties": null
+    },
+    {
+     "player": "Borja Sainz",
+     "slug": "porto",
+     "team": "Porto",
+     "goals": 8,
+     "assists": 2,
+     "penalties": null
+    },
+    {
+     "player": "Gabriel Veiga",
+     "slug": "porto",
+     "team": "Porto",
+     "goals": 7,
+     "assists": 5,
+     "penalties": 1
+    },
+    {
+     "player": "Pau Victor Delgado",
+     "slug": "sp-braga",
+     "team": "Braga",
+     "goals": 7,
+     "assists": 2,
+     "penalties": 1
+    },
+    {
+     "player": "Rodrigo Zalazar",
+     "slug": "sp-lisbon",
+     "team": "Sporting CP",
+     "goals": 6,
+     "assists": 2,
+     "penalties": null
+    },
+    {
+     "player": "Leandro Antonetti",
+     "slug": "estrela",
+     "team": "Amadora",
+     "goals": 6,
+     "assists": 1,
+     "penalties": null
+    }
+   ]
+  }
+ }
+}
