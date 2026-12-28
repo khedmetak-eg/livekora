@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:09:50.036Z",
+ "generated_at": "2026-12-28T20:45:40.791Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -955,8 +955,11 @@
      "kickoff_display": "8:00 م",
      "kickoff_local": "18:00",
      "kickoff_local_display": "6:00 م",
-     "status": "today",
-     "score": null,
+     "status": "finished",
+     "score": {
+      "home": 0,
+      "away": 2
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/maritimo-sp-braga-2026-12-28/"
     },
     {

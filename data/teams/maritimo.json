@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:09:50.036Z",
+ "generated_at": "2026-12-28T20:45:40.791Z",
  "season": "2026/27",
  "slug": "maritimo",
  "name": "Maritimo",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "maritimo-sp-braga-2026-12-28",
-   "date": "2026-12-28",
-   "kickoff": "20:00",
-   "kickoff_display": "8:00 م",
-   "home": {
-    "name": "Maritimo",
-    "name_ar": "ماريتيمو",
-    "slug": "maritimo",
-    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
-   },
-   "away": {
-    "name": "Sp Braga",
-    "name_ar": "براغا",
-    "slug": "sp-braga",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/maritimo-sp-braga-2026-12-28/"
-  }
- ]
+ "next": []
 }
