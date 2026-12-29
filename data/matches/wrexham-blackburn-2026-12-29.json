@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:49:54.132Z",
+ "generated_at": "2026-12-29T18:56:20.604Z",
  "season": "2026/27",
  "slug": "wrexham-blackburn-2026-12-29",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "18:00",
  "kickoff_local_display": "6:00 م",
  "kickoff_iso": "2026-12-29T18:00:00.000Z",
- "status": "today",
- "referee": "R Ricardo",
+ "status": "live",
+ "referee": "Ruebyn Ricardo",
  "matchday": 24,
  "channel": null,
  "venue": "Racecourse Ground",
- "score": null,
+ "score": {
+  "home": 0,
+  "away": 0
+ },
  "halftime": null,
  "stats": null,
  "watch": null,

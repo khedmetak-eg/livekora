@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:49:54.132Z",
+ "generated_at": "2026-12-29T18:56:20.604Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -895,8 +895,11 @@
      "kickoff_display": "8:00 م",
      "kickoff_local": "18:00",
      "kickoff_local_display": "6:00 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/wrexham-blackburn-2026-12-29/"
     },
     {
@@ -922,8 +925,11 @@
      "kickoff_display": "8:45 م",
      "kickoff_local": "18:45",
      "kickoff_local_display": "6:45 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/casa-pia-famalicao-2026-12-29/"
     },
     {
