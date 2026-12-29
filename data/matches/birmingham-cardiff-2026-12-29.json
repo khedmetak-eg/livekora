@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:54:40.707Z",
+ "generated_at": "2026-12-29T20:49:10.257Z",
  "season": "2026/27",
  "slug": "birmingham-cardiff-2026-12-29",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "20:00",
  "kickoff_local_display": "8:00 م",
  "kickoff_iso": "2026-12-29T20:00:00.000Z",
- "status": "today",
- "referee": "T Reeves",
+ "status": "live",
+ "referee": "Tom Reeves",
  "matchday": 24,
  "channel": null,
  "venue": "St Andrew's",
- "score": null,
+ "score": {
+  "home": 1,
+  "away": 1
+ },
  "halftime": null,
  "stats": null,
  "watch": null,

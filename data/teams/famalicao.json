@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:54:40.707Z",
+ "generated_at": "2026-12-29T20:49:10.257Z",
  "season": "2026/27",
  "slug": "famalicao",
  "name": "Famalicao",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "casa-pia-famalicao-2026-12-29",
-   "date": "2026-12-29",
-   "kickoff": "20:45",
-   "kickoff_display": "8:45 م",
-   "home": {
-    "name": "Casa Pia",
-    "name_ar": "كازا بيا",
-    "slug": "casa-pia",
-    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/casa-pia.png"
-   },
-   "away": {
-    "name": "Famalicao",
-    "name_ar": "فاماليكاو",
-    "slug": "famalicao",
-    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/famalicao.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/casa-pia-famalicao-2026-12-29/"
-  }
- ]
+ "next": []
 }

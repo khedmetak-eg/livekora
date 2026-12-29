@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:54:40.707Z",
+ "generated_at": "2026-12-29T20:49:10.257Z",
  "season": "2026/27",
  "slug": "southampton-west-ham-2026-12-29",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "20:15",
  "kickoff_local_display": "8:15 م",
  "kickoff_iso": "2026-12-29T20:15:00.000Z",
- "status": "today",
- "referee": "M Donohue",
+ "status": "live",
+ "referee": "Matt Donohue",
  "matchday": 24,
  "channel": null,
  "venue": "St Mary's Stadium",
- "score": null,
+ "score": {
+  "home": 0,
+  "away": 0
+ },
  "halftime": null,
  "stats": null,
  "watch": null,

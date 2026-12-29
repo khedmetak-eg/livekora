@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:54:40.707Z",
+ "generated_at": "2026-12-29T20:49:10.257Z",
  "season": "2026/27",
  "slug": "casa-pia-famalicao-2026-12-29",
  "league": {
@@ -27,14 +27,14 @@
  "kickoff_local": "18:45",
  "kickoff_local_display": "6:45 م",
  "kickoff_iso": "2026-12-29T18:45:00.000Z",
- "status": "live",
+ "status": "finished",
  "referee": "Luís Godinho",
  "matchday": 16,
  "channel": null,
  "venue": null,
  "score": {
-  "home": 1,
-  "away": 1
+  "home": 2,
+  "away": 2
  },
  "halftime": null,
  "stats": null,

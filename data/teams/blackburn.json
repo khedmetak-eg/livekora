@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:54:40.707Z",
+ "generated_at": "2026-12-29T20:49:10.257Z",
  "season": "2026/27",
  "slug": "blackburn",
  "name": "Blackburn",
@@ -115,27 +115,5 @@
    "result": "W"
   }
  ],
- "next": [
-  {
-   "slug": "wrexham-blackburn-2026-12-29",
-   "date": "2026-12-29",
-   "kickoff": "20:00",
-   "kickoff_display": "8:00 م",
-   "home": {
-    "name": "Wrexham",
-    "name_ar": "ريكسهام",
-    "slug": "wrexham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wrexham.png"
-   },
-   "away": {
-    "name": "Blackburn",
-    "name_ar": "بلاكبيرن روفرز",
-    "slug": "blackburn",
-    "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/blackburn.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/wrexham-blackburn-2026-12-29/"
-  }
- ]
+ "next": []
 }
