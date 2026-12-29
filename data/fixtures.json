@@ -1,79 +1,14 @@
 {
- "generated_at": "2026-12-29T21:45:49.740Z",
+ "generated_at": "2026-12-29T22:41:03.681Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
- "today": "2026-12-29",
+ "today": "2026-12-30",
  "window": {
-  "from": "2026-12-22",
-  "to": "2027-01-12"
+  "from": "2026-12-23",
+  "to": "2027-01-13"
  },
  "days": [
-  {
-   "date": "2026-12-22",
-   "matches": [
-    {
-     "slug": "sp-braga-academico-viseu-2026-12-22",
-     "league_slug": "portugal-primeira-liga",
-     "league_name": "الدوري البرتغالي",
-     "home": {
-      "name": "Sp Braga",
-      "name_ar": "براغا",
-      "slug": "sp-braga",
-      "url": "https://khedmetak-eg.github.io/livekora/team/sp-braga/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-braga.png"
-     },
-     "away": {
-      "name": "Academico Viseu",
-      "name_ar": "أكاديميكو فيزيو",
-      "slug": "academico-viseu",
-      "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/academico-viseu.png"
-     },
-     "date": "2026-12-22",
-     "kickoff": "20:45",
-     "kickoff_display": "8:45 م",
-     "kickoff_local": "18:45",
-     "kickoff_local_display": "6:45 م",
-     "status": "finished",
-     "score": {
-      "home": 3,
-      "away": 2
-     },
-     "url": "https://khedmetak-eg.github.io/livekora/match/sp-braga-academico-viseu-2026-12-22/"
-    },
-    {
-     "slug": "sp-lisbon-estoril-2026-12-22",
-     "league_slug": "portugal-primeira-liga",
-     "league_name": "الدوري البرتغالي",
-     "home": {
-      "name": "Sp Lisbon",
-      "name_ar": "سبورتينغ لشبونة",
-      "slug": "sp-lisbon",
-      "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
-     },
-     "away": {
-      "name": "Estoril",
-      "name_ar": "إستوريل",
-      "slug": "estoril",
-      "url": "https://khedmetak-eg.github.io/livekora/team/estoril/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estoril.png"
-     },
-     "date": "2026-12-22",
-     "kickoff": "22:45",
-     "kickoff_display": "10:45 م",
-     "kickoff_local": "20:45",
-     "kickoff_local_display": "8:45 م",
-     "status": "finished",
-     "score": {
-      "home": 3,
-      "away": 1
-     },
-     "url": "https://khedmetak-eg.github.io/livekora/match/sp-lisbon-estoril-2026-12-22/"
-    }
-   ]
-  },
   {
    "date": "2026-12-26",
    "matches": [
@@ -1015,7 +950,7 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 0,
       "away": 3
@@ -1045,7 +980,7 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 1,
       "away": 0
@@ -1075,7 +1010,7 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 2,
       "away": 2
@@ -1105,7 +1040,7 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 3,
       "away": 2
@@ -1135,7 +1070,7 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 4,
       "away": 2
@@ -1165,7 +1100,7 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 1,
       "away": 0
@@ -1195,7 +1130,7 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 2,
       "away": 2
@@ -1225,7 +1160,7 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 0,
       "away": 0
@@ -1255,7 +1190,7 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 0,
       "away": 6
@@ -1285,9 +1220,9 @@
      "kickoff_display": "10:00 م",
      "kickoff_local": "20:00",
      "kickoff_local_display": "8:00 م",
-     "status": "live",
+     "status": "finished",
      "score": {
-      "home": 2,
+      "home": 3,
       "away": 4
      },
      "url": "https://khedmetak-eg.github.io/livekora/match/birmingham-cardiff-2026-12-29/"
@@ -1315,7 +1250,7 @@
      "kickoff_display": "10:15 م",
      "kickoff_local": "20:15",
      "kickoff_local_display": "8:15 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 0,
       "away": 0
@@ -1345,10 +1280,10 @@
      "kickoff_display": "10:15 م",
      "kickoff_local": "20:15",
      "kickoff_local_display": "8:15 م",
-     "status": "live",
+     "status": "finished",
      "score": {
       "home": 0,
-      "away": 1
+      "away": 3
      },
      "url": "https://khedmetak-eg.github.io/livekora/match/southampton-west-ham-2026-12-29/"
     },
@@ -1410,7 +1345,7 @@
      "kickoff_display": "9:30 م",
      "kickoff_local": "19:30",
      "kickoff_local_display": "7:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/coventry-brentford-2026-12-30/"
     },
@@ -1437,7 +1372,7 @@
      "kickoff_display": "9:30 م",
      "kickoff_local": "19:30",
      "kickoff_local_display": "7:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-bournemouth-2026-12-30/"
     },
@@ -1464,7 +1399,7 @@
      "kickoff_display": "9:30 م",
      "kickoff_local": "19:30",
      "kickoff_local_display": "7:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/fulham-arsenal-2026-12-30/"
     },
@@ -1491,7 +1426,7 @@
      "kickoff_display": "9:30 م",
      "kickoff_local": "19:30",
      "kickoff_local_display": "7:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/man-united-sunderland-2026-12-30/"
     },
@@ -1518,7 +1453,7 @@
      "kickoff_display": "9:30 م",
      "kickoff_local": "19:30",
      "kickoff_local_display": "7:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/newcastle-nottm-forest-2026-12-30/"
     },
@@ -1545,7 +1480,7 @@
      "kickoff_display": "10:15 م",
      "kickoff_local": "20:15",
      "kickoff_local_display": "8:15 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/aston-villa-liverpool-2026-12-30/"
     },
@@ -1572,7 +1507,7 @@
      "kickoff_display": "10:15 م",
      "kickoff_local": "20:15",
      "kickoff_local_display": "8:15 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/ipswich-chelsea-2026-12-30/"
     },
@@ -1599,7 +1534,7 @@
      "kickoff_display": "10:15 م",
      "kickoff_local": "20:15",
      "kickoff_local_display": "8:15 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/estoril-alverca-2026-12-30/"
     }

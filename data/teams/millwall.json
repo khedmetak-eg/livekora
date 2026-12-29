@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:45:49.740Z",
+ "generated_at": "2026-12-29T22:41:03.681Z",
  "season": "2026/27",
  "slug": "millwall",
  "name": "Millwall",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "millwall-portsmouth-2026-12-29",
-   "date": "2026-12-29",
-   "kickoff": "21:45",
-   "kickoff_display": "9:45 م",
-   "home": {
-    "name": "Millwall",
-    "name_ar": "ميلوول",
-    "slug": "millwall",
-    "url": "https://khedmetak-eg.github.io/livekora/team/millwall/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/millwall.png"
-   },
-   "away": {
-    "name": "Portsmouth",
-    "name_ar": "بورتسموث",
-    "slug": "portsmouth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/portsmouth.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/millwall-portsmouth-2026-12-29/"
-  }
- ]
+ "next": []
 }

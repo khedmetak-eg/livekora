@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:45:49.740Z",
+ "generated_at": "2026-12-29T22:41:03.681Z",
  "season": "2026/27",
  "slug": "stoke",
  "name": "Stoke",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "bristol-city-stoke-2026-12-29",
-   "date": "2026-12-29",
-   "kickoff": "21:45",
-   "kickoff_display": "9:45 م",
-   "home": {
-    "name": "Bristol City",
-    "name_ar": "بريستول سيتي",
-    "slug": "bristol-city",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bristol-city.png"
-   },
-   "away": {
-    "name": "Stoke",
-    "name_ar": "ستوك سيتي",
-    "slug": "stoke",
-    "url": "https://khedmetak-eg.github.io/livekora/team/stoke/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/stoke.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/bristol-city-stoke-2026-12-29/"
-  }
- ]
+ "next": []
 }

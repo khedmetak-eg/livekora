@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:45:49.740Z",
+ "generated_at": "2026-12-29T22:41:03.681Z",
  "season": "2026/27",
  "slug": "cardiff",
  "name": "Cardiff",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "birmingham-cardiff-2026-12-29",
-   "date": "2026-12-29",
-   "kickoff": "22:00",
-   "kickoff_display": "10:00 م",
-   "home": {
-    "name": "Birmingham",
-    "name_ar": "برمنغهام",
-    "slug": "birmingham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/birmingham.png"
-   },
-   "away": {
-    "name": "Cardiff",
-    "name_ar": "كارديف سيتي",
-    "slug": "cardiff",
-    "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cardiff.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/birmingham-cardiff-2026-12-29/"
-  }
- ]
+ "next": []
 }

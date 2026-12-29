@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:45:49.740Z",
+ "generated_at": "2026-12-29T22:41:03.681Z",
  "season": "2026/27",
  "slug": "bolton",
  "name": "Bolton",
@@ -115,27 +115,5 @@
    "result": "W"
   }
  ],
- "next": [
-  {
-   "slug": "middlesbrough-bolton-2026-12-29",
-   "date": "2026-12-29",
-   "kickoff": "21:45",
-   "kickoff_display": "9:45 م",
-   "home": {
-    "name": "Middlesbrough",
-    "name_ar": "ميدلسبره",
-    "slug": "middlesbrough",
-    "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/middlesbrough.png"
-   },
-   "away": {
-    "name": "Bolton",
-    "name_ar": "بولتون",
-    "slug": "bolton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bolton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bolton.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/middlesbrough-bolton-2026-12-29/"
-  }
- ]
+ "next": []
 }

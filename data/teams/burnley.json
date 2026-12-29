@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:45:49.740Z",
+ "generated_at": "2026-12-29T22:41:03.681Z",
  "season": "2026/27",
  "slug": "burnley",
  "name": "Burnley",
@@ -115,27 +115,5 @@
    "result": "W"
   }
  ],
- "next": [
-  {
-   "slug": "burnley-lincoln-2026-12-29",
-   "date": "2026-12-29",
-   "kickoff": "21:45",
-   "kickoff_display": "9:45 م",
-   "home": {
-    "name": "Burnley",
-    "name_ar": "بيرنلي",
-    "slug": "burnley",
-    "url": "https://khedmetak-eg.github.io/livekora/team/burnley/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
-   },
-   "away": {
-    "name": "Lincoln",
-    "name_ar": "لينكولن",
-    "slug": "lincoln",
-    "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lincoln.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/burnley-lincoln-2026-12-29/"
-  }
- ]
+ "next": []
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:45:49.740Z",
+ "generated_at": "2026-12-29T22:41:03.681Z",
  "season": "2026/27",
  "slug": "wolves",
  "name": "Wolves",
@@ -115,27 +115,5 @@
    "result": "D"
   }
  ],
- "next": [
-  {
-   "slug": "watford-wolves-2026-12-29",
-   "date": "2026-12-29",
-   "kickoff": "21:45",
-   "kickoff_display": "9:45 م",
-   "home": {
-    "name": "Watford",
-    "name_ar": "واتفورد",
-    "slug": "watford",
-    "url": "https://khedmetak-eg.github.io/livekora/team/watford/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/watford.png"
-   },
-   "away": {
-    "name": "Wolves",
-    "name_ar": "وولفرهامبتون",
-    "slug": "wolves",
-    "url": "https://khedmetak-eg.github.io/livekora/team/wolves/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wolves.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/watford-wolves-2026-12-29/"
-  }
- ]
+ "next": []
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:45:49.740Z",
+ "generated_at": "2026-12-29T22:41:03.681Z",
  "season": "2026/27",
  "slug": "sp-lisbon",
  "name": "Sp Lisbon",
@@ -115,27 +115,5 @@
    "result": "W"
   }
  ],
- "next": [
-  {
-   "slug": "benfica-sp-lisbon-2026-12-29",
-   "date": "2026-12-29",
-   "kickoff": "22:45",
-   "kickoff_display": "10:45 م",
-   "home": {
-    "name": "Benfica",
-    "name_ar": "بنفيكا",
-    "slug": "benfica",
-    "url": "https://khedmetak-eg.github.io/livekora/team/benfica/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/benfica.png"
-   },
-   "away": {
-    "name": "Sp Lisbon",
-    "name_ar": "سبورتينغ لشبونة",
-    "slug": "sp-lisbon",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/benfica-sp-lisbon-2026-12-29/"
-  }
- ]
+ "next": []
 }
