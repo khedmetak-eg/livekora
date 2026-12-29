@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:59:04.199Z",
+ "generated_at": "2026-12-29T09:56:18.232Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -873,33 +873,6 @@
    "date": "2026-12-29",
    "matches": [
     {
-     "slug": "tottenham-brighton-2026-12-29",
-     "league_slug": "england-premier-league",
-     "league_name": "الدوري الإنجليزي الممتاز",
-     "home": {
-      "name": "Tottenham",
-      "name_ar": "توتنهام",
-      "slug": "tottenham",
-      "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
-     },
-     "away": {
-      "name": "Brighton",
-      "name_ar": "برايتون",
-      "slug": "brighton",
-      "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
-     },
-     "date": "2026-12-29",
-     "kickoff": "21:30",
-     "kickoff_display": "9:30 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "today",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/tottenham-brighton-2026-12-29/"
-    },
-    {
      "slug": "hull-leeds-2026-12-29",
      "league_slug": "england-premier-league",
      "league_name": "الدوري الإنجليزي الممتاز",
@@ -925,6 +898,33 @@
      "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/hull-leeds-2026-12-29/"
+    },
+    {
+     "slug": "tottenham-brighton-2026-12-29",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Tottenham",
+      "name_ar": "توتنهام",
+      "slug": "tottenham",
+      "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
+     },
+     "away": {
+      "name": "Brighton",
+      "name_ar": "برايتون",
+      "slug": "brighton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+     },
+     "date": "2026-12-29",
+     "kickoff": "21:30",
+     "kickoff_display": "9:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "today",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/tottenham-brighton-2026-12-29/"
     },
     {
      "slug": "everton-man-city-2026-12-29",
@@ -958,6 +958,33 @@
   {
    "date": "2026-12-30",
    "matches": [
+    {
+     "slug": "fulham-arsenal-2026-12-30",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Fulham",
+      "name_ar": "فولهام",
+      "slug": "fulham",
+      "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
+     },
+     "away": {
+      "name": "Arsenal",
+      "name_ar": "أرسنال",
+      "slug": "arsenal",
+      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
+     },
+     "date": "2026-12-30",
+     "kickoff": "21:30",
+     "kickoff_display": "9:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/fulham-arsenal-2026-12-30/"
+    },
     {
      "slug": "newcastle-nottm-forest-2026-12-30",
      "league_slug": "england-premier-league",
@@ -1067,31 +1094,31 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/coventry-brentford-2026-12-30/"
     },
     {
-     "slug": "fulham-arsenal-2026-12-30",
+     "slug": "ipswich-chelsea-2026-12-30",
      "league_slug": "england-premier-league",
      "league_name": "الدوري الإنجليزي الممتاز",
      "home": {
-      "name": "Fulham",
-      "name_ar": "فولهام",
-      "slug": "fulham",
-      "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
+      "name": "Ipswich",
+      "name_ar": "إبسويتش تاون",
+      "slug": "ipswich",
+      "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
      },
      "away": {
-      "name": "Arsenal",
-      "name_ar": "أرسنال",
-      "slug": "arsenal",
-      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
+      "name": "Chelsea",
+      "name_ar": "تشيلسي",
+      "slug": "chelsea",
+      "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
      },
      "date": "2026-12-30",
-     "kickoff": "21:30",
-     "kickoff_display": "9:30 م",
+     "kickoff": "22:15",
+     "kickoff_display": "10:15 م",
      "kickoff_local": "",
      "kickoff_local_display": "",
      "status": "scheduled",
      "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/fulham-arsenal-2026-12-30/"
+     "url": "https://khedmetak-eg.github.io/livekora/match/ipswich-chelsea-2026-12-30/"
     },
     {
      "slug": "aston-villa-liverpool-2026-12-30",
@@ -1119,33 +1146,6 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/aston-villa-liverpool-2026-12-30/"
-    },
-    {
-     "slug": "ipswich-chelsea-2026-12-30",
-     "league_slug": "england-premier-league",
-     "league_name": "الدوري الإنجليزي الممتاز",
-     "home": {
-      "name": "Ipswich",
-      "name_ar": "إبسويتش تاون",
-      "slug": "ipswich",
-      "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
-     },
-     "away": {
-      "name": "Chelsea",
-      "name_ar": "تشيلسي",
-      "slug": "chelsea",
-      "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
-     },
-     "date": "2026-12-30",
-     "kickoff": "22:15",
-     "kickoff_display": "10:15 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/ipswich-chelsea-2026-12-30/"
     }
    ]
   },
