@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-29T11:50:30.583Z",
+ "season": "2026/27",
+ "slug": "benfica-sp-lisbon-2026-12-29",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Benfica",
+  "name_ar": "بنفيكا",
+  "slug": "benfica",
+  "url": "https://khedmetak-eg.github.io/livekora/team/benfica/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/benfica.png"
+ },
+ "away": {
+  "name": "Sp Lisbon",
+  "name_ar": "سبورتينغ لشبونة",
+  "slug": "sp-lisbon",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
+ },
+ "date": "2026-12-29",
+ "kickoff": "22:45",
+ "kickoff_display": "10:45 م",
+ "kickoff_local": "20:45",
+ "kickoff_local_display": "8:45 م",
+ "kickoff_iso": "2026-12-29T20:45:00.000Z",
+ "status": "today",
+ "referee": null,
+ "matchday": 16,
+ "channel": null,
+ "venue": "Estádio da Luz",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/benfica-sp-lisbon-2026-12-29/"
+}

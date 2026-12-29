@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:55:39.530Z",
+ "generated_at": "2026-12-29T11:50:30.583Z",
  "season": "2026/27",
  "slug": "aston-villa-liverpool-2026-12-30",
  "league": {
@@ -24,11 +24,11 @@
  "date": "2026-12-30",
  "kickoff": "22:15",
  "kickoff_display": "10:15 م",
- "kickoff_local": "",
- "kickoff_local_display": "",
- "kickoff_iso": "2026-12-30T20:15:00Z",
+ "kickoff_local": "20:15",
+ "kickoff_local_display": "8:15 م",
+ "kickoff_iso": "2026-12-30T20:15:00.000Z",
  "status": "scheduled",
- "referee": null,
+ "referee": "A Madley",
  "matchday": 18,
  "channel": "beIN SPORTS",
  "venue": "Villa Park",

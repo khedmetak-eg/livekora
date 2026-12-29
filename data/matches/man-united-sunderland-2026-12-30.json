@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:55:39.530Z",
+ "generated_at": "2026-12-29T11:50:30.583Z",
  "season": "2026/27",
  "slug": "man-united-sunderland-2026-12-30",
  "league": {
@@ -24,11 +24,11 @@
  "date": "2026-12-30",
  "kickoff": "21:30",
  "kickoff_display": "9:30 م",
- "kickoff_local": "",
- "kickoff_local_display": "",
- "kickoff_iso": "2026-12-30T19:30:00Z",
+ "kickoff_local": "19:30",
+ "kickoff_local_display": "7:30 م",
+ "kickoff_iso": "2026-12-30T19:30:00.000Z",
  "status": "scheduled",
- "referee": null,
+ "referee": "S Attwell",
  "matchday": 18,
  "channel": "beIN SPORTS",
  "venue": "Old Trafford",

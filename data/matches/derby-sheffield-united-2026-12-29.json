@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-29T11:50:30.583Z",
+ "season": "2026/27",
+ "slug": "derby-sheffield-united-2026-12-29",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Derby",
+  "name_ar": "ديربي كاونتي",
+  "slug": "derby",
+  "url": "https://khedmetak-eg.github.io/livekora/team/derby/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/derby.png"
+ },
+ "away": {
+  "name": "Sheffield United",
+  "name_ar": "شيفيلد يونايتد",
+  "slug": "sheffield-united",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png"
+ },
+ "date": "2026-12-29",
+ "kickoff": "21:45",
+ "kickoff_display": "9:45 م",
+ "kickoff_local": "19:45",
+ "kickoff_local_display": "7:45 م",
+ "kickoff_iso": "2026-12-29T19:45:00.000Z",
+ "status": "today",
+ "referee": "R Madley",
+ "matchday": 24,
+ "channel": null,
+ "venue": "Pride Park Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/derby-sheffield-united-2026-12-29/"
+}

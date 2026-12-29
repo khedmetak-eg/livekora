@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:55:39.530Z",
+ "generated_at": "2026-12-29T11:50:30.583Z",
  "season": "2026/27",
  "slug": "sheffield-united",
  "name": "Sheffield United",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "derby-sheffield-united-2026-12-29",
+   "date": "2026-12-29",
+   "kickoff": "21:45",
+   "kickoff_display": "9:45 م",
+   "home": {
+    "name": "Derby",
+    "name_ar": "ديربي كاونتي",
+    "slug": "derby",
+    "url": "https://khedmetak-eg.github.io/livekora/team/derby/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/derby.png"
+   },
+   "away": {
+    "name": "Sheffield United",
+    "name_ar": "شيفيلد يونايتد",
+    "slug": "sheffield-united",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/derby-sheffield-united-2026-12-29/"
+  }
+ ]
 }

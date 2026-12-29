@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-29T11:50:30.583Z",
+ "season": "2026/27",
+ "slug": "birmingham-cardiff-2026-12-29",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Birmingham",
+  "name_ar": "برمنغهام",
+  "slug": "birmingham",
+  "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/birmingham.png"
+ },
+ "away": {
+  "name": "Cardiff",
+  "name_ar": "كارديف سيتي",
+  "slug": "cardiff",
+  "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cardiff.png"
+ },
+ "date": "2026-12-29",
+ "kickoff": "22:00",
+ "kickoff_display": "10:00 م",
+ "kickoff_local": "20:00",
+ "kickoff_local_display": "8:00 م",
+ "kickoff_iso": "2026-12-29T20:00:00.000Z",
+ "status": "today",
+ "referee": "T Reeves",
+ "matchday": 24,
+ "channel": null,
+ "venue": "St Andrew's",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/birmingham-cardiff-2026-12-29/"
+}

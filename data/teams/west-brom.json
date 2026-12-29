@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:55:39.530Z",
+ "generated_at": "2026-12-29T11:50:30.583Z",
  "season": "2026/27",
  "slug": "west-brom",
  "name": "West Brom",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "west-brom-preston-2026-12-29",
+   "date": "2026-12-29",
+   "kickoff": "21:45",
+   "kickoff_display": "9:45 م",
+   "home": {
+    "name": "West Brom",
+    "name_ar": "وست بروميتش",
+    "slug": "west-brom",
+    "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-brom.png"
+   },
+   "away": {
+    "name": "Preston",
+    "name_ar": "بريستون",
+    "slug": "preston",
+    "url": "https://khedmetak-eg.github.io/livekora/team/preston/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preston.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/west-brom-preston-2026-12-29/"
+  }
+ ]
 }

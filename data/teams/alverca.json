@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:55:39.530Z",
+ "generated_at": "2026-12-29T11:50:30.583Z",
  "season": "2026/27",
  "slug": "alverca",
  "name": "Alverca",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "estoril-alverca-2026-12-30",
+   "date": "2026-12-30",
+   "kickoff": "22:15",
+   "kickoff_display": "10:15 م",
+   "home": {
+    "name": "Estoril",
+    "name_ar": "إستوريل",
+    "slug": "estoril",
+    "url": "https://khedmetak-eg.github.io/livekora/team/estoril/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estoril.png"
+   },
+   "away": {
+    "name": "Alverca",
+    "name_ar": "ألفيركا",
+    "slug": "alverca",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alverca/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alverca.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/estoril-alverca-2026-12-30/"
+  }
+ ]
 }

@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-29T11:50:30.583Z",
+ "season": "2026/27",
+ "slug": "southampton-west-ham-2026-12-29",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Southampton",
+  "name_ar": "ساوثهامبتون",
+  "slug": "southampton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/southampton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/southampton.png"
+ },
+ "away": {
+  "name": "West Ham",
+  "name_ar": "وست هام",
+  "slug": "west-ham",
+  "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-ham.png"
+ },
+ "date": "2026-12-29",
+ "kickoff": "22:15",
+ "kickoff_display": "10:15 م",
+ "kickoff_local": "20:15",
+ "kickoff_local_display": "8:15 م",
+ "kickoff_iso": "2026-12-29T20:15:00.000Z",
+ "status": "today",
+ "referee": "M Donohue",
+ "matchday": 24,
+ "channel": null,
+ "venue": "St Mary's Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/southampton-west-ham-2026-12-29/"
+}

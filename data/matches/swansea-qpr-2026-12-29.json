@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-29T11:50:30.583Z",
+ "season": "2026/27",
+ "slug": "swansea-qpr-2026-12-29",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Swansea",
+  "name_ar": "سوانزي سيتي",
+  "slug": "swansea",
+  "url": "https://khedmetak-eg.github.io/livekora/team/swansea/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/swansea.png"
+ },
+ "away": {
+  "name": "QPR",
+  "name_ar": "كوينز بارك رينجرز",
+  "slug": "qpr",
+  "url": "https://khedmetak-eg.github.io/livekora/team/qpr/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
+ },
+ "date": "2026-12-29",
+ "kickoff": "21:45",
+ "kickoff_display": "9:45 م",
+ "kickoff_local": "19:45",
+ "kickoff_local_display": "7:45 م",
+ "kickoff_iso": "2026-12-29T19:45:00.000Z",
+ "status": "today",
+ "referee": "S Barrott",
+ "matchday": 24,
+ "channel": null,
+ "venue": "Swansea.com Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/swansea-qpr-2026-12-29/"
+}

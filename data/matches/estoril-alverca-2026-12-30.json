@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-29T11:50:30.583Z",
+ "season": "2026/27",
+ "slug": "estoril-alverca-2026-12-30",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Estoril",
+  "name_ar": "إستوريل",
+  "slug": "estoril",
+  "url": "https://khedmetak-eg.github.io/livekora/team/estoril/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estoril.png"
+ },
+ "away": {
+  "name": "Alverca",
+  "name_ar": "ألفيركا",
+  "slug": "alverca",
+  "url": "https://khedmetak-eg.github.io/livekora/team/alverca/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alverca.png"
+ },
+ "date": "2026-12-30",
+ "kickoff": "22:15",
+ "kickoff_display": "10:15 م",
+ "kickoff_local": "20:15",
+ "kickoff_local_display": "8:15 م",
+ "kickoff_iso": "2026-12-30T20:15:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": 16,
+ "channel": null,
+ "venue": "Estádio António Coimbra da Mota",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/estoril-alverca-2026-12-30/"
+}
