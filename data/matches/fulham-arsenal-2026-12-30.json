@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:45:31.666Z",
+ "generated_at": "2026-12-29T01:51:57.323Z",
  "season": "2026/27",
  "slug": "fulham-arsenal-2026-12-30",
  "league": {
@@ -29,7 +29,7 @@
  "kickoff_iso": "2026-12-30T19:30:00Z",
  "status": "scheduled",
  "referee": null,
- "matchday": null,
+ "matchday": 18,
  "channel": "beIN SPORTS",
  "venue": "Craven Cottage",
  "score": null,

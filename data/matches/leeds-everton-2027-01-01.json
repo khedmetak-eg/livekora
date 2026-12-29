@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-29T01:51:57.323Z",
+ "season": "2026/27",
+ "slug": "leeds-everton-2027-01-01",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Leeds",
+  "name_ar": "ليدز يونايتد",
+  "slug": "leeds",
+  "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
+ },
+ "away": {
+  "name": "Everton",
+  "name_ar": "إيفرتون",
+  "slug": "everton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
+ },
+ "date": "2027-01-01",
+ "kickoff": "22:00",
+ "kickoff_display": "10:00 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-01T20:00:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Elland Road",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/leeds-everton-2027-01-01/"
+}
