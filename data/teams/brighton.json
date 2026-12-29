@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:49:10.257Z",
+ "generated_at": "2026-12-29T21:45:49.740Z",
  "season": "2026/27",
  "slug": "brighton",
  "name": "Brighton",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "tottenham-brighton-2026-12-29",
-   "date": "2026-12-29",
-   "kickoff": "21:30",
-   "kickoff_display": "9:30 م",
-   "home": {
-    "name": "Tottenham",
-    "name_ar": "توتنهام",
-    "slug": "tottenham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
-   },
-   "away": {
-    "name": "Brighton",
-    "name_ar": "برايتون",
-    "slug": "brighton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/tottenham-brighton-2026-12-29/"
-  }
- ]
+ "next": []
 }

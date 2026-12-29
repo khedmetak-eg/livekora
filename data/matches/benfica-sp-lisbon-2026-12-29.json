@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:49:10.257Z",
+ "generated_at": "2026-12-29T21:45:49.740Z",
  "season": "2026/27",
  "slug": "benfica-sp-lisbon-2026-12-29",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "20:45",
  "kickoff_local_display": "8:45 م",
  "kickoff_iso": "2026-12-29T20:45:00.000Z",
- "status": "today",
+ "status": "live",
  "referee": "Fábio Veríssimo",
  "matchday": 16,
  "channel": null,
  "venue": "Estádio da Luz",
- "score": null,
+ "score": {
+  "home": 2,
+  "away": 1
+ },
  "halftime": null,
  "stats": null,
  "watch": null,
