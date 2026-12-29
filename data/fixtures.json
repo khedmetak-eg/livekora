@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:56:20.604Z",
+ "generated_at": "2026-12-29T19:54:40.707Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -898,7 +898,7 @@
      "status": "live",
      "score": {
       "home": 0,
-      "away": 0
+      "away": 1
      },
      "url": "https://khedmetak-eg.github.io/livekora/match/wrexham-blackburn-2026-12-29/"
     },
@@ -927,8 +927,8 @@
      "kickoff_local_display": "6:45 م",
      "status": "live",
      "score": {
-      "home": 0,
-      "away": 0
+      "home": 1,
+      "away": 1
      },
      "url": "https://khedmetak-eg.github.io/livekora/match/casa-pia-famalicao-2026-12-29/"
     },
@@ -955,8 +955,11 @@
      "kickoff_display": "9:30 م",
      "kickoff_local": "19:30",
      "kickoff_local_display": "7:30 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 1
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/hull-leeds-2026-12-29/"
     },
     {
@@ -982,8 +985,11 @@
      "kickoff_display": "9:30 م",
      "kickoff_local": "19:30",
      "kickoff_local_display": "7:30 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 1,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/tottenham-brighton-2026-12-29/"
     },
     {
@@ -1009,8 +1015,11 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/bristol-city-stoke-2026-12-29/"
     },
     {
@@ -1036,8 +1045,11 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/burnley-lincoln-2026-12-29/"
     },
     {
@@ -1063,8 +1075,11 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/derby-sheffield-united-2026-12-29/"
     },
     {
@@ -1090,8 +1105,11 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/middlesbrough-bolton-2026-12-29/"
     },
     {
@@ -1117,8 +1135,11 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/millwall-portsmouth-2026-12-29/"
     },
     {
@@ -1144,8 +1165,11 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/norwich-charlton-2026-12-29/"
     },
     {
@@ -1171,8 +1195,11 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/swansea-qpr-2026-12-29/"
     },
     {
@@ -1198,8 +1225,11 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/watford-wolves-2026-12-29/"
     },
     {
@@ -1225,8 +1255,11 @@
      "kickoff_display": "9:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/west-brom-preston-2026-12-29/"
     },
     {

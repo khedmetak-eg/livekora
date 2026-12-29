@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:56:20.604Z",
+ "generated_at": "2026-12-29T19:54:40.707Z",
  "season": "2026/27",
  "slug": "norwich-charlton-2026-12-29",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "19:45",
  "kickoff_local_display": "7:45 م",
  "kickoff_iso": "2026-12-29T19:45:00.000Z",
- "status": "today",
- "referee": "J Busby",
+ "status": "live",
+ "referee": "John Busby",
  "matchday": 24,
  "channel": null,
  "venue": "Carrow Road",
- "score": null,
+ "score": {
+  "home": 0,
+  "away": 0
+ },
  "halftime": null,
  "stats": null,
  "watch": null,
