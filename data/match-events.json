@@ -1,302 +1,7 @@
 {
- "updated": "2026-12-29T16:54:37.381Z",
+ "updated": "2026-12-29T17:49:52.891Z",
  "window_hours": 72,
  "matches": {
-  "hull-liverpool-2026-12-26": {
-   "match_id": "m_3l5m57",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "status": "finished",
-   "score": {
-    "home": 1,
-    "away": 1
-   },
-   "teams": {
-    "home": {
-     "id": "t_0HV3k6",
-     "name": "Hull City"
-    },
-    "away": {
-     "id": "t_0BrMnM",
-     "name": "Liverpool"
-    }
-   },
-   "referee": "Darren England",
-   "stadium": "MKM Stadium",
-   "round_name": "17",
-   "events": [
-    {
-     "type": "yellow",
-     "side": "home",
-     "team_id": "t_0HV3k6",
-     "minute": 38,
-     "minute_added": 0,
-     "display_minute": "38",
-     "player": {
-      "id": "p_1lPV7t",
-      "name": "Brooke Norton-Cuffy",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1lPV7t.webp"
-     }
-    },
-    {
-     "type": "goal",
-     "side": "away",
-     "team_id": "t_0BrMnM",
-     "minute": 45,
-     "minute_added": 1,
-     "display_minute": "45+1",
-     "player": {
-      "id": "p_34aq2B",
-      "name": "Alexis Mac Allister",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_34aq2B.webp"
-     },
-     "score_home": 0,
-     "score_away": 1
-    },
-    {
-     "type": "substitution",
-     "side": "home",
-     "team_id": "t_0HV3k6",
-     "minute": 54,
-     "minute_added": 0,
-     "display_minute": "54",
-     "batch_id": "hull-liverpool-2026-12-26-sub-54",
-     "shared_minute": false,
-     "batch_count": 1,
-     "off": {
-      "id": "p_36GlrL",
-      "name": "Nobel Mendy",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_36GlrL.webp"
-     },
-     "on": {
-      "id": "p_1LS99X",
-      "name": "Paddy McNair",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1LS99X.webp"
-     }
-    },
-    {
-     "type": "goal",
-     "side": "home",
-     "team_id": "t_0HV3k6",
-     "minute": 60,
-     "minute_added": 0,
-     "display_minute": "60",
-     "player": {
-      "id": "p_3jfbcw",
-      "name": "John Egan",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3jfbcw.webp"
-     },
-     "score_home": 1,
-     "score_away": 1
-    },
-    {
-     "type": "substitution",
-     "side": "away",
-     "team_id": "t_0BrMnM",
-     "minute": 71,
-     "minute_added": 0,
-     "display_minute": "71",
-     "batch_id": "hull-liverpool-2026-12-26-sub-71",
-     "shared_minute": false,
-     "batch_count": 1,
-     "off": {
-      "id": "p_0dFlES",
-      "name": "Jeremie Frimpong",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0dFlES.webp"
-     },
-     "on": {
-      "id": "p_06lEAz",
-      "name": "Florian Wirtz",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_06lEAz.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "home",
-     "team_id": "t_0HV3k6",
-     "minute": 72,
-     "minute_added": 0,
-     "display_minute": "72",
-     "batch_id": "hull-liverpool-2026-12-26-sub-72",
-     "shared_minute": true,
-     "batch_count": 2,
-     "off": {
-      "id": "p_1aKu49",
-      "name": "Ilyas Ansah",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1aKu49.webp"
-     },
-     "on": {
-      "id": "p_3dmTsc",
-      "name": "Mohamed-Ali Cho",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3dmTsc.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "home",
-     "team_id": "t_0HV3k6",
-     "minute": 72,
-     "minute_added": 0,
-     "display_minute": "72",
-     "batch_id": "hull-liverpool-2026-12-26-sub-72",
-     "shared_minute": true,
-     "batch_count": 2,
-     "off": {
-      "id": "p_2R2GBR",
-      "name": "Matt Crooks",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2R2GBR.webp"
-     },
-     "on": {
-      "id": "p_0Wh3Cv",
-      "name": "Jens Hjertø-Dahl",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0Wh3Cv.webp"
-     }
-    },
-    {
-     "type": "yellow",
-     "side": "home",
-     "team_id": "t_0HV3k6",
-     "minute": 77,
-     "minute_added": 0,
-     "display_minute": "77",
-     "player": {
-      "id": "p_3unUtY",
-      "name": "Regan Slater",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3unUtY.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "away",
-     "team_id": "t_0BrMnM",
-     "minute": 82,
-     "minute_added": 0,
-     "display_minute": "82",
-     "batch_id": "hull-liverpool-2026-12-26-sub-82",
-     "shared_minute": false,
-     "batch_count": 1,
-     "off": {
-      "id": "p_2aw3Dn",
-      "name": "Rio Ngumoha",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2aw3Dn.webp"
-     },
-     "on": {
-      "id": "p_4aD8AH",
-      "name": "Federico Chiesa",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4aD8AH.webp"
-     }
-    },
-    {
-     "type": "yellow",
-     "side": "away",
-     "team_id": "t_0BrMnM",
-     "minute": 82,
-     "minute_added": 0,
-     "display_minute": "82",
-     "player": {
-      "id": "p_1cvezl",
-      "name": "Miloš Kerkez",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1cvezl.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "away",
-     "team_id": "t_0BrMnM",
-     "minute": 83,
-     "minute_added": 0,
-     "display_minute": "83",
-     "batch_id": "hull-liverpool-2026-12-26-sub-83",
-     "shared_minute": false,
-     "batch_count": 1,
-     "off": {
-      "id": "p_1cvezl",
-      "name": "Miloš Kerkez",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1cvezl.webp"
-     },
-     "on": {
-      "id": "p_3GDs05",
-      "name": "Konstantinos Tsimikas",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3GDs05.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "home",
-     "team_id": "t_0HV3k6",
-     "minute": 87,
-     "minute_added": 0,
-     "display_minute": "87",
-     "batch_id": "hull-liverpool-2026-12-26-sub-87",
-     "shared_minute": true,
-     "batch_count": 2,
-     "off": {
-      "id": "p_0AJ3rl",
-      "name": "Mohamed Belloumi",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0AJ3rl.webp"
-     },
-     "on": {
-      "id": "p_2yTfKG",
-      "name": "Joe Gelhardt",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2yTfKG.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "home",
-     "team_id": "t_0HV3k6",
-     "minute": 87,
-     "minute_added": 0,
-     "display_minute": "87",
-     "batch_id": "hull-liverpool-2026-12-26-sub-87",
-     "shared_minute": true,
-     "batch_count": 2,
-     "off": {
-      "id": "p_3unUtY",
-      "name": "Regan Slater",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3unUtY.webp"
-     },
-     "on": {
-      "id": "p_2Osulp",
-      "name": "Christos Mouzakitis",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2Osulp.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "away",
-     "team_id": "t_0BrMnM",
-     "minute": 89,
-     "minute_added": 0,
-     "display_minute": "89",
-     "batch_id": "hull-liverpool-2026-12-26-sub-89",
-     "shared_minute": false,
-     "batch_count": 1,
-     "off": {
-      "id": "p_3sJ0Ji",
-      "name": "Víctor Muñoz",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3sJ0Ji.webp"
-     },
-     "on": {
-      "id": "p_2Lw7tn",
-      "name": "Lewis Koumas",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2Lw7tn.webp"
-     }
-    },
-    {
-     "type": "yellow",
-     "side": "home",
-     "team_id": "t_0HV3k6",
-     "minute": 90,
-     "minute_added": 2,
-     "display_minute": "90+2",
-     "player": {
-      "id": "p_0SYHW1",
-      "name": "Lucas Gourna-Douath",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0SYHW1.webp"
-     }
-    }
-   ]
-  },
   "newcastle-man-city-2026-12-26": {
    "match_id": "m_393ypd",
    "kickoff": "2026-12-26T20:00:00Z",
@@ -2431,6 +2136,301 @@
       "id": "p_02hOxN",
       "name": "Seko Fofana",
       "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_02hOxN.webp"
+     }
+    }
+   ]
+  },
+  "hull-liverpool-2026-12-26": {
+   "match_id": "m_3l5m57",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "status": "finished",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "teams": {
+    "home": {
+     "id": "t_0HV3k6",
+     "name": "Hull City"
+    },
+    "away": {
+     "id": "t_0BrMnM",
+     "name": "Liverpool"
+    }
+   },
+   "referee": "Darren England",
+   "stadium": "MKM Stadium",
+   "round_name": "17",
+   "events": [
+    {
+     "type": "yellow",
+     "side": "home",
+     "team_id": "t_0HV3k6",
+     "minute": 38,
+     "minute_added": 0,
+     "display_minute": "38",
+     "player": {
+      "id": "p_1lPV7t",
+      "name": "Brooke Norton-Cuffy",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1lPV7t.webp"
+     }
+    },
+    {
+     "type": "goal",
+     "side": "away",
+     "team_id": "t_0BrMnM",
+     "minute": 45,
+     "minute_added": 1,
+     "display_minute": "45+1",
+     "player": {
+      "id": "p_34aq2B",
+      "name": "Alexis Mac Allister",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_34aq2B.webp"
+     },
+     "score_home": 0,
+     "score_away": 1
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_0HV3k6",
+     "minute": 54,
+     "minute_added": 0,
+     "display_minute": "54",
+     "batch_id": "hull-liverpool-2026-12-26-sub-54",
+     "shared_minute": false,
+     "batch_count": 1,
+     "off": {
+      "id": "p_36GlrL",
+      "name": "Nobel Mendy",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_36GlrL.webp"
+     },
+     "on": {
+      "id": "p_1LS99X",
+      "name": "Paddy McNair",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1LS99X.webp"
+     }
+    },
+    {
+     "type": "goal",
+     "side": "home",
+     "team_id": "t_0HV3k6",
+     "minute": 60,
+     "minute_added": 0,
+     "display_minute": "60",
+     "player": {
+      "id": "p_3jfbcw",
+      "name": "John Egan",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3jfbcw.webp"
+     },
+     "score_home": 1,
+     "score_away": 1
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_0BrMnM",
+     "minute": 71,
+     "minute_added": 0,
+     "display_minute": "71",
+     "batch_id": "hull-liverpool-2026-12-26-sub-71",
+     "shared_minute": false,
+     "batch_count": 1,
+     "off": {
+      "id": "p_0dFlES",
+      "name": "Jeremie Frimpong",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0dFlES.webp"
+     },
+     "on": {
+      "id": "p_06lEAz",
+      "name": "Florian Wirtz",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_06lEAz.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_0HV3k6",
+     "minute": 72,
+     "minute_added": 0,
+     "display_minute": "72",
+     "batch_id": "hull-liverpool-2026-12-26-sub-72",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_1aKu49",
+      "name": "Ilyas Ansah",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1aKu49.webp"
+     },
+     "on": {
+      "id": "p_3dmTsc",
+      "name": "Mohamed-Ali Cho",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3dmTsc.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_0HV3k6",
+     "minute": 72,
+     "minute_added": 0,
+     "display_minute": "72",
+     "batch_id": "hull-liverpool-2026-12-26-sub-72",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_2R2GBR",
+      "name": "Matt Crooks",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2R2GBR.webp"
+     },
+     "on": {
+      "id": "p_0Wh3Cv",
+      "name": "Jens Hjertø-Dahl",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0Wh3Cv.webp"
+     }
+    },
+    {
+     "type": "yellow",
+     "side": "home",
+     "team_id": "t_0HV3k6",
+     "minute": 77,
+     "minute_added": 0,
+     "display_minute": "77",
+     "player": {
+      "id": "p_3unUtY",
+      "name": "Regan Slater",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3unUtY.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_0BrMnM",
+     "minute": 82,
+     "minute_added": 0,
+     "display_minute": "82",
+     "batch_id": "hull-liverpool-2026-12-26-sub-82",
+     "shared_minute": false,
+     "batch_count": 1,
+     "off": {
+      "id": "p_2aw3Dn",
+      "name": "Rio Ngumoha",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2aw3Dn.webp"
+     },
+     "on": {
+      "id": "p_4aD8AH",
+      "name": "Federico Chiesa",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4aD8AH.webp"
+     }
+    },
+    {
+     "type": "yellow",
+     "side": "away",
+     "team_id": "t_0BrMnM",
+     "minute": 82,
+     "minute_added": 0,
+     "display_minute": "82",
+     "player": {
+      "id": "p_1cvezl",
+      "name": "Miloš Kerkez",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1cvezl.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_0BrMnM",
+     "minute": 83,
+     "minute_added": 0,
+     "display_minute": "83",
+     "batch_id": "hull-liverpool-2026-12-26-sub-83",
+     "shared_minute": false,
+     "batch_count": 1,
+     "off": {
+      "id": "p_1cvezl",
+      "name": "Miloš Kerkez",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1cvezl.webp"
+     },
+     "on": {
+      "id": "p_3GDs05",
+      "name": "Konstantinos Tsimikas",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3GDs05.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_0HV3k6",
+     "minute": 87,
+     "minute_added": 0,
+     "display_minute": "87",
+     "batch_id": "hull-liverpool-2026-12-26-sub-87",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_0AJ3rl",
+      "name": "Mohamed Belloumi",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0AJ3rl.webp"
+     },
+     "on": {
+      "id": "p_2yTfKG",
+      "name": "Joe Gelhardt",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2yTfKG.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_0HV3k6",
+     "minute": 87,
+     "minute_added": 0,
+     "display_minute": "87",
+     "batch_id": "hull-liverpool-2026-12-26-sub-87",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_3unUtY",
+      "name": "Regan Slater",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3unUtY.webp"
+     },
+     "on": {
+      "id": "p_2Osulp",
+      "name": "Christos Mouzakitis",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2Osulp.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_0BrMnM",
+     "minute": 89,
+     "minute_added": 0,
+     "display_minute": "89",
+     "batch_id": "hull-liverpool-2026-12-26-sub-89",
+     "shared_minute": false,
+     "batch_count": 1,
+     "off": {
+      "id": "p_3sJ0Ji",
+      "name": "Víctor Muñoz",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3sJ0Ji.webp"
+     },
+     "on": {
+      "id": "p_2Lw7tn",
+      "name": "Lewis Koumas",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2Lw7tn.webp"
+     }
+    },
+    {
+     "type": "yellow",
+     "side": "home",
+     "team_id": "t_0HV3k6",
+     "minute": 90,
+     "minute_added": 2,
+     "display_minute": "90+2",
+     "player": {
+      "id": "p_0SYHW1",
+      "name": "Lucas Gourna-Douath",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0SYHW1.webp"
      }
     }
    ]
