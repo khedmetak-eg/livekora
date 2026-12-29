@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:44:18.623Z",
+ "generated_at": "2026-12-29T23:42:24.605Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -1310,9 +1310,9 @@
      "kickoff_display": "10:45 م",
      "kickoff_local": "20:45",
      "kickoff_local_display": "8:45 م",
-     "status": "live",
+     "status": "finished",
      "score": {
-      "home": 2,
+      "home": 3,
       "away": 1
      },
      "url": "https://khedmetak-eg.github.io/livekora/match/benfica-sp-lisbon-2026-12-29/"
