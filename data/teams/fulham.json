@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:48:24.097Z",
+ "generated_at": "2026-12-30T21:45:18.528Z",
  "season": "2026/27",
  "slug": "fulham",
  "name": "Fulham",
@@ -116,27 +116,6 @@
   }
  ],
  "next": [
-  {
-   "slug": "fulham-arsenal-2026-12-30",
-   "date": "2026-12-30",
-   "kickoff": "21:30",
-   "kickoff_display": "9:30 م",
-   "home": {
-    "name": "Fulham",
-    "name_ar": "فولهام",
-    "slug": "fulham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
-   },
-   "away": {
-    "name": "Arsenal",
-    "name_ar": "أرسنال",
-    "slug": "arsenal",
-    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/fulham-arsenal-2026-12-30/"
-  },
   {
    "slug": "nottm-forest-fulham-2027-01-02",
    "date": "2027-01-02",

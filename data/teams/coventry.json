@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:48:24.097Z",
+ "generated_at": "2026-12-30T21:45:18.528Z",
  "season": "2026/27",
  "slug": "coventry",
  "name": "Coventry",
@@ -116,27 +116,6 @@
   }
  ],
  "next": [
-  {
-   "slug": "coventry-brentford-2026-12-30",
-   "date": "2026-12-30",
-   "kickoff": "21:30",
-   "kickoff_display": "9:30 م",
-   "home": {
-    "name": "Coventry",
-    "name_ar": "كوفنتري سيتي",
-    "slug": "coventry",
-    "url": "https://khedmetak-eg.github.io/livekora/team/coventry/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/coventry.png"
-   },
-   "away": {
-    "name": "Brentford",
-    "name_ar": "برينتفورد",
-    "slug": "brentford",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/coventry-brentford-2026-12-30/"
-  },
   {
    "slug": "liverpool-coventry-2027-01-02",
    "date": "2027-01-02",

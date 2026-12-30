@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:48:24.097Z",
+ "generated_at": "2026-12-30T21:45:18.528Z",
  "season": "2026/27",
  "slug": "bournemouth",
  "name": "Bournemouth",
@@ -116,27 +116,6 @@
   }
  ],
  "next": [
-  {
-   "slug": "crystal-palace-bournemouth-2026-12-30",
-   "date": "2026-12-30",
-   "kickoff": "21:30",
-   "kickoff_display": "9:30 م",
-   "home": {
-    "name": "Crystal Palace",
-    "name_ar": "كريستال بالاس",
-    "slug": "crystal-palace",
-    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
-   },
-   "away": {
-    "name": "Bournemouth",
-    "name_ar": "بورنموث",
-    "slug": "bournemouth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/crystal-palace-bournemouth-2026-12-30/"
-  },
   {
    "slug": "bournemouth-aston-villa-2027-01-02",
    "date": "2027-01-02",

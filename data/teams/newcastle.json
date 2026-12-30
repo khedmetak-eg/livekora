@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:48:24.097Z",
+ "generated_at": "2026-12-30T21:45:18.528Z",
  "season": "2026/27",
  "slug": "newcastle",
  "name": "Newcastle",
@@ -115,27 +115,5 @@
    "result": "W"
   }
  ],
- "next": [
-  {
-   "slug": "newcastle-nottm-forest-2026-12-30",
-   "date": "2026-12-30",
-   "kickoff": "21:30",
-   "kickoff_display": "9:30 م",
-   "home": {
-    "name": "Newcastle",
-    "name_ar": "نيوكاسل يونايتد",
-    "slug": "newcastle",
-    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/newcastle.png"
-   },
-   "away": {
-    "name": "Nott'm Forest",
-    "name_ar": "نوتنغهام فورست",
-    "slug": "nottm-forest",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/newcastle-nottm-forest-2026-12-30/"
-  }
- ]
+ "next": []
 }
