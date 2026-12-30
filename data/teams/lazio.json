@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:42:24.605Z",
+ "generated_at": "2026-12-30T01:02:11.837Z",
  "season": "2026/27",
  "slug": "lazio",
  "name": "Lazio",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "fiorentina-lazio-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "16:00",
+   "kickoff_display": "4:00 م",
+   "home": {
+    "name": "Fiorentina",
+    "name_ar": "فيورنتينا",
+    "slug": "fiorentina",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fiorentina.png"
+   },
+   "away": {
+    "name": "Lazio",
+    "name_ar": "لاتسيو",
+    "slug": "lazio",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lazio/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lazio.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/fiorentina-lazio-2027-01-02/"
+  }
+ ]
 }

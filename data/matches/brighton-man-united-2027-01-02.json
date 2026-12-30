@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "brighton-man-united-2027-01-02",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Brighton",
+  "name_ar": "برايتون",
+  "slug": "brighton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+ },
+ "away": {
+  "name": "Man United",
+  "name_ar": "مانشستر يونايتد",
+  "slug": "man-united",
+  "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "14:30",
+ "kickoff_display": "2:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T12:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "American Express Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/brighton-man-united-2027-01-02/"
+}

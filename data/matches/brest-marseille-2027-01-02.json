@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "brest-marseille-2027-01-02",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "home": {
+  "name": "Brest",
+  "name_ar": "بريست",
+  "slug": "brest",
+  "url": "https://khedmetak-eg.github.io/livekora/team/brest/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brest.png"
+ },
+ "away": {
+  "name": "Marseille",
+  "name_ar": "مارسيليا",
+  "slug": "marseille",
+  "url": "https://khedmetak-eg.github.io/livekora/team/marseille/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/marseille.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "18:00",
+ "kickoff_display": "6:00 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T16:00:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Stade Francis-Le Blé",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/brest-marseille-2027-01-02/"
+}

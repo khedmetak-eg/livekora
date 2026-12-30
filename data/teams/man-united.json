@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:42:24.605Z",
+ "generated_at": "2026-12-30T01:02:11.837Z",
  "season": "2026/27",
  "slug": "man-united",
  "name": "Man United",
@@ -136,6 +136,27 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/man-united-sunderland-2026-12-30/"
+  },
+  {
+   "slug": "brighton-man-united-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "14:30",
+   "kickoff_display": "2:30 م",
+   "home": {
+    "name": "Brighton",
+    "name_ar": "برايتون",
+    "slug": "brighton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+   },
+   "away": {
+    "name": "Man United",
+    "name_ar": "مانشستر يونايتد",
+    "slug": "man-united",
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/brighton-man-united-2027-01-02/"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:42:24.605Z",
+ "generated_at": "2026-12-30T01:02:11.837Z",
  "season": "2026/27",
  "slug": "lorient",
  "name": "Lorient",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "lorient-auxerre-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "22:00",
+   "kickoff_display": "10:00 م",
+   "home": {
+    "name": "Lorient",
+    "name_ar": "لوريان",
+    "slug": "lorient",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lorient/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lorient.png"
+   },
+   "away": {
+    "name": "Auxerre",
+    "name_ar": "أوكسير",
+    "slug": "auxerre",
+    "url": "https://khedmetak-eg.github.io/livekora/team/auxerre/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/auxerre.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/lorient-auxerre-2027-01-02/"
+  }
+ ]
 }

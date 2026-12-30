@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:42:24.605Z",
+ "generated_at": "2026-12-30T01:02:11.837Z",
  "season": "2026/27",
  "slug": "frosinone",
  "name": "Frosinone",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "roma-frosinone-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "19:00",
+   "kickoff_display": "7:00 م",
+   "home": {
+    "name": "Roma",
+    "name_ar": "روما",
+    "slug": "roma",
+    "url": "https://khedmetak-eg.github.io/livekora/team/roma/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/roma.png"
+   },
+   "away": {
+    "name": "Frosinone",
+    "name_ar": "فروزينوني",
+    "slug": "frosinone",
+    "url": "https://khedmetak-eg.github.io/livekora/team/frosinone/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/frosinone.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/roma-frosinone-2027-01-02/"
+  }
+ ]
 }

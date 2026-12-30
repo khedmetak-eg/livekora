@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "monaco-nice-2027-01-02",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "home": {
+  "name": "Monaco",
+  "name_ar": "موناكو",
+  "slug": "monaco",
+  "url": "https://khedmetak-eg.github.io/livekora/team/monaco/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monaco.png"
+ },
+ "away": {
+  "name": "Nice",
+  "name_ar": "نيس",
+  "slug": "nice",
+  "url": "https://khedmetak-eg.github.io/livekora/team/nice/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nice.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "22:00",
+ "kickoff_display": "10:00 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T20:00:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Stade Louis II",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/monaco-nice-2027-01-02/"
+}

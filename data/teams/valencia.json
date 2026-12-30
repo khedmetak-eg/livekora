@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:42:24.605Z",
+ "generated_at": "2026-12-30T01:02:11.837Z",
  "season": "2026/27",
  "slug": "valencia",
  "name": "Valencia",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "levante-valencia-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "17:15",
+   "kickoff_display": "5:15 م",
+   "home": {
+    "name": "Levante",
+    "name_ar": "ليفانتي",
+    "slug": "levante",
+    "url": "https://khedmetak-eg.github.io/livekora/team/levante/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/levante.png"
+   },
+   "away": {
+    "name": "Valencia",
+    "name_ar": "فالنسيا",
+    "slug": "valencia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/valencia/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/valencia.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/levante-valencia-2027-01-02/"
+  }
+ ]
 }

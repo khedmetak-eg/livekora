@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "cagliari-genoa-2027-01-02",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Cagliari",
+  "name_ar": "كالياري",
+  "slug": "cagliari",
+  "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cagliari.png"
+ },
+ "away": {
+  "name": "Genoa",
+  "name_ar": "جنوى",
+  "slug": "genoa",
+  "url": "https://khedmetak-eg.github.io/livekora/team/genoa/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genoa.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "13:30",
+ "kickoff_display": "1:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T11:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "STARZPLAY",
+ "venue": "Unipol Domus",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/cagliari-genoa-2027-01-02/"
+}

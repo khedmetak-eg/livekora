@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "brentford-crystal-palace-2027-01-02",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Brentford",
+  "name_ar": "برينتفورد",
+  "slug": "brentford",
+  "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
+ },
+ "away": {
+  "name": "Crystal Palace",
+  "name_ar": "كريستال بالاس",
+  "slug": "crystal-palace",
+  "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T15:00:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Brentford Community Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/brentford-crystal-palace-2027-01-02/"
+}

@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "roma-frosinone-2027-01-02",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Roma",
+  "name_ar": "روما",
+  "slug": "roma",
+  "url": "https://khedmetak-eg.github.io/livekora/team/roma/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/roma.png"
+ },
+ "away": {
+  "name": "Frosinone",
+  "name_ar": "فروزينوني",
+  "slug": "frosinone",
+  "url": "https://khedmetak-eg.github.io/livekora/team/frosinone/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/frosinone.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "19:00",
+ "kickoff_display": "7:00 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T17:00:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "STARZPLAY",
+ "venue": "Stadio Olimpico",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/roma-frosinone-2027-01-02/"
+}

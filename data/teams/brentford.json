@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:42:24.605Z",
+ "generated_at": "2026-12-30T01:02:11.837Z",
  "season": "2026/27",
  "slug": "brentford",
  "name": "Brentford",
@@ -136,6 +136,27 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/coventry-brentford-2026-12-30/"
+  },
+  {
+   "slug": "brentford-crystal-palace-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "17:00",
+   "kickoff_display": "5:00 م",
+   "home": {
+    "name": "Brentford",
+    "name_ar": "برينتفورد",
+    "slug": "brentford",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
+   },
+   "away": {
+    "name": "Crystal Palace",
+    "name_ar": "كريستال بالاس",
+    "slug": "crystal-palace",
+    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/brentford-crystal-palace-2027-01-02/"
   }
  ]
 }

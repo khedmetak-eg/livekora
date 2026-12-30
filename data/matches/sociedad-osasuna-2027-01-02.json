@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "sociedad-osasuna-2027-01-02",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Sociedad",
+  "name_ar": "ريال سوسيداد",
+  "slug": "sociedad",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sociedad.png"
+ },
+ "away": {
+  "name": "Osasuna",
+  "name_ar": "أوساسونا",
+  "slug": "osasuna",
+  "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/osasuna.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "19:30",
+ "kickoff_display": "7:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T17:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Anoeta Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/sociedad-osasuna-2027-01-02/"
+}

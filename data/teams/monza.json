@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:42:24.605Z",
+ "generated_at": "2026-12-30T01:02:11.837Z",
  "season": "2026/27",
  "slug": "monza",
  "name": "Monza",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "monza-milan-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "21:45",
+   "kickoff_display": "9:45 م",
+   "home": {
+    "name": "Monza",
+    "name_ar": "مونزا",
+    "slug": "monza",
+    "url": "https://khedmetak-eg.github.io/livekora/team/monza/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monza.png"
+   },
+   "away": {
+    "name": "Milan",
+    "name_ar": "ميلان",
+    "slug": "milan",
+    "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/monza-milan-2027-01-02/"
+  }
+ ]
 }

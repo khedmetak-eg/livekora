@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "nottm-forest-fulham-2027-01-02",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Nott'm Forest",
+  "name_ar": "نوتنغهام فورست",
+  "slug": "nottm-forest",
+  "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
+ },
+ "away": {
+  "name": "Fulham",
+  "name_ar": "فولهام",
+  "slug": "fulham",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T15:00:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "City Ground",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/nottm-forest-fulham-2027-01-02/"
+}

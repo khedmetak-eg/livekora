@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "levante-valencia-2027-01-02",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Levante",
+  "name_ar": "ليفانتي",
+  "slug": "levante",
+  "url": "https://khedmetak-eg.github.io/livekora/team/levante/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/levante.png"
+ },
+ "away": {
+  "name": "Valencia",
+  "name_ar": "فالنسيا",
+  "slug": "valencia",
+  "url": "https://khedmetak-eg.github.io/livekora/team/valencia/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/valencia.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "17:15",
+ "kickoff_display": "5:15 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T15:15:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Estadi Ciutat de València",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/levante-valencia-2027-01-02/"
+}

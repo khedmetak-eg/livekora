@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "monza-milan-2027-01-02",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Monza",
+  "name_ar": "مونزا",
+  "slug": "monza",
+  "url": "https://khedmetak-eg.github.io/livekora/team/monza/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monza.png"
+ },
+ "away": {
+  "name": "Milan",
+  "name_ar": "ميلان",
+  "slug": "milan",
+  "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "21:45",
+ "kickoff_display": "9:45 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T19:45:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "STARZPLAY",
+ "venue": "Stadio Brianteo",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/monza-milan-2027-01-02/"
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:42:24.605Z",
+ "generated_at": "2026-12-30T01:02:11.837Z",
  "season": "2026/27",
  "slug": "osasuna",
  "name": "Osasuna",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "sociedad-osasuna-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "19:30",
+   "kickoff_display": "7:30 م",
+   "home": {
+    "name": "Sociedad",
+    "name_ar": "ريال سوسيداد",
+    "slug": "sociedad",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sociedad/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sociedad.png"
+   },
+   "away": {
+    "name": "Osasuna",
+    "name_ar": "أوساسونا",
+    "slug": "osasuna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/osasuna/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/osasuna.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sociedad-osasuna-2027-01-02/"
+  }
+ ]
 }

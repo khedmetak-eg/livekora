@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:42:24.605Z",
+ "generated_at": "2026-12-30T01:02:11.837Z",
  "season": "2026/27",
  "slug": "sunderland",
  "name": "Sunderland",
@@ -136,6 +136,27 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/man-united-sunderland-2026-12-30/"
+  },
+  {
+   "slug": "sunderland-hull-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "17:00",
+   "kickoff_display": "5:00 م",
+   "home": {
+    "name": "Sunderland",
+    "name_ar": "سندرلاند",
+    "slug": "sunderland",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
+   },
+   "away": {
+    "name": "Hull",
+    "name_ar": "هال سيتي",
+    "slug": "hull",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sunderland-hull-2027-01-02/"
   }
  ]
 }

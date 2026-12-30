@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-30T01:02:11.837Z",
+ "season": "2026/27",
+ "slug": "arsenal-ipswich-2027-01-02",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Arsenal",
+  "name_ar": "أرسنال",
+  "slug": "arsenal",
+  "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
+ },
+ "away": {
+  "name": "Ipswich",
+  "name_ar": "إبسويتش تاون",
+  "slug": "ipswich",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-02T15:00:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Emirates Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-ipswich-2027-01-02/"
+}

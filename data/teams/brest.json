@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:42:24.605Z",
+ "generated_at": "2026-12-30T01:02:11.837Z",
  "season": "2026/27",
  "slug": "brest",
  "name": "Brest",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "brest-marseille-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "18:00",
+   "kickoff_display": "6:00 م",
+   "home": {
+    "name": "Brest",
+    "name_ar": "بريست",
+    "slug": "brest",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brest/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brest.png"
+   },
+   "away": {
+    "name": "Marseille",
+    "name_ar": "مارسيليا",
+    "slug": "marseille",
+    "url": "https://khedmetak-eg.github.io/livekora/team/marseille/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/marseille.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/brest-marseille-2027-01-02/"
+  }
+ ]
 }
