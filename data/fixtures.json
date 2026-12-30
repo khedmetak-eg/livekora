@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:03:42.497Z",
+ "generated_at": "2026-12-30T02:56:33.989Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -1657,33 +1657,6 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/rayo-vallecano-atleti-2027-01-02/"
     },
     {
-     "slug": "torino-venezia-fc-2027-01-02",
-     "league_slug": "italy-serie-a",
-     "league_name": "الدوري الإيطالي",
-     "home": {
-      "name": "Torino",
-      "name_ar": "تورينو",
-      "slug": "torino",
-      "url": "https://khedmetak-eg.github.io/livekora/team/torino/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/torino.png"
-     },
-     "away": {
-      "name": "Venezia FC",
-      "name_ar": "Venezia FC",
-      "slug": "venezia-fc",
-      "url": "https://khedmetak-eg.github.io/livekora/team/venezia-fc/",
-      "crest": null
-     },
-     "date": "2027-01-02",
-     "kickoff": "16:00",
-     "kickoff_display": "4:00 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/torino-venezia-fc-2027-01-02/"
-    },
-    {
      "slug": "fiorentina-lazio-2027-01-02",
      "league_slug": "italy-serie-a",
      "league_name": "الدوري الإيطالي",
@@ -1711,85 +1684,31 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/fiorentina-lazio-2027-01-02/"
     },
     {
-     "slug": "nottm-forest-fulham-2027-01-02",
-     "league_slug": "england-premier-league",
-     "league_name": "الدوري الإنجليزي الممتاز",
+     "slug": "torino-venezia-fc-2027-01-02",
+     "league_slug": "italy-serie-a",
+     "league_name": "الدوري الإيطالي",
      "home": {
-      "name": "Nott'm Forest",
-      "name_ar": "نوتنغهام فورست",
-      "slug": "nottm-forest",
-      "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
+      "name": "Torino",
+      "name_ar": "تورينو",
+      "slug": "torino",
+      "url": "https://khedmetak-eg.github.io/livekora/team/torino/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/torino.png"
      },
      "away": {
-      "name": "Fulham",
-      "name_ar": "فولهام",
-      "slug": "fulham",
-      "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
+      "name": "Venezia FC",
+      "name_ar": "Venezia FC",
+      "slug": "venezia-fc",
+      "url": "https://khedmetak-eg.github.io/livekora/team/venezia-fc/",
+      "crest": null
      },
      "date": "2027-01-02",
-     "kickoff": "17:00",
-     "kickoff_display": "5:00 م",
+     "kickoff": "16:00",
+     "kickoff_display": "4:00 م",
      "kickoff_local": "",
      "kickoff_local_display": "",
      "status": "scheduled",
      "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/nottm-forest-fulham-2027-01-02/"
-    },
-    {
-     "slug": "sunderland-hull-2027-01-02",
-     "league_slug": "england-premier-league",
-     "league_name": "الدوري الإنجليزي الممتاز",
-     "home": {
-      "name": "Sunderland",
-      "name_ar": "سندرلاند",
-      "slug": "sunderland",
-      "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
-     },
-     "away": {
-      "name": "Hull",
-      "name_ar": "هال سيتي",
-      "slug": "hull",
-      "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
-     },
-     "date": "2027-01-02",
-     "kickoff": "17:00",
-     "kickoff_display": "5:00 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/sunderland-hull-2027-01-02/"
-    },
-    {
-     "slug": "brentford-crystal-palace-2027-01-02",
-     "league_slug": "england-premier-league",
-     "league_name": "الدوري الإنجليزي الممتاز",
-     "home": {
-      "name": "Brentford",
-      "name_ar": "برينتفورد",
-      "slug": "brentford",
-      "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
-     },
-     "away": {
-      "name": "Crystal Palace",
-      "name_ar": "كريستال بالاس",
-      "slug": "crystal-palace",
-      "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
-     },
-     "date": "2027-01-02",
-     "kickoff": "17:00",
-     "kickoff_display": "5:00 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/brentford-crystal-palace-2027-01-02/"
+     "url": "https://khedmetak-eg.github.io/livekora/match/torino-venezia-fc-2027-01-02/"
     },
     {
      "slug": "arsenal-ipswich-2027-01-02",
@@ -1844,6 +1763,87 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/liverpool-coventry-2027-01-02/"
+    },
+    {
+     "slug": "brentford-crystal-palace-2027-01-02",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Brentford",
+      "name_ar": "برينتفورد",
+      "slug": "brentford",
+      "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
+     },
+     "away": {
+      "name": "Crystal Palace",
+      "name_ar": "كريستال بالاس",
+      "slug": "crystal-palace",
+      "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
+     },
+     "date": "2027-01-02",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/brentford-crystal-palace-2027-01-02/"
+    },
+    {
+     "slug": "sunderland-hull-2027-01-02",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Sunderland",
+      "name_ar": "سندرلاند",
+      "slug": "sunderland",
+      "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
+     },
+     "away": {
+      "name": "Hull",
+      "name_ar": "هال سيتي",
+      "slug": "hull",
+      "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
+     },
+     "date": "2027-01-02",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/sunderland-hull-2027-01-02/"
+    },
+    {
+     "slug": "nottm-forest-fulham-2027-01-02",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Nott'm Forest",
+      "name_ar": "نوتنغهام فورست",
+      "slug": "nottm-forest",
+      "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
+     },
+     "away": {
+      "name": "Fulham",
+      "name_ar": "فولهام",
+      "slug": "fulham",
+      "url": "https://khedmetak-eg.github.io/livekora/team/fulham/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fulham.png"
+     },
+     "date": "2027-01-02",
+     "kickoff": "17:00",
+     "kickoff_display": "5:00 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/nottm-forest-fulham-2027-01-02/"
     },
     {
      "slug": "levante-valencia-2027-01-02",
@@ -2008,21 +2008,48 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/monza-milan-2027-01-02/"
     },
     {
-     "slug": "toulouse-angers-sco-2027-01-02",
+     "slug": "monaco-nice-2027-01-02",
      "league_slug": "france-ligue-1",
      "league_name": "الدوري الفرنسي",
      "home": {
-      "name": "Toulouse",
-      "name_ar": "تولوز",
-      "slug": "toulouse",
-      "url": "https://khedmetak-eg.github.io/livekora/team/toulouse/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/toulouse.png"
+      "name": "Monaco",
+      "name_ar": "موناكو",
+      "slug": "monaco",
+      "url": "https://khedmetak-eg.github.io/livekora/team/monaco/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monaco.png"
      },
      "away": {
-      "name": "Angers SCO",
-      "name_ar": "Angers SCO",
-      "slug": "angers-sco",
-      "url": "https://khedmetak-eg.github.io/livekora/team/angers-sco/",
+      "name": "Nice",
+      "name_ar": "نيس",
+      "slug": "nice",
+      "url": "https://khedmetak-eg.github.io/livekora/team/nice/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nice.png"
+     },
+     "date": "2027-01-02",
+     "kickoff": "22:00",
+     "kickoff_display": "10:00 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/monaco-nice-2027-01-02/"
+    },
+    {
+     "slug": "troyes-stade-rennais-2027-01-02",
+     "league_slug": "france-ligue-1",
+     "league_name": "الدوري الفرنسي",
+     "home": {
+      "name": "Troyes",
+      "name_ar": "تروا",
+      "slug": "troyes",
+      "url": "https://khedmetak-eg.github.io/livekora/team/troyes/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/troyes.png"
+     },
+     "away": {
+      "name": "Stade Rennais",
+      "name_ar": "Stade Rennais",
+      "slug": "stade-rennais",
+      "url": "https://khedmetak-eg.github.io/livekora/team/stade-rennais/",
       "crest": null
      },
      "date": "2027-01-02",
@@ -2032,7 +2059,7 @@
      "kickoff_local_display": "",
      "status": "scheduled",
      "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/toulouse-angers-sco-2027-01-02/"
+     "url": "https://khedmetak-eg.github.io/livekora/match/troyes-stade-rennais-2027-01-02/"
     },
     {
      "slug": "espanyol-barca-2027-01-02",
@@ -2089,48 +2116,21 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/lorient-auxerre-2027-01-02/"
     },
     {
-     "slug": "monaco-nice-2027-01-02",
+     "slug": "toulouse-angers-sco-2027-01-02",
      "league_slug": "france-ligue-1",
      "league_name": "الدوري الفرنسي",
      "home": {
-      "name": "Monaco",
-      "name_ar": "موناكو",
-      "slug": "monaco",
-      "url": "https://khedmetak-eg.github.io/livekora/team/monaco/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monaco.png"
+      "name": "Toulouse",
+      "name_ar": "تولوز",
+      "slug": "toulouse",
+      "url": "https://khedmetak-eg.github.io/livekora/team/toulouse/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/toulouse.png"
      },
      "away": {
-      "name": "Nice",
-      "name_ar": "نيس",
-      "slug": "nice",
-      "url": "https://khedmetak-eg.github.io/livekora/team/nice/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nice.png"
-     },
-     "date": "2027-01-02",
-     "kickoff": "22:00",
-     "kickoff_display": "10:00 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/monaco-nice-2027-01-02/"
-    },
-    {
-     "slug": "troyes-stade-rennais-2027-01-02",
-     "league_slug": "france-ligue-1",
-     "league_name": "الدوري الفرنسي",
-     "home": {
-      "name": "Troyes",
-      "name_ar": "تروا",
-      "slug": "troyes",
-      "url": "https://khedmetak-eg.github.io/livekora/team/troyes/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/troyes.png"
-     },
-     "away": {
-      "name": "Stade Rennais",
-      "name_ar": "Stade Rennais",
-      "slug": "stade-rennais",
-      "url": "https://khedmetak-eg.github.io/livekora/team/stade-rennais/",
+      "name": "Angers SCO",
+      "name_ar": "Angers SCO",
+      "slug": "angers-sco",
+      "url": "https://khedmetak-eg.github.io/livekora/team/angers-sco/",
       "crest": null
      },
      "date": "2027-01-02",
@@ -2140,7 +2140,7 @@
      "kickoff_local_display": "",
      "status": "scheduled",
      "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/troyes-stade-rennais-2027-01-02/"
+     "url": "https://khedmetak-eg.github.io/livekora/match/toulouse-angers-sco-2027-01-02/"
     }
    ]
   }
