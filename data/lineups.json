@@ -1,6 +1,1210 @@
 {
- "updated": "2026-12-30T21:45:06.014Z",
+ "updated": "2026-12-30T22:44:51.648Z",
  "matches": {
+  "estoril-alverca-2026-12-30": {
+   "match_id": "m_30yDar",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "home": {
+    "formation": "3-4-2-1",
+    "confirmed": true,
+    "lineup_type": null,
+    "coach": "João Gião",
+    "starters": [
+     {
+      "id": "p_32BqOM",
+      "name": "Martin Turk",
+      "shirt": "16",
+      "position": 11,
+      "captain": false,
+      "x": 0.1,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_32BqOM.webp"
+     },
+     {
+      "id": "p_304vei",
+      "name": "Stélios Andreou",
+      "shirt": "25",
+      "position": 33,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.79,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_304vei.webp"
+     },
+     {
+      "id": "p_0sWTAm",
+      "name": "Xavi Sintes",
+      "shirt": "6",
+      "position": 35,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0sWTAm.webp"
+     },
+     {
+      "id": "p_1IYKw5",
+      "name": "Samuel Amissah",
+      "shirt": "35",
+      "position": 37,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.21,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1IYKw5.webp"
+     },
+     {
+      "id": "p_3wPhUu",
+      "name": "Ricard Sánchez",
+      "shirt": "2",
+      "position": 62,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.88,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3wPhUu.webp"
+     },
+     {
+      "id": "p_03KPVB",
+      "name": "Antef Tsoungui",
+      "shirt": "5",
+      "position": 64,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.63,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_03KPVB.webp"
+     },
+     {
+      "id": "p_3Y5Jmf",
+      "name": "Jordan Holsgrove",
+      "shirt": "10",
+      "position": 66,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.38,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3Y5Jmf.webp"
+     },
+     {
+      "id": "p_0XjJRb",
+      "name": "Axel Camblan",
+      "shirt": "9",
+      "position": 68,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.13,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0XjJRb.webp"
+     },
+     {
+      "id": "p_32nA8J",
+      "name": "Rafik Guitane",
+      "shirt": "99",
+      "position": 84,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.7,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_32nA8J.webp"
+     },
+     {
+      "id": "p_4JPLHG",
+      "name": "João Carvalho",
+      "shirt": "12",
+      "position": 86,
+      "captain": true,
+      "x": 0.68,
+      "y": 0.3,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4JPLHG.webp"
+     },
+     {
+      "id": "p_4Os3Ue",
+      "name": "Yanis Begraoui",
+      "shirt": "14",
+      "position": 105,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4Os3Ue.webp"
+     }
+    ],
+    "subs": [
+     {
+      "id": "p_42OlkA",
+      "name": "Tiago Brito",
+      "shirt": "90",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_42OlkA.webp"
+     },
+     {
+      "id": "p_3Y03DP",
+      "name": "André Lacximicant",
+      "shirt": "7",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3Y03DP.webp"
+     },
+     {
+      "id": "p_0XfsU0",
+      "name": "Nail Omerović",
+      "shirt": "11",
+      "position": 3,
+      "captain": false
+     },
+     {
+      "id": "p_3TFzBa",
+      "name": "Joel Robles",
+      "shirt": "1",
+      "position": 0,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3TFzBa.webp"
+     },
+     {
+      "id": "p_06LEx6",
+      "name": "Fernando Medrano",
+      "shirt": "3",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_06LEx6.webp"
+     },
+     {
+      "id": "p_4OiDq8",
+      "name": "Ismael Sierra",
+      "shirt": "15",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4OiDq8.webp"
+     },
+     {
+      "id": "p_0zCU8r",
+      "name": "Jan Martos",
+      "shirt": "24",
+      "position": 1,
+      "captain": false
+     },
+     {
+      "id": "p_2Wtv0C",
+      "name": "Tiago Parente",
+      "shirt": "19",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2Wtv0C.webp"
+     },
+     {
+      "id": "p_1hCSGO",
+      "name": "Luís Gomes",
+      "shirt": "80",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1hCSGO.webp"
+     },
+     {
+      "id": "p_0nGUBt",
+      "name": "Pedro Carvalho",
+      "shirt": "22",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0nGUBt.webp"
+     },
+     {
+      "id": "p_1ozqzi",
+      "name": "Kelian Baruti",
+      "shirt": "48",
+      "position": 3,
+      "captain": false
+     },
+     {
+      "id": "p_3fzmIp",
+      "name": "Peixinho",
+      "shirt": "17",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3fzmIp.webp"
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-3",
+    "confirmed": true,
+    "lineup_type": null,
+    "coach": "Sérgio Ferreira",
+    "starters": [
+     {
+      "id": "p_1tu15H",
+      "name": "Matheus Mendes",
+      "shirt": "31",
+      "position": 11,
+      "captain": false,
+      "x": 0.1,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1tu15H.webp"
+     },
+     {
+      "id": "p_1PHIMB",
+      "name": "Steven Baseya",
+      "shirt": "14",
+      "position": 33,
+      "captain": false,
+      "x": 0.36,
+      "y": 0.79,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1PHIMB.webp"
+     },
+     {
+      "id": "p_17dWMu",
+      "name": "Sergi Gómez",
+      "shirt": "21",
+      "position": 35,
+      "captain": true,
+      "x": 0.36,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_17dWMu.webp"
+     },
+     {
+      "id": "p_1JLdRz",
+      "name": "Julián Martínez",
+      "shirt": "3",
+      "position": 37,
+      "captain": false,
+      "x": 0.36,
+      "y": 0.21,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1JLdRz.webp"
+     },
+     {
+      "id": "p_3rJkzf",
+      "name": "Diogo Spencer",
+      "shirt": "20",
+      "position": 72,
+      "captain": false,
+      "x": 0.61,
+      "y": 0.88,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3rJkzf.webp"
+     },
+     {
+      "id": "p_1MZOH7",
+      "name": "Ian Luccas",
+      "shirt": "25",
+      "position": 74,
+      "captain": false,
+      "x": 0.61,
+      "y": 0.63,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1MZOH7.webp"
+     },
+     {
+      "id": "p_2SkWie",
+      "name": "Rayan Lucas",
+      "shirt": "35",
+      "position": 76,
+      "captain": false,
+      "x": 0.61,
+      "y": 0.38,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2SkWie.webp"
+     },
+     {
+      "id": "p_30GBYL",
+      "name": "Isaac James",
+      "shirt": "12",
+      "position": 78,
+      "captain": false,
+      "x": 0.61,
+      "y": 0.13,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_30GBYL.webp"
+     },
+     {
+      "id": "p_1uwaOo",
+      "name": "Chiquinho",
+      "shirt": "10",
+      "position": 103,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.79,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1uwaOo.webp"
+     },
+     {
+      "id": "p_10WUPw",
+      "name": "Dawda Camara",
+      "shirt": "19",
+      "position": 105,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_10WUPw.webp"
+     },
+     {
+      "id": "p_2w4EyT",
+      "name": "Lucas Figueiredo",
+      "shirt": "22",
+      "position": 107,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.21,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2w4EyT.webp"
+     }
+    ],
+    "subs": [
+     {
+      "id": "p_2rRrlP",
+      "name": "Francisco Chissumba",
+      "shirt": "55",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2rRrlP.webp"
+     },
+     {
+      "id": "p_0DVL9s",
+      "name": "Vasco Moreira",
+      "shirt": "8",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0DVL9s.webp"
+     },
+     {
+      "id": "p_3YY3e4",
+      "name": "André Vidigal",
+      "shirt": "7",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3YY3e4.webp"
+     },
+     {
+      "id": "p_2XxnMz",
+      "name": "Matheus França",
+      "shirt": "26",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2XxnMz.webp"
+     },
+     {
+      "id": "p_2wdfGN",
+      "name": "Vivaldo Semedo",
+      "shirt": "9",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2wdfGN.webp"
+     },
+     {
+      "id": "p_0McWlx",
+      "name": "Jhonatan",
+      "shirt": "91",
+      "position": 0,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0McWlx.webp"
+     },
+     {
+      "id": "p_1Q0xSk",
+      "name": "Noah Raveyre",
+      "shirt": "1",
+      "position": 0,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1Q0xSk.webp"
+     },
+     {
+      "id": "p_4FAfxh",
+      "name": "Mofe Jemide",
+      "shirt": "24",
+      "position": 1,
+      "captain": false
+     },
+     {
+      "id": "p_06DcXC",
+      "name": "Toni Tamarit",
+      "shirt": "27",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_06DcXC.webp"
+     },
+     {
+      "id": "p_1AEN0T",
+      "name": "Yaya Bojang",
+      "shirt": "4",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1AEN0T.webp"
+     },
+     {
+      "id": "p_3fA4GK",
+      "name": "Zakaria Kassary",
+      "shirt": "18",
+      "position": 2,
+      "captain": false
+     },
+     {
+      "id": "p_24zw3g",
+      "name": "Samy Jr. Merheg",
+      "shirt": "17",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_24zw3g.webp"
+     }
+    ]
+   }
+  },
+  "aston-villa-liverpool-2026-12-30": {
+   "match_id": "m_3ZYVIN",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "home": {
+    "formation": "4-2-3-1",
+    "confirmed": true,
+    "lineup_type": null,
+    "coach": "Unai Emery",
+    "starters": [
+     {
+      "id": "p_3YwFnk",
+      "name": "Zion Suzuki",
+      "shirt": "1",
+      "position": 11,
+      "captain": false,
+      "x": 0.1,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3YwFnk.webp"
+     },
+     {
+      "id": "p_0ClNLd",
+      "name": "Taylor Harwood-Bellis",
+      "shirt": "4",
+      "position": 32,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.88,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0ClNLd.webp"
+     },
+     {
+      "id": "p_4BuKXz",
+      "name": "Tyrone Mings",
+      "shirt": "5",
+      "position": 34,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.63,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4BuKXz.webp"
+     },
+     {
+      "id": "p_0QgSKb",
+      "name": "Pau Torres",
+      "shirt": "14",
+      "position": 36,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.38,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0QgSKb.webp"
+     },
+     {
+      "id": "p_05Kbzt",
+      "name": "Ian Maatsen",
+      "shirt": "22",
+      "position": 38,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.13,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_05Kbzt.webp"
+     },
+     {
+      "id": "p_3gdecS",
+      "name": "John McGinn",
+      "shirt": "7",
+      "position": 64,
+      "captain": true,
+      "x": 0.49,
+      "y": 0.7,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3gdecS.webp"
+     },
+     {
+      "id": "p_2zceWU",
+      "name": "Boubacar Kamara",
+      "shirt": "8",
+      "position": 66,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.3,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2zceWU.webp"
+     },
+     {
+      "id": "p_4XqTah",
+      "name": "Matty Cash",
+      "shirt": "2",
+      "position": 83,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.84,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4XqTah.webp"
+     },
+     {
+      "id": "p_4WMacA",
+      "name": "Johan Manzambi",
+      "shirt": "44",
+      "position": 85,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4WMacA.webp"
+     },
+     {
+      "id": "p_3xRkyt",
+      "name": "Ibrahim Mbaye",
+      "shirt": "19",
+      "position": 87,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.16,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3xRkyt.webp"
+     },
+     {
+      "id": "p_3giUjN",
+      "name": "Nicolas Jackson",
+      "shirt": "11",
+      "position": 115,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3giUjN.webp"
+     }
+    ],
+    "subs": [
+     {
+      "id": "p_3FRiNW",
+      "name": "Alysson Edward",
+      "shirt": "47",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3FRiNW.webp"
+     },
+     {
+      "id": "p_4S46R1",
+      "name": "Matteo Ruggeri",
+      "shirt": "13",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4S46R1.webp"
+     },
+     {
+      "id": "p_3COnIt",
+      "name": "Ross Barkley",
+      "shirt": "6",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3COnIt.webp"
+     },
+     {
+      "id": "p_2J3fmy",
+      "name": "Brian Madjo",
+      "shirt": "39",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2J3fmy.webp"
+     },
+     {
+      "id": "p_49VLdA",
+      "name": "Emiliano Buendía",
+      "shirt": "10",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_49VLdA.webp"
+     },
+     {
+      "id": "p_4d3Hv8",
+      "name": "Marco Bizot",
+      "shirt": "40",
+      "position": 0,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4d3Hv8.webp"
+     },
+     {
+      "id": "p_2Z4si7",
+      "name": "Aaron Wan-Bissaka",
+      "shirt": "29",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2Z4si7.webp"
+     },
+     {
+      "id": "p_2Msq5E",
+      "name": "Modou Kéba Cissé",
+      "shirt": "48",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2Msq5E.webp"
+     },
+     {
+      "id": "p_2IM14j",
+      "name": "George Hemmings",
+      "shirt": "53",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2IM14j.webp"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "confirmed": true,
+    "lineup_type": null,
+    "coach": "Andoni Iraola",
+    "starters": [
+     {
+      "id": "p_0DQRGp",
+      "name": "Alisson Becker",
+      "shirt": "1",
+      "position": 11,
+      "captain": false,
+      "x": 0.1,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0DQRGp.webp"
+     },
+     {
+      "id": "p_1SwvER",
+      "name": "Dominik Szoboszlai",
+      "shirt": "8",
+      "position": 32,
+      "captain": true,
+      "x": 0.29,
+      "y": 0.88,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1SwvER.webp"
+     },
+     {
+      "id": "p_3YD9No",
+      "name": "Ronald Araujo",
+      "shirt": "33",
+      "position": 34,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.63,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3YD9No.webp"
+     },
+     {
+      "id": "p_3HKHHt",
+      "name": "Jérémy Jacquet",
+      "shirt": "5",
+      "position": 36,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.38,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3HKHHt.webp"
+     },
+     {
+      "id": "p_3GDs05",
+      "name": "Konstantinos Tsimikas",
+      "shirt": "21",
+      "position": 38,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.13,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3GDs05.webp"
+     },
+     {
+      "id": "p_1MrwPh",
+      "name": "Trey Nyoni",
+      "shirt": "42",
+      "position": 64,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.7,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1MrwPh.webp"
+     },
+     {
+      "id": "p_34aq2B",
+      "name": "Alexis Mac Allister",
+      "shirt": "10",
+      "position": 66,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.3,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_34aq2B.webp"
+     },
+     {
+      "id": "p_0dFlES",
+      "name": "Jeremie Frimpong",
+      "shirt": "30",
+      "position": 83,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.84,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0dFlES.webp"
+     },
+     {
+      "id": "p_06lEAz",
+      "name": "Florian Wirtz",
+      "shirt": "7",
+      "position": 85,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_06lEAz.webp"
+     },
+     {
+      "id": "p_44PYcV",
+      "name": "Bradley Barcola",
+      "shirt": "29",
+      "position": 87,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.16,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_44PYcV.webp"
+     },
+     {
+      "id": "p_2YlH3E",
+      "name": "Alexander Isak",
+      "shirt": "9",
+      "position": 115,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2YlH3E.webp"
+     }
+    ],
+    "subs": [
+     {
+      "id": "p_2aw3Dn",
+      "name": "Rio Ngumoha",
+      "shirt": "73",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2aw3Dn.webp"
+     },
+     {
+      "id": "p_207PS8",
+      "name": "Joseph Gomez",
+      "shirt": "2",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_207PS8.webp"
+     },
+     {
+      "id": "p_4aD8AH",
+      "name": "Federico Chiesa",
+      "shirt": "14",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4aD8AH.webp"
+     },
+     {
+      "id": "p_2Lw7tn",
+      "name": "Lewis Koumas",
+      "shirt": "67",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2Lw7tn.webp"
+     },
+     {
+      "id": "p_38fVHn",
+      "name": "Giovanni Leoni",
+      "shirt": "15",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_38fVHn.webp"
+     },
+     {
+      "id": "p_1W0AHh",
+      "name": "Giorgi Mamardashvili",
+      "shirt": "25",
+      "position": 0,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1W0AHh.webp"
+     },
+     {
+      "id": "p_4AuElG",
+      "name": "James McConnell",
+      "shirt": "53",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4AuElG.webp"
+     },
+     {
+      "id": "p_4TDoBu",
+      "name": "Luke Chambers",
+      "shirt": "44",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4TDoBu.webp"
+     },
+     {
+      "id": "p_3H1bIw",
+      "name": "Will Wright",
+      "shirt": "79",
+      "position": 3,
+      "captain": false
+     }
+    ]
+   }
+  },
+  "ipswich-chelsea-2026-12-30": {
+   "match_id": "m_4WWFml",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "home": {
+    "formation": "4-2-3-1",
+    "confirmed": true,
+    "lineup_type": null,
+    "coach": "Sone Aluko",
+    "starters": [
+     {
+      "id": "p_0ST1Dy",
+      "name": "Christian Walton",
+      "shirt": "28",
+      "position": 11,
+      "captain": false,
+      "x": 0.1,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0ST1Dy.webp"
+     },
+     {
+      "id": "p_4BbL2U",
+      "name": "Abdoul Ouattara",
+      "shirt": "42",
+      "position": 32,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.88,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4BbL2U.webp"
+     },
+     {
+      "id": "p_22Ahvs",
+      "name": "Issa Diop",
+      "shirt": "6",
+      "position": 34,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.63,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_22Ahvs.webp"
+     },
+     {
+      "id": "p_1umqro",
+      "name": "Dara O'Shea",
+      "shirt": "26",
+      "position": 36,
+      "captain": true,
+      "x": 0.29,
+      "y": 0.38,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1umqro.webp"
+     },
+     {
+      "id": "p_2fTcTY",
+      "name": "Leif Davis",
+      "shirt": "3",
+      "position": 38,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.13,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2fTcTY.webp"
+     },
+     {
+      "id": "p_3hJO23",
+      "name": "Azor Matusiwa",
+      "shirt": "5",
+      "position": 64,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.7,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3hJO23.webp"
+     },
+     {
+      "id": "p_1UnMEE",
+      "name": "Saša Lukić",
+      "shirt": "23",
+      "position": 66,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.3,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1UnMEE.webp"
+     },
+     {
+      "id": "p_4TQwM7",
+      "name": "Daizen Maeda",
+      "shirt": "38",
+      "position": 83,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.84,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4TQwM7.webp"
+     },
+     {
+      "id": "p_0Mef4j",
+      "name": "Julio Enciso",
+      "shirt": "10",
+      "position": 85,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0Mef4j.webp"
+     },
+     {
+      "id": "p_0QAwIo",
+      "name": "Jack Clarke",
+      "shirt": "47",
+      "position": 87,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.16,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0QAwIo.webp"
+     },
+     {
+      "id": "p_0IGl0W",
+      "name": "Chuba Akpom",
+      "shirt": "29",
+      "position": 115,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0IGl0W.webp"
+     }
+    ],
+    "subs": [
+     {
+      "id": "p_1xlH9a",
+      "name": "Abdul Fatawu",
+      "shirt": "7",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1xlH9a.webp"
+     },
+     {
+      "id": "p_0hro26",
+      "name": "Emersonn",
+      "shirt": "19",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0hro26.webp"
+     },
+     {
+      "id": "p_0BPosc",
+      "name": "Marcelino Núñez",
+      "shirt": "32",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0BPosc.webp"
+     },
+     {
+      "id": "p_19Kae4",
+      "name": "Jaden Philogene-Bidace",
+      "shirt": "11",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_19Kae4.webp"
+     },
+     {
+      "id": "p_0rblRM",
+      "name": "Florentino",
+      "shirt": "12",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0rblRM.webp"
+     },
+     {
+      "id": "p_35Qw1c",
+      "name": "Kjell Scherpen",
+      "shirt": "37",
+      "position": 0,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_35Qw1c.webp"
+     },
+     {
+      "id": "p_31V8k0",
+      "name": "Cédric Kipré",
+      "shirt": "4",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_31V8k0.webp"
+     },
+     {
+      "id": "p_3ervU4",
+      "name": "Jacob Greaves",
+      "shirt": "24",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3ervU4.webp"
+     },
+     {
+      "id": "p_3PxMFg",
+      "name": "Zian Flemming",
+      "shirt": "9",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3PxMFg.webp"
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "confirmed": true,
+    "lineup_type": null,
+    "coach": "Xabi Alonso",
+    "starters": [
+     {
+      "id": "p_2o1R3c",
+      "name": "Emiliano Martínez",
+      "shirt": "1",
+      "position": 11,
+      "captain": false,
+      "x": 0.1,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2o1R3c.webp"
+     },
+     {
+      "id": "p_2xCANn",
+      "name": "Malo Gusto",
+      "shirt": "27",
+      "position": 32,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.88,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2xCANn.webp"
+     },
+     {
+      "id": "p_25ECZs",
+      "name": "Maxence Lacroix",
+      "shirt": "5",
+      "position": 34,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.63,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_25ECZs.webp"
+     },
+     {
+      "id": "p_254nmd",
+      "name": "Levi Colwill",
+      "shirt": "6",
+      "position": 36,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.38,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_254nmd.webp"
+     },
+     {
+      "id": "p_2nH2h2",
+      "name": "Pep Chavarría",
+      "shirt": "29",
+      "position": 38,
+      "captain": false,
+      "x": 0.29,
+      "y": 0.13,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2nH2h2.webp"
+     },
+     {
+      "id": "p_3Q0HgU",
+      "name": "Moisés Caicedo",
+      "shirt": "25",
+      "position": 64,
+      "captain": true,
+      "x": 0.49,
+      "y": 0.7,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3Q0HgU.webp"
+     },
+     {
+      "id": "p_4ez1Ug",
+      "name": "Roméo Lavia",
+      "shirt": "45",
+      "position": 66,
+      "captain": false,
+      "x": 0.49,
+      "y": 0.3,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4ez1Ug.webp"
+     },
+     {
+      "id": "p_2t8CbN",
+      "name": "Cole Palmer",
+      "shirt": "10",
+      "position": 83,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.84,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2t8CbN.webp"
+     },
+     {
+      "id": "p_1Hb4kD",
+      "name": "Morgan Rogers",
+      "shirt": "17",
+      "position": 85,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.5,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1Hb4kD.webp"
+     },
+     {
+      "id": "p_1hk9Kg",
+      "name": "Pedro Neto",
+      "shirt": "7",
+      "position": 87,
+      "captain": false,
+      "x": 0.68,
+      "y": 0.16,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1hk9Kg.webp"
+     },
+     {
+      "id": "p_2qMNsD",
+      "name": "Chizaram Ezenwata",
+      "shirt": "62",
+      "position": 115,
+      "captain": false,
+      "x": 0.87,
+      "y": 0.5
+     }
+    ],
+    "subs": [
+     {
+      "id": "p_4I5Jns",
+      "name": "Josh Acheampong",
+      "shirt": "34",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4I5Jns.webp"
+     },
+     {
+      "id": "p_3BRyf4",
+      "name": "Geovany Quenda",
+      "shirt": "23",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3BRyf4.webp"
+     },
+     {
+      "id": "p_48SKOM",
+      "name": "João Pedro",
+      "shirt": "9",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_48SKOM.webp"
+     },
+     {
+      "id": "p_2R9Ynq",
+      "name": "Jordan Henderson",
+      "shirt": "14",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2R9Ynq.webp"
+     },
+     {
+      "id": "p_3HagyL",
+      "name": "Jamie Gittens",
+      "shirt": "11",
+      "position": 3,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3HagyL.webp"
+     },
+     {
+      "id": "p_14wT5S",
+      "name": "Mike Penders",
+      "shirt": "39",
+      "position": 0,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_14wT5S.webp"
+     },
+     {
+      "id": "p_20dNlt",
+      "name": "Wesley Fofana",
+      "shirt": "3",
+      "position": 1,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_20dNlt.webp"
+     },
+     {
+      "id": "p_07PJvm",
+      "name": "Reggie Watson",
+      "shirt": "31",
+      "position": 2,
+      "captain": false
+     },
+     {
+      "id": "p_32i7Ki",
+      "name": "Valentín Barco",
+      "shirt": "4",
+      "position": 2,
+      "captain": false,
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_32i7Ki.webp"
+     }
+    ]
+   }
+  },
   "newcastle-nottm-forest-2026-12-30": {
    "match_id": "m_2o0l3S",
    "kickoff": "2026-12-30T19:30:00Z",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:45:18.528Z",
+ "generated_at": "2026-12-30T22:45:11.698Z",
  "season": "2026/27",
  "slug": "liverpool",
  "name": "Liverpool",
@@ -116,27 +116,6 @@
   }
  ],
  "next": [
-  {
-   "slug": "aston-villa-liverpool-2026-12-30",
-   "date": "2026-12-30",
-   "kickoff": "22:15",
-   "kickoff_display": "10:15 م",
-   "home": {
-    "name": "Aston Villa",
-    "name_ar": "أستون فيلا",
-    "slug": "aston-villa",
-    "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
-   },
-   "away": {
-    "name": "Liverpool",
-    "name_ar": "ليفربول",
-    "slug": "liverpool",
-    "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/aston-villa-liverpool-2026-12-30/"
-  },
   {
    "slug": "liverpool-coventry-2027-01-02",
    "date": "2027-01-02",
