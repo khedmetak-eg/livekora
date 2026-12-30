@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:54:33.856Z",
+ "generated_at": "2026-12-30T19:54:07.856Z",
  "season": "2026/27",
  "slug": "crystal-palace-bournemouth-2026-12-30",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "19:30",
  "kickoff_local_display": "7:30 م",
  "kickoff_iso": "2026-12-30T19:30:00.000Z",
- "status": "today",
+ "status": "live",
  "referee": "Andrew Kitchen",
  "matchday": 18,
  "channel": "beIN SPORTS",
  "venue": "Selhurst Park",
- "score": null,
+ "score": {
+  "home": 0,
+  "away": 0
+ },
  "halftime": null,
  "stats": null,
  "watch": {
