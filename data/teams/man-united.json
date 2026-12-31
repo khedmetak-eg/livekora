@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "man-united",
  "name": "Man United",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 17,
-  "points": 14,
-  "played": 17,
-  "won": 3,
+  "rank": 15,
+  "points": 17,
+  "played": 18,
+  "won": 4,
   "drawn": 5,
   "lost": 9,
-  "goals_for": 23,
+  "goals_for": 25,
   "goals_against": 35,
-  "goal_diff": -12,
+  "goal_diff": -10,
   "form": [
-   "L",
    "W",
    "L",
    "L",
+   "W",
    "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-30",
+   "opponent": {
+    "name": "Sunderland",
+    "name_ar": "سندرلاند",
+    "slug": "sunderland",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-27",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": false,
    "goals_for": 1,
    "goals_against": 2,
-   "result": "L"
-  },
-  {
-   "date": "2026-11-28",
-   "opponent": {
-    "name": "Brentford",
-    "name_ar": "برينتفورد",
-    "slug": "brentford",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
-   },
-   "home": true,
-   "goals_for": 0,
-   "goals_against": 4,
    "result": "L"
   }
  ],

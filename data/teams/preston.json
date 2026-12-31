@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "preston",
  "name": "Preston",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 24,
-  "points": 16,
-  "played": 23,
-  "won": 3,
+  "points": 19,
+  "played": 24,
+  "won": 4,
   "drawn": 7,
   "lost": 13,
-  "goals_for": 23,
+  "goals_for": 29,
   "goals_against": 39,
-  "goal_diff": -16,
+  "goal_diff": -10,
   "form": [
-   "D",
    "L",
    "L",
    "D",
-   "D"
+   "D",
+   "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "West Brom",
+    "name_ar": "وست بروميتش",
+    "slug": "west-brom",
+    "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-brom.png"
+   },
+   "home": false,
+   "goals_for": 6,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -96,20 +110,6 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
    },
    "home": false,
-   "goals_for": 1,
-   "goals_against": 1,
-   "result": "D"
-  },
-  {
-   "date": "2026-11-28",
-   "opponent": {
-    "name": "Norwich",
-    "name_ar": "نورويتش سيتي",
-    "slug": "norwich",
-    "url": "https://khedmetak-eg.github.io/livekora/team/norwich/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/norwich.png"
-   },
-   "home": true,
    "goals_for": 1,
    "goals_against": 1,
    "result": "D"

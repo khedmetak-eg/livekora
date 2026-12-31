@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "casa-pia-famalicao-2026-12-29",
  "league": {
@@ -36,8 +36,40 @@
   "home": 2,
   "away": 2
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 1.22,
+   "away": 1.48
+  },
+  "shots": {
+   "home": 21,
+   "away": 8
+  },
+  "on_target": {
+   "home": 4,
+   "away": 3
+  },
+  "corners": {
+   "home": 14,
+   "away": 0
+  },
+  "fouls": {
+   "home": 13,
+   "away": 9
+  },
+  "yellow": {
+   "home": 0,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/casa-pia-famalicao-2026-12-29/"
 }

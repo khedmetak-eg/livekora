@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "everton-man-city-2026-12-29",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 0
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 0.85,
+   "away": 0.54
+  },
+  "shots": {
+   "home": 11,
+   "away": 9
+  },
+  "on_target": {
+   "home": 3,
+   "away": 1
+  },
+  "corners": {
+   "home": 4,
+   "away": 4
+  },
+  "fouls": {
+   "home": 11,
+   "away": 9
+  },
+  "yellow": {
+   "home": 0,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

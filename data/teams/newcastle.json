@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "newcastle",
  "name": "Newcastle",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 10,
-  "points": 25,
-  "played": 17,
+  "rank": 9,
+  "points": 26,
+  "played": 18,
   "won": 7,
-  "drawn": 4,
+  "drawn": 5,
   "lost": 6,
-  "goals_for": 26,
-  "goals_against": 23,
+  "goals_for": 28,
+  "goals_against": 25,
   "goal_diff": 3,
   "form": [
-   "W",
    "L",
    "W",
    "W",
-   "L"
+   "L",
+   "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-30",
+   "opponent": {
+    "name": "Nott'm Forest",
+    "name_ar": "نوتنغهام فورست",
+    "slug": "nottm-forest",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": true,
    "goals_for": 2,
    "goals_against": 1,
-   "result": "W"
-  },
-  {
-   "date": "2026-11-29",
-   "opponent": {
-    "name": "Brighton",
-    "name_ar": "برايتون",
-    "slug": "brighton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
-   },
-   "home": false,
-   "goals_for": 1,
-   "goals_against": 0,
    "result": "W"
   }
  ],

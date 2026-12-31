@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "ipswich-chelsea-2026-12-30",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 4
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 0.15,
+   "away": 1.51
+  },
+  "shots": {
+   "home": 4,
+   "away": 22
+  },
+  "on_target": {
+   "home": 1,
+   "away": 13
+  },
+  "corners": {
+   "home": 1,
+   "away": 8
+  },
+  "fouls": {
+   "home": 10,
+   "away": 8
+  },
+  "yellow": {
+   "home": 2,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "tottenham",
  "name": "Tottenham",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 11,
-  "points": 23,
-  "played": 17,
+  "rank": 12,
+  "points": 24,
+  "played": 18,
   "won": 6,
-  "drawn": 5,
+  "drawn": 6,
   "lost": 6,
-  "goals_for": 18,
-  "goals_against": 17,
+  "goals_for": 19,
+  "goals_against": 18,
   "goal_diff": 1,
   "form": [
    "D",
-   "D",
    "L",
    "L",
-   "W"
+   "W",
+   "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "Brighton",
+    "name_ar": "برايتون",
+    "slug": "brighton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 1,
+   "result": "D"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 1,
    "goals_against": 1,
    "result": "D"
-  },
-  {
-   "date": "2026-11-29",
-   "opponent": {
-    "name": "Sunderland",
-    "name_ar": "سندرلاند",
-    "slug": "sunderland",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
-   },
-   "home": false,
-   "goals_for": 2,
-   "goals_against": 0,
-   "result": "W"
   }
  ],
  "next": [

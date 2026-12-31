@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "watford-wolves-2026-12-29",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 0
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 0.68,
+   "away": 0.71
+  },
+  "shots": {
+   "home": 12,
+   "away": 15
+  },
+  "on_target": {
+   "home": 4,
+   "away": 3
+  },
+  "corners": {
+   "home": 4,
+   "away": 8
+  },
+  "fouls": {
+   "home": 11,
+   "away": 9
+  },
+  "yellow": {
+   "home": 3,
+   "away": 5
+  },
+  "red": {
+   "home": 0,
+   "away": 1
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/watford-wolves-2026-12-29/"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "fulham",
  "name": "Fulham",
@@ -14,22 +14,36 @@
  "standing": {
   "rank": 18,
   "points": 13,
-  "played": 17,
+  "played": 18,
   "won": 2,
   "drawn": 7,
-  "lost": 8,
-  "goals_for": 15,
-  "goals_against": 27,
-  "goal_diff": -12,
+  "lost": 9,
+  "goals_for": 16,
+  "goals_against": 29,
+  "goal_diff": -13,
   "form": [
    "D",
-   "D",
+   "L",
    "L",
    "L",
    "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-30",
+   "opponent": {
+    "name": "Arsenal",
+    "name_ar": "أرسنال",
+    "slug": "arsenal",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 2,
+   "result": "L"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 1,
    "goals_against": 1,
    "result": "D"
-  },
-  {
-   "date": "2026-11-29",
-   "opponent": {
-    "name": "Bournemouth",
-    "name_ar": "بورنموث",
-    "slug": "bournemouth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
-   },
-   "home": true,
-   "goals_for": 1,
-   "goals_against": 2,
-   "result": "L"
   }
  ],
  "next": [

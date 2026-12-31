@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "aston-villa-liverpool-2026-12-30",
  "league": {
@@ -36,8 +36,40 @@
   "home": 2,
   "away": 5
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 2,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 2.23,
+   "away": 3.39
+  },
+  "shots": {
+   "home": 18,
+   "away": 22
+  },
+  "on_target": {
+   "home": 7,
+   "away": 10
+  },
+  "corners": {
+   "home": 9,
+   "away": 5
+  },
+  "fouls": {
+   "home": 9,
+   "away": 12
+  },
+  "yellow": {
+   "home": 2,
+   "away": 2
+  },
+  "red": {
+   "home": 1,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

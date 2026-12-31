@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "casa-pia",
  "name": "Casa Pia",
@@ -12,24 +12,38 @@
   "slug": "portugal-primeira-liga"
  },
  "standing": {
-  "rank": 16,
-  "points": 11,
-  "played": 15,
+  "rank": 15,
+  "points": 12,
+  "played": 16,
   "won": 2,
-  "drawn": 5,
+  "drawn": 6,
   "lost": 8,
-  "goals_for": 10,
-  "goals_against": 25,
+  "goals_for": 12,
+  "goals_against": 27,
   "goal_diff": -15,
   "form": [
    "D",
    "D",
-   "D",
    "L",
+   "D",
    "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "Famalicao",
+    "name_ar": "فاماليكاو",
+    "slug": "famalicao",
+    "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/famalicao.png"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
   {
    "date": "2026-12-19",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 1,
    "goals_against": 1,
    "result": "D"
-  },
-  {
-   "date": "2026-10-30",
-   "opponent": {
-    "name": "Sp Lisbon",
-    "name_ar": "سبورتينغ لشبونة",
-    "slug": "sp-lisbon",
-    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
-   },
-   "home": true,
-   "goals_for": 0,
-   "goals_against": 2,
-   "result": "L"
   }
  ],
  "next": []

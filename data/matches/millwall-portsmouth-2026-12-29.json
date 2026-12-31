@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "millwall-portsmouth-2026-12-29",
  "league": {
@@ -36,8 +36,40 @@
   "home": 4,
   "away": 2
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 1,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 1.97,
+   "away": 1.64
+  },
+  "shots": {
+   "home": 14,
+   "away": 13
+  },
+  "on_target": {
+   "home": 8,
+   "away": 4
+  },
+  "corners": {
+   "home": 4,
+   "away": 9
+  },
+  "fouls": {
+   "home": 11,
+   "away": 10
+  },
+  "yellow": {
+   "home": 1,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/millwall-portsmouth-2026-12-29/"
 }

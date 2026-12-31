@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "coventry-brentford-2026-12-30",
  "league": {
@@ -36,8 +36,40 @@
   "home": 1,
   "away": 3
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 1,
+  "away": 2
+ },
+ "stats": {
+  "xg": {
+   "home": 1.08,
+   "away": 2.56
+  },
+  "shots": {
+   "home": 14,
+   "away": 17
+  },
+  "on_target": {
+   "home": 5,
+   "away": 8
+  },
+  "corners": {
+   "home": 2,
+   "away": 9
+  },
+  "fouls": {
+   "home": 11,
+   "away": 9
+  },
+  "yellow": {
+   "home": 3,
+   "away": 1
+  },
+  "red": {
+   "home": 1,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

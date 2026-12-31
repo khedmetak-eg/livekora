@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "birmingham-cardiff-2026-12-29",
  "league": {
@@ -36,8 +36,40 @@
   "home": 3,
   "away": 4
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 1,
+  "away": 2
+ },
+ "stats": {
+  "xg": {
+   "home": 1.96,
+   "away": 1.85
+  },
+  "shots": {
+   "home": 18,
+   "away": 14
+  },
+  "on_target": {
+   "home": 6,
+   "away": 6
+  },
+  "corners": {
+   "home": 6,
+   "away": 2
+  },
+  "fouls": {
+   "home": 10,
+   "away": 10
+  },
+  "yellow": {
+   "home": 2,
+   "away": 1
+  },
+  "red": {
+   "home": 0,
+   "away": 1
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/birmingham-cardiff-2026-12-29/"
 }

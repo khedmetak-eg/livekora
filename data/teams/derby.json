@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "derby",
  "name": "Derby",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 21,
-  "points": 20,
-  "played": 23,
+  "points": 21,
+  "played": 24,
   "won": 4,
-  "drawn": 8,
+  "drawn": 9,
   "lost": 11,
-  "goals_for": 21,
-  "goals_against": 38,
+  "goals_for": 23,
+  "goals_against": 40,
   "goal_diff": -17,
   "form": [
+   "W",
+   "W",
    "D",
-   "W",
-   "W",
    "D",
    "D"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "Sheffield United",
+    "name_ar": "شيفيلد يونايتد",
+    "slug": "sheffield-united",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 2,
+   "result": "D"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": false,
    "goals_for": 1,
    "goals_against": 1,
-   "result": "D"
-  },
-  {
-   "date": "2026-11-28",
-   "opponent": {
-    "name": "Watford",
-    "name_ar": "واتفورد",
-    "slug": "watford",
-    "url": "https://khedmetak-eg.github.io/livekora/team/watford/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/watford.png"
-   },
-   "home": true,
-   "goals_for": 0,
-   "goals_against": 0,
    "result": "D"
   }
  ],

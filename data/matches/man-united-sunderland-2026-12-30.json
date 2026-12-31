@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "man-united-sunderland-2026-12-30",
  "league": {
@@ -36,8 +36,40 @@
   "home": 2,
   "away": 0
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 1.64,
+   "away": 0.33
+  },
+  "shots": {
+   "home": 9,
+   "away": 6
+  },
+  "on_target": {
+   "home": 4,
+   "away": 0
+  },
+  "corners": {
+   "home": 1,
+   "away": 5
+  },
+  "fouls": {
+   "home": 16,
+   "away": 14
+  },
+  "yellow": {
+   "home": 5,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

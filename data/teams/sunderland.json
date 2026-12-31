@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "sunderland",
  "name": "Sunderland",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 15,
+  "rank": 16,
   "points": 17,
-  "played": 17,
+  "played": 18,
   "won": 4,
   "drawn": 5,
-  "lost": 8,
+  "lost": 9,
   "goals_for": 16,
-  "goals_against": 25,
-  "goal_diff": -9,
+  "goals_against": 27,
+  "goal_diff": -11,
   "form": [
-   "L",
    "W",
    "D",
    "D",
-   "W"
+   "W",
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-30",
+   "opponent": {
+    "name": "Man United",
+    "name_ar": "مانشستر يونايتد",
+    "slug": "man-united",
+    "url": "https://khedmetak-eg.github.io/livekora/team/man-united/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-united.png"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 2,
+   "result": "L"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -97,20 +111,6 @@
    },
    "home": false,
    "goals_for": 1,
-   "goals_against": 2,
-   "result": "L"
-  },
-  {
-   "date": "2026-11-29",
-   "opponent": {
-    "name": "Tottenham",
-    "name_ar": "توتنهام",
-    "slug": "tottenham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
-   },
-   "home": true,
-   "goals_for": 0,
    "goals_against": 2,
    "result": "L"
   }

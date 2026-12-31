@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "benfica",
  "name": "Benfica",
@@ -13,14 +13,14 @@
  },
  "standing": {
   "rank": 2,
-  "points": 40,
-  "played": 15,
-  "won": 13,
+  "points": 43,
+  "played": 16,
+  "won": 14,
   "drawn": 1,
   "lost": 1,
-  "goals_for": 46,
-  "goals_against": 14,
-  "goal_diff": 32,
+  "goals_for": 49,
+  "goals_against": 15,
+  "goal_diff": 34,
   "form": [
    "W",
    "W",
@@ -30,6 +30,20 @@
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "Sp Lisbon",
+    "name_ar": "سبورتينغ لشبونة",
+    "slug": "sp-lisbon",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
+   },
+   "home": true,
+   "goals_for": 3,
+   "goals_against": 1,
+   "result": "W"
+  },
   {
    "date": "2026-12-21",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": false,
    "goals_for": 3,
    "goals_against": 2,
-   "result": "W"
-  },
-  {
-   "date": "2026-11-02",
-   "opponent": {
-    "name": "Alverca",
-    "name_ar": "ألفيركا",
-    "slug": "alverca",
-    "url": "https://khedmetak-eg.github.io/livekora/team/alverca/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alverca.png"
-   },
-   "home": true,
-   "goals_for": 1,
-   "goals_against": 0,
    "result": "W"
   }
  ],

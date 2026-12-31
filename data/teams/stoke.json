@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "stoke",
  "name": "Stoke",
@@ -12,24 +12,38 @@
   "slug": "england-championship"
  },
  "standing": {
-  "rank": 4,
-  "points": 42,
-  "played": 23,
-  "won": 13,
+  "rank": 2,
+  "points": 45,
+  "played": 24,
+  "won": 14,
   "drawn": 3,
   "lost": 7,
-  "goals_for": 33,
+  "goals_for": 36,
   "goals_against": 27,
-  "goal_diff": 6,
+  "goal_diff": 9,
   "form": [
-   "W",
    "L",
    "W",
    "D",
-   "L"
+   "L",
+   "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "Bristol City",
+    "name_ar": "بريستول سيتي",
+    "slug": "bristol-city",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bristol-city/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bristol-city.png"
+   },
+   "home": false,
+   "goals_for": 3,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 1,
    "goals_against": 0,
    "result": "W"
-  },
-  {
-   "date": "2026-11-28",
-   "opponent": {
-    "name": "West Ham",
-    "name_ar": "وست هام",
-    "slug": "west-ham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/west-ham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-ham.png"
-   },
-   "home": false,
-   "goals_for": 0,
-   "goals_against": 1,
-   "result": "L"
   }
  ],
  "next": []

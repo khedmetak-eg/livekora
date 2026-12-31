@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "charlton",
  "name": "Charlton",
@@ -12,24 +12,38 @@
   "slug": "england-championship"
  },
  "standing": {
-  "rank": 17,
+  "rank": 18,
   "points": 28,
-  "played": 23,
+  "played": 24,
   "won": 7,
   "drawn": 7,
-  "lost": 9,
+  "lost": 10,
   "goals_for": 24,
-  "goals_against": 32,
-  "goal_diff": -8,
+  "goals_against": 33,
+  "goal_diff": -9,
   "form": [
-   "W",
    "L",
    "D",
    "D",
-   "W"
+   "W",
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "Norwich",
+    "name_ar": "نورويتش سيتي",
+    "slug": "norwich",
+    "url": "https://khedmetak-eg.github.io/livekora/team/norwich/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/norwich.png"
+   },
+   "home": false,
+   "goals_for": 0,
+   "goals_against": 1,
+   "result": "L"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 2,
    "goals_against": 1,
    "result": "W"
-  },
-  {
-   "date": "2026-11-28",
-   "opponent": {
-    "name": "Blackburn",
-    "name_ar": "بلاكبيرن روفرز",
-    "slug": "blackburn",
-    "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/blackburn.png"
-   },
-   "home": false,
-   "goals_for": 0,
-   "goals_against": 1,
-   "result": "L"
   }
  ],
  "next": []

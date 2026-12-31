@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "chelsea",
  "name": "Chelsea",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 8,
-  "points": 26,
-  "played": 17,
-  "won": 8,
+  "rank": 7,
+  "points": 29,
+  "played": 18,
+  "won": 9,
   "drawn": 2,
   "lost": 7,
-  "goals_for": 33,
+  "goals_for": 37,
   "goals_against": 30,
-  "goal_diff": 3,
+  "goal_diff": 7,
   "form": [
-   "W",
    "W",
    "D",
    "L",
+   "W",
    "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-30",
+   "opponent": {
+    "name": "Ipswich",
+    "name_ar": "إبسويتش تاون",
+    "slug": "ipswich",
+    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
+   },
+   "home": false,
+   "goals_for": 4,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-27",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 2,
    "goals_against": 1,
    "result": "W"
-  },
-  {
-   "date": "2026-11-27",
-   "opponent": {
-    "name": "Nott'm Forest",
-    "name_ar": "نوتنغهام فورست",
-    "slug": "nottm-forest",
-    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
-   },
-   "home": false,
-   "goals_for": 2,
-   "goals_against": 3,
-   "result": "L"
   }
  ],
  "next": [

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "liverpool",
  "name": "Liverpool",
@@ -13,23 +13,37 @@
  },
  "standing": {
   "rank": 4,
-  "points": 30,
-  "played": 17,
-  "won": 8,
+  "points": 33,
+  "played": 18,
+  "won": 9,
   "drawn": 6,
   "lost": 3,
-  "goals_for": 24,
-  "goals_against": 17,
-  "goal_diff": 7,
+  "goals_for": 29,
+  "goals_against": 19,
+  "goal_diff": 10,
   "form": [
-   "W",
    "L",
    "D",
    "W",
-   "D"
+   "D",
+   "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-30",
+   "opponent": {
+    "name": "Aston Villa",
+    "name_ar": "أستون فيلا",
+    "slug": "aston-villa",
+    "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
+   },
+   "home": false,
+   "goals_for": 5,
+   "goals_against": 2,
+   "result": "W"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 2,
    "goals_against": 1,
    "result": "W"
-  },
-  {
-   "date": "2026-11-29",
-   "opponent": {
-    "name": "Everton",
-    "name_ar": "إيفرتون",
-    "slug": "everton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
-   },
-   "home": false,
-   "goals_for": 1,
-   "goals_against": 1,
-   "result": "D"
   }
  ],
  "next": [

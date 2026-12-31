@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "crystal-palace-bournemouth-2026-12-30",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 2
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 0.65,
+   "away": 3.11
+  },
+  "shots": {
+   "home": 8,
+   "away": 20
+  },
+  "on_target": {
+   "home": 1,
+   "away": 6
+  },
+  "corners": {
+   "home": 3,
+   "away": 7
+  },
+  "fouls": {
+   "home": 14,
+   "away": 11
+  },
+  "yellow": {
+   "home": 4,
+   "away": 2
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": {
   "channel": "beIN SPORTS",
   "url": null,

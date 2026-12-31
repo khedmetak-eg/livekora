@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "bolton",
  "name": "Bolton",
@@ -14,22 +14,36 @@
  "standing": {
   "rank": 13,
   "points": 33,
-  "played": 23,
+  "played": 24,
   "won": 10,
   "drawn": 3,
-  "lost": 10,
-  "goals_for": 36,
-  "goals_against": 41,
-  "goal_diff": -5,
+  "lost": 11,
+  "goals_for": 38,
+  "goals_against": 44,
+  "goal_diff": -6,
   "form": [
    "W",
    "W",
-   "W",
    "L",
-   "W"
+   "W",
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "Middlesbrough",
+    "name_ar": "ميدلسبره",
+    "slug": "middlesbrough",
+    "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/middlesbrough.png"
+   },
+   "home": false,
+   "goals_for": 2,
+   "goals_against": 3,
+   "result": "L"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -98,20 +112,6 @@
    "home": true,
    "goals_for": 3,
    "goals_against": 1,
-   "result": "W"
-  },
-  {
-   "date": "2026-11-28",
-   "opponent": {
-    "name": "Birmingham",
-    "name_ar": "برمنغهام",
-    "slug": "birmingham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/birmingham.png"
-   },
-   "home": false,
-   "goals_for": 4,
-   "goals_against": 2,
    "result": "W"
   }
  ],

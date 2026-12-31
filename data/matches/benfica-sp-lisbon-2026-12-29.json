@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "benfica-sp-lisbon-2026-12-29",
  "league": {
@@ -36,8 +36,40 @@
   "home": 3,
   "away": 1
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 2,
+  "away": 1
+ },
+ "stats": {
+  "xg": {
+   "home": 2.77,
+   "away": 1.37
+  },
+  "shots": {
+   "home": 18,
+   "away": 13
+  },
+  "on_target": {
+   "home": 7,
+   "away": 4
+  },
+  "corners": {
+   "home": 5,
+   "away": 4
+  },
+  "fouls": {
+   "home": 14,
+   "away": 24
+  },
+  "yellow": {
+   "home": 3,
+   "away": 5
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/benfica-sp-lisbon-2026-12-29/"
 }

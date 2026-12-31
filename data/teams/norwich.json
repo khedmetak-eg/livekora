@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "norwich",
  "name": "Norwich",
@@ -12,24 +12,38 @@
   "slug": "england-championship"
  },
  "standing": {
-  "rank": 11,
-  "points": 33,
-  "played": 23,
-  "won": 9,
+  "rank": 9,
+  "points": 36,
+  "played": 24,
+  "won": 10,
   "drawn": 6,
   "lost": 8,
-  "goals_for": 45,
+  "goals_for": 46,
   "goals_against": 34,
-  "goal_diff": 11,
+  "goal_diff": 12,
   "form": [
    "D",
    "D",
-   "D",
    "W",
-   "D"
+   "D",
+   "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "Charlton",
+    "name_ar": "تشارلتون",
+    "slug": "charlton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/charlton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/charlton.png"
+   },
+   "home": true,
+   "goals_for": 1,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -96,20 +110,6 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wrexham.png"
    },
    "home": true,
-   "goals_for": 1,
-   "goals_against": 1,
-   "result": "D"
-  },
-  {
-   "date": "2026-11-28",
-   "opponent": {
-    "name": "Preston",
-    "name_ar": "بريستون",
-    "slug": "preston",
-    "url": "https://khedmetak-eg.github.io/livekora/team/preston/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preston.png"
-   },
-   "home": false,
    "goals_for": 1,
    "goals_against": 1,
    "result": "D"

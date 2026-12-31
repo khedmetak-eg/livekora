@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "estoril-alverca-2026-12-30",
  "league": {
@@ -36,8 +36,40 @@
   "home": 1,
   "away": 1
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 1,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 1.45,
+   "away": 1.09
+  },
+  "shots": {
+   "home": 13,
+   "away": 12
+  },
+  "on_target": {
+   "home": 4,
+   "away": 4
+  },
+  "corners": {
+   "home": 5,
+   "away": 5
+  },
+  "fouls": {
+   "home": 7,
+   "away": 16
+  },
+  "yellow": {
+   "home": 1,
+   "away": 1
+  },
+  "red": {
+   "home": 0,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/estoril-alverca-2026-12-30/"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "aston-villa",
  "name": "Aston Villa",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 5,
+  "rank": 8,
   "points": 28,
-  "played": 17,
+  "played": 18,
   "won": 7,
   "drawn": 7,
-  "lost": 3,
-  "goals_for": 31,
-  "goals_against": 23,
-  "goal_diff": 8,
+  "lost": 4,
+  "goals_for": 33,
+  "goals_against": 28,
+  "goal_diff": 5,
   "form": [
-   "W",
    "D",
    "W",
    "W",
-   "W"
+   "W",
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-30",
+   "opponent": {
+    "name": "Liverpool",
+    "name_ar": "ليفربول",
+    "slug": "liverpool",
+    "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png"
+   },
+   "home": true,
+   "goals_for": 2,
+   "goals_against": 5,
+   "result": "L"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 2,
    "goals_against": 1,
    "result": "W"
-  },
-  {
-   "date": "2026-11-28",
-   "opponent": {
-    "name": "Ipswich",
-    "name_ar": "إبسويتش تاون",
-    "slug": "ipswich",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ipswich/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
-   },
-   "home": false,
-   "goals_for": 2,
-   "goals_against": 2,
-   "result": "D"
   }
  ],
  "next": [

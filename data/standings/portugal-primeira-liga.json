@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "league": {
   "id": "P1",
@@ -42,14 +42,14 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/benfica/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/benfica.png"
    },
-   "played": 15,
-   "won": 13,
+   "played": 16,
+   "won": 14,
    "drawn": 1,
    "lost": 1,
-   "goals_for": 46,
-   "goals_against": 14,
-   "goal_diff": 32,
-   "points": 40,
+   "goals_for": 49,
+   "goals_against": 15,
+   "goal_diff": 34,
+   "points": 43,
    "form": [
     "W",
     "W",
@@ -67,20 +67,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
    },
-   "played": 15,
+   "played": 16,
    "won": 10,
    "drawn": 3,
-   "lost": 2,
-   "goals_for": 34,
-   "goals_against": 16,
-   "goal_diff": 18,
+   "lost": 3,
+   "goals_for": 35,
+   "goals_against": 19,
+   "goal_diff": 16,
    "points": 33,
    "form": [
-    "W",
     "L",
     "W",
     "W",
-    "W"
+    "W",
+    "L"
    ]
   },
   {
@@ -217,20 +217,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/alverca/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alverca.png"
    },
-   "played": 15,
+   "played": 16,
    "won": 5,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 7,
-   "goals_for": 21,
-   "goals_against": 21,
+   "goals_for": 22,
+   "goals_against": 22,
    "goal_diff": 0,
-   "points": 18,
+   "points": 19,
    "form": [
-    "D",
     "W",
     "W",
     "L",
-    "L"
+    "L",
+    "D"
    ]
   },
   {
@@ -242,20 +242,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/famalicao/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/famalicao.png"
    },
-   "played": 15,
+   "played": 16,
    "won": 4,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 6,
-   "goals_for": 23,
-   "goals_against": 25,
+   "goals_for": 25,
+   "goals_against": 27,
    "goal_diff": -2,
-   "points": 17,
+   "points": 18,
    "form": [
-    "W",
     "L",
     "W",
     "D",
-    "L"
+    "L",
+    "D"
    ]
   },
   {
@@ -361,6 +361,31 @@
   {
    "rank": 15,
    "team": {
+    "name": "Casa Pia",
+    "name_ar": "كازا بيا",
+    "slug": "casa-pia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/casa-pia.png"
+   },
+   "played": 16,
+   "won": 2,
+   "drawn": 6,
+   "lost": 8,
+   "goals_for": 12,
+   "goals_against": 27,
+   "goal_diff": -15,
+   "points": 12,
+   "form": [
+    "D",
+    "D",
+    "L",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "rank": 16,
+   "team": {
     "name": "Rio Ave",
     "name_ar": "ريو أفي",
     "slug": "rio-ave",
@@ -381,31 +406,6 @@
     "D",
     "W",
     "L"
-   ]
-  },
-  {
-   "rank": 16,
-   "team": {
-    "name": "Casa Pia",
-    "name_ar": "كازا بيا",
-    "slug": "casa-pia",
-    "url": "https://khedmetak-eg.github.io/livekora/team/casa-pia/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/casa-pia.png"
-   },
-   "played": 15,
-   "won": 2,
-   "drawn": 5,
-   "lost": 8,
-   "goals_for": 10,
-   "goals_against": 25,
-   "goal_diff": -15,
-   "points": 11,
-   "form": [
-    "D",
-    "D",
-    "D",
-    "L",
-    "D"
    ]
   },
   {
@@ -442,20 +442,20 @@
     "url": "https://khedmetak-eg.github.io/livekora/team/estoril/",
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estoril.png"
    },
-   "played": 14,
+   "played": 15,
    "won": 1,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 10,
-   "goals_for": 9,
-   "goals_against": 26,
+   "goals_for": 10,
+   "goals_against": 27,
    "goal_diff": -17,
-   "points": 6,
+   "points": 7,
    "form": [
-    "L",
     "L",
     "D",
     "W",
-    "L"
+    "L",
+    "D"
    ]
   }
  ]

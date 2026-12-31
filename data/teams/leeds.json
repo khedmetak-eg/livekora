@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "leeds",
  "name": "Leeds",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 6,
-  "points": 27,
-  "played": 17,
-  "won": 7,
+  "rank": 5,
+  "points": 30,
+  "played": 18,
+  "won": 8,
   "drawn": 6,
   "lost": 4,
-  "goals_for": 22,
+  "goals_for": 27,
   "goals_against": 14,
-  "goal_diff": 8,
+  "goal_diff": 13,
   "form": [
-   "L",
    "W",
    "D",
    "W",
-   "L"
+   "L",
+   "W"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "Hull",
+    "name_ar": "هال سيتي",
+    "slug": "hull",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
+   },
+   "home": false,
+   "goals_for": 5,
+   "goals_against": 0,
+   "result": "W"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 0,
    "goals_against": 2,
    "result": "L"
-  },
-  {
-   "date": "2026-11-28",
-   "opponent": {
-    "name": "Coventry",
-    "name_ar": "كوفنتري سيتي",
-    "slug": "coventry",
-    "url": "https://khedmetak-eg.github.io/livekora/team/coventry/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/coventry.png"
-   },
-   "home": true,
-   "goals_for": 3,
-   "goals_against": 0,
-   "result": "W"
   }
  ],
  "next": [

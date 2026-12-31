@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "hull",
  "name": "Hull",
@@ -12,24 +12,38 @@
   "slug": "england-premier-league"
  },
  "standing": {
-  "rank": 9,
+  "rank": 11,
   "points": 25,
-  "played": 17,
+  "played": 18,
   "won": 6,
   "drawn": 7,
-  "lost": 4,
+  "lost": 5,
   "goals_for": 23,
-  "goals_against": 17,
-  "goal_diff": 6,
+  "goals_against": 22,
+  "goal_diff": 1,
   "form": [
-   "D",
    "W",
    "W",
    "L",
-   "D"
+   "D",
+   "L"
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "opponent": {
+    "name": "Leeds",
+    "name_ar": "ليدز يونايتد",
+    "slug": "leeds",
+    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
+   },
+   "home": true,
+   "goals_for": 0,
+   "goals_against": 5,
+   "result": "L"
+  },
   {
    "date": "2026-12-26",
    "opponent": {
@@ -99,20 +113,6 @@
    "goals_for": 1,
    "goals_against": 1,
    "result": "D"
-  },
-  {
-   "date": "2026-11-29",
-   "opponent": {
-    "name": "Crystal Palace",
-    "name_ar": "كريستال بالاس",
-    "slug": "crystal-palace",
-    "url": "https://khedmetak-eg.github.io/livekora/team/crystal-palace/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/crystal-palace.png"
-   },
-   "home": false,
-   "goals_for": 3,
-   "goals_against": 2,
-   "result": "W"
   }
  ],
  "next": [

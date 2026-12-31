@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:52:04.443Z",
+ "generated_at": "2026-12-31T11:47:30.668Z",
  "season": "2026/27",
  "slug": "wrexham-blackburn-2026-12-29",
  "league": {
@@ -36,8 +36,40 @@
   "home": 0,
   "away": 1
  },
- "halftime": null,
- "stats": null,
+ "halftime": {
+  "home": 0,
+  "away": 0
+ },
+ "stats": {
+  "xg": {
+   "home": 1.01,
+   "away": 0.5
+  },
+  "shots": {
+   "home": 15,
+   "away": 5
+  },
+  "on_target": {
+   "home": 4,
+   "away": 1
+  },
+  "corners": {
+   "home": 7,
+   "away": 2
+  },
+  "fouls": {
+   "home": 15,
+   "away": 8
+  },
+  "yellow": {
+   "home": 2,
+   "away": 2
+  },
+  "red": {
+   "home": 1,
+   "away": 0
+  }
+ },
  "watch": null,
  "url": "https://khedmetak-eg.github.io/livekora/match/wrexham-blackburn-2026-12-29/"
 }
