@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:56:56.313Z",
+ "generated_at": "2026-12-31T15:52:30.812Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -2032,33 +2032,6 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/monza-milan-2027-01-02/"
     },
     {
-     "slug": "monaco-nice-2027-01-02",
-     "league_slug": "france-ligue-1",
-     "league_name": "الدوري الفرنسي",
-     "home": {
-      "name": "Monaco",
-      "name_ar": "موناكو",
-      "slug": "monaco",
-      "url": "https://khedmetak-eg.github.io/livekora/team/monaco/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monaco.png"
-     },
-     "away": {
-      "name": "Nice",
-      "name_ar": "نيس",
-      "slug": "nice",
-      "url": "https://khedmetak-eg.github.io/livekora/team/nice/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nice.png"
-     },
-     "date": "2027-01-02",
-     "kickoff": "22:00",
-     "kickoff_display": "10:00 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/monaco-nice-2027-01-02/"
-    },
-    {
      "slug": "espanyol-barca-2027-01-02",
      "league_slug": "spain-la-liga",
      "league_name": "الدوري الإسباني",
@@ -2138,6 +2111,33 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/troyes-stade-rennais-2027-01-02/"
+    },
+    {
+     "slug": "monaco-nice-2027-01-02",
+     "league_slug": "france-ligue-1",
+     "league_name": "الدوري الفرنسي",
+     "home": {
+      "name": "Monaco",
+      "name_ar": "موناكو",
+      "slug": "monaco",
+      "url": "https://khedmetak-eg.github.io/livekora/team/monaco/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monaco.png"
+     },
+     "away": {
+      "name": "Nice",
+      "name_ar": "نيس",
+      "slug": "nice",
+      "url": "https://khedmetak-eg.github.io/livekora/team/nice/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nice.png"
+     },
+     "date": "2027-01-02",
+     "kickoff": "22:00",
+     "kickoff_display": "10:00 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/monaco-nice-2027-01-02/"
     },
     {
      "slug": "toulouse-angers-sco-2027-01-02",
@@ -2280,33 +2280,6 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/udinese-atalanta-2027-01-03/"
     },
     {
-     "slug": "como-1907-lecce-2027-01-03",
-     "league_slug": "italy-serie-a",
-     "league_name": "الدوري الإيطالي",
-     "home": {
-      "name": "Como 1907",
-      "name_ar": "Como 1907",
-      "slug": "como-1907",
-      "url": "https://khedmetak-eg.github.io/livekora/team/como-1907/",
-      "crest": null
-     },
-     "away": {
-      "name": "Lecce",
-      "name_ar": "ليتشي",
-      "slug": "lecce",
-      "url": "https://khedmetak-eg.github.io/livekora/team/lecce/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lecce.png"
-     },
-     "date": "2027-01-03",
-     "kickoff": "16:00",
-     "kickoff_display": "4:00 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/como-1907-lecce-2027-01-03/"
-    },
-    {
      "slug": "chelsea-newcastle-2027-01-03",
      "league_slug": "england-premier-league",
      "league_name": "الدوري الإنجليزي الممتاز",
@@ -2332,6 +2305,33 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/chelsea-newcastle-2027-01-03/"
+    },
+    {
+     "slug": "como-1907-lecce-2027-01-03",
+     "league_slug": "italy-serie-a",
+     "league_name": "الدوري الإيطالي",
+     "home": {
+      "name": "Como 1907",
+      "name_ar": "Como 1907",
+      "slug": "como-1907",
+      "url": "https://khedmetak-eg.github.io/livekora/team/como-1907/",
+      "crest": null
+     },
+     "away": {
+      "name": "Lecce",
+      "name_ar": "ليتشي",
+      "slug": "lecce",
+      "url": "https://khedmetak-eg.github.io/livekora/team/lecce/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lecce.png"
+     },
+     "date": "2027-01-03",
+     "kickoff": "16:00",
+     "kickoff_display": "4:00 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/como-1907-lecce-2027-01-03/"
     },
     {
      "slug": "real-madrid-getafe-2027-01-03",
