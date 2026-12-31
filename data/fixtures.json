@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:55:59.403Z",
+ "generated_at": "2026-12-31T04:59:07.345Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -2280,33 +2280,6 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/como-1907-lecce-2027-01-03/"
     },
     {
-     "slug": "le-mans-olympique-lyon-2027-01-03",
-     "league_slug": "france-ligue-1",
-     "league_name": "الدوري الفرنسي",
-     "home": {
-      "name": "Le Mans",
-      "name_ar": "لومان",
-      "slug": "le-mans",
-      "url": "https://khedmetak-eg.github.io/livekora/team/le-mans/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-mans.png"
-     },
-     "away": {
-      "name": "Olympique Lyon",
-      "name_ar": "Olympique Lyon",
-      "slug": "olympique-lyon",
-      "url": "https://khedmetak-eg.github.io/livekora/team/olympique-lyon/",
-      "crest": null
-     },
-     "date": "2027-01-03",
-     "kickoff": "16:00",
-     "kickoff_display": "4:00 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/le-mans-olympique-lyon-2027-01-03/"
-    },
-    {
      "slug": "udinese-atalanta-2027-01-03",
      "league_slug": "italy-serie-a",
      "league_name": "الدوري الإيطالي",
@@ -2332,6 +2305,33 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/udinese-atalanta-2027-01-03/"
+    },
+    {
+     "slug": "le-mans-olympique-lyon-2027-01-03",
+     "league_slug": "france-ligue-1",
+     "league_name": "الدوري الفرنسي",
+     "home": {
+      "name": "Le Mans",
+      "name_ar": "لومان",
+      "slug": "le-mans",
+      "url": "https://khedmetak-eg.github.io/livekora/team/le-mans/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-mans.png"
+     },
+     "away": {
+      "name": "Olympique Lyon",
+      "name_ar": "Olympique Lyon",
+      "slug": "olympique-lyon",
+      "url": "https://khedmetak-eg.github.io/livekora/team/olympique-lyon/",
+      "crest": null
+     },
+     "date": "2027-01-03",
+     "kickoff": "16:00",
+     "kickoff_display": "4:00 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/le-mans-olympique-lyon-2027-01-03/"
     },
     {
      "slug": "real-madrid-getafe-2027-01-03",
@@ -2361,33 +2361,6 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/real-madrid-getafe-2027-01-03/"
     },
     {
-     "slug": "paris-fc-le-havre-2027-01-03",
-     "league_slug": "france-ligue-1",
-     "league_name": "الدوري الفرنسي",
-     "home": {
-      "name": "Paris FC",
-      "name_ar": "باريس إف سي",
-      "slug": "paris-fc",
-      "url": "https://khedmetak-eg.github.io/livekora/team/paris-fc/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/paris-fc.png"
-     },
-     "away": {
-      "name": "Le Havre",
-      "name_ar": "لوهافر",
-      "slug": "le-havre",
-      "url": "https://khedmetak-eg.github.io/livekora/team/le-havre/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-havre.png"
-     },
-     "date": "2027-01-03",
-     "kickoff": "18:15",
-     "kickoff_display": "6:15 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/paris-fc-le-havre-2027-01-03/"
-    },
-    {
      "slug": "lille-strasbourg-2027-01-03",
      "league_slug": "france-ligue-1",
      "league_name": "الدوري الفرنسي",
@@ -2413,6 +2386,33 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/lille-strasbourg-2027-01-03/"
+    },
+    {
+     "slug": "paris-fc-le-havre-2027-01-03",
+     "league_slug": "france-ligue-1",
+     "league_name": "الدوري الفرنسي",
+     "home": {
+      "name": "Paris FC",
+      "name_ar": "باريس إف سي",
+      "slug": "paris-fc",
+      "url": "https://khedmetak-eg.github.io/livekora/team/paris-fc/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/paris-fc.png"
+     },
+     "away": {
+      "name": "Le Havre",
+      "name_ar": "لوهافر",
+      "slug": "le-havre",
+      "url": "https://khedmetak-eg.github.io/livekora/team/le-havre/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-havre.png"
+     },
+     "date": "2027-01-03",
+     "kickoff": "18:15",
+     "kickoff_display": "6:15 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/paris-fc-le-havre-2027-01-03/"
     },
     {
      "slug": "man-city-tottenham-2027-01-03",
