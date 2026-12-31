@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:59:21.525Z",
+ "season": "2026/27",
+ "slug": "santander-athletic-2027-01-03",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Santander",
+  "name_ar": "راسينغ سانتاندير",
+  "slug": "santander",
+  "url": "https://khedmetak-eg.github.io/livekora/team/santander/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santander.png"
+ },
+ "away": {
+  "name": "Athletic",
+  "name_ar": "Athletic",
+  "slug": "athletic",
+  "url": "https://khedmetak-eg.github.io/livekora/team/athletic/",
+  "crest": null
+ },
+ "date": "2027-01-03",
+ "kickoff": "19:30",
+ "kickoff_display": "7:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-03T17:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Campos de Sport de El Sardinero",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/santander-athletic-2027-01-03/"
+}

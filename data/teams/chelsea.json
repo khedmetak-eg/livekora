@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "chelsea",
  "name": "Chelsea",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "chelsea-newcastle-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "16:00",
+   "kickoff_display": "4:00 م",
+   "home": {
+    "name": "Chelsea",
+    "name_ar": "تشيلسي",
+    "slug": "chelsea",
+    "url": "https://khedmetak-eg.github.io/livekora/team/chelsea/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/chelsea.png"
+   },
+   "away": {
+    "name": "Newcastle",
+    "name_ar": "نيوكاسل يونايتد",
+    "slug": "newcastle",
+    "url": "https://khedmetak-eg.github.io/livekora/team/newcastle/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/newcastle.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/chelsea-newcastle-2027-01-03/"
+  }
+ ]
 }

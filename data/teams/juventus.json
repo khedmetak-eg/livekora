@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "juventus",
  "name": "Juventus",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "bologna-juventus-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "21:45",
+   "kickoff_display": "9:45 م",
+   "home": {
+    "name": "Bologna",
+    "name_ar": "بولونيا",
+    "slug": "bologna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/bologna/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bologna.png"
+   },
+   "away": {
+    "name": "Juventus",
+    "name_ar": "يوفنتوس",
+    "slug": "juventus",
+    "url": "https://khedmetak-eg.github.io/livekora/team/juventus/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/juventus.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/bologna-juventus-2027-01-03/"
+  }
+ ]
 }

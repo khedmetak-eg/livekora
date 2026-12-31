@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "santander",
  "name": "Santander",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "santander-athletic-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "19:30",
+   "kickoff_display": "7:30 م",
+   "home": {
+    "name": "Santander",
+    "name_ar": "راسينغ سانتاندير",
+    "slug": "santander",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santander/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santander.png"
+   },
+   "away": {
+    "name": "Athletic",
+    "name_ar": "Athletic",
+    "slug": "athletic",
+    "url": "https://khedmetak-eg.github.io/livekora/team/athletic/",
+    "crest": null
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/santander-athletic-2027-01-03/"
+  }
+ ]
 }

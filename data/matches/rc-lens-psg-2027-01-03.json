@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:59:21.525Z",
+ "season": "2026/27",
+ "slug": "rc-lens-psg-2027-01-03",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "home": {
+  "name": "RC Lens",
+  "name_ar": "RC Lens",
+  "slug": "rc-lens",
+  "url": "https://khedmetak-eg.github.io/livekora/team/rc-lens/",
+  "crest": null
+ },
+ "away": {
+  "name": "PSG",
+  "name_ar": "PSG",
+  "slug": "psg",
+  "url": "https://khedmetak-eg.github.io/livekora/team/psg/",
+  "crest": null
+ },
+ "date": "2027-01-03",
+ "kickoff": "21:45",
+ "kickoff_display": "9:45 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-03T19:45:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": null,
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/rc-lens-psg-2027-01-03/"
+}

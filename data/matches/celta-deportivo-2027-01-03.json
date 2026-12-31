@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:59:21.525Z",
+ "season": "2026/27",
+ "slug": "celta-deportivo-2027-01-03",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Celta",
+  "name_ar": "سيلتا فيغو",
+  "slug": "celta",
+  "url": "https://khedmetak-eg.github.io/livekora/team/celta/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/celta.png"
+ },
+ "away": {
+  "name": "Deportivo",
+  "name_ar": "Deportivo",
+  "slug": "deportivo",
+  "url": "https://khedmetak-eg.github.io/livekora/team/deportivo/",
+  "crest": null
+ },
+ "date": "2027-01-03",
+ "kickoff": "22:00",
+ "kickoff_display": "10:00 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-03T20:00:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Abanca Balaídos Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/celta-deportivo-2027-01-03/"
+}

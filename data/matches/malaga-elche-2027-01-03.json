@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:59:21.525Z",
+ "season": "2026/27",
+ "slug": "malaga-elche-2027-01-03",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Málaga",
+  "name_ar": "Málaga",
+  "slug": "malaga",
+  "url": "https://khedmetak-eg.github.io/livekora/team/malaga/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/malaga.png"
+ },
+ "away": {
+  "name": "Elche",
+  "name_ar": "إلتشي",
+  "slug": "elche",
+  "url": "https://khedmetak-eg.github.io/livekora/team/elche/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/elche.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "19:30",
+ "kickoff_display": "7:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-03T17:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "La Rosaleda Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/malaga-elche-2027-01-03/"
+}

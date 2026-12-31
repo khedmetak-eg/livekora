@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "villarreal",
  "name": "Villarreal",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "villarreal-sevilla-fc-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Villarreal",
+    "name_ar": "فياريال",
+    "slug": "villarreal",
+    "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/villarreal.png"
+   },
+   "away": {
+    "name": "Sevilla FC",
+    "name_ar": "Sevilla FC",
+    "slug": "sevilla-fc",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sevilla-fc/",
+    "crest": null
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/villarreal-sevilla-fc-2027-01-03/"
+  }
+ ]
 }

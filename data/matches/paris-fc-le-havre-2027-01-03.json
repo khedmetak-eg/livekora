@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:59:21.525Z",
+ "season": "2026/27",
+ "slug": "paris-fc-le-havre-2027-01-03",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "home": {
+  "name": "Paris FC",
+  "name_ar": "باريس إف سي",
+  "slug": "paris-fc",
+  "url": "https://khedmetak-eg.github.io/livekora/team/paris-fc/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/paris-fc.png"
+ },
+ "away": {
+  "name": "Le Havre",
+  "name_ar": "لوهافر",
+  "slug": "le-havre",
+  "url": "https://khedmetak-eg.github.io/livekora/team/le-havre/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-havre.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "18:15",
+ "kickoff_display": "6:15 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-03T16:15:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Stade Charléty",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/paris-fc-le-havre-2027-01-03/"
+}

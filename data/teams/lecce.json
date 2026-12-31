@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "lecce",
  "name": "Lecce",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "como-1907-lecce-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "16:00",
+   "kickoff_display": "4:00 م",
+   "home": {
+    "name": "Como 1907",
+    "name_ar": "Como 1907",
+    "slug": "como-1907",
+    "url": "https://khedmetak-eg.github.io/livekora/team/como-1907/",
+    "crest": null
+   },
+   "away": {
+    "name": "Lecce",
+    "name_ar": "ليتشي",
+    "slug": "lecce",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lecce/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lecce.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/como-1907-lecce-2027-01-03/"
+  }
+ ]
 }

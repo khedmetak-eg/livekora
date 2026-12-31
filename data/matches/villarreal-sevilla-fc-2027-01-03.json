@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:59:21.525Z",
+ "season": "2026/27",
+ "slug": "villarreal-sevilla-fc-2027-01-03",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Villarreal",
+  "name_ar": "فياريال",
+  "slug": "villarreal",
+  "url": "https://khedmetak-eg.github.io/livekora/team/villarreal/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/villarreal.png"
+ },
+ "away": {
+  "name": "Sevilla FC",
+  "name_ar": "Sevilla FC",
+  "slug": "sevilla-fc",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sevilla-fc/",
+  "crest": null
+ },
+ "date": "2027-01-03",
+ "kickoff": "15:00",
+ "kickoff_display": "3:00 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-03T13:00:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Estadio de la Cerámica",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/villarreal-sevilla-fc-2027-01-03/"
+}

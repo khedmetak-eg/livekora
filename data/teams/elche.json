@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "elche",
  "name": "Elche",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "malaga-elche-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "19:30",
+   "kickoff_display": "7:30 م",
+   "home": {
+    "name": "Málaga",
+    "name_ar": "Málaga",
+    "slug": "malaga",
+    "url": "https://khedmetak-eg.github.io/livekora/team/malaga/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/malaga.png"
+   },
+   "away": {
+    "name": "Elche",
+    "name_ar": "إلتشي",
+    "slug": "elche",
+    "url": "https://khedmetak-eg.github.io/livekora/team/elche/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/elche.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/malaga-elche-2027-01-03/"
+  }
+ ]
 }

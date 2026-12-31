@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:59:21.525Z",
+ "season": "2026/27",
+ "slug": "parma-napoli-2027-01-03",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Parma",
+  "name_ar": "بارما",
+  "slug": "parma",
+  "url": "https://khedmetak-eg.github.io/livekora/team/parma/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/parma.png"
+ },
+ "away": {
+  "name": "Napoli",
+  "name_ar": "نابولي",
+  "slug": "napoli",
+  "url": "https://khedmetak-eg.github.io/livekora/team/napoli/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/napoli.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "19:00",
+ "kickoff_display": "7:00 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-03T17:00:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "STARZPLAY",
+ "venue": "Stadio Ennio Tardini",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/parma-napoli-2027-01-03/"
+}

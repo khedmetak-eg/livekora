@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:59:21.525Z",
+ "season": "2026/27",
+ "slug": "bologna-juventus-2027-01-03",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Bologna",
+  "name_ar": "بولونيا",
+  "slug": "bologna",
+  "url": "https://khedmetak-eg.github.io/livekora/team/bologna/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bologna.png"
+ },
+ "away": {
+  "name": "Juventus",
+  "name_ar": "يوفنتوس",
+  "slug": "juventus",
+  "url": "https://khedmetak-eg.github.io/livekora/team/juventus/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/juventus.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "21:45",
+ "kickoff_display": "9:45 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-03T19:45:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "STARZPLAY",
+ "venue": "Stadio Renato Dall'Ara",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/bologna-juventus-2027-01-03/"
+}

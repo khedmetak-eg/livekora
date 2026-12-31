@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "getafe",
  "name": "Getafe",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "real-madrid-getafe-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "17:15",
+   "kickoff_display": "5:15 م",
+   "home": {
+    "name": "Real Madrid",
+    "name_ar": "ريال مدريد",
+    "slug": "real-madrid",
+    "url": "https://khedmetak-eg.github.io/livekora/team/real-madrid/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/real-madrid.png"
+   },
+   "away": {
+    "name": "Getafe",
+    "name_ar": "خيتافي",
+    "slug": "getafe",
+    "url": "https://khedmetak-eg.github.io/livekora/team/getafe/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/getafe.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/real-madrid-getafe-2027-01-03/"
+  }
+ ]
 }

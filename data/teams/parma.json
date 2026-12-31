@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "parma",
  "name": "Parma",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "parma-napoli-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "19:00",
+   "kickoff_display": "7:00 م",
+   "home": {
+    "name": "Parma",
+    "name_ar": "بارما",
+    "slug": "parma",
+    "url": "https://khedmetak-eg.github.io/livekora/team/parma/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/parma.png"
+   },
+   "away": {
+    "name": "Napoli",
+    "name_ar": "نابولي",
+    "slug": "napoli",
+    "url": "https://khedmetak-eg.github.io/livekora/team/napoli/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/napoli.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/parma-napoli-2027-01-03/"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "udinese",
  "name": "Udinese",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "udinese-atalanta-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "16:00",
+   "kickoff_display": "4:00 م",
+   "home": {
+    "name": "Udinese",
+    "name_ar": "أودينيزي",
+    "slug": "udinese",
+    "url": "https://khedmetak-eg.github.io/livekora/team/udinese/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/udinese.png"
+   },
+   "away": {
+    "name": "Atalanta",
+    "name_ar": "أتالانتا",
+    "slug": "atalanta",
+    "url": "https://khedmetak-eg.github.io/livekora/team/atalanta/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/atalanta.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/udinese-atalanta-2027-01-03/"
+  }
+ ]
 }

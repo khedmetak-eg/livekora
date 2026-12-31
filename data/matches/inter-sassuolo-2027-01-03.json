@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:59:21.525Z",
+ "season": "2026/27",
+ "slug": "inter-sassuolo-2027-01-03",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Inter",
+  "name_ar": "إنتر ميلان",
+  "slug": "inter",
+  "url": "https://khedmetak-eg.github.io/livekora/team/inter/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/inter.png"
+ },
+ "away": {
+  "name": "Sassuolo",
+  "name_ar": "ساسولو",
+  "slug": "sassuolo",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sassuolo/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sassuolo.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "13:30",
+ "kickoff_display": "1:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-03T11:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "STARZPLAY",
+ "venue": "Giuseppe Meazza Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/inter-sassuolo-2027-01-03/"
+}

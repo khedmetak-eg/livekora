@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "celta",
  "name": "Celta",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "celta-deportivo-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "22:00",
+   "kickoff_display": "10:00 م",
+   "home": {
+    "name": "Celta",
+    "name_ar": "سيلتا فيغو",
+    "slug": "celta",
+    "url": "https://khedmetak-eg.github.io/livekora/team/celta/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/celta.png"
+   },
+   "away": {
+    "name": "Deportivo",
+    "name_ar": "Deportivo",
+    "slug": "deportivo",
+    "url": "https://khedmetak-eg.github.io/livekora/team/deportivo/",
+    "crest": null
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/celta-deportivo-2027-01-03/"
+  }
+ ]
 }

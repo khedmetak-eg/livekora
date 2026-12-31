@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:41:48.224Z",
+ "generated_at": "2026-12-31T00:59:21.525Z",
  "season": "2026/27",
  "slug": "inter",
  "name": "Inter",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "inter-sassuolo-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "13:30",
+   "kickoff_display": "1:30 م",
+   "home": {
+    "name": "Inter",
+    "name_ar": "إنتر ميلان",
+    "slug": "inter",
+    "url": "https://khedmetak-eg.github.io/livekora/team/inter/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/inter.png"
+   },
+   "away": {
+    "name": "Sassuolo",
+    "name_ar": "ساسولو",
+    "slug": "sassuolo",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sassuolo/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sassuolo.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/inter-sassuolo-2027-01-03/"
+  }
+ ]
 }

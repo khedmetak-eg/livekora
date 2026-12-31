@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:59:21.525Z",
+ "season": "2026/27",
+ "slug": "man-city-tottenham-2027-01-03",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Man City",
+  "name_ar": "مانشستر سيتي",
+  "slug": "man-city",
+  "url": "https://khedmetak-eg.github.io/livekora/team/man-city/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/man-city.png"
+ },
+ "away": {
+  "name": "Tottenham",
+  "name_ar": "توتنهام",
+  "slug": "tottenham",
+  "url": "https://khedmetak-eg.github.io/livekora/team/tottenham/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/tottenham.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "18:30",
+ "kickoff_display": "6:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-03T16:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Etihad Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/man-city-tottenham-2027-01-03/"
+}
