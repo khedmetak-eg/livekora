@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "le-mans",
  "name": "Le Mans",
@@ -117,10 +117,10 @@
  ],
  "next": [
   {
-   "slug": "le-mans-olympique-lyon-2027-01-03",
+   "slug": "le-mans-lyon-2027-01-03",
    "date": "2027-01-03",
-   "kickoff": "16:00",
-   "kickoff_display": "4:00 م",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
    "home": {
     "name": "Le Mans",
     "name_ar": "لومان",
@@ -129,13 +129,13 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-mans.png"
    },
    "away": {
-    "name": "Olympique Lyon",
-    "name_ar": "Olympique Lyon",
-    "slug": "olympique-lyon",
-    "url": "https://khedmetak-eg.github.io/livekora/team/olympique-lyon/",
-    "crest": null
+    "name": "Lyon",
+    "name_ar": "ليون",
+    "slug": "lyon",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lyon/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lyon.png"
    },
-   "url": "https://khedmetak-eg.github.io/livekora/match/le-mans-olympique-lyon-2027-01-03/"
+   "url": "https://khedmetak-eg.github.io/livekora/match/le-mans-lyon-2027-01-03/"
   }
  ]
 }

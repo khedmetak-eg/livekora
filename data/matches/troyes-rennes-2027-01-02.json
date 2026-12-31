@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "troyes-rennes-2027-01-02",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "home": {
+  "name": "Troyes",
+  "name_ar": "تروا",
+  "slug": "troyes",
+  "url": "https://khedmetak-eg.github.io/livekora/team/troyes/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/troyes.png"
+ },
+ "away": {
+  "name": "Rennes",
+  "name_ar": "رين",
+  "slug": "rennes",
+  "url": "https://khedmetak-eg.github.io/livekora/team/rennes/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rennes.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "21:00",
+ "kickoff_display": "9:00 م",
+ "kickoff_local": "20:00",
+ "kickoff_local_display": "8:00 م",
+ "kickoff_iso": "2027-01-02T19:00:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Stade de l'Aube",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/troyes-rennes-2027-01-02/"
+}

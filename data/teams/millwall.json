@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "millwall",
  "name": "Millwall",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "millwall-wolves-2027-01-01",
+   "date": "2027-01-01",
+   "kickoff": "14:30",
+   "kickoff_display": "2:30 م",
+   "home": {
+    "name": "Millwall",
+    "name_ar": "ميلوول",
+    "slug": "millwall",
+    "url": "https://khedmetak-eg.github.io/livekora/team/millwall/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/millwall.png"
+   },
+   "away": {
+    "name": "Wolves",
+    "name_ar": "وولفرهامبتون",
+    "slug": "wolves",
+    "url": "https://khedmetak-eg.github.io/livekora/team/wolves/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wolves.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/millwall-wolves-2027-01-01/"
+  }
+ ]
 }

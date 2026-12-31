@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "rio-ave",
  "name": "Rio Ave",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "guimaraes-rio-ave-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "22:30",
+   "kickoff_display": "10:30 م",
+   "home": {
+    "name": "Guimaraes",
+    "name_ar": "فيتوريا غيماريش",
+    "slug": "guimaraes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/guimaraes.png"
+   },
+   "away": {
+    "name": "Rio Ave",
+    "name_ar": "ريو أفي",
+    "slug": "rio-ave",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rio-ave.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/guimaraes-rio-ave-2027-01-03/"
+  }
+ ]
 }

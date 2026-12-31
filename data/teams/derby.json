@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "derby",
  "name": "Derby",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "derby-blackburn-2027-01-01",
+   "date": "2027-01-01",
+   "kickoff": "17:00",
+   "kickoff_display": "5:00 م",
+   "home": {
+    "name": "Derby",
+    "name_ar": "ديربي كاونتي",
+    "slug": "derby",
+    "url": "https://khedmetak-eg.github.io/livekora/team/derby/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/derby.png"
+   },
+   "away": {
+    "name": "Blackburn",
+    "name_ar": "بلاكبيرن روفرز",
+    "slug": "blackburn",
+    "url": "https://khedmetak-eg.github.io/livekora/team/blackburn/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/blackburn.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/derby-blackburn-2027-01-01/"
+  }
+ ]
 }

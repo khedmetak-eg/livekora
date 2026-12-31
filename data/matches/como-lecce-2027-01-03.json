@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "como-lecce-2027-01-03",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Como",
+  "name_ar": "كومو",
+  "slug": "como",
+  "url": "https://khedmetak-eg.github.io/livekora/team/como/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/como.png"
+ },
+ "away": {
+  "name": "Lecce",
+  "name_ar": "ليتشي",
+  "slug": "lecce",
+  "url": "https://khedmetak-eg.github.io/livekora/team/lecce/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lecce.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "15:00",
+ "kickoff_display": "3:00 م",
+ "kickoff_local": "14:00",
+ "kickoff_local_display": "2:00 م",
+ "kickoff_iso": "2027-01-03T13:00:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "STARZPLAY",
+ "venue": "Stadio Giuseppe Sinigaglia",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/como-lecce-2027-01-03/"
+}

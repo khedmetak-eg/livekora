@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "burnley-sheffield-united-2027-01-01",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Burnley",
+  "name_ar": "بيرنلي",
+  "slug": "burnley",
+  "url": "https://khedmetak-eg.github.io/livekora/team/burnley/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
+ },
+ "away": {
+  "name": "Sheffield United",
+  "name_ar": "شيفيلد يونايتد",
+  "slug": "sheffield-united",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png"
+ },
+ "date": "2027-01-01",
+ "kickoff": "19:30",
+ "kickoff_display": "7:30 م",
+ "kickoff_local": "17:30",
+ "kickoff_local_display": "5:30 م",
+ "kickoff_iso": "2027-01-01T17:30:00.000Z",
+ "status": "scheduled",
+ "referee": "A Herczeg",
+ "matchday": 25,
+ "channel": null,
+ "venue": "Turf Moor",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/burnley-sheffield-united-2027-01-01/"
+}

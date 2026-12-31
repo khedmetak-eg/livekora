@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "rennes",
  "name": "Rennes",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "troyes-rennes-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "21:00",
+   "kickoff_display": "9:00 م",
+   "home": {
+    "name": "Troyes",
+    "name_ar": "تروا",
+    "slug": "troyes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/troyes/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/troyes.png"
+   },
+   "away": {
+    "name": "Rennes",
+    "name_ar": "رين",
+    "slug": "rennes",
+    "url": "https://khedmetak-eg.github.io/livekora/team/rennes/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rennes.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/troyes-rennes-2027-01-02/"
+  }
+ ]
 }

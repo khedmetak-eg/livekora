@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "venezia",
  "name": "Venezia",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "torino-venezia-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "15:00",
+   "kickoff_display": "3:00 م",
+   "home": {
+    "name": "Torino",
+    "name_ar": "تورينو",
+    "slug": "torino",
+    "url": "https://khedmetak-eg.github.io/livekora/team/torino/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/torino.png"
+   },
+   "away": {
+    "name": "Venezia",
+    "name_ar": "فينيسيا",
+    "slug": "venezia",
+    "url": "https://khedmetak-eg.github.io/livekora/team/venezia/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/venezia.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/torino-venezia-2027-01-02/"
+  }
+ ]
 }

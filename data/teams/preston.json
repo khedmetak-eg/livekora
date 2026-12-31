@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "preston",
  "name": "Preston",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "middlesbrough-preston-2027-01-01",
+   "date": "2027-01-01",
+   "kickoff": "17:00",
+   "kickoff_display": "5:00 م",
+   "home": {
+    "name": "Middlesbrough",
+    "name_ar": "ميدلسبره",
+    "slug": "middlesbrough",
+    "url": "https://khedmetak-eg.github.io/livekora/team/middlesbrough/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/middlesbrough.png"
+   },
+   "away": {
+    "name": "Preston",
+    "name_ar": "بريستون",
+    "slug": "preston",
+    "url": "https://khedmetak-eg.github.io/livekora/team/preston/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/preston.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/middlesbrough-preston-2027-01-01/"
+  }
+ ]
 }

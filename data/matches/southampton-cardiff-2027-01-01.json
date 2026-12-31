@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "southampton-cardiff-2027-01-01",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Southampton",
+  "name_ar": "ساوثهامبتون",
+  "slug": "southampton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/southampton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/southampton.png"
+ },
+ "away": {
+  "name": "Cardiff",
+  "name_ar": "كارديف سيتي",
+  "slug": "cardiff",
+  "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cardiff.png"
+ },
+ "date": "2027-01-01",
+ "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
+ "kickoff_local": "15:00",
+ "kickoff_local_display": "3:00 م",
+ "kickoff_iso": "2027-01-01T15:00:00.000Z",
+ "status": "scheduled",
+ "referee": "W Finnie",
+ "matchday": 25,
+ "channel": null,
+ "venue": "St Mary's Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/southampton-cardiff-2027-01-01/"
+}

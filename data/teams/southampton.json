@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "southampton",
  "name": "Southampton",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "southampton-cardiff-2027-01-01",
+   "date": "2027-01-01",
+   "kickoff": "17:00",
+   "kickoff_display": "5:00 م",
+   "home": {
+    "name": "Southampton",
+    "name_ar": "ساوثهامبتون",
+    "slug": "southampton",
+    "url": "https://khedmetak-eg.github.io/livekora/team/southampton/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/southampton.png"
+   },
+   "away": {
+    "name": "Cardiff",
+    "name_ar": "كارديف سيتي",
+    "slug": "cardiff",
+    "url": "https://khedmetak-eg.github.io/livekora/team/cardiff/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cardiff.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/southampton-cardiff-2027-01-01/"
+  }
+ ]
 }

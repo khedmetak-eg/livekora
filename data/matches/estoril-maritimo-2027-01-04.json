@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "estoril-maritimo-2027-01-04",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Estoril",
+  "name_ar": "إستوريل",
+  "slug": "estoril",
+  "url": "https://khedmetak-eg.github.io/livekora/team/estoril/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estoril.png"
+ },
+ "away": {
+  "name": "Maritimo",
+  "name_ar": "ماريتيمو",
+  "slug": "maritimo",
+  "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
+ },
+ "date": "2027-01-04",
+ "kickoff": "22:15",
+ "kickoff_display": "10:15 م",
+ "kickoff_local": "20:15",
+ "kickoff_local_display": "8:15 م",
+ "kickoff_iso": "2027-01-04T20:15:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
+ "venue": "Estádio António Coimbra da Mota",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/estoril-maritimo-2027-01-04/"
+}

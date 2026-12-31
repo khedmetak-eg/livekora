@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "swansea-charlton-2027-01-01",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Swansea",
+  "name_ar": "سوانزي سيتي",
+  "slug": "swansea",
+  "url": "https://khedmetak-eg.github.io/livekora/team/swansea/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/swansea.png"
+ },
+ "away": {
+  "name": "Charlton",
+  "name_ar": "تشارلتون",
+  "slug": "charlton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/charlton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/charlton.png"
+ },
+ "date": "2027-01-01",
+ "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
+ "kickoff_local": "15:00",
+ "kickoff_local_display": "3:00 م",
+ "kickoff_iso": "2027-01-01T15:00:00.000Z",
+ "status": "scheduled",
+ "referee": "G Ward",
+ "matchday": 25,
+ "channel": null,
+ "venue": "Swansea.com Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/swansea-charlton-2027-01-01/"
+}

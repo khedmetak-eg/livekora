@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "le-mans-lyon-2027-01-03",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "home": {
+  "name": "Le Mans",
+  "name_ar": "لومان",
+  "slug": "le-mans",
+  "url": "https://khedmetak-eg.github.io/livekora/team/le-mans/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/le-mans.png"
+ },
+ "away": {
+  "name": "Lyon",
+  "name_ar": "ليون",
+  "slug": "lyon",
+  "url": "https://khedmetak-eg.github.io/livekora/team/lyon/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lyon.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "15:00",
+ "kickoff_display": "3:00 م",
+ "kickoff_local": "14:00",
+ "kickoff_local_display": "2:00 م",
+ "kickoff_iso": "2027-01-03T13:00:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "stade Marie-Marvingt",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/le-mans-lyon-2027-01-03/"
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "sp-lisbon",
  "name": "Sp Lisbon",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "sp-lisbon-santa-clara-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "22:30",
+   "kickoff_display": "10:30 م",
+   "home": {
+    "name": "Sp Lisbon",
+    "name_ar": "سبورتينغ لشبونة",
+    "slug": "sp-lisbon",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
+   },
+   "away": {
+    "name": "Santa Clara",
+    "name_ar": "سانتا كلارا",
+    "slug": "santa-clara",
+    "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sp-lisbon-santa-clara-2027-01-02/"
+  }
+ ]
 }

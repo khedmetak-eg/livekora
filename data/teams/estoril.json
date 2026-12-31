@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "estoril",
  "name": "Estoril",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "estoril-maritimo-2027-01-04",
+   "date": "2027-01-04",
+   "kickoff": "22:15",
+   "kickoff_display": "10:15 م",
+   "home": {
+    "name": "Estoril",
+    "name_ar": "إستوريل",
+    "slug": "estoril",
+    "url": "https://khedmetak-eg.github.io/livekora/team/estoril/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/estoril.png"
+   },
+   "away": {
+    "name": "Maritimo",
+    "name_ar": "ماريتيمو",
+    "slug": "maritimo",
+    "url": "https://khedmetak-eg.github.io/livekora/team/maritimo/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/maritimo.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/estoril-maritimo-2027-01-04/"
+  }
+ ]
 }

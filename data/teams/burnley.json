@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "burnley",
  "name": "Burnley",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "burnley-sheffield-united-2027-01-01",
+   "date": "2027-01-01",
+   "kickoff": "19:30",
+   "kickoff_display": "7:30 م",
+   "home": {
+    "name": "Burnley",
+    "name_ar": "بيرنلي",
+    "slug": "burnley",
+    "url": "https://khedmetak-eg.github.io/livekora/team/burnley/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/burnley.png"
+   },
+   "away": {
+    "name": "Sheffield United",
+    "name_ar": "شيفيلد يونايتد",
+    "slug": "sheffield-united",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sheffield-united/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sheffield-united.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/burnley-sheffield-united-2027-01-01/"
+  }
+ ]
 }

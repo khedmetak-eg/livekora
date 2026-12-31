@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "lorient-auxerre-2027-01-02",
  "league": {
@@ -22,11 +22,11 @@
   "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/auxerre.png"
  },
  "date": "2027-01-02",
- "kickoff": "22:00",
- "kickoff_display": "10:00 م",
- "kickoff_local": "",
- "kickoff_local_display": "",
- "kickoff_iso": "2027-01-02T20:00:00Z",
+ "kickoff": "21:00",
+ "kickoff_display": "9:00 م",
+ "kickoff_local": "20:00",
+ "kickoff_local_display": "8:00 م",
+ "kickoff_iso": "2027-01-02T19:00:00.000Z",
  "status": "scheduled",
  "referee": null,
  "matchday": null,

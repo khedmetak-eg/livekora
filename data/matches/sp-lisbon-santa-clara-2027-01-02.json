@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "sp-lisbon-santa-clara-2027-01-02",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Sp Lisbon",
+  "name_ar": "سبورتينغ لشبونة",
+  "slug": "sp-lisbon",
+  "url": "https://khedmetak-eg.github.io/livekora/team/sp-lisbon/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sp-lisbon.png"
+ },
+ "away": {
+  "name": "Santa Clara",
+  "name_ar": "سانتا كلارا",
+  "slug": "santa-clara",
+  "url": "https://khedmetak-eg.github.io/livekora/team/santa-clara/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/santa-clara.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "22:30",
+ "kickoff_display": "10:30 م",
+ "kickoff_local": "20:30",
+ "kickoff_local_display": "8:30 م",
+ "kickoff_iso": "2027-01-02T20:30:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
+ "venue": "Estádio José Alvalade",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/sp-lisbon-santa-clara-2027-01-02/"
+}

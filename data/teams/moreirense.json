@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "moreirense",
  "name": "Moreirense",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "moreirense-academico-viseu-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "17:30",
+   "kickoff_display": "5:30 م",
+   "home": {
+    "name": "Moreirense",
+    "name_ar": "موريرينسي",
+    "slug": "moreirense",
+    "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/moreirense.png"
+   },
+   "away": {
+    "name": "Academico Viseu",
+    "name_ar": "أكاديميكو فيزيو",
+    "slug": "academico-viseu",
+    "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/academico-viseu.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/moreirense-academico-viseu-2027-01-03/"
+  }
+ ]
 }

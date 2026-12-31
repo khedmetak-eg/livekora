@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "moreirense-academico-viseu-2027-01-03",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Moreirense",
+  "name_ar": "موريرينسي",
+  "slug": "moreirense",
+  "url": "https://khedmetak-eg.github.io/livekora/team/moreirense/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/moreirense.png"
+ },
+ "away": {
+  "name": "Academico Viseu",
+  "name_ar": "أكاديميكو فيزيو",
+  "slug": "academico-viseu",
+  "url": "https://khedmetak-eg.github.io/livekora/team/academico-viseu/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/academico-viseu.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "17:30",
+ "kickoff_display": "5:30 م",
+ "kickoff_local": "15:30",
+ "kickoff_local_display": "3:30 م",
+ "kickoff_iso": "2027-01-03T15:30:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
+ "venue": "Parque de Jogos Comendador Joaquim de Almeida Freitas",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/moreirense-academico-viseu-2027-01-03/"
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "paris-sg",
  "name": "Paris SG",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "lens-paris-sg-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "20:45",
+   "kickoff_display": "8:45 م",
+   "home": {
+    "name": "Lens",
+    "name_ar": "لانس",
+    "slug": "lens",
+    "url": "https://khedmetak-eg.github.io/livekora/team/lens/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lens.png"
+   },
+   "away": {
+    "name": "Paris SG",
+    "name_ar": "باريس سان جيرمان",
+    "slug": "paris-sg",
+    "url": "https://khedmetak-eg.github.io/livekora/team/paris-sg/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/paris-sg.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/lens-paris-sg-2027-01-03/"
+  }
+ ]
 }

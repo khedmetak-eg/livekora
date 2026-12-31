@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "nice",
  "name": "Nice",
@@ -119,8 +119,8 @@
   {
    "slug": "monaco-nice-2027-01-02",
    "date": "2027-01-02",
-   "kickoff": "22:00",
-   "kickoff_display": "10:00 م",
+   "kickoff": "21:00",
+   "kickoff_display": "9:00 م",
    "home": {
     "name": "Monaco",
     "name_ar": "موناكو",

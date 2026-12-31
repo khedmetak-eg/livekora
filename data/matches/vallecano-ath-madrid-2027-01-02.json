@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "vallecano-ath-madrid-2027-01-02",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Vallecano",
+  "name_ar": "رايو فاييكانو",
+  "slug": "vallecano",
+  "url": "https://khedmetak-eg.github.io/livekora/team/vallecano/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vallecano.png"
+ },
+ "away": {
+  "name": "Ath Madrid",
+  "name_ar": "أتلتيكو مدريد",
+  "slug": "ath-madrid",
+  "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-madrid.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "14:00",
+ "kickoff_display": "2:00 م",
+ "kickoff_local": "13:00",
+ "kickoff_local_display": "1:00 م",
+ "kickoff_iso": "2027-01-02T12:00:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Campo de Fútbol de Vallecas",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/vallecano-ath-madrid-2027-01-02/"
+}

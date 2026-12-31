@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "malaga-elche-2027-01-03",
  "league": {
@@ -8,8 +8,8 @@
   "slug": "spain-la-liga"
  },
  "home": {
-  "name": "Málaga",
-  "name_ar": "Málaga",
+  "name": "Malaga",
+  "name_ar": "مالقا",
   "slug": "malaga",
   "url": "https://khedmetak-eg.github.io/livekora/team/malaga/",
   "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/malaga.png"
@@ -22,11 +22,11 @@
   "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/elche.png"
  },
  "date": "2027-01-03",
- "kickoff": "19:30",
- "kickoff_display": "7:30 م",
- "kickoff_local": "",
- "kickoff_local_display": "",
- "kickoff_iso": "2027-01-03T17:30:00Z",
+ "kickoff": "18:30",
+ "kickoff_display": "6:30 م",
+ "kickoff_local": "17:30",
+ "kickoff_local_display": "5:30 م",
+ "kickoff_iso": "2027-01-03T16:30:00.000Z",
  "status": "scheduled",
  "referee": null,
  "matchday": null,

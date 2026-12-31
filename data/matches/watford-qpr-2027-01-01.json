@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "watford-qpr-2027-01-01",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Watford",
+  "name_ar": "واتفورد",
+  "slug": "watford",
+  "url": "https://khedmetak-eg.github.io/livekora/team/watford/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/watford.png"
+ },
+ "away": {
+  "name": "QPR",
+  "name_ar": "كوينز بارك رينجرز",
+  "slug": "qpr",
+  "url": "https://khedmetak-eg.github.io/livekora/team/qpr/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/qpr.png"
+ },
+ "date": "2027-01-01",
+ "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
+ "kickoff_local": "15:00",
+ "kickoff_local_display": "3:00 م",
+ "kickoff_iso": "2027-01-01T15:00:00.000Z",
+ "status": "scheduled",
+ "referee": "D Webb",
+ "matchday": 25,
+ "channel": null,
+ "venue": "Vicarage Road",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/watford-qpr-2027-01-01/"
+}

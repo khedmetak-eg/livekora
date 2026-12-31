@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "brest",
  "name": "Brest",
@@ -119,8 +119,8 @@
   {
    "slug": "brest-marseille-2027-01-02",
    "date": "2027-01-02",
-   "kickoff": "18:00",
-   "kickoff_display": "6:00 م",
+   "kickoff": "17:00",
+   "kickoff_display": "5:00 م",
    "home": {
     "name": "Brest",
     "name_ar": "بريست",

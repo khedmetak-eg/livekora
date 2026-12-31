@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "angers",
  "name": "Angers",
@@ -115,5 +115,27 @@
    "result": "L"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "toulouse-angers-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "21:00",
+   "kickoff_display": "9:00 م",
+   "home": {
+    "name": "Toulouse",
+    "name_ar": "تولوز",
+    "slug": "toulouse",
+    "url": "https://khedmetak-eg.github.io/livekora/team/toulouse/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/toulouse.png"
+   },
+   "away": {
+    "name": "Angers",
+    "name_ar": "أنجيه",
+    "slug": "angers",
+    "url": "https://khedmetak-eg.github.io/livekora/team/angers/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/angers.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/toulouse-angers-2027-01-02/"
+  }
+ ]
 }

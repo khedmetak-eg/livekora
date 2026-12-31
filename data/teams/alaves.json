@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "alaves",
  "name": "Alaves",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "betis-alaves-2027-01-04",
+   "date": "2027-01-04",
+   "kickoff": "21:00",
+   "kickoff_display": "9:00 م",
+   "home": {
+    "name": "Betis",
+    "name_ar": "ريال بيتيس",
+    "slug": "betis",
+    "url": "https://khedmetak-eg.github.io/livekora/team/betis/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/betis.png"
+   },
+   "away": {
+    "name": "Alaves",
+    "name_ar": "ألافيس",
+    "slug": "alaves",
+    "url": "https://khedmetak-eg.github.io/livekora/team/alaves/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/alaves.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/betis-alaves-2027-01-04/"
+  }
+ ]
 }

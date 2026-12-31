@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "toulouse-angers-2027-01-02",
+ "league": {
+  "id": "F1",
+  "name_ar": "الدوري الفرنسي",
+  "slug": "france-ligue-1"
+ },
+ "home": {
+  "name": "Toulouse",
+  "name_ar": "تولوز",
+  "slug": "toulouse",
+  "url": "https://khedmetak-eg.github.io/livekora/team/toulouse/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/toulouse.png"
+ },
+ "away": {
+  "name": "Angers",
+  "name_ar": "أنجيه",
+  "slug": "angers",
+  "url": "https://khedmetak-eg.github.io/livekora/team/angers/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/angers.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "21:00",
+ "kickoff_display": "9:00 م",
+ "kickoff_local": "20:00",
+ "kickoff_local_display": "8:00 م",
+ "kickoff_iso": "2027-01-02T19:00:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Stadium Municipal",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/toulouse-angers-2027-01-02/"
+}

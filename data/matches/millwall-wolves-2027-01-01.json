@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "millwall-wolves-2027-01-01",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Millwall",
+  "name_ar": "ميلوول",
+  "slug": "millwall",
+  "url": "https://khedmetak-eg.github.io/livekora/team/millwall/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/millwall.png"
+ },
+ "away": {
+  "name": "Wolves",
+  "name_ar": "وولفرهامبتون",
+  "slug": "wolves",
+  "url": "https://khedmetak-eg.github.io/livekora/team/wolves/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wolves.png"
+ },
+ "date": "2027-01-01",
+ "kickoff": "14:30",
+ "kickoff_display": "2:30 م",
+ "kickoff_local": "12:30",
+ "kickoff_local_display": "12:30 م",
+ "kickoff_iso": "2027-01-01T12:30:00.000Z",
+ "status": "scheduled",
+ "referee": "D England",
+ "matchday": 25,
+ "channel": null,
+ "venue": "The Den",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/millwall-wolves-2027-01-01/"
+}

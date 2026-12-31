@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "la-coruna",
  "name": "La Coruna",
@@ -115,5 +115,27 @@
    "result": "D"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "celta-la-coruna-2027-01-03",
+   "date": "2027-01-03",
+   "kickoff": "21:00",
+   "kickoff_display": "9:00 م",
+   "home": {
+    "name": "Celta",
+    "name_ar": "سيلتا فيغو",
+    "slug": "celta",
+    "url": "https://khedmetak-eg.github.io/livekora/team/celta/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/celta.png"
+   },
+   "away": {
+    "name": "La Coruna",
+    "name_ar": "ديبورتيفو لاكورونيا",
+    "slug": "la-coruna",
+    "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/la-coruna.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/celta-la-coruna-2027-01-03/"
+  }
+ ]
 }

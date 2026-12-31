@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "barcelona",
  "name": "Barcelona",
@@ -115,5 +115,27 @@
    "result": "W"
   }
  ],
- "next": []
+ "next": [
+  {
+   "slug": "espanol-barcelona-2027-01-02",
+   "date": "2027-01-02",
+   "kickoff": "21:00",
+   "kickoff_display": "9:00 م",
+   "home": {
+    "name": "Espanol",
+    "name_ar": "إسبانيول",
+    "slug": "espanol",
+    "url": "https://khedmetak-eg.github.io/livekora/team/espanol/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/espanol.png"
+   },
+   "away": {
+    "name": "Barcelona",
+    "name_ar": "برشلونة",
+    "slug": "barcelona",
+    "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/barcelona.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/espanol-barcelona-2027-01-02/"
+  }
+ ]
 }

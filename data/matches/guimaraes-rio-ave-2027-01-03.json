@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "guimaraes-rio-ave-2027-01-03",
+ "league": {
+  "id": "P1",
+  "name_ar": "الدوري البرتغالي",
+  "slug": "portugal-primeira-liga"
+ },
+ "home": {
+  "name": "Guimaraes",
+  "name_ar": "فيتوريا غيماريش",
+  "slug": "guimaraes",
+  "url": "https://khedmetak-eg.github.io/livekora/team/guimaraes/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/guimaraes.png"
+ },
+ "away": {
+  "name": "Rio Ave",
+  "name_ar": "ريو أفي",
+  "slug": "rio-ave",
+  "url": "https://khedmetak-eg.github.io/livekora/team/rio-ave/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/rio-ave.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "22:30",
+ "kickoff_display": "10:30 م",
+ "kickoff_local": "20:30",
+ "kickoff_local_display": "8:30 م",
+ "kickoff_iso": "2027-01-03T20:30:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": null,
+ "venue": "Estádio D. Afonso Henriques",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/guimaraes-rio-ave-2027-01-03/"
+}

@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "espanol-barcelona-2027-01-02",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Espanol",
+  "name_ar": "إسبانيول",
+  "slug": "espanol",
+  "url": "https://khedmetak-eg.github.io/livekora/team/espanol/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/espanol.png"
+ },
+ "away": {
+  "name": "Barcelona",
+  "name_ar": "برشلونة",
+  "slug": "barcelona",
+  "url": "https://khedmetak-eg.github.io/livekora/team/barcelona/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/barcelona.png"
+ },
+ "date": "2027-01-02",
+ "kickoff": "21:00",
+ "kickoff_display": "9:00 م",
+ "kickoff_local": "20:00",
+ "kickoff_local_display": "8:00 م",
+ "kickoff_iso": "2027-01-02T19:00:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "RCDE Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/espanol-barcelona-2027-01-02/"
+}

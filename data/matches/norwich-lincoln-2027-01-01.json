@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "norwich-lincoln-2027-01-01",
+ "league": {
+  "id": "E1",
+  "name_ar": "دوري البطولة الإنجليزي",
+  "slug": "england-championship"
+ },
+ "home": {
+  "name": "Norwich",
+  "name_ar": "نورويتش سيتي",
+  "slug": "norwich",
+  "url": "https://khedmetak-eg.github.io/livekora/team/norwich/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/norwich.png"
+ },
+ "away": {
+  "name": "Lincoln",
+  "name_ar": "لينكولن",
+  "slug": "lincoln",
+  "url": "https://khedmetak-eg.github.io/livekora/team/lincoln/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lincoln.png"
+ },
+ "date": "2027-01-01",
+ "kickoff": "17:00",
+ "kickoff_display": "5:00 م",
+ "kickoff_local": "15:00",
+ "kickoff_local_display": "3:00 م",
+ "kickoff_iso": "2027-01-01T15:00:00.000Z",
+ "status": "scheduled",
+ "referee": "A Backhouse",
+ "matchday": 25,
+ "channel": null,
+ "venue": "Carrow Road",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": null,
+ "url": "https://khedmetak-eg.github.io/livekora/match/norwich-lincoln-2027-01-01/"
+}

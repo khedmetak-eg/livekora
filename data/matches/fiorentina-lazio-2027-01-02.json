@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:45:05.791Z",
+ "generated_at": "2026-12-31T21:41:13.428Z",
  "season": "2026/27",
  "slug": "fiorentina-lazio-2027-01-02",
  "league": {
@@ -22,11 +22,11 @@
   "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/lazio.png"
  },
  "date": "2027-01-02",
- "kickoff": "16:00",
- "kickoff_display": "4:00 م",
- "kickoff_local": "",
- "kickoff_local_display": "",
- "kickoff_iso": "2027-01-02T14:00:00Z",
+ "kickoff": "15:00",
+ "kickoff_display": "3:00 م",
+ "kickoff_local": "14:00",
+ "kickoff_local_display": "2:00 م",
+ "kickoff_iso": "2027-01-02T13:00:00.000Z",
  "status": "scheduled",
  "referee": null,
  "matchday": null,

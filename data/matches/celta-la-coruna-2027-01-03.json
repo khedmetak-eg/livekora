@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T21:41:13.428Z",
+ "season": "2026/27",
+ "slug": "celta-la-coruna-2027-01-03",
+ "league": {
+  "id": "SP1",
+  "name_ar": "الدوري الإسباني",
+  "slug": "spain-la-liga"
+ },
+ "home": {
+  "name": "Celta",
+  "name_ar": "سيلتا فيغو",
+  "slug": "celta",
+  "url": "https://khedmetak-eg.github.io/livekora/team/celta/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/celta.png"
+ },
+ "away": {
+  "name": "La Coruna",
+  "name_ar": "ديبورتيفو لاكورونيا",
+  "slug": "la-coruna",
+  "url": "https://khedmetak-eg.github.io/livekora/team/la-coruna/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/la-coruna.png"
+ },
+ "date": "2027-01-03",
+ "kickoff": "21:00",
+ "kickoff_display": "9:00 م",
+ "kickoff_local": "20:00",
+ "kickoff_local_display": "8:00 م",
+ "kickoff_iso": "2027-01-03T19:00:00.000Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Abanca Balaídos Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/celta-la-coruna-2027-01-03/"
+}
