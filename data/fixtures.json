@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T21:41:13.428Z",
+ "generated_at": "2026-12-31T22:43:34.731Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
- "today": "2026-12-31",
+ "today": "2027-01-01",
  "window": {
-  "from": "2026-12-24",
-  "to": "2027-01-14"
+  "from": "2026-12-25",
+  "to": "2027-01-15"
  },
  "days": [
   {
@@ -1590,7 +1590,7 @@
      "kickoff_display": "2:30 م",
      "kickoff_local": "12:30",
      "kickoff_local_display": "12:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/millwall-wolves-2027-01-01/"
     },
@@ -1617,7 +1617,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/birmingham-portsmouth-2027-01-01/"
     },
@@ -1644,7 +1644,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/bristol-city-west-ham-2027-01-01/"
     },
@@ -1671,7 +1671,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/derby-blackburn-2027-01-01/"
     },
@@ -1698,7 +1698,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/middlesbrough-preston-2027-01-01/"
     },
@@ -1725,7 +1725,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/norwich-lincoln-2027-01-01/"
     },
@@ -1752,7 +1752,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/southampton-cardiff-2027-01-01/"
     },
@@ -1779,7 +1779,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/swansea-charlton-2027-01-01/"
     },
@@ -1806,7 +1806,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/watford-qpr-2027-01-01/"
     },
@@ -1833,7 +1833,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/west-brom-stoke-2027-01-01/"
     },
@@ -1860,7 +1860,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/wrexham-bolton-2027-01-01/"
     },
@@ -1887,7 +1887,7 @@
      "kickoff_display": "7:30 م",
      "kickoff_local": "17:30",
      "kickoff_local_display": "5:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/burnley-sheffield-united-2027-01-01/"
     },
@@ -1914,7 +1914,7 @@
      "kickoff_display": "10:00 م",
      "kickoff_local": "20:00",
      "kickoff_local_display": "8:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/leeds-everton-2027-01-01/"
     }

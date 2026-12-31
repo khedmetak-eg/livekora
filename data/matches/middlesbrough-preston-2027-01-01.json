@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:41:13.428Z",
+ "generated_at": "2026-12-31T22:43:34.731Z",
  "season": "2026/27",
  "slug": "middlesbrough-preston-2027-01-01",
  "league": {
@@ -27,7 +27,7 @@
  "kickoff_local": "15:00",
  "kickoff_local_display": "3:00 م",
  "kickoff_iso": "2027-01-01T15:00:00.000Z",
- "status": "scheduled",
+ "status": "today",
  "referee": "O Langford",
  "matchday": 25,
  "channel": null,
