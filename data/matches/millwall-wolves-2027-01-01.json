@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:46:19.990Z",
+ "generated_at": "2027-01-01T12:57:17.643Z",
  "season": "2026/27",
  "slug": "millwall-wolves-2027-01-01",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "12:30",
  "kickoff_local_display": "12:30 م",
  "kickoff_iso": "2027-01-01T12:30:00.000Z",
- "status": "today",
+ "status": "live",
  "referee": "D England",
  "matchday": 25,
  "channel": null,
  "venue": "The Den",
- "score": null,
+ "score": {
+  "home": 1,
+  "away": 0
+ },
  "halftime": null,
  "stats": null,
  "watch": null,

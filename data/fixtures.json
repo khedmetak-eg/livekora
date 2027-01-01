@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:46:19.990Z",
+ "generated_at": "2027-01-01T12:57:17.643Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -1590,8 +1590,11 @@
      "kickoff_display": "2:30 م",
      "kickoff_local": "12:30",
      "kickoff_local_display": "12:30 م",
-     "status": "today",
-     "score": null,
+     "status": "live",
+     "score": {
+      "home": 1,
+      "away": 0
+     },
      "url": "https://khedmetak-eg.github.io/livekora/match/millwall-wolves-2027-01-01/"
     },
     {
