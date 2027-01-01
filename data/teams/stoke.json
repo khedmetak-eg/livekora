@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:40:11.127Z",
+ "generated_at": "2027-01-01T22:40:56.733Z",
  "season": "2026/27",
  "slug": "stoke",
  "name": "Stoke",
@@ -115,27 +115,5 @@
    "result": "W"
   }
  ],
- "next": [
-  {
-   "slug": "west-brom-stoke-2027-01-01",
-   "date": "2027-01-01",
-   "kickoff": "17:00",
-   "kickoff_display": "5:00 م",
-   "home": {
-    "name": "West Brom",
-    "name_ar": "وست بروميتش",
-    "slug": "west-brom",
-    "url": "https://khedmetak-eg.github.io/livekora/team/west-brom/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/west-brom.png"
-   },
-   "away": {
-    "name": "Stoke",
-    "name_ar": "ستوك سيتي",
-    "slug": "stoke",
-    "url": "https://khedmetak-eg.github.io/livekora/team/stoke/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/stoke.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/west-brom-stoke-2027-01-01/"
-  }
- ]
+ "next": []
 }

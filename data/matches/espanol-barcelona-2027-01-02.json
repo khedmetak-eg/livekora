@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:40:11.127Z",
+ "generated_at": "2027-01-01T22:40:56.733Z",
  "season": "2026/27",
  "slug": "espanol-barcelona-2027-01-02",
  "league": {
@@ -27,7 +27,7 @@
  "kickoff_local": "20:00",
  "kickoff_local_display": "8:00 م",
  "kickoff_iso": "2027-01-02T19:00:00.000Z",
- "status": "scheduled",
+ "status": "today",
  "referee": null,
  "matchday": 18,
  "channel": "beIN SPORTS",

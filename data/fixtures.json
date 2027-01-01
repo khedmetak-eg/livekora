@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01T21:40:11.127Z",
+ "generated_at": "2027-01-01T22:40:56.733Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
- "today": "2027-01-01",
+ "today": "2027-01-02",
  "window": {
-  "from": "2026-12-25",
-  "to": "2027-01-15"
+  "from": "2026-12-26",
+  "to": "2027-01-16"
  },
  "days": [
   {
@@ -1620,7 +1620,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/birmingham-portsmouth-2027-01-01/"
     },
@@ -1647,7 +1647,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/bristol-city-west-ham-2027-01-01/"
     },
@@ -1674,7 +1674,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/derby-blackburn-2027-01-01/"
     },
@@ -1701,7 +1701,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/middlesbrough-preston-2027-01-01/"
     },
@@ -1728,7 +1728,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/norwich-lincoln-2027-01-01/"
     },
@@ -1755,7 +1755,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/southampton-cardiff-2027-01-01/"
     },
@@ -1782,7 +1782,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/swansea-charlton-2027-01-01/"
     },
@@ -1809,7 +1809,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/watford-qpr-2027-01-01/"
     },
@@ -1836,7 +1836,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/west-brom-stoke-2027-01-01/"
     },
@@ -1863,7 +1863,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/wrexham-bolton-2027-01-01/"
     },
@@ -1890,7 +1890,7 @@
      "kickoff_display": "7:30 م",
      "kickoff_local": "17:30",
      "kickoff_local_display": "5:30 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/burnley-sheffield-united-2027-01-01/"
     },
@@ -1917,7 +1917,7 @@
      "kickoff_display": "10:00 م",
      "kickoff_local": "20:00",
      "kickoff_local_display": "8:00 م",
-     "status": "today",
+     "status": "pending",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/leeds-everton-2027-01-01/"
     }
@@ -1949,7 +1949,7 @@
      "kickoff_display": "12:30 م",
      "kickoff_local": "11:30",
      "kickoff_local_display": "11:30 ص",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/cagliari-genoa-2027-01-02/"
     },
@@ -1976,7 +1976,7 @@
      "kickoff_display": "2:00 م",
      "kickoff_local": "13:00",
      "kickoff_local_display": "1:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/vallecano-ath-madrid-2027-01-02/"
     },
@@ -2003,7 +2003,7 @@
      "kickoff_display": "2:30 م",
      "kickoff_local": "12:30",
      "kickoff_local_display": "12:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/brighton-man-united-2027-01-02/"
     },
@@ -2030,7 +2030,7 @@
      "kickoff_display": "3:00 م",
      "kickoff_local": "14:00",
      "kickoff_local_display": "2:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/fiorentina-lazio-2027-01-02/"
     },
@@ -2057,7 +2057,7 @@
      "kickoff_display": "3:00 م",
      "kickoff_local": "14:00",
      "kickoff_local_display": "2:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/torino-venezia-2027-01-02/"
     },
@@ -2084,7 +2084,7 @@
      "kickoff_display": "4:15 م",
      "kickoff_local": "15:15",
      "kickoff_local_display": "3:15 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/levante-valencia-2027-01-02/"
     },
@@ -2111,7 +2111,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-ipswich-2027-01-02/"
     },
@@ -2138,7 +2138,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/brentford-crystal-palace-2027-01-02/"
     },
@@ -2165,7 +2165,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/liverpool-coventry-2027-01-02/"
     },
@@ -2192,7 +2192,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/nottm-forest-fulham-2027-01-02/"
     },
@@ -2219,7 +2219,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "15:00",
      "kickoff_local_display": "3:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/sunderland-hull-2027-01-02/"
     },
@@ -2246,7 +2246,7 @@
      "kickoff_display": "5:00 م",
      "kickoff_local": "16:00",
      "kickoff_local_display": "4:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/brest-marseille-2027-01-02/"
     },
@@ -2273,7 +2273,7 @@
      "kickoff_display": "6:00 م",
      "kickoff_local": "17:00",
      "kickoff_local_display": "5:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/roma-frosinone-2027-01-02/"
     },
@@ -2300,7 +2300,7 @@
      "kickoff_display": "6:30 م",
      "kickoff_local": "17:30",
      "kickoff_local_display": "5:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/sociedad-osasuna-2027-01-02/"
     },
@@ -2327,7 +2327,7 @@
      "kickoff_display": "7:30 م",
      "kickoff_local": "17:30",
      "kickoff_local_display": "5:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/bournemouth-aston-villa-2027-01-02/"
     },
@@ -2354,7 +2354,7 @@
      "kickoff_display": "8:45 م",
      "kickoff_local": "19:45",
      "kickoff_local_display": "7:45 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/monza-milan-2027-01-02/"
     },
@@ -2381,7 +2381,7 @@
      "kickoff_display": "9:00 م",
      "kickoff_local": "20:00",
      "kickoff_local_display": "8:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/lorient-auxerre-2027-01-02/"
     },
@@ -2408,7 +2408,7 @@
      "kickoff_display": "9:00 م",
      "kickoff_local": "20:00",
      "kickoff_local_display": "8:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/monaco-nice-2027-01-02/"
     },
@@ -2435,7 +2435,7 @@
      "kickoff_display": "9:00 م",
      "kickoff_local": "20:00",
      "kickoff_local_display": "8:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/toulouse-angers-2027-01-02/"
     },
@@ -2462,7 +2462,7 @@
      "kickoff_display": "9:00 م",
      "kickoff_local": "20:00",
      "kickoff_local_display": "8:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/troyes-rennes-2027-01-02/"
     },
@@ -2489,7 +2489,7 @@
      "kickoff_display": "9:00 م",
      "kickoff_local": "20:00",
      "kickoff_local_display": "8:00 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/espanol-barcelona-2027-01-02/"
     },
@@ -2516,7 +2516,7 @@
      "kickoff_display": "10:30 م",
      "kickoff_local": "20:30",
      "kickoff_local_display": "8:30 م",
-     "status": "scheduled",
+     "status": "today",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/sp-lisbon-santa-clara-2027-01-02/"
     }

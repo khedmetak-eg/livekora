@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:40:11.127Z",
+ "generated_at": "2027-01-01T22:40:56.733Z",
  "season": "2026/27",
  "slug": "everton",
  "name": "Everton",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "leeds-everton-2027-01-01",
-   "date": "2027-01-01",
-   "kickoff": "22:00",
-   "kickoff_display": "10:00 م",
-   "home": {
-    "name": "Leeds",
-    "name_ar": "ليدز يونايتد",
-    "slug": "leeds",
-    "url": "https://khedmetak-eg.github.io/livekora/team/leeds/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/leeds.png"
-   },
-   "away": {
-    "name": "Everton",
-    "name_ar": "إيفرتون",
-    "slug": "everton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/leeds-everton-2027-01-01/"
-  }
- ]
+ "next": []
 }

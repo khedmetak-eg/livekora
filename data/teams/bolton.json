@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:40:11.127Z",
+ "generated_at": "2027-01-01T22:40:56.733Z",
  "season": "2026/27",
  "slug": "bolton",
  "name": "Bolton",
@@ -115,27 +115,5 @@
    "result": "W"
   }
  ],
- "next": [
-  {
-   "slug": "wrexham-bolton-2027-01-01",
-   "date": "2027-01-01",
-   "kickoff": "17:00",
-   "kickoff_display": "5:00 م",
-   "home": {
-    "name": "Wrexham",
-    "name_ar": "ريكسهام",
-    "slug": "wrexham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/wrexham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/wrexham.png"
-   },
-   "away": {
-    "name": "Bolton",
-    "name_ar": "بولتون",
-    "slug": "bolton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/bolton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bolton.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/wrexham-bolton-2027-01-01/"
-  }
- ]
+ "next": []
 }

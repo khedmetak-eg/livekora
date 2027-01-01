@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:40:11.127Z",
+ "generated_at": "2027-01-01T22:40:56.733Z",
  "season": "2026/27",
  "slug": "norwich-lincoln-2027-01-01",
  "league": {
@@ -27,7 +27,7 @@
  "kickoff_local": "15:00",
  "kickoff_local_display": "3:00 م",
  "kickoff_iso": "2027-01-01T15:00:00.000Z",
- "status": "today",
+ "status": "pending",
  "referee": "Anthony Backhouse",
  "matchday": 25,
  "channel": null,

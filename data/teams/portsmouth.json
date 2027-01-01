@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:40:11.127Z",
+ "generated_at": "2027-01-01T22:40:56.733Z",
  "season": "2026/27",
  "slug": "portsmouth",
  "name": "Portsmouth",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "birmingham-portsmouth-2027-01-01",
-   "date": "2027-01-01",
-   "kickoff": "17:00",
-   "kickoff_display": "5:00 م",
-   "home": {
-    "name": "Birmingham",
-    "name_ar": "برمنغهام",
-    "slug": "birmingham",
-    "url": "https://khedmetak-eg.github.io/livekora/team/birmingham/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/birmingham.png"
-   },
-   "away": {
-    "name": "Portsmouth",
-    "name_ar": "بورتسموث",
-    "slug": "portsmouth",
-    "url": "https://khedmetak-eg.github.io/livekora/team/portsmouth/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/portsmouth.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/birmingham-portsmouth-2027-01-01/"
-  }
- ]
+ "next": []
 }

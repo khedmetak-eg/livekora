@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:40:11.127Z",
+ "generated_at": "2027-01-01T22:40:56.733Z",
  "season": "2026/27",
  "slug": "charlton",
  "name": "Charlton",
@@ -115,27 +115,5 @@
    "result": "W"
   }
  ],
- "next": [
-  {
-   "slug": "swansea-charlton-2027-01-01",
-   "date": "2027-01-01",
-   "kickoff": "17:00",
-   "kickoff_display": "5:00 م",
-   "home": {
-    "name": "Swansea",
-    "name_ar": "سوانزي سيتي",
-    "slug": "swansea",
-    "url": "https://khedmetak-eg.github.io/livekora/team/swansea/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/swansea.png"
-   },
-   "away": {
-    "name": "Charlton",
-    "name_ar": "تشارلتون",
-    "slug": "charlton",
-    "url": "https://khedmetak-eg.github.io/livekora/team/charlton/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/charlton.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/swansea-charlton-2027-01-01/"
-  }
- ]
+ "next": []
 }

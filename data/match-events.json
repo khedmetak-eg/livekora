@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:40:09.782Z",
+ "updated": "2027-01-01T22:40:55.375Z",
  "window_hours": 72,
  "matches": {
   "fulham-arsenal-2026-12-30": {
@@ -5477,6 +5477,331 @@
      },
      "score_home": 3,
      "score_away": 2
+    }
+   ]
+  },
+  "leeds-everton-2027-01-01": {
+   "match_id": "m_14wGvq",
+   "kickoff": "2027-01-01T20:00:00Z",
+   "status": "finished",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "teams": {
+    "home": {
+     "id": "t_19Nr9K",
+     "name": "Leeds United"
+    },
+    "away": {
+     "id": "t_21IR9d",
+     "name": "Everton"
+    }
+   },
+   "referee": "Farai Hallam",
+   "stadium": "Elland Road",
+   "round_name": "19",
+   "events": [
+    {
+     "type": "goal",
+     "side": "home",
+     "team_id": "t_19Nr9K",
+     "minute": 9,
+     "minute_added": 0,
+     "display_minute": "9",
+     "player": {
+      "id": "p_4FOsGn",
+      "name": "Noah Okafor",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4FOsGn.webp"
+     },
+     "score_home": 0,
+     "score_away": 0
+    },
+    {
+     "type": "goal",
+     "side": "home",
+     "team_id": "t_19Nr9K",
+     "minute": 24,
+     "minute_added": 0,
+     "display_minute": "24",
+     "player": {
+      "id": "p_1d2ZJF",
+      "name": "Sean Longstaff",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1d2ZJF.webp"
+     },
+     "score_home": 1,
+     "score_away": 0
+    },
+    {
+     "type": "goal",
+     "side": "home",
+     "team_id": "t_19Nr9K",
+     "minute": 45,
+     "minute_added": 1,
+     "display_minute": "45+1",
+     "player": {
+      "id": "p_0Fu8Pp",
+      "name": "Dominic Calvert-Lewin",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0Fu8Pp.webp"
+     },
+     "score_home": 2,
+     "score_away": 0
+    },
+    {
+     "type": "yellow",
+     "side": "away",
+     "team_id": "t_21IR9d",
+     "minute": 46,
+     "minute_added": 0,
+     "display_minute": "46",
+     "player": {
+      "id": "p_1soZQ8",
+      "name": "Vitaliy Mykolenko",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1soZQ8.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_21IR9d",
+     "minute": 46,
+     "minute_added": 0,
+     "display_minute": "46",
+     "batch_id": "leeds-everton-2027-01-01-sub-46",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_1NBF1K",
+      "name": "Brennan Johnson",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1NBF1K.webp"
+     },
+     "on": {
+      "id": "p_1RfpBt",
+      "name": "Thierno Barry",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1RfpBt.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_21IR9d",
+     "minute": 46,
+     "minute_added": 0,
+     "display_minute": "46",
+     "batch_id": "leeds-everton-2027-01-01-sub-46",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_1ZHbNW",
+      "name": "Merlin Röhl",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1ZHbNW.webp"
+     },
+     "on": {
+      "id": "p_0aKGHI",
+      "name": "Jack Grealish",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0aKGHI.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_21IR9d",
+     "minute": 57,
+     "minute_added": 0,
+     "display_minute": "57",
+     "batch_id": "leeds-everton-2027-01-01-sub-57",
+     "shared_minute": false,
+     "batch_count": 1,
+     "off": {
+      "id": "p_3niViY",
+      "name": "Jarrad Branthwaite",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3niViY.webp"
+     },
+     "on": {
+      "id": "p_2qunwk",
+      "name": "Michael Keane",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2qunwk.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_19Nr9K",
+     "minute": 70,
+     "minute_added": 0,
+     "display_minute": "70",
+     "batch_id": "leeds-everton-2027-01-01-sub-70",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_4FOsGn",
+      "name": "Noah Okafor",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4FOsGn.webp"
+     },
+     "on": {
+      "id": "p_1ZH6lJ",
+      "name": "Harry Wilson",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1ZH6lJ.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_19Nr9K",
+     "minute": 70,
+     "minute_added": 0,
+     "display_minute": "70",
+     "batch_id": "leeds-everton-2027-01-01-sub-70",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_1d2ZJF",
+      "name": "Sean Longstaff",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1d2ZJF.webp"
+     },
+     "on": {
+      "id": "p_2MxVhx",
+      "name": "Anton Stach",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2MxVhx.webp"
+     }
+    },
+    {
+     "type": "yellow",
+     "side": "home",
+     "team_id": "t_19Nr9K",
+     "minute": 76,
+     "minute_added": 0,
+     "display_minute": "76",
+     "player": {
+      "id": "p_02iv5F",
+      "name": "Jayden Bogle",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_02iv5F.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_21IR9d",
+     "minute": 78,
+     "minute_added": 0,
+     "display_minute": "78",
+     "batch_id": "leeds-everton-2027-01-01-sub-78",
+     "shared_minute": false,
+     "batch_count": 1,
+     "off": {
+      "id": "p_0Onz9h",
+      "name": "Kiernan Dewsbury-Hall",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0Onz9h.webp"
+     },
+     "on": {
+      "id": "p_15SKAj",
+      "name": "Tyrique George",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_15SKAj.webp"
+     }
+    },
+    {
+     "type": "goal",
+     "side": "away",
+     "team_id": "t_21IR9d",
+     "minute": 80,
+     "minute_added": 0,
+     "display_minute": "80",
+     "player": {
+      "id": "p_36IsBr",
+      "name": "Charly Alcaraz",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_36IsBr.webp"
+     },
+     "score_home": 3,
+     "score_away": 0
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_19Nr9K",
+     "minute": 83,
+     "minute_added": 0,
+     "display_minute": "83",
+     "batch_id": "leeds-everton-2027-01-01-sub-83",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_1kx4zJ",
+      "name": "Ao Tanaka",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1kx4zJ.webp"
+     },
+     "on": {
+      "id": "p_2xDGiJ",
+      "name": "Daniel James",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2xDGiJ.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_19Nr9K",
+     "minute": 83,
+     "minute_added": 0,
+     "display_minute": "83",
+     "batch_id": "leeds-everton-2027-01-01-sub-83",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_1BWhyY",
+      "name": "Gabriel Gudmundsson",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1BWhyY.webp"
+     },
+     "on": {
+      "id": "p_3KhI6A",
+      "name": "Joe Rodon",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3KhI6A.webp"
+     }
+    },
+    {
+     "type": "yellow",
+     "side": "away",
+     "team_id": "t_21IR9d",
+     "minute": 88,
+     "minute_added": 0,
+     "display_minute": "88",
+     "player": {
+      "id": "p_2K6FAy",
+      "name": "Harrison Armstrong",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2K6FAy.webp"
+     }
+    },
+    {
+     "type": "yellow",
+     "side": "away",
+     "team_id": "t_21IR9d",
+     "minute": 90,
+     "minute_added": 0,
+     "display_minute": "90",
+     "player": {
+      "id": "p_0415of",
+      "name": "James Garner",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0415of.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_19Nr9K",
+     "minute": 90,
+     "minute_added": 1,
+     "display_minute": "90+1",
+     "batch_id": "leeds-everton-2027-01-01-sub-90+1",
+     "shared_minute": false,
+     "batch_count": 1,
+     "off": {
+      "id": "p_02iv5F",
+      "name": "Jayden Bogle",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_02iv5F.webp"
+     },
+     "on": {
+      "id": "p_1GLyUS",
+      "name": "Lukas Nmecha",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1GLyUS.webp"
+     }
     }
    ]
   },
