@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:40:32.727Z",
+ "generated_at": "2027-01-01T01:08:27.773Z",
  "season": "2026/27",
  "slug": "vallecano-ath-madrid-2027-01-02",
  "league": {
@@ -29,7 +29,7 @@
  "kickoff_iso": "2027-01-02T12:00:00.000Z",
  "status": "scheduled",
  "referee": null,
- "matchday": null,
+ "matchday": 18,
  "channel": "beIN SPORTS",
  "venue": "Campo de Fútbol de Vallecas",
  "score": null,
