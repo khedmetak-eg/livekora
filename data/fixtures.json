@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:47:53.624Z",
+ "generated_at": "2027-01-02T09:42:48.455Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -3220,33 +3220,6 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/nottm-forest-hull-2027-01-05/"
     },
     {
-     "slug": "everton-aston-villa-2027-01-05",
-     "league_slug": "england-premier-league",
-     "league_name": "الدوري الإنجليزي الممتاز",
-     "home": {
-      "name": "Everton",
-      "name_ar": "إيفرتون",
-      "slug": "everton",
-      "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
-     },
-     "away": {
-      "name": "Aston Villa",
-      "name_ar": "أستون فيلا",
-      "slug": "aston-villa",
-      "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
-     },
-     "date": "2027-01-05",
-     "kickoff": "21:30",
-     "kickoff_display": "9:30 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/everton-aston-villa-2027-01-05/"
-    },
-    {
      "slug": "brighton-bournemouth-2027-01-05",
      "league_slug": "england-premier-league",
      "league_name": "الدوري الإنجليزي الممتاز",
@@ -3272,6 +3245,33 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/brighton-bournemouth-2027-01-05/"
+    },
+    {
+     "slug": "everton-aston-villa-2027-01-05",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Everton",
+      "name_ar": "إيفرتون",
+      "slug": "everton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
+     },
+     "away": {
+      "name": "Aston Villa",
+      "name_ar": "أستون فيلا",
+      "slug": "aston-villa",
+      "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
+     },
+     "date": "2027-01-05",
+     "kickoff": "21:30",
+     "kickoff_display": "9:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/everton-aston-villa-2027-01-05/"
     },
     {
      "slug": "milan-fiorentina-2027-01-05",
