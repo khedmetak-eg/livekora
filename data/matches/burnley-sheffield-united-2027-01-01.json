@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T00:59:18.933Z",
+ "generated_at": "2027-01-02T01:58:54.682Z",
  "season": "2026/27",
  "slug": "burnley-sheffield-united-2027-01-01",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "17:30",
  "kickoff_local_display": "5:30 م",
  "kickoff_iso": "2027-01-01T17:30:00.000Z",
- "status": "pending",
+ "status": "finished",
  "referee": "Adam Herczeg",
  "matchday": 25,
  "channel": null,
  "venue": "Turf Moor",
- "score": null,
+ "score": {
+  "home": 4,
+  "away": 2
+ },
  "halftime": null,
  "stats": null,
  "watch": null,
