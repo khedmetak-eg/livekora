@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:38:57.337Z",
+ "generated_at": "2027-01-02T00:59:18.933Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -3069,6 +3069,227 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/estoril-maritimo-2027-01-04/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "matches": [
+    {
+     "slug": "genoa-monza-2027-01-05",
+     "league_slug": "italy-serie-a",
+     "league_name": "الدوري الإيطالي",
+     "home": {
+      "name": "Genoa",
+      "name_ar": "جنوى",
+      "slug": "genoa",
+      "url": "https://khedmetak-eg.github.io/livekora/team/genoa/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genoa.png"
+     },
+     "away": {
+      "name": "Monza",
+      "name_ar": "مونزا",
+      "slug": "monza",
+      "url": "https://khedmetak-eg.github.io/livekora/team/monza/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monza.png"
+     },
+     "date": "2027-01-05",
+     "kickoff": "19:30",
+     "kickoff_display": "7:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/genoa-monza-2027-01-05/"
+    },
+    {
+     "slug": "venezia-fc-roma-2027-01-05",
+     "league_slug": "italy-serie-a",
+     "league_name": "الدوري الإيطالي",
+     "home": {
+      "name": "Venezia FC",
+      "name_ar": "Venezia FC",
+      "slug": "venezia-fc",
+      "url": "https://khedmetak-eg.github.io/livekora/team/venezia-fc/",
+      "crest": null
+     },
+     "away": {
+      "name": "Roma",
+      "name_ar": "روما",
+      "slug": "roma",
+      "url": "https://khedmetak-eg.github.io/livekora/team/roma/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/roma.png"
+     },
+     "date": "2027-01-05",
+     "kickoff": "19:30",
+     "kickoff_display": "7:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/venezia-fc-roma-2027-01-05/"
+    },
+    {
+     "slug": "everton-aston-villa-2027-01-05",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Everton",
+      "name_ar": "إيفرتون",
+      "slug": "everton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/everton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/everton.png"
+     },
+     "away": {
+      "name": "Aston Villa",
+      "name_ar": "أستون فيلا",
+      "slug": "aston-villa",
+      "url": "https://khedmetak-eg.github.io/livekora/team/aston-villa/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/aston-villa.png"
+     },
+     "date": "2027-01-05",
+     "kickoff": "21:30",
+     "kickoff_display": "9:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/everton-aston-villa-2027-01-05/"
+    },
+    {
+     "slug": "brighton-bournemouth-2027-01-05",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Brighton",
+      "name_ar": "برايتون",
+      "slug": "brighton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+     },
+     "away": {
+      "name": "Bournemouth",
+      "name_ar": "بورنموث",
+      "slug": "bournemouth",
+      "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
+     },
+     "date": "2027-01-05",
+     "kickoff": "21:30",
+     "kickoff_display": "9:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/brighton-bournemouth-2027-01-05/"
+    },
+    {
+     "slug": "arsenal-brentford-2027-01-05",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Arsenal",
+      "name_ar": "أرسنال",
+      "slug": "arsenal",
+      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
+     },
+     "away": {
+      "name": "Brentford",
+      "name_ar": "برينتفورد",
+      "slug": "brentford",
+      "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
+     },
+     "date": "2027-01-05",
+     "kickoff": "21:30",
+     "kickoff_display": "9:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-brentford-2027-01-05/"
+    },
+    {
+     "slug": "nottm-forest-hull-2027-01-05",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Nott'm Forest",
+      "name_ar": "نوتنغهام فورست",
+      "slug": "nottm-forest",
+      "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
+     },
+     "away": {
+      "name": "Hull",
+      "name_ar": "هال سيتي",
+      "slug": "hull",
+      "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
+     },
+     "date": "2027-01-05",
+     "kickoff": "21:30",
+     "kickoff_display": "9:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/nottm-forest-hull-2027-01-05/"
+    },
+    {
+     "slug": "milan-fiorentina-2027-01-05",
+     "league_slug": "italy-serie-a",
+     "league_name": "الدوري الإيطالي",
+     "home": {
+      "name": "Milan",
+      "name_ar": "ميلان",
+      "slug": "milan",
+      "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
+     },
+     "away": {
+      "name": "Fiorentina",
+      "name_ar": "فيورنتينا",
+      "slug": "fiorentina",
+      "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fiorentina.png"
+     },
+     "date": "2027-01-05",
+     "kickoff": "21:45",
+     "kickoff_display": "9:45 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/milan-fiorentina-2027-01-05/"
+    },
+    {
+     "slug": "sunderland-liverpool-2027-01-05",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Sunderland",
+      "name_ar": "سندرلاند",
+      "slug": "sunderland",
+      "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
+     },
+     "away": {
+      "name": "Liverpool",
+      "name_ar": "ليفربول",
+      "slug": "liverpool",
+      "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png"
+     },
+     "date": "2027-01-05",
+     "kickoff": "22:15",
+     "kickoff_display": "10:15 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/sunderland-liverpool-2027-01-05/"
     }
    ]
   }

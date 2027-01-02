@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:38:57.337Z",
+ "generated_at": "2027-01-02T00:59:18.933Z",
  "season": "2026/27",
  "slug": "hull",
  "name": "Hull",
@@ -136,6 +136,27 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sunderland-hull-2027-01-02/"
+  },
+  {
+   "slug": "nottm-forest-hull-2027-01-05",
+   "date": "2027-01-05",
+   "kickoff": "21:30",
+   "kickoff_display": "9:30 م",
+   "home": {
+    "name": "Nott'm Forest",
+    "name_ar": "نوتنغهام فورست",
+    "slug": "nottm-forest",
+    "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
+   },
+   "away": {
+    "name": "Hull",
+    "name_ar": "هال سيتي",
+    "slug": "hull",
+    "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/nottm-forest-hull-2027-01-05/"
   }
  ]
 }

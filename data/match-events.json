@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:38:56.498Z",
+ "updated": "2027-01-02T00:59:17.701Z",
  "window_hours": 72,
  "matches": {
   "newcastle-nottm-forest-2026-12-30": {
@@ -1554,6 +1554,253 @@
     }
    ]
   },
+  "estoril-alverca-2026-12-30": {
+   "match_id": "m_30yDar",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "status": "finished",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "teams": {
+    "home": {
+     "id": "t_0V3djZ",
+     "name": "Estoril"
+    },
+    "away": {
+     "id": "t_30Ofp1",
+     "name": "Alverca"
+    }
+   },
+   "referee": "Cláudio Pereira",
+   "stadium": "Estádio António Coimbra da Mota",
+   "round_name": "16",
+   "events": [
+    {
+     "type": "goal",
+     "side": "home",
+     "team_id": "t_0V3djZ",
+     "minute": 3,
+     "minute_added": 0,
+     "display_minute": "3",
+     "player": {
+      "id": "p_4Os3Ue",
+      "name": "Yanis Begraoui",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4Os3Ue.webp"
+     },
+     "score_home": 0,
+     "score_away": 0
+    },
+    {
+     "type": "yellow",
+     "side": "home",
+     "team_id": "t_0V3djZ",
+     "minute": 10,
+     "minute_added": 0,
+     "display_minute": "10",
+     "player": {
+      "id": "p_03KPVB",
+      "name": "Antef Tsoungui",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_03KPVB.webp"
+     }
+    },
+    {
+     "type": "yellow",
+     "side": "away",
+     "team_id": "t_30Ofp1",
+     "minute": 25,
+     "minute_added": 0,
+     "display_minute": "25",
+     "player": {
+      "id": "p_1MZOH7",
+      "name": "Ian Luccas",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1MZOH7.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_30Ofp1",
+     "minute": 58,
+     "minute_added": 0,
+     "display_minute": "58",
+     "batch_id": "estoril-alverca-2026-12-30-sub-58",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_1JLdRz",
+      "name": "Julián Martínez",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1JLdRz.webp"
+     },
+     "on": {
+      "id": "p_2rRrlP",
+      "name": "Francisco Chissumba",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2rRrlP.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_30Ofp1",
+     "minute": 58,
+     "minute_added": 0,
+     "display_minute": "58",
+     "batch_id": "estoril-alverca-2026-12-30-sub-58",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_2SkWie",
+      "name": "Rayan Lucas",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2SkWie.webp"
+     },
+     "on": {
+      "id": "p_0DVL9s",
+      "name": "Vasco Moreira",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0DVL9s.webp"
+     }
+    },
+    {
+     "type": "goal",
+     "side": "away",
+     "team_id": "t_30Ofp1",
+     "minute": 60,
+     "minute_added": 0,
+     "display_minute": "60",
+     "player": {
+      "id": "p_1PHIMB",
+      "name": "Steven Baseya",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1PHIMB.webp"
+     },
+     "score_home": 1,
+     "score_away": 0
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_0V3djZ",
+     "minute": 70,
+     "minute_added": 0,
+     "display_minute": "70",
+     "batch_id": "estoril-alverca-2026-12-30-sub-70",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_03KPVB",
+      "name": "Antef Tsoungui",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_03KPVB.webp"
+     },
+     "on": {
+      "id": "p_42OlkA",
+      "name": "Tiago Brito",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_42OlkA.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_0V3djZ",
+     "minute": 70,
+     "minute_added": 0,
+     "display_minute": "70",
+     "batch_id": "estoril-alverca-2026-12-30-sub-70",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_32nA8J",
+      "name": "Rafik Guitane",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_32nA8J.webp"
+     },
+     "on": {
+      "id": "p_3Y03DP",
+      "name": "André Lacximicant",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3Y03DP.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_30Ofp1",
+     "minute": 77,
+     "minute_added": 0,
+     "display_minute": "77",
+     "batch_id": "estoril-alverca-2026-12-30-sub-77",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_1uwaOo",
+      "name": "Chiquinho",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1uwaOo.webp"
+     },
+     "on": {
+      "id": "p_3YY3e4",
+      "name": "André Vidigal",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3YY3e4.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_30Ofp1",
+     "minute": 77,
+     "minute_added": 0,
+     "display_minute": "77",
+     "batch_id": "estoril-alverca-2026-12-30-sub-77",
+     "shared_minute": true,
+     "batch_count": 2,
+     "off": {
+      "id": "p_2w4EyT",
+      "name": "Lucas Figueiredo",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2w4EyT.webp"
+     },
+     "on": {
+      "id": "p_2XxnMz",
+      "name": "Matheus França",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2XxnMz.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "away",
+     "team_id": "t_30Ofp1",
+     "minute": 79,
+     "minute_added": 0,
+     "display_minute": "79",
+     "batch_id": "estoril-alverca-2026-12-30-sub-79",
+     "shared_minute": false,
+     "batch_count": 1,
+     "off": {
+      "id": "p_10WUPw",
+      "name": "Dawda Camara",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_10WUPw.webp"
+     },
+     "on": {
+      "id": "p_2wdfGN",
+      "name": "Vivaldo Semedo",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2wdfGN.webp"
+     }
+    },
+    {
+     "type": "substitution",
+     "side": "home",
+     "team_id": "t_0V3djZ",
+     "minute": 82,
+     "minute_added": 0,
+     "display_minute": "82",
+     "batch_id": "estoril-alverca-2026-12-30-sub-82",
+     "shared_minute": false,
+     "batch_count": 1,
+     "off": {
+      "id": "p_4JPLHG",
+      "name": "João Carvalho",
+      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4JPLHG.webp"
+     },
+     "on": {
+      "id": "p_0XfsU0",
+      "name": "Nail Omerović"
+     }
+    }
+   ]
+  },
   "ipswich-chelsea-2026-12-30": {
    "match_id": "m_4WWFml",
    "kickoff": "2026-12-30T20:15:00Z",
@@ -2299,253 +2546,6 @@
       "id": "p_38fVHn",
       "name": "Giovanni Leoni",
       "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_38fVHn.webp"
-     }
-    }
-   ]
-  },
-  "estoril-alverca-2026-12-30": {
-   "match_id": "m_30yDar",
-   "kickoff": "2026-12-30T20:15:00Z",
-   "status": "finished",
-   "score": {
-    "home": 1,
-    "away": 1
-   },
-   "teams": {
-    "home": {
-     "id": "t_0V3djZ",
-     "name": "Estoril"
-    },
-    "away": {
-     "id": "t_30Ofp1",
-     "name": "Alverca"
-    }
-   },
-   "referee": "Cláudio Pereira",
-   "stadium": "Estádio António Coimbra da Mota",
-   "round_name": "16",
-   "events": [
-    {
-     "type": "goal",
-     "side": "home",
-     "team_id": "t_0V3djZ",
-     "minute": 3,
-     "minute_added": 0,
-     "display_minute": "3",
-     "player": {
-      "id": "p_4Os3Ue",
-      "name": "Yanis Begraoui",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4Os3Ue.webp"
-     },
-     "score_home": 0,
-     "score_away": 0
-    },
-    {
-     "type": "yellow",
-     "side": "home",
-     "team_id": "t_0V3djZ",
-     "minute": 10,
-     "minute_added": 0,
-     "display_minute": "10",
-     "player": {
-      "id": "p_03KPVB",
-      "name": "Antef Tsoungui",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_03KPVB.webp"
-     }
-    },
-    {
-     "type": "yellow",
-     "side": "away",
-     "team_id": "t_30Ofp1",
-     "minute": 25,
-     "minute_added": 0,
-     "display_minute": "25",
-     "player": {
-      "id": "p_1MZOH7",
-      "name": "Ian Luccas",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1MZOH7.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "away",
-     "team_id": "t_30Ofp1",
-     "minute": 58,
-     "minute_added": 0,
-     "display_minute": "58",
-     "batch_id": "estoril-alverca-2026-12-30-sub-58",
-     "shared_minute": true,
-     "batch_count": 2,
-     "off": {
-      "id": "p_1JLdRz",
-      "name": "Julián Martínez",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1JLdRz.webp"
-     },
-     "on": {
-      "id": "p_2rRrlP",
-      "name": "Francisco Chissumba",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2rRrlP.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "away",
-     "team_id": "t_30Ofp1",
-     "minute": 58,
-     "minute_added": 0,
-     "display_minute": "58",
-     "batch_id": "estoril-alverca-2026-12-30-sub-58",
-     "shared_minute": true,
-     "batch_count": 2,
-     "off": {
-      "id": "p_2SkWie",
-      "name": "Rayan Lucas",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2SkWie.webp"
-     },
-     "on": {
-      "id": "p_0DVL9s",
-      "name": "Vasco Moreira",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_0DVL9s.webp"
-     }
-    },
-    {
-     "type": "goal",
-     "side": "away",
-     "team_id": "t_30Ofp1",
-     "minute": 60,
-     "minute_added": 0,
-     "display_minute": "60",
-     "player": {
-      "id": "p_1PHIMB",
-      "name": "Steven Baseya",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1PHIMB.webp"
-     },
-     "score_home": 1,
-     "score_away": 0
-    },
-    {
-     "type": "substitution",
-     "side": "home",
-     "team_id": "t_0V3djZ",
-     "minute": 70,
-     "minute_added": 0,
-     "display_minute": "70",
-     "batch_id": "estoril-alverca-2026-12-30-sub-70",
-     "shared_minute": true,
-     "batch_count": 2,
-     "off": {
-      "id": "p_03KPVB",
-      "name": "Antef Tsoungui",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_03KPVB.webp"
-     },
-     "on": {
-      "id": "p_42OlkA",
-      "name": "Tiago Brito",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_42OlkA.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "home",
-     "team_id": "t_0V3djZ",
-     "minute": 70,
-     "minute_added": 0,
-     "display_minute": "70",
-     "batch_id": "estoril-alverca-2026-12-30-sub-70",
-     "shared_minute": true,
-     "batch_count": 2,
-     "off": {
-      "id": "p_32nA8J",
-      "name": "Rafik Guitane",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_32nA8J.webp"
-     },
-     "on": {
-      "id": "p_3Y03DP",
-      "name": "André Lacximicant",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3Y03DP.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "away",
-     "team_id": "t_30Ofp1",
-     "minute": 77,
-     "minute_added": 0,
-     "display_minute": "77",
-     "batch_id": "estoril-alverca-2026-12-30-sub-77",
-     "shared_minute": true,
-     "batch_count": 2,
-     "off": {
-      "id": "p_1uwaOo",
-      "name": "Chiquinho",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_1uwaOo.webp"
-     },
-     "on": {
-      "id": "p_3YY3e4",
-      "name": "André Vidigal",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_3YY3e4.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "away",
-     "team_id": "t_30Ofp1",
-     "minute": 77,
-     "minute_added": 0,
-     "display_minute": "77",
-     "batch_id": "estoril-alverca-2026-12-30-sub-77",
-     "shared_minute": true,
-     "batch_count": 2,
-     "off": {
-      "id": "p_2w4EyT",
-      "name": "Lucas Figueiredo",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2w4EyT.webp"
-     },
-     "on": {
-      "id": "p_2XxnMz",
-      "name": "Matheus França",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2XxnMz.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "away",
-     "team_id": "t_30Ofp1",
-     "minute": 79,
-     "minute_added": 0,
-     "display_minute": "79",
-     "batch_id": "estoril-alverca-2026-12-30-sub-79",
-     "shared_minute": false,
-     "batch_count": 1,
-     "off": {
-      "id": "p_10WUPw",
-      "name": "Dawda Camara",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_10WUPw.webp"
-     },
-     "on": {
-      "id": "p_2wdfGN",
-      "name": "Vivaldo Semedo",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_2wdfGN.webp"
-     }
-    },
-    {
-     "type": "substitution",
-     "side": "home",
-     "team_id": "t_0V3djZ",
-     "minute": 82,
-     "minute_added": 0,
-     "display_minute": "82",
-     "batch_id": "estoril-alverca-2026-12-30-sub-82",
-     "shared_minute": false,
-     "batch_count": 1,
-     "off": {
-      "id": "p_4JPLHG",
-      "name": "João Carvalho",
-      "image_url": "https://khedmetak-eg.github.io/livekora/assets/players/p_4JPLHG.webp"
-     },
-     "on": {
-      "id": "p_0XfsU0",
-      "name": "Nail Omerović"
      }
     }
    ]

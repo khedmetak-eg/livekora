@@ -1,0 +1,44 @@
+{
+ "generated_at": "2027-01-02T00:59:18.933Z",
+ "season": "2026/27",
+ "slug": "genoa-monza-2027-01-05",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Genoa",
+  "name_ar": "جنوى",
+  "slug": "genoa",
+  "url": "https://khedmetak-eg.github.io/livekora/team/genoa/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genoa.png"
+ },
+ "away": {
+  "name": "Monza",
+  "name_ar": "مونزا",
+  "slug": "monza",
+  "url": "https://khedmetak-eg.github.io/livekora/team/monza/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/monza.png"
+ },
+ "date": "2027-01-05",
+ "kickoff": "19:30",
+ "kickoff_display": "7:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-05T17:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "STARZPLAY",
+ "venue": "Stadio Luigi Ferraris",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/genoa-monza-2027-01-05/"
+}

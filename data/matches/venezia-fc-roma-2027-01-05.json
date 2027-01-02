@@ -1,0 +1,44 @@
+{
+ "generated_at": "2027-01-02T00:59:18.933Z",
+ "season": "2026/27",
+ "slug": "venezia-fc-roma-2027-01-05",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Venezia FC",
+  "name_ar": "Venezia FC",
+  "slug": "venezia-fc",
+  "url": "https://khedmetak-eg.github.io/livekora/team/venezia-fc/",
+  "crest": null
+ },
+ "away": {
+  "name": "Roma",
+  "name_ar": "روما",
+  "slug": "roma",
+  "url": "https://khedmetak-eg.github.io/livekora/team/roma/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/roma.png"
+ },
+ "date": "2027-01-05",
+ "kickoff": "19:30",
+ "kickoff_display": "7:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-05T17:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "STARZPLAY",
+ "venue": null,
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/venezia-fc-roma-2027-01-05/"
+}

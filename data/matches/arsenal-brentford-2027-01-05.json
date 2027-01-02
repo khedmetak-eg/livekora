@@ -1,0 +1,44 @@
+{
+ "generated_at": "2027-01-02T00:59:18.933Z",
+ "season": "2026/27",
+ "slug": "arsenal-brentford-2027-01-05",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Arsenal",
+  "name_ar": "أرسنال",
+  "slug": "arsenal",
+  "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
+ },
+ "away": {
+  "name": "Brentford",
+  "name_ar": "برينتفورد",
+  "slug": "brentford",
+  "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
+ },
+ "date": "2027-01-05",
+ "kickoff": "21:30",
+ "kickoff_display": "9:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-05T19:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "Emirates Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-brentford-2027-01-05/"
+}

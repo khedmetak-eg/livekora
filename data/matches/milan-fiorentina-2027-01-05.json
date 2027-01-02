@@ -1,0 +1,44 @@
+{
+ "generated_at": "2027-01-02T00:59:18.933Z",
+ "season": "2026/27",
+ "slug": "milan-fiorentina-2027-01-05",
+ "league": {
+  "id": "I1",
+  "name_ar": "الدوري الإيطالي",
+  "slug": "italy-serie-a"
+ },
+ "home": {
+  "name": "Milan",
+  "name_ar": "ميلان",
+  "slug": "milan",
+  "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
+ },
+ "away": {
+  "name": "Fiorentina",
+  "name_ar": "فيورنتينا",
+  "slug": "fiorentina",
+  "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fiorentina.png"
+ },
+ "date": "2027-01-05",
+ "kickoff": "21:45",
+ "kickoff_display": "9:45 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-05T19:45:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "STARZPLAY",
+ "venue": "Giuseppe Meazza Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "STARZPLAY",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/milan-fiorentina-2027-01-05/"
+}

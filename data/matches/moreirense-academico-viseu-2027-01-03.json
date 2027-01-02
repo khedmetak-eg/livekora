@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:38:57.337Z",
+ "generated_at": "2027-01-02T00:59:18.933Z",
  "season": "2026/27",
  "slug": "moreirense-academico-viseu-2027-01-03",
  "league": {
@@ -29,7 +29,7 @@
  "kickoff_iso": "2027-01-03T15:30:00.000Z",
  "status": "scheduled",
  "referee": null,
- "matchday": null,
+ "matchday": 16,
  "channel": null,
  "venue": "Parque de Jogos Comendador Joaquim de Almeida Freitas",
  "score": null,

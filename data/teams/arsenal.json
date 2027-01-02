@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:38:57.337Z",
+ "generated_at": "2027-01-02T00:59:18.933Z",
  "season": "2026/27",
  "slug": "arsenal",
  "name": "Arsenal",
@@ -136,6 +136,27 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ipswich.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-ipswich-2027-01-02/"
+  },
+  {
+   "slug": "arsenal-brentford-2027-01-05",
+   "date": "2027-01-05",
+   "kickoff": "21:30",
+   "kickoff_display": "9:30 م",
+   "home": {
+    "name": "Arsenal",
+    "name_ar": "أرسنال",
+    "slug": "arsenal",
+    "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
+   },
+   "away": {
+    "name": "Brentford",
+    "name_ar": "برينتفورد",
+    "slug": "brentford",
+    "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-brentford-2027-01-05/"
   }
  ]
 }

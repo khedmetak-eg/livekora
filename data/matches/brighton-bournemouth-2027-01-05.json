@@ -1,0 +1,44 @@
+{
+ "generated_at": "2027-01-02T00:59:18.933Z",
+ "season": "2026/27",
+ "slug": "brighton-bournemouth-2027-01-05",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Brighton",
+  "name_ar": "برايتون",
+  "slug": "brighton",
+  "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+ },
+ "away": {
+  "name": "Bournemouth",
+  "name_ar": "بورنموث",
+  "slug": "bournemouth",
+  "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
+ },
+ "date": "2027-01-05",
+ "kickoff": "21:30",
+ "kickoff_display": "9:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-05T19:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "American Express Stadium",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/brighton-bournemouth-2027-01-05/"
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:38:57.337Z",
+ "generated_at": "2027-01-02T00:59:18.933Z",
  "season": "2026/27",
  "slug": "milan",
  "name": "Milan",
@@ -136,6 +136,27 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/monza-milan-2027-01-02/"
+  },
+  {
+   "slug": "milan-fiorentina-2027-01-05",
+   "date": "2027-01-05",
+   "kickoff": "21:45",
+   "kickoff_display": "9:45 م",
+   "home": {
+    "name": "Milan",
+    "name_ar": "ميلان",
+    "slug": "milan",
+    "url": "https://khedmetak-eg.github.io/livekora/team/milan/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/milan.png"
+   },
+   "away": {
+    "name": "Fiorentina",
+    "name_ar": "فيورنتينا",
+    "slug": "fiorentina",
+    "url": "https://khedmetak-eg.github.io/livekora/team/fiorentina/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/fiorentina.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/milan-fiorentina-2027-01-05/"
   }
  ]
 }

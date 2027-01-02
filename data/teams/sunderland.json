@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:38:57.337Z",
+ "generated_at": "2027-01-02T00:59:18.933Z",
  "season": "2026/27",
  "slug": "sunderland",
  "name": "Sunderland",
@@ -136,6 +136,27 @@
     "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
    },
    "url": "https://khedmetak-eg.github.io/livekora/match/sunderland-hull-2027-01-02/"
+  },
+  {
+   "slug": "sunderland-liverpool-2027-01-05",
+   "date": "2027-01-05",
+   "kickoff": "22:15",
+   "kickoff_display": "10:15 م",
+   "home": {
+    "name": "Sunderland",
+    "name_ar": "سندرلاند",
+    "slug": "sunderland",
+    "url": "https://khedmetak-eg.github.io/livekora/team/sunderland/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/sunderland.png"
+   },
+   "away": {
+    "name": "Liverpool",
+    "name_ar": "ليفربول",
+    "slug": "liverpool",
+    "url": "https://khedmetak-eg.github.io/livekora/team/liverpool/",
+    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/liverpool.png"
+   },
+   "url": "https://khedmetak-eg.github.io/livekora/match/sunderland-liverpool-2027-01-05/"
   }
  ]
 }

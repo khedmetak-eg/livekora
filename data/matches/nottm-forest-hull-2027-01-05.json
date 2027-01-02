@@ -1,0 +1,44 @@
+{
+ "generated_at": "2027-01-02T00:59:18.933Z",
+ "season": "2026/27",
+ "slug": "nottm-forest-hull-2027-01-05",
+ "league": {
+  "id": "E0",
+  "name_ar": "الدوري الإنجليزي الممتاز",
+  "slug": "england-premier-league"
+ },
+ "home": {
+  "name": "Nott'm Forest",
+  "name_ar": "نوتنغهام فورست",
+  "slug": "nottm-forest",
+  "url": "https://khedmetak-eg.github.io/livekora/team/nottm-forest/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/nottm-forest.png"
+ },
+ "away": {
+  "name": "Hull",
+  "name_ar": "هال سيتي",
+  "slug": "hull",
+  "url": "https://khedmetak-eg.github.io/livekora/team/hull/",
+  "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/hull.png"
+ },
+ "date": "2027-01-05",
+ "kickoff": "21:30",
+ "kickoff_display": "9:30 م",
+ "kickoff_local": "",
+ "kickoff_local_display": "",
+ "kickoff_iso": "2027-01-05T19:30:00Z",
+ "status": "scheduled",
+ "referee": null,
+ "matchday": null,
+ "channel": "beIN SPORTS",
+ "venue": "City Ground",
+ "score": null,
+ "halftime": null,
+ "stats": null,
+ "watch": {
+  "channel": "beIN SPORTS",
+  "url": null,
+  "source": "competition"
+ },
+ "url": "https://khedmetak-eg.github.io/livekora/match/nottm-forest-hull-2027-01-05/"
+}

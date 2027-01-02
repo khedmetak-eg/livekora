@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:38:57.337Z",
+ "generated_at": "2027-01-02T00:59:18.933Z",
  "season": "2026/27",
  "slug": "lens-paris-sg-2027-01-03",
  "league": {
@@ -29,7 +29,7 @@
  "kickoff_iso": "2027-01-03T18:45:00.000Z",
  "status": "scheduled",
  "referee": null,
- "matchday": null,
+ "matchday": 15,
  "channel": "beIN SPORTS",
  "venue": "Stade Bollaert-Delelis",
  "score": null,
