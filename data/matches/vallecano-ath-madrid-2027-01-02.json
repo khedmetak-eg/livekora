@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:51:10.216Z",
+ "generated_at": "2027-01-02T13:49:44.572Z",
  "season": "2026/27",
  "slug": "vallecano-ath-madrid-2027-01-02",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "13:00",
  "kickoff_local_display": "1:00 م",
  "kickoff_iso": "2027-01-02T12:00:00.000Z",
- "status": "today",
+ "status": "live",
  "referee": "Carlos Muñiz Muñoz",
  "matchday": 18,
  "channel": "beIN SPORTS",
  "venue": "Campo de Fútbol de Vallecas",
- "score": null,
+ "score": {
+  "home": 0,
+  "away": 1
+ },
  "halftime": null,
  "stats": null,
  "watch": {

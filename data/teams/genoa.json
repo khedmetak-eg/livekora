@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:51:10.216Z",
+ "generated_at": "2027-01-02T13:49:44.572Z",
  "season": "2026/27",
  "slug": "genoa",
  "name": "Genoa",
@@ -116,27 +116,6 @@
   }
  ],
  "next": [
-  {
-   "slug": "cagliari-genoa-2027-01-02",
-   "date": "2027-01-02",
-   "kickoff": "12:30",
-   "kickoff_display": "12:30 م",
-   "home": {
-    "name": "Cagliari",
-    "name_ar": "كالياري",
-    "slug": "cagliari",
-    "url": "https://khedmetak-eg.github.io/livekora/team/cagliari/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/cagliari.png"
-   },
-   "away": {
-    "name": "Genoa",
-    "name_ar": "جنوى",
-    "slug": "genoa",
-    "url": "https://khedmetak-eg.github.io/livekora/team/genoa/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/genoa.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/cagliari-genoa-2027-01-02/"
-  },
   {
    "slug": "genoa-monza-2027-01-05",
    "date": "2027-01-05",
