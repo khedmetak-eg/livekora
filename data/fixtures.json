@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:40:15.405Z",
+ "generated_at": "2027-01-02T11:37:54.158Z",
  "season": "2026/27",
  "timezone": "Africa/Cairo",
  "timezone_note": "kickoff is Cairo time; kickoff_local is the stadium local time",
@@ -3166,33 +3166,6 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/genoa-monza-2027-01-05/"
     },
     {
-     "slug": "arsenal-brentford-2027-01-05",
-     "league_slug": "england-premier-league",
-     "league_name": "الدوري الإنجليزي الممتاز",
-     "home": {
-      "name": "Arsenal",
-      "name_ar": "أرسنال",
-      "slug": "arsenal",
-      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
-     },
-     "away": {
-      "name": "Brentford",
-      "name_ar": "برينتفورد",
-      "slug": "brentford",
-      "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
-     },
-     "date": "2027-01-05",
-     "kickoff": "21:30",
-     "kickoff_display": "9:30 م",
-     "kickoff_local": "",
-     "kickoff_local_display": "",
-     "status": "scheduled",
-     "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-brentford-2027-01-05/"
-    },
-    {
      "slug": "nottm-forest-hull-2027-01-05",
      "league_slug": "england-premier-league",
      "league_name": "الدوري الإنجليزي الممتاز",
@@ -3220,22 +3193,22 @@
      "url": "https://khedmetak-eg.github.io/livekora/match/nottm-forest-hull-2027-01-05/"
     },
     {
-     "slug": "brighton-bournemouth-2027-01-05",
+     "slug": "arsenal-brentford-2027-01-05",
      "league_slug": "england-premier-league",
      "league_name": "الدوري الإنجليزي الممتاز",
      "home": {
-      "name": "Brighton",
-      "name_ar": "برايتون",
-      "slug": "brighton",
-      "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+      "name": "Arsenal",
+      "name_ar": "أرسنال",
+      "slug": "arsenal",
+      "url": "https://khedmetak-eg.github.io/livekora/team/arsenal/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/arsenal.png"
      },
      "away": {
-      "name": "Bournemouth",
-      "name_ar": "بورنموث",
-      "slug": "bournemouth",
-      "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
-      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
+      "name": "Brentford",
+      "name_ar": "برينتفورد",
+      "slug": "brentford",
+      "url": "https://khedmetak-eg.github.io/livekora/team/brentford/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brentford.png"
      },
      "date": "2027-01-05",
      "kickoff": "21:30",
@@ -3244,7 +3217,7 @@
      "kickoff_local_display": "",
      "status": "scheduled",
      "score": null,
-     "url": "https://khedmetak-eg.github.io/livekora/match/brighton-bournemouth-2027-01-05/"
+     "url": "https://khedmetak-eg.github.io/livekora/match/arsenal-brentford-2027-01-05/"
     },
     {
      "slug": "everton-aston-villa-2027-01-05",
@@ -3272,6 +3245,33 @@
      "status": "scheduled",
      "score": null,
      "url": "https://khedmetak-eg.github.io/livekora/match/everton-aston-villa-2027-01-05/"
+    },
+    {
+     "slug": "brighton-bournemouth-2027-01-05",
+     "league_slug": "england-premier-league",
+     "league_name": "الدوري الإنجليزي الممتاز",
+     "home": {
+      "name": "Brighton",
+      "name_ar": "برايتون",
+      "slug": "brighton",
+      "url": "https://khedmetak-eg.github.io/livekora/team/brighton/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/brighton.png"
+     },
+     "away": {
+      "name": "Bournemouth",
+      "name_ar": "بورنموث",
+      "slug": "bournemouth",
+      "url": "https://khedmetak-eg.github.io/livekora/team/bournemouth/",
+      "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/bournemouth.png"
+     },
+     "date": "2027-01-05",
+     "kickoff": "21:30",
+     "kickoff_display": "9:30 م",
+     "kickoff_local": "",
+     "kickoff_local_display": "",
+     "status": "scheduled",
+     "score": null,
+     "url": "https://khedmetak-eg.github.io/livekora/match/brighton-bournemouth-2027-01-05/"
     },
     {
      "slug": "milan-fiorentina-2027-01-05",
