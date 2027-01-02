@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:40:05.696Z",
+ "generated_at": "2027-01-02T15:39:06.662Z",
  "season": "2026/27",
  "slug": "sunderland-hull-2027-01-02",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "15:00",
  "kickoff_local_display": "3:00 م",
  "kickoff_iso": "2027-01-02T15:00:00.000Z",
- "status": "today",
+ "status": "live",
  "referee": "Sam Barrott",
  "matchday": 19,
  "channel": "beIN SPORTS",
  "venue": "Stadium of Light",
- "score": null,
+ "score": {
+  "home": 0,
+  "away": 0
+ },
  "halftime": null,
  "stats": null,
  "watch": {

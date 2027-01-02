@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:40:05.696Z",
+ "generated_at": "2027-01-02T15:39:06.662Z",
  "season": "2026/27",
  "slug": "torino-venezia-2027-01-02",
  "league": {
@@ -34,7 +34,7 @@
  "venue": "Stadio Olimpico Grande Torino",
  "score": {
   "home": 1,
-  "away": 0
+  "away": 1
  },
  "halftime": null,
  "stats": null,

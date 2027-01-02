@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:40:05.696Z",
+ "generated_at": "2027-01-02T15:39:06.662Z",
  "season": "2026/27",
  "slug": "vallecano",
  "name": "Vallecano",
@@ -115,27 +115,5 @@
    "result": "L"
   }
  ],
- "next": [
-  {
-   "slug": "vallecano-ath-madrid-2027-01-02",
-   "date": "2027-01-02",
-   "kickoff": "14:00",
-   "kickoff_display": "2:00 م",
-   "home": {
-    "name": "Vallecano",
-    "name_ar": "رايو فاييكانو",
-    "slug": "vallecano",
-    "url": "https://khedmetak-eg.github.io/livekora/team/vallecano/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/vallecano.png"
-   },
-   "away": {
-    "name": "Ath Madrid",
-    "name_ar": "أتلتيكو مدريد",
-    "slug": "ath-madrid",
-    "url": "https://khedmetak-eg.github.io/livekora/team/ath-madrid/",
-    "crest": "https://khedmetak-eg.github.io/livekora/assets/crests/ath-madrid.png"
-   },
-   "url": "https://khedmetak-eg.github.io/livekora/match/vallecano-ath-madrid-2027-01-02/"
-  }
- ]
+ "next": []
 }
