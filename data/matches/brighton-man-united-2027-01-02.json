@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:49:44.572Z",
+ "generated_at": "2027-01-02T14:40:05.696Z",
  "season": "2026/27",
  "slug": "brighton-man-united-2027-01-02",
  "league": {
@@ -27,13 +27,13 @@
  "kickoff_local": "12:30",
  "kickoff_local_display": "12:30 م",
  "kickoff_iso": "2027-01-02T12:30:00.000Z",
- "status": "live",
+ "status": "finished",
  "referee": "Paul Tierney",
  "matchday": 19,
  "channel": "beIN SPORTS",
  "venue": "American Express Stadium",
  "score": {
-  "home": 2,
+  "home": 4,
   "away": 2
  },
  "halftime": null,

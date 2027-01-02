@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:49:44.572Z",
+ "generated_at": "2027-01-02T14:40:05.696Z",
  "season": "2026/27",
  "slug": "fiorentina-lazio-2027-01-02",
  "league": {
@@ -27,12 +27,15 @@
  "kickoff_local": "14:00",
  "kickoff_local_display": "2:00 م",
  "kickoff_iso": "2027-01-02T13:00:00.000Z",
- "status": "today",
+ "status": "live",
  "referee": "Luca Pairetto",
  "matchday": 17,
  "channel": "STARZPLAY",
  "venue": "Stadio Artemio Franchi",
- "score": null,
+ "score": {
+  "home": 2,
+  "away": 1
+ },
  "halftime": null,
  "stats": null,
  "watch": {
